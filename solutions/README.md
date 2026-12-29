@@ -1,15 +1,15 @@
 # Individual solutions
 
-381 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+384 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 65 | A public contributor already gave this answer. This file checks it. |
-| Extension | 201 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 67 | A public contributor already gave this answer. This file checks it. |
+| Extension | 203 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 78 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -416,6 +416,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
 | 2006-03-24 | [Where does the book named in March bring the December order and the warning together?](2006/2006-03-24-helmsman.md) | Verified | Extension |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
+| 2006-05-01 | [Who already put the plowman and the burial saying together?](2006/2006-05-01-plow.md) | Verified | Prior answer |
 | 2006-06-03 | [What assurance follows both the old horse and the warning about the explosion?](2006/2006-06-03-right-hand.md) | Verified | Extension |
 | 2006-12-06 | [What else did the 2006 notice bring back from April 2005 besides an investment?](2006/2006-12-06-impunity.md) | Verified | Extension |
 
@@ -557,11 +558,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Why might a horse and the denial of a third possibility appear on adjacent lines?](2025/2025-06-24-choice.md) | Interpretation | Extension |
 | 2025-06-24 | [Does Gödel’s 1931 result refute the law named beside him?](2025/2025-06-24-excluded.md) | Refuted | Prior answer |
+| 2025-06-24 | [What joins the plow to the two headings on sheet 5?](2025/2025-06-24-field.md) | Interpretation | Extension |
 | 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
 | 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
-| 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
+| 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | Extension |
+| 2025-06-24 | [Where do the two English headings appear together?](2025/2025-06-24-past.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | No earlier match found |
-| 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | No earlier match found |
+| 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | Prior answer |
 | 2025-12-07 | [What can we recover of Ireton's six Go plays?](2025/2025-12-07-ireton.md) | Partial | No earlier match found |
 
 ## 2026

@@ -87,6 +87,10 @@ def check_bibles():
         both = [" ".join(s.split()[:2]) for s in wot if "choose" in tokens(s).split()]
         print(ed, len(lines), len(wot), both)
         assert (len(wot), both) == ((10, ["PHI 1:22"]) if ed == "eng-kjv" else (0, []))
+        burial = [" ".join(s.split()[:2]) for s in lines
+                  if "bury" in tokens(s).split() and tokens(s).split().count("dead") >= 2]
+        assert burial == ["GEN 23:6", "MAT 8:22", "LUK 9:60"]
+        print(ed, "bury with dead twice", burial)
     for ed in ("grcbyz", "grcsbl"):
         rows = verses(ed)
         same = [r for r, words in rows.items() if words == rows["LUK 11:23"]]
@@ -94,6 +98,15 @@ def check_bibles():
         departure = [r for r, words in rows.items() if any(w.startswith("αναλυ") for w in words)]
         assert departure == ["LUK 12:36", "PHI 1:23", "2TI 4:6"]
         print(ed, len(rows), same, departure)
+        burial = [r for r, words in rows.items()
+                  if "νεκρουσ θαψαι τουσ εαυτων νεκρουσ" in " ".join(words)]
+        plow = [r for r, words in rows.items() if "αροτρον" in words]
+        stem = [r for r, words in rows.items() if any(w.startswith("αροτρ") for w in words)]
+        forward = [r for r, words in rows.items() if "τα μεν οπισω" in " ".join(words)]
+        assert burial == ["MAT 8:22", "LUK 9:60"] and plow == ["LUK 9:62"]
+        assert stem == ["LUK 9:62", "LUK 17:7", "1CO 9:10"]
+        assert forward == (["PHI 3:13"] if ed == "grcsbl" else ["PHI 3:14"])
+        print(ed, "burial", burial, "plow", plow, "stem", stem, "things behind", forward)
 
 
 if __name__ == "__main__":
