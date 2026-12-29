@@ -1580,3 +1580,116 @@ Slavoj proposed a forwarding service on July 18. On October 17 golitely recogniz
 The [greeting signed N. Bohr](http://www.maydaymystery.org/mayday/texts/freaks204.html) is dated **June 25, 2008 at 21:25:07 UTC**. The [presentation on June 25, 1530](https://www.lcms.org/resources/post/the-presentation-of-the-augsburg-confession) explains **478** and identifies the unnamed emperor. Forewarned had already identified Charles V in [the May 1 discussion](http://www.maydaymystery.org/mayday/texts/08-may1.html). The letter’s two assemblies, one here and one before the throne, also clarify [the much earlier Afrikaans signature](../chapters/numbered.md).
 
 opaleg’s August 2 link leads to two items of quite different dates. The essay on Gandhi and the Bhagavad Gita [as archived May 22, 2008](https://web.archive.org/web/20080522113525id_/http://offstumped.nationalinterest.in:80/2007/09/11/gandhian-refresher-on-the-bhagvad-gita/) already mentions peace and joy. The nearby line about knocking is another point of contact with Eric’s observation. Compare [Romans 14:17](https://biblehub.com/romans/14-17.htm) for the shared pair. The [later capture with comments](https://web.archive.org/web/20090414021244id_/http://offstumped.nationalinterest.in:80/2007/09/11/gandhian-refresher-on-the-bhagvad-gita/) does put Schrödinger, Bohr and Oppenheimer together, just as opaleg reported. That comment is dated **July 17, 2008**, three weeks after the Bohr message. It could have been seen by the reader. It cannot be the source of the earlier greeting.
+## W293 · A political interpretation
+
+[Perkins, June 30, 2008](http://www.maydaymystery.org/mayday/texts/comment06302008.html), points out real hostility in the correspondence, particularly clear in the [2005 reaction](http://www.maydaymystery.org/mayday/texts/freaks177.html) and the [greeting five days before the comment](http://www.maydaymystery.org/mayday/texts/freaks204.html). The [2003 message](http://www.maydaymystery.org/mayday/texts/freaks154.html) supplies the Dallas reference. sjwk had noted the November 22 anniversary on the [1983 discussion page](http://www.maydaymystery.org/mayday/texts/83-nov22.html) in September 2003.
+
+Three further inferences would require separate evidence. Conflict with the Roman Republic in the cases of Hannibal and Catiline need not refer to ecclesiastical Rome. The [2004 voting patterns](https://www.pewresearch.org/politics/2004/12/06/religion-and-the-presidential-vote/) give context to the comparison with American politics. Neither a specific political affiliation nor a financial connection to groups in Northern Ireland follows.
+
+## W294 · Seventeen complete verses
+
+[Charlie P., August 27, 2008](https://web.archive.org/web/20080901113541id_/http://www.maydaymystery.org:80/mayday/texts/freaks205.html), identifies **Job 28:12–28**. The actual message header says **Wednesday, July 30, 2008, 04:59:07 −0700**. This is the date reached using 7030 and May 1, 1989 together in W279 above.
+
+The German is a match for [the 1912 Luther text, PDF pp. 49–50](https://ebible.org/pdf/deu1912/deu1912_JOB.pdf#page=49). Remove the page headings and verse numbers. Replace the curly quotes in the PDF and the escaped quotes in the message with straight quotation marks and join runs of whitespace into one space. All **241 words** match in order. The sole case change is *Herrn* to *HERRN*. With that change the two strings agree through **1,354 characters**, including punctuation and spaces. That identifies the textual edition. It leaves the actual website or copy open.
+
+The question about the place of understanding recurs at verses 12 and 20. Verse 15 strengthens the earlier recognition by [Brian and Juls in 2005](http://www.maydaymystery.org/mayday/texts/88-nov30.html) of a [Hebrew coordinate](http://www.maydaymystery.org/mayday/offsite/88-nov30.jpg). The subject is wisdom, unobtainable for gold. In the closing answer the [wind has weight](https://biblehub.com/job/28-25.htm), water has measure, and [reverence for the Lord](https://biblehub.com/job/28-28.htm) is wisdom. The published machine translation misses both the wind and the title.
+
+## W295 · The two verse references
+
+The [September 30 letter](http://www.maydaymystery.org/mayday/texts/freaks206.html) supplies two fairly specific parallels without the verse numbers.
+
+* The reassurance concerning those called according to a purpose tracks [Romans 8:28](https://biblehub.com/romans/8-28.htm). Compare the [two clippings from Romans in May 1996](middle-notes.md#the-tibetan-page-behind-calvin-is-romans-8).
+* The injunction to test the spirits is from [1 John 4:1](https://biblehub.com/1_john/4-1.htm). The October 31 reply makes an explicit claim about the authenticity of a particular delayed message.
+
+The attribution of the falling-houses proverb to German remains open. I did not locate a match in [Simrock’s collection](https://projekt-gutenberg.org/authors/karl-simrock/books/die-deutschen-sprichwoerter/chapter/2/) by pairing variants of house, fall, collapse and dust. That check does not exclude alternate wording or a different source. [The market comment ten days later](http://www.maydaymystery.org/mayday/texts/freaks10102008.html) makes a financial application possible. The [dates of the crisis](https://www.federalreservehistory.org/essays/great-recession-of-200709) preclude treating these as advance predictions of the downturn.
+
+## W296–W298 · Four bells twice
+
+Hance reports an unmarked disc in [the first mailing](http://www.maydaymystery.org/mayday/texts/delivery10032008.html). [The October 10 reminder](http://www.maydaymystery.org/mayday/texts/freaks10102008.html) confirms the performer and tells him to look for a second envelope. I used the written reports alone for the recording. Both packages show Las Vegas cancellations. The writer explicitly warns against inferring the point of origin from that.
+
+| Source | Mark visible on the envelope | Site’s delivery entry | Image date from JPEG field 306 |
+| --- | --- | --- | --- |
+| W296, two rows of two | September 30, 2008 | October 3 | October 5 |
+| [W298, two pairs in one line](http://www.maydaymystery.org/mayday/texts/delivery10142008.html) | October 2, 2008 | October 14 | October 16 |
+
+The second entry also estimates October 2 for arrival. That same day is on the dispatch cancellation, so I keep the number of days actually spent on hold open. **near a terminal** noticed the postage deficit and the four Liberty Bells on October 17. The rate table offers an ordinary explanation for the exact value. [Priority Mail in 2008](https://web.archive.org/web/20150920061832id_/https://about.usps.com/postal-bulletin/2008/pb22230a.pdf#page=25) started at 480 cents in every zone. [A first-class stamp](https://web.archive.org/web/20150920061832id_/https://about.usps.com/postal-bulletin/2008/pb22230a.pdf#page=26) represented 42 cents. Four pay 168 cents. The difference is exactly **312 cents**, the handwritten charge.
+
+[Beacon](http://www.maydaymystery.org/mayday/texts/delivery10142008.html) identified Caesar’s victory over Pharnaces. The [face of the cloth](http://www.maydaymystery.org/mayday/offsite/delivery10142008/tiefront.jpg) reads **VICI VENI VIDI VICI**. Compare the [folded back](http://www.maydaymystery.org/mayday/offsite/delivery10142008/tieback.jpg) for another occurrence. [Plutarch’s account, section 50](https://internetshakespeare.uvic.ca/doc/Plutarch_Caesar/section/50/index.html), addresses the three verbs to a friend in Rome. The related [triumphal placard](https://www.cambridge.org/core/journals/classical-quarterly/article/veni-vidi-vici-and-caesars-triumph/2EA3991576722595B28F33D54D8BAB9B) belongs to a distinct tradition.
+
+One verbal coincidence deserves a check. **VENI** means **I came**. The altered verb in the question to Thomasson was *came*. The value **312** in the W269 test applies to the *original*, whose verb had the opposite direction. The numerical match therefore needs a switch between versions, and the postal calculation already predicts the amount without one.
+
+## W299 and W300 · A feast one month late
+
+The [October 29 entry](http://www.maydaymystery.org/mayday/texts/freaks206point5.html) calls the present day St. Michael’s. [The feast falls on September 29](https://calendar.lcms.org/event/st-michaels-day/2026-09-29/). [Revelation 12:7](https://biblehub.com/revelation/12-7.htm) explains the combat reference. The [October 31 response](http://www.maydaymystery.org/mayday/texts/freaks207.html) says the greeting was withheld for a month. The distinction between honor and prayer is close to the [Apology of the Augsburg Confession, article XXI](https://bookofconcord.org/defense/of-the-invocation-of-saints/).
+
+These dates are from the log. The surviving HTML for both messages names the May 1 page but lacks separate Date fields. Neither item occurs in the snapshots of [November 9](https://web.archive.org/web/20081109002141id_/http://www.maydaymystery.org:80/mayday/recent.html) or [December 5, 2008](https://web.archive.org/web/20081205014823id_/http://www.maydaymystery.org:80/mayday/recent.html). Both are on the [March 30, 2009 copy](https://web.archive.org/web/20090330090139id_/http://www.maydaymystery.org:80/mayday/recent.html). The dates fit the account internally. I found no independent public timestamp proving receipt on those October days.
+
+## W291 to W306 · The 42-cent calendar
+
+The 312 cents have a separate explanation in the rate table. [The 42-cent sheet used in January 2009](../chapters/dunes.md) was issued on the **October 2** postmark of W298. That date falls exactly halfway between the June and January cancellations on the envelopes with pictures of San Francisco. Compare the arrangement of the four stamps in January with the [May 20, 2009 packet](http://www.maydaymystery.org/mayday/texts/delivery05202009.html). In May someone actually drew the two arms of the cross.
+
+A second way of counting starts from the [April 2, 2008 notice](http://www.maydaymystery.org/mayday/offsite/08-april2.jpg). It gives only a partial series.
+
+| Number of 42-day steps | Wednesday | What survives |
+| ---: | --- | --- |
+| 1 | May 14 | [W288, Ireton on the illustration](http://www.maydaymystery.org/mayday/texts/freaks202.html) |
+| 2 | June 25 | W291 and W292. A postmark and a letter header. Two [42-cent Purple Hearts](https://about.usps.com/postal-bulletin/2008/html/pb22230/html/info_008.html) pay 84 cents. |
+| 3 | August 6 | No matching delivery or notice found |
+| 4 | September 17 | No matching delivery or notice found |
+| 5 | October 29 | The uncertain log date for W299 |
+| 6 | December 10 | [The next notice after May](http://www.maydaymystery.org/mayday/offsite/08-dec10.jpg), **168 days** after the ship photograph |
+
+[Martin R. on December 21 and Beacon on December 25](http://www.maydaymystery.org/mayday/texts/08-dec10.html) identified a ship passing in fog and Saul wounded by archers. Those are possible echoes of the ship and Purple Hearts. The three mailings with 168 cents all fall after June 25. One comes after the December notice. The verbal echoes are appreciably weaker than the postage and date readings.
+
+The [script for the stamp study](../scripts/check_dunes.py) tests the [127 main notice dates](../evidence/cast.tsv). Six pairs are 42 days apart. Only one pair is 84 days apart. Three pairs give 168 days, and two give the full 252. Wednesday publication makes whole weeks a natural interval. The 42-cent rate did not start until May 12. I would keep this observation separate from the animal key.
+
+## W392 · The message also printed on polar paper
+
+The opening of [the file named for Schrödinger’s cat](http://www.maydaymystery.org/mayday/texts/HanceSchroedingerhadaCat.htm) dates the dispatch. [The January 12 record](http://www.maydaymystery.org/mayday/texts/letter1200.html) identifies the paper copy. Hance connects the left and right hands with Luther’s language for the two kinds of work, identifies the final phrase as Afrikaans and asks for a translation. Three independent steps need separate credit.
+
+* [Coughlin on December 8, 1999](http://www.maydaymystery.org/mayday/texts/98-dec2.html) noticed chirality. The January 10 writer names Kelvin and specifically asks for the etymology and the heading of a 1990s notice. [The heading check](../chapters/hands.md) finds a unique occurrence of a hand in the decade.
+* The [signature study](../chapters/numbered.md) identifies **Revelation 7:9** and explains why a speaker too numerous to mention can still speak in the singular. Compare W292.
+* The message asks about the whereabouts of letters, offers an explanation of one missing San Francisco package, and forecasts an item from the north within ten days. [Hance’s January 15 record](http://www.maydaymystery.org/mayday/texts/letter1500.html) meets the time condition. Its place of origin remains less certain.
+
+## W393 and W394 · When a reader’s answer precedes an instruction
+
+[The invitation and account](http://www.maydaymystery.org/mayday/meeting.html) distinguish January 18 from the report dated January 23, 2000. The invitation names Friday, which fell on January 21. The [WordPerfect instructions](http://www.maydaymystery.org/mayday/texts/HanceHowtodothemeeting.wpd) were public by the time of the report. [The file comparison](../chapters/meeting.md#check-the-surviving-copies) shows why a passage attributed to this letter also appears on the page for the September 1999 coin.
+
+Carlos had already recognized **Proeftyd** as Afrikaans [on December 1, 1999](http://www.maydaymystery.org/mayday/texts/99-dec1.html). [Chris Ashton](http://www.maydaymystery.org/mayday/texts/lettercoin.html) recognized the possibility of *queens* on [the blue slip](http://www.maydaymystery.org/mayday/offsite/lettercoin/note.jpg). Compare [Song of Songs 6:8](https://biblehub.com/text/songs/6-8.htm). The shape of the unpointed word permits both that plural and *kingdom*. The meeting letter specifies the Tree of Life first. The [source Ashton cited](https://web.archive.org/web/20000527110529id_/http://www.acs.ucalgary.ca/~elsegal/Sefirot/Shekhinah.html) locates the latter at the foot. Ashton's post is undated, so there is no basis for dating every step to the month of the package. For a separate test of the same word, letter and color see [the study of the printed diagrams](../chapters/stones.md).
+
+The [full instructions](../chapters/meeting.md#what-the-letter-actually-asks-the-readers-to-do) explicitly prescribe superposition on polar paper, phase shifts as a subject and chess and Go at further levels. Those directions do not supply a numerical rotation, a scale or a particular game. See the [measurements](../chapters/polar.md) and [test of a candidate fulcrum](../chapters/centroid.md).
+
+## W395 · Two different finds near the courthouse
+
+The [compiled file](http://www.maydaymystery.org/mayday/texts/presidio) contains a reader’s account followed by four *Arizona Daily Star* clippings, in the order **December 1992, January 1992, April 1998, November 1996**. The dates in the register identify the clippings. They do not date the compilation or the reader’s reply.
+
+### The depths are right. The dates describe different things.
+
+The [historic district nomination, first page](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/elpresidiohd1975_2_significance.pdf#page=1), describes the 1954 excavation with **eighteen inches** to the adobe and **another eighteen inches** to the floor, exactly as reported. The pithouse is dated there to **AD 700–900**. The date **AD 500** begins a wider period represented by pottery. This is an important distinction in testing the suggestion that an inhabited village was immediately replaced by the fort.
+
+The [later archaeological report, printed p. 15](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=43), names Alan Olson as the graduate student conducting the fieldwork after Professor Emil Haury was approached. It specifically puts the entry of a Rillito phase house under the adobe wall. Compare the [range of prehistoric dates, p. 6](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=34), with [the eighteenth-century community described on p. 8](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=36). The two occupations require independent dating.
+
+### Excavations documented before the March 1993 notice
+
+* **January 23, 1992.** Joe Burchell reported nine people found up to that point. Michael K. Faught’s [April field report, p. 2](https://www.archaeologysouthwest.org/pdf/ait/arch-tuc-v6-no2.pdf#page=2), totals **twenty** documented burials, seventeen complete or nearly complete and three less well preserved. It mentions additional graves left undisturbed. [Page 1](https://www.archaeologysouthwest.org/pdf/ait/arch-tuc-v6-no2.pdf#page=1) records an older Hohokam dwelling and storage pit. Keep this find separate from the 1954 house.
+* **December 11, 1992.** Jim Erickson reported the rediscovery of the **eastern wall**. [J. Homer Thiel’s own account](https://desert.com/field-lab-journal/donald-page) corroborates the decisive detail, locating a copy of engineer Donald Page’s 1929 map in someone else’s papers after an earlier unsuccessful search. Thiel reproduces the drawing.
+
+The [actual question](http://www.maydaymystery.org/mayday/texts/Hance2nd.txt) links digging to [the lower center of May 1994](http://www.maydaymystery.org/mayday/offsite/94-may1.gif). [The April 29, 2000 correspondent](http://www.maydaymystery.org/mayday/texts/freaks95.html) already discussed the dead. [sjwk on September 11, 2003](http://www.maydaymystery.org/mayday/texts/94-may1.html) considered the wall and preferred graves. The reports show why either could answer a general question about local excavations. The [paired announcement](../chapters/door.md#a-second-route-through-tucson) distinguishes them. [Craig’s December 2003 proposal](http://www.maydaymystery.org/mayday/texts/87-april8.html) to relate the published trench prompt to this fort remains open.
+
+### What changed in later reports
+
+The April 10, 1998 clipping records a disagreement about a five-foot section of what might be the **western** wall. The [subsequent synthesis](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=274) accepts the discovery of both walls and the northeast corner. The summary does not specify that particular section. [The construction history](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=38) places completion after an attack on **May 1, 1782** and by December 1783. It estimates about **700 feet** to a side, or 11¼ acres, from the remembered boundary. The 750 feet of the clipping would give nearly 13 acres. The report cautions that the original dimensions are uncertain.
+
+The November 24, 1996 article describes 1797, the year the [present mission church](https://www.nps.gov/places/san-xavier-del-bac-mission.htm) was completed. The [census and rosters](https://www.tucsonaz.gov/files/sharedassets/public/v/1/city-services/planning-development-services/historic-preservation/documents/presidio_tr2006-10_final.pdf#page=39) count 395 Spanish residents in 1797 and between 98 and 108 soldiers in 1800–18. That supports the estimate of the size of the garrison. It does not count the full population of the wider area used by the newspaper.
+
+## W396 · Why the Vatican Observatory had a Tucson connection
+
+[Juls’s May 16, 2003 note](http://www.maydaymystery.org/mayday/offsite/julsemail05162003.html) attributes the initial observation to an earlier noticeboard contributor. Hance confirmed the institutional connection. The Observatory’s [own account](https://www.vaticanobservatory.org/about/history/) dates the second research center to **1980**. Its [answers to visitors](https://www.vaticanobservatory.org/education/faq/) describe the university relationship. This makes the link available at the right time. The choice of the newspaper remains unexplained by it.
+
+## W424 · A photograph from Dublin
+
+The [news log for July 15, 2007](http://www.maydaymystery.org/mayday/recent.html) links to a July 12 message by MadBrain about a photograph taken the previous day. The account places the wooden door near the brewery. The log calls it a pub. The chalk drawing has broad ears and a smile, with the reader pointing out different eyes and nose. Compare [April 1983](http://www.maydaymystery.org/mayday/offsite/83-april19.jpg) and the clearer [May 2008 example](http://www.maydaymystery.org/mayday/offsite/08-may1_2.jpg). The latter is a control supplied here. It postdates the message. A common artist or connection to the group cannot be identified from these features.
+
+## W425 · The disk note
+
+[This short file](http://www.maydaymystery.org/mayday/offsite/deliveryjessica08152006/contents/100/read.txt) addresses Jessica and mentions the other delivery, expressly allowing either order. Its most useful check is independent of the dates on the pages. The two disks share a byte-identical chart. See [W418 and W419](#w418419--two-disks-one-diagram) for the comparison and [W409](#w226229-and-w409--february-and-march-2005) above for the other out-of-order message in this review.

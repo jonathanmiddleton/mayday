@@ -105,6 +105,7 @@ The [prior work register](../prior/) credits **4,267 answers to individual quest
 * [What was stamped on the key?](thirtythree.md) tests two 33-day waits.
 * [Nineteen weeks on the globe](weeks.md) tests the return to Chicago. [The last vial](weeks.md#the-last-vial) has a manufacturer's number.
 * [A date from the edge of a circle](postmark.md)
+* [Four stamps and the first Pi Day](dunes.md)
 * [Who is standing before the throne?](numbered.md)
 * [A cube of bread and a company of names](prothesis.md)
 * [The host at his own funeral](banquet.md)
