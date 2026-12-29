@@ -6,13 +6,15 @@ An [undated page addressed to Ridley and Latimer](https://mayday-manual.tfcastro
 
 ## Start with a sentence whose subject is missing
 
-Open the [May Day 2004 grid](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg). Count rows down and columns across, including the maps. In the lower right corner, read three fragments.
+Open the [May Day 2004 grid](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg). Count rows down and columns across, including the maps. In the lower right corner, compare three fragments.
 
 | Row, column | Mark | Contribution |
 | --- | --- | --- |
 | 12, 7 | Θ | The subject is credit derivatives. The date beside them is **May 1, 1998, third level**. |
-| 12, 5 | Κ | The plural verb fits. Ridley and Latimer monitor them until the Asylum Choir can do something. |
+| 12, 5 | Κ | A new plural verb. Ridley and Latimer monitor something until the Asylum Choir can act. |
 | 10, 5 | Λ | A verb supplies the task. The Choir is to integrate the IMF paper, taking account of Truman Wetmore's adaptation. |
+
+**The join has a visible seam.** The comparative researcher spotted it in [the larger scan](http://www.maydaymystery.org/mayday/offsite/04-may1-huge.jpg). Θ ends *are* and Κ starts *are currently tracked by*. Making one sentence requires overlapping a word. Between the two cells on paper is a formula labeled ⑪. Between them in the Greek alphabet is Ι, high up at row 3, column 5. It names **May 1, 1990, second level**. Ι and Θ in that order give exactly the second and third dates and levels on [the June 2025 page](graph.md). This is a reason to keep the intervening cell in view. The December 2006 wording below supports a connection among the assignments even if they were never meant to read continuously.
 
 [Bard located the periodical and Eri joined the last two fragments in July 2004](http://www.maydaymystery.org/mayday/texts/04-may1.html). Her 10,4 is the square to the left of the one with the title if we include the maps. Eri continued to ⑩ at 11,7. That link is harder to read as syntax. The [article at volume 39, pages 596–625](https://ideas.repec.org/a/pal/imfstp/v39y1992i3p596-625.html) is Louis O. Scott's 1992 study of the information in futures and options prices. The article makes the first three fragments cohere even if we stop there. It gives us no particular swap. The jumps between cells don't simply follow the arrows.
 

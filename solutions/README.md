@@ -381,7 +381,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2004-04-23 | [Why 153 dollar coins?](2004/2004-04-23-fish.md) | Verified | Prior answer |
 | 2004-04-23 | [Which old reading connects both catches, the shore and the sum to 17?](2004/2004-04-23-two-nets.md) | Interpretation | Extension |
 | 2004-04-23 | [Does 1044 on the white object specify a second verse?](2004/2004-04-23-white-tab.md) | Partial | Extension |
-| 2004-04-30 | [Which words supply the subject of the unfinished sentence in cell Κ?](2004/2004-04-30-derivatives.md) | Verified | Prior answer |
+| 2004-04-30 | [Which words could supply the subject of the unfinished sentence in cell Κ?](2004/2004-04-30-derivatives.md) | Conditional | Prior answer |
 | 2004-04-30 | [Where do the verses next to the 474th anniversary take the sailors?](2004/2004-04-30-haven.md) | Verified | Extension |
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
 | 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | Extension |

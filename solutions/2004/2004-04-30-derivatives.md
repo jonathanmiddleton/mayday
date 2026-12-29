@@ -1,12 +1,12 @@
-# Which words supply the subject of the unfinished sentence in cell Κ?
+# Which words could supply the subject of the unfinished sentence in cell Κ?
 
-[2004-04-30 · Entry 71](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg) · **Verified** · **Prior answer**
+[2004-04-30 · Entry 71](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg) · **Conditional** · **Prior answer**
 
-Credit derivatives. Read Θ at row 12 column 7, Κ at 12,5, then Λ at 10,5. Ridley and Latimer monitor them pending a task for the Asylum Choir.
+The likely subject is **credit derivatives**. Read Θ at row 12 column 7, Κ at 12,5, then Λ at 10,5. Ridley and Latimer monitor them pending a task for the Asylum Choir.
 
 ## Check
 
-The plural verb in Κ fits the subject in Θ. The verb in Λ completes the modal in Κ. The volume and pages in Λ identify [Louis O. Scott on information in futures and options prices](https://ideas.repec.org/a/pal/imfstp/v39y1992i3p596-625.html). The [December 2006 notice](http://www.maydaymystery.org/mayday/offsite/06-dec6.jpg) explicitly returns to the grid with the same names.
+The plural agrees, but the [large image](http://www.maydaymystery.org/mayday/offsite/04-may1-huge.jpg) shows *are* at the end of Θ and again at the start of Κ. A continuous reading needs a one-word overlap. The verb in Λ completes the modal in Κ. The volume and pages in Λ identify [Louis O. Scott on information in futures and options prices](https://ideas.repec.org/a/pal/imfstp/v39y1992i3p596-625.html). The [December 2006 notice](http://www.maydaymystery.org/mayday/offsite/06-dec6.jpg) explicitly returns to the grid with the same names.
 
 ## Prior work and limits
 
