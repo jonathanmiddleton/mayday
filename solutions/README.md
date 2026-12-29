@@ -1,6 +1,6 @@
 # Individual solutions
 
-320 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+321 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
@@ -9,7 +9,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
 | Extension | 148 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 85 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 86 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -297,6 +297,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2001-02-14 | [Where does the hint about a smaller magnitude lead?](2001/2001-02-14-de-morgan.md) | Verified | Extension |
 | 2001-02-14 | [Was the request for a Scripture spreadsheet sent in 2000?](2001/2001-02-14-february-request.md) | Verified | Correction |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
+| 2001-02-23 | [What do the three stamps on Jessica’s envelope add up to?](2001/2001-02-23-stamps.md) | Verified | No earlier match found |
 | 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |
 | 2001-05-22 | [Does busulfan have a mass of 114?](2001/2001-05-22-wrong-unit.md) | Refuted | Correction |
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |

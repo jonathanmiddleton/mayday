@@ -24,7 +24,7 @@ It is easy to find further true statements about such a number. For example, 1³
 
 [Near a terminal in October 2001](http://www.maydaymystery.org/mayday/texts/00-sept20.html) already knew about the map. [Hance](http://www.maydaymystery.org/mayday/texts/letters072000.html) received eight manila envelopes in July 2000. Number seven has [Luke 5:4–5 over San Francisco Bay](http://www.maydaymystery.org/mayday/offsite/letters072000/letter7/page.jpg). Look at the yellow mark on **Pier 9, Fishing Pier**, on the left. A second yellow mark runs along the waterfront. The [comparative study of the set](../comparative/stamps.md) distinguishes the other piers and the postal evidence.
 
-[September 20, 2000](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg) actually opens with Luke 5:5. Hance identified Peter as the speaker. In [December](http://www.maydaymystery.org/mayday/offsite/00-dec6.jpg) a panel of people eating and another of someone drawn out of the waters flank the words *in Cana of Galilee*. A reader following the last occurrence of Cana gets to [the other catch](ladder.md). [Jessica's selection, archived by August 30, 2002](https://web.archive.org/web/20020830200505id_/http://www.maydaymystery.org:80/mayday/texts/wedding_in_cana.html), already includes the **same verse, fish count and unbroken net** as the one named on the 2004 card.
+[September 20, 2000](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg) actually opens with Luke 5:5. Hance identified Peter as the speaker. In [December](http://www.maydaymystery.org/mayday/offsite/00-dec6.jpg) a panel of people eating and another of someone drawn out of the waters flank the words *in Cana of Galilee*. A reader following the last occurrence of Cana gets to [the other catch](ladder.md). [Jessica's selection, archived by July 23, 2001](https://web.archive.org/web/20010723055238id_/http://www.maydaymystery.org:80/mayday/texts/wedding_in_cana.html), already includes the **same verse, fish count and unbroken net** as the one named on the 2004 card.
 
 | Detail | [Luke 5:1–11](https://biblehub.com/kjv/luke/5.htm), July and September 2000 | [John 21:1–14](https://biblehub.com/kjv/john/21.htm), December 2000 reader and April 2004 sender |
 | --- | --- | --- |
@@ -37,6 +37,17 @@ It is easy to find further true statements about such a number. For example, 1³
 | How many fish | An unnumbered multitude | **153** |
 
 These are two different scenes, both given by precise chapter and verse in the correspondence. In one, Peter receives the task of catching **people**. In the other, the reader can actually hold and spend the counted catch.
+
+## Did the sender already give Jessica the number?
+
+The early correspondence review noticed another **153**, this time in **cents**. Compare the post on two envelopes.
+
+* [July 2000, letter seven](https://web.archive.org/web/20071029061306id_/http://www.maydaymystery.org/mayday/offsite/letters072000/letter7/stamps.jpg). The map with the first catch came to Hance under 33¢ California Gold Rush and 60¢ Grand Canyon. All eight July covers have that pair.
+* [Jessica's February 2001 envelope](https://web.archive.org/web/20040305065317id_/http://www.maydaymystery.org:80/mayday/offsite/jessica022301/envfront1.jpg). Place a second Grand Canyon to the left of that pair. Now read across. **60 + 33 + 60 = 153**. This particular scan was on the public site by March 5, 2004, before the Easter letters.
+
+Jessica's [Cana suggestion](https://web.archive.org/web/20010703104941id_/http://www.maydaymystery.org:80/mayday/texts/00-dec6.html) is marked December 8, 2000. Hance [listed her envelope under February 23, 2001](https://web.archive.org/web/20010628102925id_/http://www.maydaymystery.org:80/mayday/recent.html). Both are on record by July 2001. I lack a snapshot of her John 21 selection **before** her envelope. The date attached to her comment and the date we can verify for the full selection are different facts.
+
+Could it just be postage? [Sweden was in letter-post group 3](https://www.govinfo.gov/content/pkg/FR-2000-12-08/pdf/00-30809.pdf#page=15). The [ordinary airmail rates that February](https://www.govinfo.gov/content/pkg/FR-2000-12-08/pdf/00-30809.pdf#page=5) were 80¢ up to one ounce and $1.60 up to two. Neither requires $1.53. We do not know the weight. The sender already had both [stamp designs in regular use](../comparative/stamps.md). That makes the number worth preserving as a possible reply, with less weight than the 2004 card that names the passage.
 
 ## What did the shore mean?
 

@@ -18,7 +18,7 @@ UTC_timestamp,url,bytes,test,result
 20020709060131,https://web.archive.org/web/20020709060131id_/http://maydaymystery.org:80/mayday/offsite/cashbag051402/liberty.jpg,44435,byte for byte equal to live archive file in local cache,True
 20020828070626,https://web.archive.org/web/20020828070626id_/http://maydaymystery.org:80/mayday/offsite/cashbag051402/savajewea.jpg,42139,byte for byte equal to live archive file in local cache,True
 20020424071305,https://web.archive.org/web/20020424071305id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html,69276,contains Bobby and 09.20.01 and Regarding the number 114 and 1/f noise,True
-20010628102925,https://web.archive.org/web/20010628102925id_/http://www.maydaymystery.org:80/mayday/recent.html,24418,contains 5/22/01 and texts/freaks125.html and texts/freaks124.html and 6/4/00 and texts/letter060400.html and texts/friend1.html,True
+20010628102925,https://web.archive.org/web/20010628102925id_/http://www.maydaymystery.org:80/mayday/recent.html,24418,contains 5/22/01 and texts/freaks125.html and texts/freaks124.html and 6/4/00 and texts/letter060400.html and texts/friend1.html and 2/23/01 and texts/freaks123.html,True
 20010709192752,https://web.archive.org/web/20010709192752id_/http://www.maydaymystery.org:80/mayday/texts/01-apr4.html,13428,contains heather and melts at 114 and 246.293,True
 20010718103827,https://web.archive.org/web/20010718103827id_/http://www.maydaymystery.org:80/mayday/texts/93-may1.html,7502,contains Jessica and meet virtually and Foucault and dave and Virtual Time and the Global States and corrected version,True
 20020510182753,https://web.archive.org/web/20020510182753id_/http://www.maydaymystery.org:80/mayday/texts/freaks124.html,2843,byte for byte equal to live archive file in local cache,True
@@ -35,7 +35,11 @@ UTC_timestamp,url,bytes,test,result
 20050512090711,https://web.archive.org/web/20050512090711id_/http://www.maydaymystery.org:80/mayday/offsite/05-april29_big.jpg,1185838,byte for byte equal to live archive file in local cache,True
 20010519200702,https://web.archive.org/web/20010519200702id_/http://www.maydaymystery.org:80/mayday/texts/freaks115.html,2431,byte for byte equal to live archive file in local cache,True
 20010703104941,https://web.archive.org/web/20010703104941id_/http://www.maydaymystery.org:80/mayday/texts/00-dec6.html,18329,contains wedding_in_cana.html and apologete and Nathanael,True
+20010723055238,https://web.archive.org/web/20010723055238id_/http://www.maydaymystery.org:80/mayday/texts/wedding_in_cana.html,4366,byte for byte equal to live archive file in local cache,True
 20020830200505,https://web.archive.org/web/20020830200505id_/http://www.maydaymystery.org:80/mayday/texts/wedding_in_cana.html,4366,byte for byte equal to live archive file in local cache,True
+20020510181907,https://web.archive.org/web/20020510181907id_/http://www.maydaymystery.org:80/mayday/texts/freaks123.html,4120,byte for byte equal to live archive file in local cache,True
+20040305065317,https://web.archive.org/web/20040305065317id_/http://www.maydaymystery.org:80/mayday/offsite/jessica022301/envfront1.jpg,75887,byte for byte equal to live archive file in local cache,True
+20071029061306,https://web.archive.org/web/20071029061306id_/http://www.maydaymystery.org/mayday/offsite/letters072000/letter7/stamps.jpg,59125,byte for byte equal to live archive file in local cache,True
 20050405154624,https://web.archive.org/web/20050405154624id_/http://www.maydaymystery.org:80/mayday/texts/delivery04232004.html,4376,contains 06.24.2004 and 153 and 351 and triangular,True
 20050408202239,https://web.archive.org/web/20050408202239id_/http://www.maydaymystery.org:80/mayday/texts/freaks164.html,1360,byte for byte equal to live archive file in local cache,True
 20050408202243,https://web.archive.org/web/20050408202243id_/http://www.maydaymystery.org:80/mayday/texts/freaks165.html,1653,byte for byte equal to live archive file in local cache,True

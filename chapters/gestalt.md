@@ -55,6 +55,8 @@ A counterexample is worth taking seriously. The rival reading rejected in item 1
 
 ## How far does this take us?
 
+The workbook records **one reader’s reconstruction**. It can preserve other readers’ mistakes. For example, the [comparative reviewer](../comparative/worksheet-plan.md) noticed that row 50 repeats the English in the [unsigned June 24, 2000 follow-up](http://www.maydaymystery.org/mayday/texts/94-dec7.html). The comment says 1:8. Its wording belongs to [Ephesians 1:7](https://biblehub.com/kjv/ephesians/1.htm). The sheet gives chapters “1 and 2” and verse 7. Look instead at the [Greek under the heading](http://www.maydaymystery.org/mayday/offsite/94-dec7.gif). It is [Ephesians 2:8](https://biblehub.com/interlinear/ephesians/2-8.htm), as the [middle review](../prior/by-notice/047.md) found. The counts use 1:7 for the words in the workbook. Both Mark entries can be checked directly against the notices.
+
 The [full comparison](../evidence/gestalt.md) includes checks I would have missed by picking only attractive examples.
 
 * Of 63 distinct locations, 20 in the King James Version and 19 in the American Standard Version have sight **and** hearing language within five verses. Comparable samples in the same books average about 15. Widen the window to a chapter and the advantage disappears.

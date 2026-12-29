@@ -24,7 +24,7 @@ captures = [
  ('20020709060131','offsite/cashbag051402/liberty.jpg',[]),
  ('20020828070626','offsite/cashbag051402/savajewea.jpg',[]),
  ('20020424071305','texts/01-may1.html',[b'Bobby',b'09.20.01',b'Regarding the number 114',b'1/f noise']),
- ('20010628102925','recent.html',[b'5/22/01',b'texts/freaks125.html',b'texts/freaks124.html',b'6/4/00',b'texts/letter060400.html',b'texts/friend1.html']),
+ ('20010628102925','recent.html',[b'5/22/01',b'texts/freaks125.html',b'texts/freaks124.html',b'6/4/00',b'texts/letter060400.html',b'texts/friend1.html',b'2/23/01',b'texts/freaks123.html']),
  ('20010709192752','texts/01-apr4.html',[b'heather',b'melts at 114',b'246.293']),
  ('20010718103827','texts/93-may1.html',[b'Jessica',b'meet virtually',b'Foucault',b'dave',b'Virtual Time and the Global States',b'corrected version']),
  ('20020510182753','texts/freaks124.html',[]),
@@ -41,7 +41,11 @@ captures = [
  ('20050512090711','offsite/05-april29_big.jpg',[]),
  ('20010519200702','texts/freaks115.html',[]),
  ('20010703104941','texts/00-dec6.html',[b'wedding_in_cana.html',b'apologete',b'Nathanael']),
+ ('20010723055238','texts/wedding_in_cana.html',[]),
  ('20020830200505','texts/wedding_in_cana.html',[]),
+ ('20020510181907','texts/freaks123.html',[]),
+ ('20040305065317','offsite/jessica022301/envfront1.jpg',[]),
+ ('20071029061306','offsite/letters072000/letter7/stamps.jpg',[]),
  ('20050405154624','texts/delivery04232004.html',[b'06.24.2004',b'153',b'351',b'triangular']),
  ('20050408202239','texts/freaks164.html',[]),
  ('20050408202243','texts/freaks165.html',[]),
@@ -60,7 +64,7 @@ def run():
         w.writerow(['UTC_timestamp','url','bytes','test','result'])
         for t,k,checks in captures:
             loc=path/(t+'_'+k.split('/')[-1])
-            port='' if k in ('texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg') else ':80'
+            port='' if k in ('texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg','offsite/letters072000/letter7/stamps.jpg') else ':80'
             url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
             if k.startswith('offsite/cashbag051402/') or t=='20020831021740':
                 url=url.replace('www.maydaymystery.org','maydaymystery.org')
