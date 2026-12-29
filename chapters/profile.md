@@ -10,7 +10,11 @@ In [April 2009](http://www.maydaymystery.org/mayday/texts/freaks212.html) a voic
 
 Put that beside [June 2021, third page](http://www.maydaymystery.org/mayday/offsite/21-june25003.JPG). Luther and Gustavus Adolphus share the page with Calvin and Cromwell. Its unusually exact political instruction is to implement [Cambridge Platform XVII, §§8–9](https://archive.org/download/platformofchurch00camb/page/n50.jpg). Read [the surrounding sections](politics.md). Church membership cannot be compelled, but magistrates can punish public religious offenses and exert force on churches. This vision of a better society sits uneasily beside the invitation to share discoveries freely. The writer has supplied a particular model of public authority. How literally they want it enforced today remains an open question.
 
-## Where the two traditions meet and where they differ
+## A Methodist at the table
+
+The strongest reason to bring in Methodism is a [single notice in 2016](wesley.md). Between a Calvinist opening and a direction to consult Augustine on compulsion, the writer borrows from John Wesley in a speech planned for the Lutheran anniversary. Wesley's comments on the precise two Bible verses give alternatives to the arguments of Owen and Augustine. He had also described how hearing Luther's preface to Romans changed his life. The [letter about Bolivia](../prior/late-notes.md#s1-and-117--why-cochabamba-matters) and the United Methodist source for the [report to Sally](sally.md) are independent reasons to take this tradition seriously.
+
+## Where the Lutheran and Reformed traditions meet and where they differ
 
 **Grace and election.** The [2001 reply](http://www.maydaymystery.org/mayday/texts/freaks128.html) gives reason a real task and reserves salvation for grace. The voice of [Jenny Geddes in 2008](http://www.maydaymystery.org/mayday/texts/freaksjenny11132008.html) puts election before creation. The [2022 report to Sally](http://www.maydaymystery.org/mayday/offsite/22_july4.JPG) closes with the assurance that the elect cannot be lost. Read it again as [consolation for a bereaved person](sally.md). The emphasis on what no human exertion can earn explains why the recurrent enemy name *Pelagians* carries such force. [Augsburg II](https://bookofconcord.org/augsburg-confession/original-sin/) names them explicitly.
 

@@ -15,6 +15,12 @@ A different document, indexed under a person's name, leads to a church just outs
 
 A Doctor of Ministry project on preparing people to profess their faith would be relevant experience for the kind of teaching we see here. The catalog supplies the title and degree. I haven't found the dissertation text. The open [Research in Ministry search](https://rim.ir.atla.com/catalog?locale=en&search_field=all_fields&q=Hungerford) returned no entry for the surname. We cannot say what the new approach was or whether it bore any resemblance to the Mayday project.
 
+## Is there a public record of a pastor?
+
+In a [1981 school yearbook, printed p. 191](https://www.casscogensoc.org/WEB%20FILES/YEARBOOK/Q_C%201981.pdf#page=195), the advertisement for First United Methodist Church in Queen City, Texas, identifies its pastor as **Bob Hungerford**. In [1980, p. 170](https://www.casscogensoc.org/WEB%20FILES/YEARBOOK/Q_C%201980.pdf#page=174) the same church lists William Bauer. The 1981 page confirms a pastor by that name in East Texas. It gives no middle initial or school. Queen City and Laird Hill are different congregations. An appointment history connecting them would be better evidence. I have no such record.
+
+The other sources establish theological study and a project in a United Methodist church. They leave current membership, ordination and personal adherence to a particular doctrine open. [Why the Methodists matter to the writing](wesley.md) can be tested independently.
+
 ## The bank added the word *First* on May Day
 
 The [FDIC's 1973 printed register, p. 69](https://fraser.stlouisfed.org/files/docs/publications/fdic/caobb/fdic_caobb_1973.pdf#page=71) puts the two names on successive lines in the first entry on the page. Read down from *Change in title*, Texas, then across to **05-01-73**. The state and bank codes there are 48 and 4350.

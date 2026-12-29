@@ -1,13 +1,13 @@
 # Individual solutions
 
-363 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+366 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 56 | A public contributor already gave this answer. This file checks it. |
-| Extension | 182 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 185 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 88 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -479,6 +479,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2016-04-30 | [Who is talking about experimental divinity at a Lutheran anniversary?](2016/2016-04-30-calls.md) | Verified | Extension |
+| 2016-04-30 | [What would the two authorities at the feast disagree about?](2016/2016-04-30-compel.md) | Verified | Extension |
 | 2016-04-30 | [Does Augustine distinguish entering the feast from final admission?](2016/2016-04-30-compelled.md) | Verified | Extension |
 | 2016-04-30 | [Which two institutions interrupt the planned landfall?](2016/2016-04-30-san-pedro.md) | Verified | Prior answer |
 | 2016-04-30 | [Why does the series use April 30 for May Day 2016?](2016/2016-04-30-weekend.md) | Verified | Correction |
@@ -516,6 +518,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2022-07-04 | [Whose account of the communion of saints opens the report to Sally?](2022/2022-07-04-shockley.md) | Verified | Extension |
+| 2022-08-06 | [Why do the country, the city and the postmark fit together?](2022/2022-08-06-bolivia.md) | Verified | Extension |
 | 2022-12-03 | [Who is the Second Usurper in the blue packet?](2022/2022-12-03-successor.md) | Interpretation | Extension |
 
 ## 2023
