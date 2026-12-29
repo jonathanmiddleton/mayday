@@ -23,6 +23,8 @@ For coordination, use paths inside `comparative/` and keep changes in this activ
 
 [**Read the conclusion**](conclusion.md) · [Longer argument and objections](report.md) · [See the original predictions](first-reading.md) · [Find later references to an earlier notice](directory.md)
 
+[**Read both investigations in one PDF**](../output/pdf/mayday-mystery.pdf). The [companion essay](../CONCLUSION.md) opens the collection. This comparison begins on page 5, the test results appear on page 6 and the two investigations close together on page 8.
+
 A number before the dot is the entry in the source index. The number after it is the sheet in that entry. Follow a numbered link to inspect the actual image or PDF. **S** marks a supplement. The numbering was supplied by the investigators.
 
 ### The independent test
@@ -68,3 +70,5 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Why these three sheets at the end of May 2022? | [The cards, the portrait and the place name](parting.md) · [Testing the alternatives](three-pairs.md) · [The width of a numeral](border.md) · [The New York convention](convention.md) |
 | What did the readers already see? | [David and the June 2004 notice](madness.md) · [Jenny on screen](northwest.md) · [Four pairs of covers and messages](covers.md) |
 | Is the gap in the 2008 design an instruction? | [The three seals](seals.md) · [Four consecutive mottos](mottos.md) |
+
+You can also read five of the original comparison plans offline. See [the choir](choir-plan.md), [the helmsman](helmsman-plan.md), [the missing lines](hollow-plan.md), [Ridley and Latimer](monitors-plan.md) and [the three pairs](parting-plan.md).
