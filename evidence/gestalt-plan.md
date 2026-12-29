@@ -1,0 +1,17 @@
+# What does Jessica’s list look like as a whole?
+
+29 December 2026. A reader proposes reading the notices as a constellation. The two [letters about the spreadsheet](../chapters/workbooks.md) give us an unusually well-defined set of points to try. Use the *Quotes* sheet as received. Do not improve the list by adding favorite verses. Missing and repeated references are part of its history.
+
+This is an exploratory check. I have read the list and both letters. The Luke 8 sower, the blind men in Matthew 9, the questions in Mark 8, Elisha's servant and the key and door at the end already stand out to me. I have not yet counted the matches, read the whole set of surrounding chapters with this question, or looked up the network of cross references for this test.
+
+## Two questions
+
+1. **Is there an unusual concentration around seeing and hearing?** These are the two capacities named together in the paired hints, Matthew 13:13 and Jeremiah 5:21. Neither hint is on the list. In the King James Bible and the American Standard Version, count distinct identified verse locations with words for **both** faculties (sight or eyes, hearing or ears) within five verses either side, including the cited verse. Use word families for see, sight, eye, hear and ear, and the irregular saw, seen, heard. Avoid near synonyms in the primary count. Exclude the two supplied verses themselves from the word search. Use exact verses, ±2, ±15 and the whole chapter for sensitivity. Test the effect of removing the locations already noticed. A reference missing its verse must be resolved from its quotation or left out. Report book and chapter matches separately.
+2. **Do these passages point to one another?** Use the published OpenBible cross references as a comparison independent of my choice of parallels. Count unique unordered pairs across different books for which one listed verse is a reference for the other. Begin with single-verse targets only and all scores, then inspect ranges and stronger agreement. Check the supplied pair separately. Keep the order of the sheet visible. Check if book order does any work beyond conventional grouping. Printing two lists in this order cannot itself demonstrate a design.
+
+## Comparisons
+
+* Replace each verse by another sampled from its book, preserving the number of different locations in each book. Repeat within its chapter to distinguish a choice of chapters from a choice of lines. Sample uniformly without replacement within each group. Use at least 10,000 samples per comparison, a fixed seed, and show the distribution, including ties.
+* Many memorable biblical quotations attract unusually many references. Compare with verses with similar numbers of links inside their respective books. Compare counts with and without the best connected book. A network drawn only from the best examples is liable to exaggerate coherence.
+* These are checks on descriptive patterns, not probability calculations for authorship, inspiration or a deliberate design. The list has already passed through a solver who chose what she knew or could find. A public cross reference collection is evidence of other readers seeing a relation. It can include later associations. Neither a concordance nor a simulation can show what changed for Jessica.
+* Read the strongest cases in their original settings, including at least one that points away from the preferred explanation. Separate evidence for an ordinary habit of reading, a specific instruction and an inference about the purpose of the larger series.
