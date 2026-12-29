@@ -20,7 +20,7 @@ def read():
         args = re.findall(r'\[Full analysis\]\(../../chapters/([a-z0-9-]+)\.md\)',s)
         assert len(args) == 1 and Path('chapters',args[0]+'.md').is_file(), p
         assert '|' not in title, p
-        yield dict(date=d,entry=entry,puzzle=title,answer=answer,status=status,credit=credit,
+        yield dict(source_date=d,entry=entry,puzzle=title,answer=answer,status=status,credit=credit,
                    path=str(p),chapter=args[0],source=source)
 def write():
     rows = list(read())
@@ -30,9 +30,9 @@ def write():
         writer.writerows(rows)
     cs=Counter(r['credit'] for r in rows)
     lines=['# Individual solutions','',
-           f'{len(rows)} questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.',
+           f'{len(rows)} questions with separate records. The first column dates the **ad or mailing** that posed the puzzle. Some mailings have only an approximate receipt date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.',
            '',
-           'The [prior work register](../prior/) separately covers earlier reader discoveries, including items with no further analysis here.',
+           'For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.',
            '',
            '| Credit | Records | Meaning |','| --- | ---: | --- |']
     for label,explanation in [
@@ -42,13 +42,13 @@ def write():
         ('No earlier match found','I found no earlier public answer to this particular question in the material examined. Priority remains open.')]:
         lines.append(f'| {label} | {cs[label]} | {explanation} |')
     lines+=['','**Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.','']
-    years=sorted(set(str(r['date'][:4]) for r in rows))
+    years=sorted(set(str(r['source_date'][:4]) for r in rows))
     lines+=[' · '.join(f'[{year}](#{year})' for year in years),'']
     for year in years:
-        lines+=['## '+year,'','| Date | Question | Result | Credit |','| --- | --- | --- | --- |']
+        lines+=['## '+year,'','| Ad or mailing date | Question | Result | Earlier work |','| --- | --- | --- | --- |']
         for r in rows:
-            if not r['date'].startswith(year):continue
-            lines.append("| {date} | [{puzzle}]({link}) | {status} | {credit} |".format(
+            if not r['source_date'].startswith(year):continue
+            lines.append("| {source_date} | [{puzzle}]({link}) | {status} | {credit} |".format(
                   link=r['path'].split('/',1)[1], **r))
         lines+=['']
     Path('solutions/README.md').write_text('\n'.join(lines),encoding='utf-8')
