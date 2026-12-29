@@ -6,6 +6,12 @@ An investigation of the notices published in the *Arizona Daily Wildcat* and the
 
 [February 2026, sheets one](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) and [two](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) ask readers to look across notices, group related elements and follow a cast through time. Try the [early sequence](chapters/early.md), the [chronological register](evidence/cast.tsv), [who comes back](chapters/cast.md) and [the page before Luther's quotation](chapters/sermon.md). The sermon offers a way to understand a cast that includes living, dead and fictional people and yet stays active together.
 
+## Try the three pages from December 2026
+
+* [The tablet and the menu](chapters/eagle.md) tests a connection between a Babylonian game, an unseen eagle and the name of the host at dinner.
+* [The smaller boat](chapters/shallop.md) checks the names of the host and cook against a voyage dated December 6, 1620. [The picture in June](chapters/shore.md) turns out to show Seattle. [The red bearing and distance](chapters/course.md) point to a different ocean.
+* [What can a solution say?](chapters/silence.md) follows the last words of the *Tractatus* back to two subjects printed together in 1983. The [case for an assembly across time](chapters/assembly.md) should be read alongside [the objections from the guest lists](comparative/guest-list.md).
+
 ## Check a result
 
 | Question | What to test |

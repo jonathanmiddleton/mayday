@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="464" viewBox="0 0 1120 464" role="img" aria-labelledby="eaTitle eaText">
+<title id="eaTitle">Winter 2026 gives three routes to an eagle</title>
+<desc id="eaText">Page one shows the front of a game tablet. The legend about cutting meat is paired in Finkel's study with the Eagle rule on the other face. Page two names Hotel California, a title associated with the Eagles. Page three pairs Carver and roast meat with the reverse of the Great Seal, whose other design shows an eagle. The three paths are readings, not proof that this was intended.</desc>
+<defs>
+  <path id="eaArrow" d="M0 0v29m-6-6 6 6 6-6" stroke="#ad4829" stroke-width="2" fill="none"/>
+  <g id="eaCell" stroke-width="1.4">
+    <rect x="0" y="0" width="28" height="28"/>
+    <path d="M0 14 14 0 28 14 14 28Z"/>
+  </g>
+  <g id="eaRow">
+    <use href="#eaCell"/><use href="#eaCell" x="28"/><use href="#eaCell" x="56"/><use href="#eaCell" x="84"/>
+  </g>
+</defs>
+<rect width="1120" height="464" fill="#f7f5ee"/>
+<g stroke="#bac6c1" stroke-width="1">
+ <path d="M374 35V355M746 35V355"/>
+</g>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#183b44">
+ <g font-size="15" font-weight="700" letter-spacing="2" fill="#a04224">
+   <text x="187" y="40">1  ·  TABLET</text><text x="560" y="40">2  ·  HOTEL</text><text x="933" y="40">3  ·  SEAL</text>
+ </g>
+ <g stroke="#265560" fill="none" transform="translate(131 68)">
+    <use href="#eaRow"/><use href="#eaRow" y="28"/><use href="#eaRow" y="56"/>
+    <path d="M84 70 98 56 112 70 98 84Z" fill="#ad4829" stroke="#ad4829"/>
+ </g>
+ <g stroke="#265560" fill="none" stroke-width="2.4" transform="translate(560 112)">
+    <path d="M-62 41h124M-49 41v-77H49v77M-55-36h110M-42-43H42M-13 41V15h26v26M0 15V41"/>
+    <g stroke-width="8" stroke-dasharray="10 9">
+      <path d="M-34-20H34M-34-1H34"/>
+    </g>
+    <path d="M-22 18h44l-6-9h-32z" stroke="#ad4829" fill="#ad4829"/>
+ </g>
+ <g stroke="#265560" stroke-width="2" fill="none" transform="translate(933 111)">
+    <circle r="53"/><circle r="48" stroke-width="1"/>
+    <path d="M-29 23-12-8H12L29 23ZM-23 13H23M-17 2H17M-10 13V23M10 13V23M0 2V13"/>
+    <path d="M-13-14 0-36 13-14ZM-7-21Q0-27 7-21Q0-15-7-21Z" stroke="#ad4829"/><circle cy="-21" r="2" fill="#ad4829" stroke="none"/>
+ </g>
+ <g font-family="Georgia, serif" font-size="26">
+   <text x="187" y="205">Cut the meat</text>
+   <text x="560" y="205">Hotel California</text>
+   <text x="933" y="205">Carver hosts dinner</text>
+ </g>
+ <g font-size="17">
+   <text x="187" y="234">Last legend on the diagram</text>
+   <text x="560" y="234">Name in red on the page</text>
+   <text x="933" y="234">Pyramid beneath the menu</text>
+ </g>
+ <use href="#eaArrow" x="187" y="250"/><use href="#eaArrow" x="560" y="250"/><use href="#eaArrow" x="933" y="250"/>
+ <g font-size="21" font-weight="700">
+   <text x="187" y="314">Eagle piece</text><text x="560" y="314">The Eagles</text><text x="933" y="314">American eagle</text>
+ </g>
+ <g font-size="16" fill="#43616a">
+   <text x="187" y="340">Rules on the reverse</text><text x="560" y="340">Credit given in May 2022</text><text x="933" y="340">Obverse of the Great Seal</text>
+ </g>
+ <rect x="32" y="380" width="1056" height="60" rx="3" fill="#163b44"/>
+ <text font-size="20" x="560" y="417" fill="#fff">On the tablet the Eagle can secure a feast. On the last page the guests get generous helpings.</text>
+</g>
+</svg>

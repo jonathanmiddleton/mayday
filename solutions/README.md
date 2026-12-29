@@ -1,32 +1,43 @@
 # Individual solutions
 
-76 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+100 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 14 | A public contributor already gave this answer. This file checks it. |
-| Extension | 35 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 11 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 16 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 19 | A public contributor already gave this answer. This file checks it. |
+| Extension | 40 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 12 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 29 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1981-08-24 | [Why does the total now read 2,884 instead of 2,584?](1981/1981-08-24-fish-total.md) | Verified | Correction |
+| 1981-08-24 | [Where do the two lines of cuneiform occur?](1981/1981-08-24-fish.md) | Verified | Prior answer |
 | 1981-08-24 | [Whose play survives just above “Soon”?](1981/1981-08-24-francona.md) | Verified | Correction |
+
+## 1983
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1983-11-22 | [What is the doctrinal passage named in VIII?](1983/1983-11-22-doctrine.md) | Verified | Prior answer |
+| 1983-11-22 | [Why does the schedule have more than one biblical answer?](1983/1983-11-22-schedule.md) | Verified | Prior answer |
 
 ## 1988
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1988-04-27 | [Which passage did the ellipsis below Luther remove?](1988/1988-04-27-abraham.md) | Verified | No earlier match found |
 | 1988-04-27 | [Why is April 27 also May 1?](1988/1988-04-27-effective-date.md) | Verified | Prior answer |
 | 1988-04-27 | [Can White win against every legal defense?](1988/1988-04-27-immortal-problem.md) | Verified | Extension |
+| 1988-04-27 | [What does the Danish first item in the upper left say?](1988/1988-04-27-purity.md) | Verified | Prior answer |
 
 ## 1989
 
@@ -100,10 +111,17 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
 | 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |
 
+## 2003
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2003-02-04 | [How much of the explanation is actually inside the tin?](2003/2003-02-04-tin.md) | Verified | Extension |
+
 ## 2004
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2004-04-30 | [Where do the verses next to the 474th anniversary take the sailors?](2004/2004-04-30-haven.md) | Verified | Extension |
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
 | 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
 
@@ -118,12 +136,14 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2005-02-28 | [Can the first two events on this path trade places in time?](2005/2005-02-28-worldline.md) | Verified | Extension |
 | 2005-04-29 | [What is the terrifying sight in the opening Greek?](2005/2005-04-29-moses.md) | Verified | Prior answer |
 | 2005-09-06 | [Was the Augustine panel pasted into the picture?](2005/2005-09-06-contractor.md) | Partial | Prior answer |
+| 2005-09-06 | [Why do the date and the German on the gold sheet fit together?](2005/2005-09-06-departure.md) | Verified | Prior answer |
 
 ## 2006
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
+| 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
 
 ## 2008
@@ -219,6 +239,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2023-06-25 | [Can we predict the colors of the three undated dots?](2023/2023-06-25-three-colors.md) | Conditional | No earlier match found |
 | 2023-06-25 | [Does the icosahedron force a unique back?](2023/2023-06-25-unseen-dots.md) | Conditional | No earlier match found |
 
+## 2024
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2024-05-01 | [Which painting supplies the ship?](2024/2024-05-01-halsall.md) | Verified | No earlier match found |
+
 ## 2025
 
 | Source date | Question | Result | Earlier work |
@@ -235,3 +261,16 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2026-02-08 | [Which two characters have exactly the same 25 dates?](2026/2026-02-08-bishops.md) | Verified | Extension |
+| 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | No earlier match found |
+| 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | No earlier match found |
+| 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Extension |
+| 2026-12-06 | [Which prayer is broken off after “the power”?](2026/2026-12-06-doxology.md) | Verified | No earlier match found |
+| 2026-12-06 | [Is there a connection between the game, the hotel and the roast?](2026/2026-12-06-eagle.md) | Interpretation | No earlier match found |
+| 2026-12-06 | [How does the last compartment relate to a piece of the game?](2026/2026-12-06-last-legend.md) | Verified | No earlier match found |
+| 2026-12-06 | [What destination fits both the course and the earlier itinerary?](2026/2026-12-06-mora.md) | Conditional | No earlier match found |
+| 2026-12-06 | [Whose passage ends the first page?](2026/2026-12-06-ocean.md) | Verified | No earlier match found |
+| 2026-12-06 | [Which side of the seal is pictured and what is on the other side?](2026/2026-12-06-pyramid.md) | Verified | Extension |
+| 2026-12-06 | [Can the host and cook be placed together on December 6?](2026/2026-12-06-shallop.md) | Verified | Extension |
+| 2026-12-06 | [Who is L.W. and where does the German sentence occur?](2026/2026-12-06-silence.md) | Verified | No earlier match found |
+| 2026-12-06 | [What is the second cuneiform tablet in the series?](2026/2026-12-06-tablet.md) | Verified | No earlier match found |
+| 2026-12-06 | [What site do the coordinates in Ireton’s instructions mark?](2026/2026-12-06-usno.md) | Verified | No earlier match found |

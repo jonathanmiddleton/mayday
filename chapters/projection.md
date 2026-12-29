@@ -12,7 +12,7 @@ The words immediately **above** the picture have nothing to do with mathematics 
 | --- | --- |
 | 2002 | A statement about the **zeros** of Riemann's function. Compare the [instructions to Latimer and Ridley](berlin.md) a year later. |
 | 2022 | The point at the very bottom is **P(0)**, the image of zero on Riemann's sphere. The other pole is P(∞). |
-| [Winter 2026, p. 1](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MDM_%20WINTER_2026.pdf#page=1) | The Greek of a prayer over a [tablet](tablets.md), above Wittgenstein on silence. This is a thematic comparison. There is no underlining or mention of Riemann here. |
+| [Winter 2026, p. 1](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MDM_%20WINTER_2026.pdf#page=1) | The Greek of a prayer over a [tablet](tablets.md), above [Wittgenstein on silence](silence.md). This is a thematic comparison. There is no underlining or mention of Riemann here. |
 
 The mechanism in the first two examples is visible without interpretation. A man gives no answer. A mathematician gives that answer a place.
 
