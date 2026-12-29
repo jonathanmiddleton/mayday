@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="546" viewBox="0 0 1100 546" role="img" aria-labelledby="cubeTitle cubeDesc">
+<title id="cubeTitle">What the flat cross becomes</title>
+<desc id="cubeDesc">The four people take opposite faces by pairs. The Ark quotation and life from the dead fill the other two faces.</desc>
+<rect width="1100" height="546" fill="#f6f4ed"/>
+<text x="205" y="41" font-family="Georgia, serif" font-size="26" fill="#162f3b" font-weight="700" text-anchor="middle" letter-spacing="0">The printed arrangement</text>
+<path d="M409,22L409,522" stroke="#c4d1ce" stroke-width="1.5" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150,74h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#d1e5e5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205" y="135.46" font-family="Arial, sans-serif" font-size="19" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Luther</text>
+<path d="M40,184h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#f3d7c9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="95" y="245.12" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Cromwell</text>
+<path d="M150,184h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#e3dfcb" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205" y="234.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Ark</text>
+<text x="205" y="255.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">quotation</text>
+<path d="M260,184h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#f3d7c9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="234.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Gustavus</text>
+<text x="315" y="255.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Adolphus</text>
+<path d="M150,294h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#d1e5e5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205" y="355.12" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Calvin</text>
+<path d="M150,404h110v110h-110Z" stroke="#506672" stroke-width="1.6" stroke-dasharray="none" fill="#e3dfcb" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205" y="454.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Life from</text>
+<text x="205" y="475.62" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">the dead</text>
+<text x="752" y="41" font-family="Georgia, serif" font-size="26" fill="#162f3b" font-weight="700" text-anchor="middle" letter-spacing="0">Two views of the folded cube</text>
+<g transform="translate(588 229)">
+<path d="M0,-140L121,-70L0,0L-121,-70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#d1e5e5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-121,-70L0,0V140L-121,70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#e3dfcb" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,-70L0,0V140L121,70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#f3d7c9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="-62.519999999999996" font-family="Arial, sans-serif" font-size="22" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Luther</text>
+<g transform="translate(-60.5 35)skewY(30)">
+<text x="0" y="-4.699999999999999" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Ark</text>
+<text x="0" y="18.3" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">quotation</text>
+</g>
+<g transform="translate(60.5 35)skewY(-30)">
+<text x="0" y="-4.699999999999999" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Gustavus</text>
+<text x="0" y="18.3" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Adolphus</text>
+</g>
+</g>
+<g transform="translate(916 229)">
+<path d="M0,-140L121,-70L0,0L-121,-70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#d1e5e5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-121,-70L0,0V140L-121,70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#f3d7c9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,-70L0,0V140L121,70Z" stroke="#506672" stroke-width="1.8" stroke-dasharray="none" fill="#e3dfcb" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="0" y="-62.519999999999996" font-family="Arial, sans-serif" font-size="22" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Calvin</text>
+<g transform="translate(-60.5 35)skewY(30)">
+<text x="0" y="6.800000000000001" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Cromwell</text>
+</g>
+<g transform="translate(60.5 35)skewY(-30)">
+<text x="0" y="-4.699999999999999" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">Life from</text>
+<text x="0" y="18.3" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">the dead</text>
+</g>
+</g>
+<path d="M443,403L1062,403" stroke="#c4d1ce" stroke-width="1.6" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447,421h21v21h-21Z" stroke="#506672" stroke-width="1.1" stroke-dasharray="none" fill="#d1e5e5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="486" y="438" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="start" letter-spacing="0">Luther   /   Calvin</text>
+<path d="M447,457h21v21h-21Z" stroke="#506672" stroke-width="1.1" stroke-dasharray="none" fill="#f3d7c9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="486" y="474" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="start" letter-spacing="0">Cromwell   /   Gustavus Adolphus</text>
+<path d="M447,493h21v21h-21Z" stroke="#506672" stroke-width="1.1" stroke-dasharray="none" fill="#e3dfcb" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="486" y="510" font-family="Arial, sans-serif" font-size="20" fill="#162f3b" font-weight="600" text-anchor="start" letter-spacing="0">Ark quotation   /   Life from the dead</text>
+<text x="1061" y="439" font-family="Arial, sans-serif" font-size="15" fill="#506672" font-weight="700" text-anchor="end" letter-spacing="1.5">OPPOSITE</text>
+<text x="1061" y="462" font-family="Arial, sans-serif" font-size="15" fill="#506672" font-weight="700" text-anchor="end" letter-spacing="1.5">FACES</text>
+</svg>

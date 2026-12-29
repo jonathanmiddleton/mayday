@@ -1,0 +1,4 @@
+place,latitude,longitude,comparison,metres,utm_55s_east,utm_55s_north
+NY Fed,40.7084,-74.0087,inside to closest boundary,18.098,,
+printed grid,-35.4013865276955,148.98166903173734,from published coordinates,0.339,679955,6080640
+Canberra complex,-35.40138888888889,148.98166666666665,from printed grid,0.339,679954.78,6080639.742

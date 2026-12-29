@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="498" viewBox="0 0 1100 498" role="img" aria-labelledby="wheelTitle wheelDesc">
+<title id="wheelTitle">Comparing the chart with May 1, 2005 at 19 UT</title>
+<desc id="wheelDesc">After accounting for the true lunar node the greatest remaining difference is 2.08 arcminutes, for Saturn. The root mean square error is one arcminute.</desc>
+<rect width="1100" height="498" fill="#f6f4ed"/>
+<text x="27" y="37" fill="#162f3b" font-size="29" font-weight="600" font-family="Georgia, serif" text-anchor="start" letter-spacing="0">The sky on May 1, 2005 at 19 UT</text>
+<text x="1072" y="36" fill="#105967" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">Zero at the ascending node of the Moon</text>
+<path d="M27,56 L1073,56" stroke="#90a6aa" stroke-width="1.2"/>
+<text x="28" y="84" fill="#536871" font-size="15" font-weight="700" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0.8">BODY</text>
+<text x="157" y="84" fill="#536871" font-size="15" font-weight="700" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0.8">ON THE PAGE</text>
+<text x="387" y="84" fill="#536871" font-size="15" font-weight="700" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0.8">FROM 0° ARIES</text>
+<text x="552" y="84" fill="#536871" font-size="15" font-weight="700" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0.8">FROM THE NODE</text>
+<text x="786" y="84" fill="#536871" font-size="15" font-weight="700" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0.8">DIFFERENCE IN ARCMINUTES</text>
+<text x="754" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">−3</text>
+<path d="M754,120 L754,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="791" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">−2</text>
+<path d="M791,120 L791,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="828" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">−1</text>
+<path d="M828,120 L828,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="865" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">0</text>
+<path d="M865,120 L865,453" stroke="#97acb1" stroke-width="1.6"/>
+<text x="902" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">1</text>
+<path d="M902,120 L902,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="939" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">2</text>
+<path d="M939,120 L939,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="976" y="111" fill="#536871" font-size="16" font-weight="500" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="0">3</text>
+<path d="M976,120 L976,453" stroke="#d5dddb" stroke-width="0.9"/>
+<text x="28" y="140" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Sun</text>
+<text x="220" y="140" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">18°49′</text>
+<text x="232" y="140" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Aries</text>
+<text x="486" y="140" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">41°29′</text>
+<text x="659" y="140" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">18°50′</text>
+<path d="M865,133 L894.3997412,133" stroke="#105967" stroke-width="2.4"/>
+<circle cx="894.40" cy="133" r="5.6" fill="#105967"/>
+<text x="1070" y="140" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.79′</text>
+<text x="28" y="174" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Moon</text>
+<text x="220" y="174" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">25°45′</text>
+<text x="232" y="174" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Capricorn</text>
+<text x="486" y="174" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">318°25′</text>
+<text x="659" y="174" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">295°46′</text>
+<path d="M865,167 L890.7728939,167" stroke="#105967" stroke-width="2.4"/>
+<circle cx="890.77" cy="167" r="5.6" fill="#105967"/>
+<text x="1070" y="174" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.70′</text>
+<text x="28" y="208" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Mercury</text>
+<text x="220" y="208" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">22°25′</text>
+<text x="232" y="208" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Pisces</text>
+<text x="486" y="208" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">15°06′</text>
+<text x="659" y="208" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">352°26′</text>
+<path d="M865,201 L902.6436409,201" stroke="#105967" stroke-width="2.4"/>
+<circle cx="902.64" cy="201" r="5.6" fill="#105967"/>
+<text x="1070" y="208" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+1.02′</text>
+<text x="28" y="242" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Venus</text>
+<text x="220" y="242" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">27°01′</text>
+<text x="232" y="242" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Aries</text>
+<text x="486" y="242" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">49°40′</text>
+<text x="659" y="242" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">27°01′</text>
+<path d="M865,235 L860.387173,235" stroke="#105967" stroke-width="2.4"/>
+<circle cx="860.39" cy="235" r="5.6" fill="#105967"/>
+<text x="1070" y="242" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">−0.12′</text>
+<text x="28" y="276" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Mars</text>
+<text x="220" y="276" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">7°51′</text>
+<text x="232" y="276" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Aquarius</text>
+<text x="486" y="276" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">330°29′</text>
+<text x="659" y="276" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">307°49′</text>
+<path d="M865,269 L808.8408598,269" stroke="#be4122" stroke-width="2.4"/>
+<circle cx="808.84" cy="269" r="5.6" fill="#be4122"/>
+<text x="1070" y="276" fill="#be4122" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">−1.52′</text>
+<text x="28" y="310" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Jupiter</text>
+<text x="220" y="310" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">18°00′</text>
+<text x="232" y="310" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Virgo</text>
+<text x="486" y="310" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">190°40′</text>
+<text x="659" y="310" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">168°00′</text>
+<path d="M865,303 L872.0637181,303" stroke="#105967" stroke-width="2.4"/>
+<circle cx="872.06" cy="303" r="5.6" fill="#105967"/>
+<text x="1070" y="310" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.19′</text>
+<text x="28" y="344" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Saturn</text>
+<text x="220" y="344" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">29°10′</text>
+<text x="232" y="344" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Gemini</text>
+<text x="486" y="344" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">111°52′</text>
+<text x="659" y="344" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">89°12′</text>
+<path d="M865,337 L941.9785888,337" stroke="#be4122" stroke-width="2.4"/>
+<circle cx="941.98" cy="337" r="5.6" fill="#be4122"/>
+<text x="1070" y="344" fill="#be4122" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+2.08′</text>
+<text x="28" y="378" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Uranus</text>
+<text x="220" y="378" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">17°19′</text>
+<text x="232" y="378" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Aquarius</text>
+<text x="486" y="378" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">339°59′</text>
+<text x="659" y="378" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">317°20′</text>
+<path d="M865,371 L897.2237588,371" stroke="#105967" stroke-width="2.4"/>
+<circle cx="897.22" cy="371" r="5.6" fill="#105967"/>
+<text x="1070" y="378" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.87′</text>
+<text x="28" y="412" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Neptune</text>
+<text x="220" y="412" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">24°51′</text>
+<text x="232" y="412" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Capricorn</text>
+<text x="486" y="412" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">317°31′</text>
+<text x="659" y="412" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">294°51′</text>
+<path d="M865,405 L871.0346667,405" stroke="#105967" stroke-width="2.4"/>
+<circle cx="871.03" cy="405" r="5.6" fill="#105967"/>
+<text x="1070" y="412" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.16′</text>
+<text x="28" y="446" fill="#162f3b" font-size="21" font-weight="600" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Pluto</text>
+<text x="220" y="446" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">1°31′</text>
+<text x="232" y="446" fill="#162f3b" font-size="20" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Sagittarius</text>
+<text x="486" y="446" fill="#536871" font-size="21" font-weight="500" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">264°11′</text>
+<text x="659" y="446" fill="#105967" font-size="21" font-weight="700" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">241°32′</text>
+<path d="M865,439 L892.1671427,439" stroke="#105967" stroke-width="2.4"/>
+<circle cx="892.17" cy="439" r="5.6" fill="#105967"/>
+<text x="1070" y="446" fill="#105967" font-size="20" font-weight="600" font-family="Arial, sans-serif" text-anchor="end" letter-spacing="0">+0.73′</text>
+<path d="M27,462 L1073,462" stroke="#90a6aa" stroke-width="1.2"/>
+<text x="27" y="486" fill="#536871" font-size="18" font-weight="500" font-family="Arial, sans-serif" text-anchor="start" letter-spacing="0">Angles in the middle columns are rounded. Differences use full precision. One arcminute is 1/60 of a degree.</text>
+</svg>

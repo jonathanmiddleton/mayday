@@ -1,0 +1,41 @@
+"""Verify the chronology of the two Boston positions and the path of Death from Internet Archive captures.
+The snapshots remain at the Internet Archive. Local copies use the research cache.
+"""
+from pathlib import Path
+import csv, requests, time
+from collect import get
+captures = [
+ ('20010703110709','texts/00-sept20.html',[b'42.3508002 W 71.062206 W',b'Dunkin']),
+ ('20010703110348','texts/00-oct10.html',[b'42.3508002 W 71.062206 W']),
+ ('20010707152418','texts/01-may1.html',[b'42.358002 N 71.062206 W',b'mistyped',b'Dunkin']),
+ ('20040428090232','texts/87-april8.html',[b'Juls',b'04.20.2003',b'Les Morts Dansant',b'24th path',b'Netzach and Tiphareth']),
+ ('20040603114130','texts/87-april8.html',[b'Juls',b'04.20.2003',b'Les Morts Dansant',b'24th path',b'Netzach and Tiphareth']),
+ ('20050512090711','offsite/05-april29_big.jpg',[])]
+def run():
+    path=Path('.research/ext/cdx')
+    path.mkdir(exist_ok=True,parents=True)
+    Path('evidence').mkdir(exist_ok=True)
+    with Path('evidence/captures.csv').open('w',newline='') as f:
+        w=csv.writer(f)
+        w.writerow(['UTC_timestamp','url','bytes','test','result'])
+        for t,k,checks in captures:
+            loc=path/(t+'_'+k.split('/')[-1])
+            port='' if k=='texts/87-april8.html' else ':80'
+            url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
+            if not loc.exists():
+                r=requests.get(url,timeout=60)
+                r.raise_for_status()
+                if t not in r.url:raise ValueError('Unexpected redirection '+r.url)
+                loc.write_bytes(r.content)
+                time.sleep(2)
+            snapshot=loc.read_bytes()
+            if checks:
+                test='contains '+' and '.join(a.decode() for a in checks)
+                ok=all(a in snapshot for a in checks)
+            else:
+                test='byte for byte equal to live archive image in local cache'
+                ok=snapshot==get(k).read_bytes()
+            print(t,k,ok)
+            w.writerow([t,url,len(snapshot),test,ok])
+            assert ok
+if __name__=='__main__':run()

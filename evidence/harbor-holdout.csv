@@ -1,0 +1,5 @@
+feature,poster X,poster Y,mail X,mail Y,perspective X,perspective Y,error px,affine X,affine Y,affine error px
+tower crown,388.0,534.0,64.0,181.0,44.531,173.444,20.884,-318.506,73.161,397.417
+crane base on truss,522.0,761.0,138.0,486.0,124.378,491.163,14.568,-63.384,547.009,210.422
+tip of platform,570.0,779.0,177.0,513.0,168.915,515.067,8.345,23.924,570.656,163.574
+little boat,665.0,890.0,267.0,718.0,260.438,724.784,9.438,201.576,791.378,98.308

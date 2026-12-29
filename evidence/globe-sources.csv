@@ -1,0 +1,5 @@
+page,subject,width,height,identical_rgb_pixels,correlation,source
+2,Qumran,500,744,133520,0.999863337,https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jericho_and_Dead_Sea_area_and_River_Jordan._Qumran%2C_caves_where_Dead_Sea_scrolls_were_found._Dead_Sea_in_distance_LOC_matpc.22897_%28cropped_and_level_adjusted%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+3,Riemann sphere,500,400,65074,0.986772265,https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Riemann_sphere1.svg/500px-Riemann_sphere1.svg.png
+5,Maurice at Rotterdam,997,725,722825,1.0,https://upload.wikimedia.org/wikipedia/commons/f/fd/The_Triumphal_Arrival_in_Rotterdam_of_Prince_Maurice_of_Orange-Nassau_after_the_Battle_of_Nieuwpoort%2C_1600.jpg
+6,Wolfram,300,298,89400,1.0,https://files.wolframcdn.com/pub/www.wolfram.com/language/12/complex-visualization/assets.en/riemann-sphere/smallthumb_16.png

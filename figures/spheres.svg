@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="506" viewBox="0 0 1100 506" role="img" aria-labelledby="spheresTitle spheresDesc">
+<title id="spheresTitle">Complete the meridian on the Berlin map</title>
+<desc id="spheresDesc">Read from the north pole to 62, then back up the far face. From 36 the three missing labels 21, 9, 1 appear in that order if one reads the map from bottom to top.</desc>
+<rect width="1100" height="506" fill="#f6f4ed"/>
+<path d="M380,20L380,482" stroke="#c4d1ce" stroke-width="1.5" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760,20L760,482" stroke="#c4d1ce" stroke-width="1.5" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="41" font-family="Georgia, serif" font-size="27" fill="#162f3b" font-weight="700" text-anchor="middle" letter-spacing="0">Down the front</text>
+<text x="190" y="68" font-family="Arial, sans-serif" font-size="18" fill="#506672" font-weight="500" text-anchor="middle" letter-spacing="0">Upper right text</text>
+<circle cx="190" cy="262" r="168" stroke="#506672" fill="#fbfaf6" stroke-width="1.6"/>
+<path d="M106.00000000000001,116.5077321642143L274.0,116.5077321642143" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44.5077321642143,178.0L335.4922678357857,178.0" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M22.0,262.0L358.0,262.0" stroke="#96afb1" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44.5077321642143,346.0L335.4922678357857,346.0" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106.00000000000001,407.4922678357857L274.0,407.4922678357857" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="190" cy="262" rx="84.0" ry="168" fill="none" stroke="#c4d1ce" stroke-width="1.3"/>
+<ellipse cx="190" cy="262" rx="145.488" ry="168" fill="none" stroke="#c4d1ce" stroke-width="1.3"/>
+<path d="M190,94.0L190,116.5077321642143" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190,116.5077321642143L190,178.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190,178.0L190,262.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(190 220.0)rotate(0)">
+<path d="M-6,-4L0,2L6,-4" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M190,262.0L190,346.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(190 304.0)rotate(0)">
+<path d="M-6,-4L0,2L6,-4" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M190,346.0L190,407.4922678357857" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190,407.4922678357857L190,430.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190" cy="94.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="190" y="99.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<path d="M190,116.5077321642143L225,116.5077321642143" stroke="#105967" stroke-width="2.2" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230" cy="116.5077321642143" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="230" y="122.40773216421431" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">60</text>
+<circle cx="190" cy="178.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="190" y="183.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">48</text>
+<circle cx="190" cy="262.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="190" y="267.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">27</text>
+<circle cx="190" cy="346.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="190" y="351.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">42</text>
+<path d="M190,407.4922678357857L225,407.4922678357857" stroke="#105967" stroke-width="2.2" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230" cy="407.4922678357857" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="230" y="413.3922678357857" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">54</text>
+<circle cx="190" cy="430.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="190" y="435.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">62</text>
+<text x="190" y="478" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">1     60     48     27     42     54     62</text>
+<text x="570" y="41" font-family="Georgia, serif" font-size="27" fill="#162f3b" font-weight="700" text-anchor="middle" letter-spacing="0">Up the back</text>
+<text x="570" y="68" font-family="Arial, sans-serif" font-size="18" fill="#506672" font-weight="500" text-anchor="middle" letter-spacing="0">Text continues to 36</text>
+<circle cx="570" cy="262" r="168" stroke="#506672" fill="#fbfaf6" stroke-width="1.6"/>
+<path d="M486.0,116.5077321642143L654.0,116.5077321642143" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424.5077321642143,178.0L715.4922678357857,178.0" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402.0,262.0L738.0,262.0" stroke="#96afb1" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424.5077321642143,346.0L715.4922678357857,346.0" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486.0,407.4922678357857L654.0,407.4922678357857" stroke="#c4d1ce" stroke-width="1.3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="570" cy="262" rx="84.0" ry="168" fill="none" stroke="#c4d1ce" stroke-width="1.3"/>
+<ellipse cx="570" cy="262" rx="145.488" ry="168" fill="none" stroke="#c4d1ce" stroke-width="1.3"/>
+<path d="M570,430.0L570,407.4922678357857" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570,407.4922678357857L570,346.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570,346.0L570,262.0" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(570 304.0)rotate(180)">
+<path d="M-6,-4L0,2L6,-4" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M570,262.0L570,178.00000000000003" stroke="#b44123" stroke-width="4" stroke-dasharray="6 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(570 220.0)rotate(180)">
+<path d="M-6,-4L0,2L6,-4" stroke="#b44123" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M570,178.00000000000003L570,116.5077321642143" stroke="#b44123" stroke-width="4" stroke-dasharray="6 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570,116.5077321642143L570,94.0" stroke="#b44123" stroke-width="4" stroke-dasharray="6 5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="570" cy="430.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="570" y="435.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">62</text>
+<path d="M570,407.4922678357857L605,407.4922678357857" stroke="#105967" stroke-width="2.2" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="610" cy="407.4922678357857" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="610" y="413.3922678357857" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="570" cy="346.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="570" y="351.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">15</text>
+<circle cx="570" cy="262.0" r="16.4" stroke="#f6f4ed" fill="#105967" stroke-width="1.5"/>
+<text x="570" y="267.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">36</text>
+<circle cx="570" cy="178.00000000000003" r="16.4" stroke="#f6f4ed" fill="#b44123" stroke-width="1.5"/>
+<text x="570" y="183.90000000000003" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<path d="M570,116.5077321642143L605,116.5077321642143" stroke="#b44123" stroke-width="2.2" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="610" cy="116.5077321642143" r="16.4" stroke="#f6f4ed" fill="#b44123" stroke-width="1.5"/>
+<text x="610" y="122.40773216421431" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="570" cy="94.0" r="16.4" stroke="#f6f4ed" fill="#b44123" stroke-width="1.5"/>
+<text x="570" y="99.9" font-family="Arial, sans-serif" font-size="16.5" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="570" y="478" font-family="Arial, sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle" letter-spacing="0">62      3      15      36      21      9      1</text>
+<text x="931" y="41" font-family="Georgia, serif" font-size="27" fill="#162f3b" font-weight="700" text-anchor="middle" letter-spacing="0">The printed map</text>
+<text x="931" y="68" font-family="Arial, sans-serif" font-size="18" fill="#506672" font-weight="500" text-anchor="middle" letter-spacing="0">Read from the bottom up</text>
+<path d="M811,105L847,105" stroke="#105967" stroke-width="4" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="862" y="111" font-family="Arial, sans-serif" font-size="17" fill="#162f3b" font-weight="500" text-anchor="start" letter-spacing="0">Printed in the text</text>
+<path d="M811,135L847,135" stroke="#b44123" stroke-width="4" stroke-dasharray="5 4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="862" y="141" font-family="Arial, sans-serif" font-size="17" fill="#162f3b" font-weight="500" text-anchor="start" letter-spacing="0">Printed on the map</text>
+<path d="M958,210L886,274" stroke="#b44123" stroke-width="3" stroke-dasharray="6 6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(922.0 242.0)rotate(228)">
+<path d="M-6,-4L0,2L6,-4" stroke="#b44123" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M886,274L828,386" stroke="#b44123" stroke-width="3" stroke-dasharray="6 6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(857.0 330.0)rotate(207)">
+<path d="M-6,-4L0,2L6,-4" stroke="#b44123" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="958" cy="210" r="19" stroke="none" fill="#b44123" stroke-width="0"/>
+<text x="958" y="217" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="886" cy="274" r="19" stroke="none" fill="#b44123" stroke-width="0"/>
+<text x="886" y="281" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<circle cx="828" cy="386" r="19" stroke="none" fill="#b44123" stroke-width="0"/>
+<text x="828" y="393" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700" text-anchor="middle" letter-spacing="0">21</text>
+<text x="986" y="216" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="600" text-anchor="start" letter-spacing="0">Reichstag</text>
+<text x="918" y="285" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="600" text-anchor="start" letter-spacing="0">Brandenburg</text>
+<text x="918" y="304" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="600" text-anchor="start" letter-spacing="0">Gate</text>
+<text x="856" y="392" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="600" text-anchor="start" letter-spacing="0">Tiergarten</text>
+<text x="931" y="476" font-family="Arial, sans-serif" font-size="20" fill="#b44123" font-weight="700" text-anchor="middle" letter-spacing="0">21      →      9      →      1</text>
+</svg>

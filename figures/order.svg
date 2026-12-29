@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="506" viewBox="0 0 1100 506" role="img" aria-labelledby="orderingTitle orderingDesc">
+<title id="orderingTitle">Which lines carry new information?</title>
+<desc id="orderingDesc">March’s arrow from 11 to 42 and the time line from 11 to 12 can be inferred from paths through 41. In May both are gone. In December 2015 a shortcut goes from 2004 to 2013 even though the path through 2014 already provides that relation.</desc>
+<rect width="1100" height="506" fill="#f6f4ed"/>
+<defs><marker id="inorder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#105967"/></marker><marker id="inferredOrder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03f23"/></marker></defs>
+<path d="M372 25 L372 478" stroke="#cbd4d2" stroke-width="1.2" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M703 25 L703 478" stroke="#cbd4d2" stroke-width="1.2" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<text x="187" y="40" font-family="Arial,sans-serif" font-size="23" fill="#162f3b" font-weight="700" text-anchor="middle">March 1993</text>
+<text x="187" y="70" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">Read each row to the right.</text>
+<text x="187" y="441" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">Two links repeat an order</text>
+<text x="187" y="468" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">the other paths already give.</text>
+<text x="537" y="40" font-family="Arial,sans-serif" font-size="23" fill="#162f3b" font-weight="700" text-anchor="middle">May 1993</text>
+<text x="537" y="70" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">Read up from 11.</text>
+<text x="537" y="441" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">Both links disappear.</text>
+<text x="537" y="468" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">All 16 comparisons survive.</text>
+<text x="902" y="40" font-family="Arial,sans-serif" font-size="23" fill="#162f3b" font-weight="700" text-anchor="middle">December 2015</text>
+<text x="902" y="70" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">Read up from February 1988.</text>
+<text x="902" y="441" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">The dashed link skips 2014.</text>
+<text x="902" y="468" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">It adds no new comparison.</text>
+<text x="24" y="130" font-family="Arial,sans-serif" font-size="15" fill="#506672" font-weight="500" text-anchor="middle">P1</text>
+<path d="M44 125 L351 125" stroke="#cad3d2" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<text x="24" y="206" font-family="Arial,sans-serif" font-size="15" fill="#506672" font-weight="500" text-anchor="middle">P2</text>
+<path d="M44 201 L351 201" stroke="#cad3d2" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<text x="24" y="285" font-family="Arial,sans-serif" font-size="15" fill="#506672" font-weight="500" text-anchor="middle">P3</text>
+<path d="M44 280 L351 280" stroke="#cad3d2" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<text x="24" y="370" font-family="Arial,sans-serif" font-size="15" fill="#506672" font-weight="500" text-anchor="middle">P4</text>
+<path d="M44 365 L351 365" stroke="#cad3d2" stroke-width="1.8" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M72 125 L123.09091726423557 347.9421844257552" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M72 125 L266.6020404831923 351.7208238639134" stroke="#b03f23" stroke-width="2.9" stroke-dasharray="5 6" fill="none" stroke-linecap="round" marker-end="url(#inferredOrder)"/>
+<path d="M127 365 L147.88117401686287 296.73462340640987" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M153 280 L238.85516398623747 139.9205219171915" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M153 280 L248.78590451938487 211.20830493607812" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M278 365 L330.1651246805617 217.49861297220494" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M72 125 L230.5 125.0" stroke="#b03f23" stroke-width="2.9" stroke-dasharray="5 6" fill="none" stroke-linecap="round" marker-end="url(#inferredOrder)"/>
+<path d="M263 201 L318.5 201.0" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<path d="M127 365 L260.5 365.0" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" marker-end="url(#inorder)"/>
+<circle cx="72" cy="125" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="72" y="130.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">11</text>
+<circle cx="248" cy="125" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="248" y="130.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">12</text>
+<circle cx="263" cy="201" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="263" y="206.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">21</text>
+<circle cx="336" cy="201" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="336" y="206.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">22</text>
+<circle cx="153" cy="280" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="153" y="285.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">31</text>
+<circle cx="127" cy="365" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="127" y="370.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">41</text>
+<circle cx="278" cy="365" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="278" y="370.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">42</text>
+<path d="M514 380 L514 312" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M514 312 L514 246" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M514 246 L514 180" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M514 180 L514 114" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M514 312 L638 239" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M638 239 L514 114" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M514 246 L423 180" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<circle cx="514" cy="380" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="514" y="385.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">11</text>
+<circle cx="514" cy="312" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="514" y="317.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">41</text>
+<circle cx="514" cy="246" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="514" y="251.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">31</text>
+<circle cx="514" cy="180" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="514" y="185.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">21</text>
+<circle cx="514" cy="114" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="514" y="119.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">22</text>
+<circle cx="423" cy="180" r="16.5" stroke="#105967" fill="#f6f4ed" stroke-width="2"/>
+<text x="423" y="185.6" font-family="Arial,sans-serif" font-size="16.5" fill="#105967" font-weight="600" text-anchor="middle">12</text>
+<circle cx="638" cy="239" r="16.5" stroke="#105967" fill="#105967" stroke-width="2"/>
+<text x="638" y="244.6" font-family="Arial,sans-serif" font-size="16.5" fill="white" font-weight="600" text-anchor="middle">42</text>
+<path d="M777 387 L777 270" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M777 270 L777 152" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M777 387 L901 340" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M901 340 L1027 292" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M1027 292 L1027 196" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M1027 196 L1027 100" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M777 152 L1027 100" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M777 270 L1027 196" stroke="#105967" stroke-width="2.3" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<path d="M901 340 L1027 196" stroke="#b03f23" stroke-width="2.9" stroke-dasharray="5 6" fill="none" stroke-linecap="round" />
+<rect x="724" y="369" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="777" y="392.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">2/2/88</text>
+<rect x="724" y="252" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="777" y="275.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">5/1/91</text>
+<rect x="724" y="134" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="777" y="157.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">4/19/83</text>
+<rect x="848" y="322" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="901" y="345.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">5/1/2004</text>
+<rect x="974" y="274" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="1027" y="297.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">6/25/14</text>
+<rect x="974" y="178" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="1027" y="201.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">6/19/13</text>
+<rect x="974" y="82" width="106" height="36" rx="9" stroke="#105967" stroke-width="1.9" fill="#f6f4ed"/>
+<text x="1027" y="105.5" font-family="Arial,sans-serif" font-size="18" fill="#162f3b" font-weight="600" text-anchor="middle">5/1/89</text>
+</svg>

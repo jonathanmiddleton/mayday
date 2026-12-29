@@ -1,0 +1,6 @@
+reading,nodes,edges,max_degree,using_palette_of_3,using_palette_of_4,class,example_when_four_colors_available
+two 1s with connecting edge,10,15,3,0,49920,2,B1-B2=1 B2-B3=2 B3-B4=1 B4-B5=2 B5-B1=3 R1-R3=1 R3-R5=2 R5-R2=1 R2-R4=2 R4-R1=3 B1-R1=2 B2-R2=3 B3-R3=3 B4-R4=4 B5-R5=4
+two 1s without connecting edge,10,14,3,0,52992,2,B5-R5=1 R5-R3=2 R3-B3=1 B3-B2=2 B2-R2=1 R2-R4=2 R4-B4=1 B4-B5=4 B4-B3=3 R2-R5=3 B5-B1=2 B1-B2=3 R4-R1=4 R1-R3=3
+one shared central point,9,14,4,0,10368,1,B5-R5=1 R5-R3=2 R3-B3=1 B3-B2=3 B2-R2=4 R2-R4=2 R4-B4=1 B4-B5=3 B4-B3=2 R2-R5=3 B5-X=2 X-B2=1 R4-X=4 X-R3=3
+"dotted arc omitted, centers linked",10,14,3,0,52992,2,B1-B2=1 B2-B3=2 B3-B4=1 B4-B5=2 B5-B1=3 R1-R3=1 R3-R5=2 R2-R4=1 R4-R1=3 B1-R1=2 B2-R2=3 B3-R3=3 B4-R4=4 B5-R5=1
+"dotted arc omitted, centers separate",10,13,3,24,56352,1,B5-R5=1 R5-R3=2 R3-B3=1 B3-B2=2 B2-R2=3 R2-R4=4 R4-B4=1 B4-B5=2 B4-B3=3 B5-B1=3 B1-B2=1 R4-R1=2 R1-R3=3

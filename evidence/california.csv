@@ -1,0 +1,19 @@
+site,assumption,result north,result east,test,landmark,metres to outline or point,containment,source
+may00sf1,WGS84,37.806406,-122.437479,nearest street axis,Fillmore Street,0.35,,https://www.openstreetmap.org/way/148902180/history/6
+may00sf2,WGS84,37.799485,-122.447203,nearest street axis,Chestnut Street,6.1,,https://www.openstreetmap.org/way/1371674935/history/3
+may00sf3,WGS84,37.783069,-122.444549,nearest street axis,Lyon Street,1.75,,https://www.openstreetmap.org/way/1452750203/history/3
+may00sf4,WGS84,37.782481,-122.406065,nearest street axis,5th Street,5.75,,https://www.openstreetmap.org/way/964199564/history/10
+may00sf5,WGS84,37.801449,-122.417071,nearest street axis,Greenwich Street,8.94,,https://www.openstreetmap.org/way/48211196/history/16
+May 2002,WGS84,37.7935911,-122.398402,point,Tadich Grill,96.14,,https://www.openstreetmap.org/node/1454042337/history/9
+May 2002,WGS84,37.7935911,-122.398402,outline,244;252;256 California Street,100.43,,https://www.openstreetmap.org/way/260286441/history/6
+May 2002,WGS84,37.7935911,-122.398402,outline,Buich Building,90.96,,https://www.openstreetmap.org/way/260286448/history/5
+May 2002,WGS84,37.7935911,-122.398402,outline,150 California Street,7.23,inside,https://www.openstreetmap.org/way/1279447597/history/1
+may00sf1,"NAD27, EPSG 8593",37.80633583,-122.43856265,nearest street axis,Marina Boulevard,6.08,,https://www.openstreetmap.org/way/283537317/history/17
+may00sf2,"NAD27, EPSG 8593",37.79941506,-122.44828677,nearest street axis,Lyon Street,69.16,,https://www.openstreetmap.org/way/91190523/history/10
+may00sf3,"NAD27, EPSG 8593",37.7829995,-122.44563265,nearest street axis,Presidio Avenue,25.96,,https://www.openstreetmap.org/way/133856274/history/15
+may00sf4,"NAD27, EPSG 8593",37.78241135,-122.40714811,nearest street axis,Mission Street,15.41,,https://www.openstreetmap.org/way/88572932/history/13
+may00sf5,"NAD27, EPSG 8593",37.80137888,-122.41815432,nearest street axis,Leavenworth Street,26.2,,https://www.openstreetmap.org/way/446598002/history/18
+May 2002,"NAD27, EPSG 8593",37.79352111,-122.39948502,point,Tadich Grill,11.3,,https://www.openstreetmap.org/node/1454042337/history/9
+May 2002,"NAD27, EPSG 8593",37.79352111,-122.39948502,outline,244;252;256 California Street,5.03,,https://www.openstreetmap.org/way/260286441/history/6
+May 2002,"NAD27, EPSG 8593",37.79352111,-122.39948502,outline,Buich Building,4.45,inside,https://www.openstreetmap.org/way/260286448/history/5
+May 2002,"NAD27, EPSG 8593",37.79352111,-122.39948502,outline,150 California Street,66.64,,https://www.openstreetmap.org/way/1279447597/history/1

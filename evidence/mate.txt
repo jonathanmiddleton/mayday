@@ -1,0 +1,126 @@
+Rb7 Qg7 Rxg7#
+Rb7 Qe7+ Rxe7#
+Rb7 Qd7 Rxd7#
+Rb7 Qc7+ Rxc7+ Bxc7 Qxc7+ Kh8 Qg7#
+Rb7 Qc7+ Rxc7+ Bxc7 Qxc7+ Kg8 Qg7#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Kh5 Qg4#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Kxf5 Qg4+ Ke5 Qh5+ Rf5 f4+ Bxf4 Qxe2+ Be3+ Qxe3#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Kxf5 Qg4+ Ke5 Qh5+ Rf5 f4+ Bxf4 Qxe2+ Bxe2 Re4+ dxe4 d4#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Kxf5 Qg4+ Ke5 Qh5+ Rf5 f4+ Nxf4 Re4+ dxe4 d4#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Kxf5 Qg4+ Ke5 Qh5+ f5 Qh8+ Qg7 Qxg7#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Qg7 Qxg7+ Kh5 Qh6#
+Rb7 Qxb7 Bxg6+ Kxg6 Qg8+ Qg7 Qxg7+ Kxf5 Qg4+ Ke5 Re4+ dxe4 Qxe4#
+Rb7 Rxf5 Rxf7+ Kh6 Qh8+ Kg5 Rg4#
+Rb7 Rf4 Rxf7#
+Rb7 Rh3 Rxf7#
+Rb7 Rg3 Rxf7#
+Rb7 Re3 Rxf7#
+Rb7 Rxd3 Rxf7#
+Rb7 Rxf2 Rxf7#
+Rb7 Bb8 Rxf7#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rxf5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rf4 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rh3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rg3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Re3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rxd3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Rxf2 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Nf4 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Nd4 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Ng3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Nc3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Ng1 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Nc1 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Bxa4 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Bb3 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 Bc2 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 gxh5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 gxf5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 exf5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 g5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 e5 Qf8#
+Rb7 Bc7 Qxc7 Kh8 Qxf7 d4 Qf8#
+Rb7 Bc7 Qxc7 Kg8 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Qg7 Qxg7#
+Rb7 Bc7 Qxc7 Qe7+ Qxe7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Qe7+ Qxe7+ Kg8 Qe8#
+Rb7 Bc7 Qxc7 Qd7 Qxd7+ Kh8 Qe8#
+Rb7 Bc7 Qxc7 Qd7 Qxd7+ Kg8 Qe8#
+Rb7 Bc7 Qxc7 Qxc7+ Rxc7+ Kh8 Ra8#
+Rb7 Bc7 Qxc7 Qxc7+ Rxc7+ Kg8 Ra8#
+Rb7 Bc7 Qxc7 Rxf5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Rxf5 Qxf7+ Kh6 Qxg6#
+Rb7 Bc7 Qxc7 Rf4 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Rh3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Rg3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Re3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Rxd3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Rxf2 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Nf4 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Nd4 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Ng3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Nc3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Ng1 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Nc1 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Bxa4 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Bb3 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 Bc2 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 gxh5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 gxf5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 gxf5 Qxf7+ Kh6 Qg6#
+Rb7 Bc7 Qxc7 exf5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 exf5 Qxf7+ Kh6 Qxg6#
+Rb7 Bc7 Qxc7 g5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 e5 Qxf7+ Kh8 Qf8#
+Rb7 Bc7 Qxc7 d4 Qxf7+ Kh8 Qf8#
+Rb7 Bd6+ Kxd6 Qg7 Rxg7#
+Rb7 Bd6+ Kxd6 Qe7+ Rxe7#
+Rb7 Bd6+ Kxd6 Qd7+ Rxd7#
+Rb7 Bd6+ Kxd6 Qc7+ Rxc7#
+Rb7 Bd6+ Kxd6 Qxb7 Bxg6+ Kxg6 Qg8+ Kh5 Qg4#
+Rb7 Bd6+ Kxd6 Qxb7 Bxg6+ Kxg6 Qg8+ Kxf5 Qg4#
+Rb7 Bd6+ Kxd6 Qxb7 Bxg6+ Kxg6 Qg8+ Qg7 Qxg7+ Kh5 Qh6#
+Rb7 Bd6+ Kxd6 Qxb7 Bxg6+ Kxg6 Qg8+ Qg7 Qxg7+ Kxf5 Qg4#
+Rb7 Bd6+ Kxd6 Rxf5 Rxf7+ Kh6 Qh8+ Kg5 Rg4#
+Rb7 Bd6+ Kxd6 Rf4 Rxf7#
+Rb7 Bd6+ Kxd6 Rh3 Rxf7#
+Rb7 Bd6+ Kxd6 Rg3 Rxf7#
+Rb7 Bd6+ Kxd6 Re3 Rxf7#
+Rb7 Bd6+ Kxd6 Rxd3 Rxf7#
+Rb7 Bd6+ Kxd6 Rxf2 Rxf7#
+Rb7 Bd6+ Kxd6 Nf4 Rxf7#
+Rb7 Bd6+ Kxd6 Nd4 Rxf7#
+Rb7 Bd6+ Kxd6 Ng3 Rxf7#
+Rb7 Bd6+ Kxd6 Nc3 Rxf7#
+Rb7 Bd6+ Kxd6 Ng1 Rxf7#
+Rb7 Bd6+ Kxd6 Nc1 Rxf7#
+Rb7 Bd6+ Kxd6 Bxa4 Rxf7#
+Rb7 Bd6+ Kxd6 Bb3 Rxf7#
+Rb7 Bd6+ Kxd6 Bc2 Rxf7#
+Rb7 Bd6+ Kxd6 gxh5 Rxf7+ Kg6 Qxf6#
+Rb7 Bd6+ Kxd6 gxf5 Rxf7+ Kh6 Qh8+ Kg5 Rg7#
+Rb7 Bd6+ Kxd6 exf5 Rxf7+ Kh6 Qh8+ Kg5 Qxf6+ Kh6 Qxg6#
+Rb7 Bd6+ Kxd6 exf5 Rxf7+ Kh6 Qh8+ Kg5 Qxf6+ Kxh5 Rh7#
+Rb7 Bd6+ Kxd6 g5 Rxf7#
+Rb7 Bd6+ Kxd6 e5 Rxf7#
+Rb7 Bd6+ Kxd6 d4 Rxf7#
+Rb7 Be5 Rxf7#
+Rb7 Bf4 Rxf7#
+Rb7 Bg3 Rxf7#
+Rb7 Bg1 Rxf7#
+Rb7 Nf4 Rxf7#
+Rb7 Nd4 Rxf7#
+Rb7 Ng3 Rxf7#
+Rb7 Nc3 Rxf7#
+Rb7 Ng1 Rxf7#
+Rb7 Nc1 Rxf7#
+Rb7 Bxa4 Rxf7#
+Rb7 Bb3 Rxf7#
+Rb7 Bc2 Rxf7#
+Rb7 gxh5 Rxf7+ Kg6 Qxf6#
+Rb7 gxf5 Rxf7+ Kh6 Qxf6+ Kxh5 Rh7#
+Rb7 exf5 Rxf7+ Kh6 Qh8+ Kg5 Qxf6+ Kh6 Qxg6#
+Rb7 exf5 Rxf7+ Kh6 Qh8+ Kg5 Qxf6+ Kxh5 Rh7#
+Rb7 g5 Rxf7#
+Rb7 e5 Rxf7#
+Rb7 d4 Rxf7#

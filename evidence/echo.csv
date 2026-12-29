@@ -1,0 +1,27 @@
+from,latitude,longitude,to,distance_m,map_feature
+2000 printed,42.358002,-71.062206,2000 web comment,799.9772,
+2000 printed,42.358002,-71.062206,2005 printed,799.5551,
+2000 printed,42.358002,-71.062206,2021 printed,372.4154,
+2000 web comment,42.3508002,-71.062206,2005 printed,0.4301,
+2000 web comment,42.3508002,-71.062206,2021 printed,956.59,
+2005 printed,42.350804,-71.062207,2021 printed,956.2307,
+2000 printed,42.358002,-71.062206,Boston Athenaeum,0.884,https://www.openstreetmap.org/way/405941805/history/8
+2000 web comment,42.3508002,-71.062206,Boston Athenaeum,773.989,https://www.openstreetmap.org/way/405941805/history/8
+2005 printed,42.350804,-71.062207,Boston Athenaeum,773.568,https://www.openstreetmap.org/way/405941805/history/8
+2021 printed,42.35876944444445,-71.05780555555555,Boston Athenaeum,339.503,https://www.openstreetmap.org/way/405941805/history/8
+2000 printed,42.358002,-71.062206,Congregational House,9.881,https://www.openstreetmap.org/way/117744712/history/7
+2000 web comment,42.3508002,-71.062206,Congregational House,745.598,https://www.openstreetmap.org/way/117744712/history/7
+2005 printed,42.350804,-71.062207,Congregational House,745.174,https://www.openstreetmap.org/way/117744712/history/7
+2021 printed,42.35876944444445,-71.05780555555555,Congregational House,372.232,https://www.openstreetmap.org/way/117744712/history/7
+2000 printed,42.358002,-71.062206,Kneeland Street,788.869,https://www.openstreetmap.org/way/8651676/history/17
+2000 web comment,42.3508002,-71.062206,Kneeland Street,0.938,https://www.openstreetmap.org/way/8651676/history/17
+2005 printed,42.350804,-71.062207,Kneeland Street,0.525,https://www.openstreetmap.org/way/8651676/history/17
+2021 printed,42.35876944444445,-71.05780555555555,Kneeland Street,953.937,https://www.openstreetmap.org/way/8651676/history/17
+2000 printed,42.358002,-71.062206,Knapp Street,726.206,https://www.openstreetmap.org/way/8641909/history/15
+2000 web comment,42.3508002,-71.062206,Knapp Street,2.488,https://www.openstreetmap.org/way/8641909/history/15
+2005 printed,42.350804,-71.062207,Knapp Street,2.118,https://www.openstreetmap.org/way/8641909/history/15
+2021 printed,42.35876944444445,-71.05780555555555,Knapp Street,886.603,https://www.openstreetmap.org/way/8641909/history/15
+2000 printed,42.358002,-71.062206,Old State House,380.987,https://www.openstreetmap.org/way/29608515/history/19
+2000 web comment,42.3508002,-71.062206,Old State House,950.486,https://www.openstreetmap.org/way/29608515/history/19
+2005 printed,42.350804,-71.062207,Old State House,950.13,https://www.openstreetmap.org/way/29608515/history/19
+2021 printed,42.35876944444445,-71.05780555555555,Old State House,10.549,https://www.openstreetmap.org/way/29608515/history/19

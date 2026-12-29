@@ -1,0 +1,4 @@
+date,constant,first_omitted_character_1based,last_omitted_character_1based,last_ten_before,omitted,first_ten_after
+2001-05,pi,70,78,9445923078,164062862,0899862803
+2001-05,pi,148,156,2317253594,081284811,1745028410
+2003-02,phi,69,78,5448622705,2604628189,0244970720

@@ -1,0 +1,45 @@
+Sightline,Origin latitude,Origin longitude,Initial azimuth degrees,"Street length used, m",Building,Infinite line crosses outline,"Nearest perpendicular distance on infinite line, m","Crossings from origin, m (negative behind)",OSM attribution https://www.openstreetmap.org/copyright
+Entire street,42.3588389,-71.0650816,269.261586,595.4,Massachusetts State House,True,0,-128.8 / -74.5,https://www.openstreetmap.org/way/29718019/history/29
+Entire street,42.3588389,-71.0650816,269.261586,595.4,Boston Athenaeum,False,86.0,,https://www.openstreetmap.org/way/405941805/history/8
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT sailing pavilion,True,0,1842.9 / 1854.2,https://www.openstreetmap.org/way/32534638/history/12
+Entire street,42.3588389,-71.0650816,269.261586,595.4,"MIT Building 2, Mathematics",True,0,2034.7 / 2067.3,https://www.openstreetmap.org/way/32517707/history/26
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT Building 4,False,28.7,,https://www.openstreetmap.org/way/32517654/history/29
+Entire street,42.3588389,-71.0650816,269.261586,595.4,"MIT Building 10, Great Dome",False,90.8,,https://www.openstreetmap.org/way/32517642/history/35
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT Building 3,True,0,2223.5 / 2244.7,https://www.openstreetmap.org/way/32517406/history/31
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT Building 1,False,3.7,,https://www.openstreetmap.org/way/32517447/history/31
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT Building 5,True,0,2275.7 / 2297.2,https://www.openstreetmap.org/way/32517556/history/23
+Entire street,42.3588389,-71.0650816,269.261586,595.4,MIT Chapel,False,16.1,,https://www.openstreetmap.org/way/24562763/history/34
+Entire street,42.3588389,-71.0650816,269.261586,595.4,"Widener Library, Harvard",False,1635.0,,https://www.openstreetmap.org/way/29725638/history/22
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,Massachusetts State House,True,0,-128.9 / -74.5,https://www.openstreetmap.org/way/29718019/history/29
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,Boston Athenaeum,False,85.4,,https://www.openstreetmap.org/way/405941805/history/8
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT sailing pavilion,False,0.7,,https://www.openstreetmap.org/way/32534638/history/12
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,"MIT Building 2, Mathematics",True,0,2032.9 / 2054.7,https://www.openstreetmap.org/way/32517707/history/26
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT Building 4,False,23.2,,https://www.openstreetmap.org/way/32517654/history/29
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,"MIT Building 10, Great Dome",False,85.0,,https://www.openstreetmap.org/way/32517642/history/35
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT Building 3,True,0,2226.0 / 2247.2,https://www.openstreetmap.org/way/32517406/history/31
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT Building 1,False,9.5,,https://www.openstreetmap.org/way/32517447/history/31
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT Building 5,True,0,2278.3 / 2299.9,https://www.openstreetmap.org/way/32517556/history/23
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,MIT Chapel,False,22.3,,https://www.openstreetmap.org/way/24562763/history/34
+Eastern section,42.3588389,-71.0650816,269.412377,430.9,"Widener Library, Harvard",False,1624.0,,https://www.openstreetmap.org/way/29725638/history/22
+Western section,42.358799,-71.0703113,268.863091,164.5,Massachusetts State House,True,0,-555.3 / -504.4,https://www.openstreetmap.org/way/29718019/history/29
+Western section,42.358799,-71.0703113,268.863091,164.5,Boston Athenaeum,False,91.9,,https://www.openstreetmap.org/way/405941805/history/8
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT sailing pavilion,True,0,1420.0 / 1443.3,https://www.openstreetmap.org/way/32534638/history/12
+Western section,42.358799,-71.0703113,268.863091,164.5,"MIT Building 2, Mathematics",True,0,1627.4 / 1662.6,https://www.openstreetmap.org/way/32517707/history/26
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT Building 4,False,39.2,,https://www.openstreetmap.org/way/32517654/history/29
+Western section,42.358799,-71.0703113,268.863091,164.5,"MIT Building 10, Great Dome",False,102.1,,https://www.openstreetmap.org/way/32517642/history/35
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT Building 3,True,0,1786.8 / 1804.2,https://www.openstreetmap.org/way/32517406/history/31
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT Building 1,True,0,1804.2 / 1825.7,https://www.openstreetmap.org/way/32517447/history/31
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT Building 5,True,0,1839.9 / 1861.4,https://www.openstreetmap.org/way/32517556/history/23
+Western section,42.358799,-71.0703113,268.863091,164.5,MIT Chapel,False,3.8,,https://www.openstreetmap.org/way/24562763/history/34
+Western section,42.358799,-71.0703113,268.863091,164.5,"Widener Library, Harvard",False,1659.8,,https://www.openstreetmap.org/way/29725638/history/22
+True west,42.3588389,-71.0650816,270.000000,0,Massachusetts State House,True,0,-129.1 / -74.7,https://www.openstreetmap.org/way/29718019/history/29
+True west,42.3588389,-71.0650816,270.000000,0,Boston Athenaeum,False,82.7,,https://www.openstreetmap.org/way/405941805/history/8
+True west,42.3588389,-71.0650816,270.000000,0,MIT sailing pavilion,False,19.6,,https://www.openstreetmap.org/way/32534638/history/12
+True west,42.3588389,-71.0650816,270.000000,0,"MIT Building 2, Mathematics",True,0,2041.0 / 2061.8,https://www.openstreetmap.org/way/32517707/history/26
+True west,42.3588389,-71.0650816,270.000000,0,MIT Building 4,False,1.4,,https://www.openstreetmap.org/way/32517654/history/29
+True west,42.3588389,-71.0650816,270.000000,0,"MIT Building 10, Great Dome",False,62.1,,https://www.openstreetmap.org/way/32517642/history/35
+True west,42.3588389,-71.0650816,270.000000,0,MIT Building 3,True,0,2236.0 / 2257.3,https://www.openstreetmap.org/way/32517406/history/31
+True west,42.3588389,-71.0650816,270.000000,0,MIT Building 1,False,32.5,,https://www.openstreetmap.org/way/32517447/history/31
+True west,42.3588389,-71.0650816,270.000000,0,MIT Building 5,True,0,2288.6 / 2310.3,https://www.openstreetmap.org/way/32517556/history/23
+True west,42.3588389,-71.0650816,270.000000,0,MIT Chapel,False,46.7,,https://www.openstreetmap.org/way/24562763/history/34
+True west,42.3588389,-71.0650816,270.000000,0,"Widener Library, Harvard",False,1580.7,,https://www.openstreetmap.org/way/29725638/history/22

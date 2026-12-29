@@ -1,0 +1,163 @@
+test,print or variant,latitude,longitude,feature id,nearest name or test object,GNIS north,GNIS east,offset m,bearing to feature,ad
+printed,original,33.3831066667,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2149,5.751743,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+printed,versus Needle,33.3831066667,-111.3704075000,35931,Weavers Needle,33.4331056,-111.3704066,5545.4688,0.000865,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°25′59.184″ N 111°22′13.467″ W,33.4331066667,-111.3704075000,35931,Weavers Needle,33.4331056,-111.3704066,0.1449,144.722909,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°52′13.467″ W,33.3831066667,-111.8704075000,25224,Woodcreek,33.3833803,-111.8706967,40.5607,318.438009,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°20′13.467″ W,33.3831066667,-111.3370741667,33266,Quarter Circle U Ranch,33.3828296,-111.3395722,234.458,262.469406,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°23′59.184″ N 111°22′13.467″ W,33.3997733333,-111.3704075000,40323,Carney Spring,33.3986621,-111.3681841,240.7785,120.788233,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′09.184″ N 111°22′13.467″ W,33.3692177778,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,274.4002,250.330652,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°02′13.467″ W,33.3831066667,-111.0370741667,40352,Haunted Canyon Spring,33.3844986,-111.0395619,278.234,303.701813,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°26′13.467″ W,33.3831066667,-111.4370741667,30778,Kings Ranch,33.3825506,-111.4340189,290.8981,102.239485,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°21′59.184″ N 111°22′13.467″ W,33.3664400000,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,336.6042,309.858012,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°24′59.184″ N 111°22′13.467″ W,33.4164400000,-111.3704075000,32795,Peralta Trail,33.4186616,-111.3679064,338.8657,43.352378,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°12′13.467″ W,33.3831066667,-111.2037408333,29669,Hackberry Spring,33.3797754,-111.2065128,450.5985,214.919477,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′19.184″ N 111°22′13.467″ W,33.3719955556,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,476.5741,212.832202,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°27′59.184″ N 111°22′13.467″ W,33.4664400000,-111.3704075000,31528,Marsh Valley,33.464216,-111.3651288,549.216,116.686498,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°28′59.184″ N 111°22′13.467″ W,33.4831066667,-111.3704075000,31463,Malapais Mountain,33.4878298,-111.3684515,554.5026,19.137046,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°32′13.467″ W,33.3831066667,-111.5370741667,2670271,Apache East Estates Mobile Home Park,33.3833044,-111.5310331,562.5316,87.764038,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°26′59.184″ N 111°22′13.467″ W,33.4497733333,-111.3704075000,41858,Needle Cutoff Trail,33.4478274,-111.3767957,631.9547,250.031954,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°42′13.467″ W,33.3831066667,-111.7037408333,2669980,Healthsouth East Valley Rehabilitation Hospital,33.3799673,-111.7098153,663.8626,238.36757,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°28′13.467″ W,33.3831066667,-111.4704075000,2669795,Superstition Mountain Club,33.3825832,-111.4627941,710.7831,94.683173,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°29′13.467″ W,33.3831066667,-111.4870741667,2545001,East Valley Christian Academy,33.3867476,-111.4934727,719.3865,304.150309,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′29.184″ N 111°22′13.467″ W,33.3747733333,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,754.1782,200.035986,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°52′59.184″ N 111°22′13.467″ W,33.8831066667,-111.3704075000,28271,Daniels Spring,33.8884085,-111.3651095,765.5364,39.806469,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°42′59.184″ N 111°22′13.467″ W,33.7164400000,-111.3704075000,35175,Tejanos Spring,33.70945,-111.37131,779.8116,186.158682,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°21′13.467″ W,33.3831066667,-111.3537408333,32792,Peralta Canyon,33.3895975,-111.3502427,790.0653,24.327396,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°27′13.467″ W,33.3831066667,-111.4537408333,2669795,Superstition Mountain Club,33.3825832,-111.4627941,844.3824,266.059815,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 112°22′13.467″ W,33.3831066667,-112.3704075000,25542,Agua Fria River,33.3894873,-112.364602,890.2791,37.352403,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°12′59.184″ N 111°22′13.467″ W,33.2164400000,-111.3704075000,3876,Desert Well Number One,33.2195004,-111.3615154,895.7455,67.730211,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′39.184″ N 111°22′13.467″ W,33.3775511111,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1048.943,194.260619,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°20′59.184″ N 111°22′13.467″ W,33.3497733333,-111.3704075000,36022,West Tank,33.3402297,-111.3724296,1075.0968,190.084135,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°02′59.184″ N 111°22′13.467″ W,33.0497733333,-111.3704075000,2672296,Pinal County Sheriff's Office,33.0412623,-111.3760344,1080.3787,209.110962,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°25′13.467″ W,33.3831066667,-111.4204075000,30778,Kings Ranch,33.3825506,-111.4340189,1268.008,267.215861,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,34°22′59.184″ N 111°22′13.467″ W,34.3831066667,-111.3704075000,33074,Poison Canyon,34.3921981,-111.3611425,1320.2479,40.190175,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°29′59.184″ N 111°22′13.467″ W,33.4997733333,-111.3704075000,31463,Malapais Mountain,33.4878298,-111.3684515,1337.1091,172.186358,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′49.184″ N 111°22′13.467″ W,33.3803288889,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1349.6715,191.037183,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°32′59.184″ N 111°22′13.467″ W,33.5497733333,-111.3704075000,31764,Mesquite Flat,33.5386588,-111.3770742,1379.5177,206.670608,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′50.184″ N 111°22′13.467″ W,33.3806066667,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1379.9229,190.792283,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′51.184″ N 111°22′13.467″ W,33.3808844444,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1410.1985,190.557894,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′52.184″ N 111°22′13.467″ W,33.3811622222,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1440.4967,190.333362,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′53.184″ N 111°22′13.467″ W,33.3814400000,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1470.816,190.118084,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′54.184″ N 111°22′13.467″ W,33.3817177778,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1501.1553,189.911504,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.984″ N 111°22′13.467″ W,33.3833288889,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1523.694,5.844626,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.884″ N 111°22′13.467″ W,33.3833011111,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1526.7589,5.832853,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.784″ N 111°22′13.467″ W,33.3832733333,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1529.8239,5.821126,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′55.184″ N 111°22′13.467″ W,33.3819955556,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1531.5134,189.713112,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.684″ N 111°22′13.467″ W,33.3832455556,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1532.8889,5.809447,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.584″ N 111°22′13.467″ W,33.3832177778,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1535.9539,5.797814,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.484″ N 111°22′13.467″ W,33.3831900000,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1539.0191,5.786228,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.384″ N 111°22′13.467″ W,33.3831622222,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1542.0843,5.774687,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′10.467″ W,33.3831066667,-111.3695741667,27294,Carney Springs Campground,33.3969954,-111.3687397,1542.3744,2.885093,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′03.467″ W,33.3831066667,-111.3676297222,27294,Carney Springs Campground,33.3969954,-111.3687397,1543.877,356.164844,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′11.467″ W,33.3831066667,-111.3698519444,27294,Carney Springs Campground,33.3969954,-111.3687397,1543.8911,3.842964,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.284″ N 111°22′13.467″ W,33.3831344444,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1545.1496,5.763192,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′12.467″ W,33.3831066667,-111.3701297222,27294,Carney Springs Campground,33.3969954,-111.3687397,1545.8385,4.798689,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.067″ W,33.3831066667,-111.3702963889,27294,Carney Springs Campground,33.3969954,-111.3687397,1547.213,5.370875,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.167″ W,33.3831066667,-111.3703241667,27294,Carney Springs Campground,33.3969954,-111.3687397,1547.457,5.466138,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.267″ W,33.3831066667,-111.3703519444,27294,Carney Springs Campground,33.3969954,-111.3687397,1547.7054,5.561371,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.194″ N 111°22′13.467″ W,33.3831094444,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1547.9084,5.752886,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.367″ W,33.3831066667,-111.3703797222,27294,Carney Springs Campground,33.3969954,-111.3687397,1547.958,5.656573,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.407″ W,33.3831066667,-111.3703908333,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.0602,5.694645,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.189″ N 111°22′13.467″ W,33.3831080556,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.0616,5.752315,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.417″ W,33.3831066667,-111.3703936111,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.0859,5.704162,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.188″ N 111°22′13.467″ W,33.3831077778,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.0923,5.7522,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.427″ W,33.3831066667,-111.3703963889,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1116,5.713679,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.187″ N 111°22′13.467″ W,33.3831075000,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1229,5.752086,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.437″ W,33.3831066667,-111.3703991667,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1374,5.723195,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.186″ N 111°22′13.467″ W,33.3831072222,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1536,5.751972,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.447″ W,33.3831066667,-111.3704019444,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1632,5.732712,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.185″ N 111°22′13.467″ W,33.3831069444,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1842,5.751858,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.457″ W,33.3831066667,-111.3704047222,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.189,5.742228,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.460″ W,33.3831066667,-111.3704055556,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1968,5.745082,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.461″ W,33.3831066667,-111.3704058333,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.1994,5.746034,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.462″ W,33.3831066667,-111.3704061111,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2019,5.746986,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.463″ W,33.3831066667,-111.3704063889,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2045,5.747937,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.464″ W,33.3831066667,-111.3704066667,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2071,5.748889,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.465″ W,33.3831066667,-111.3704069444,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2097,5.74984,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.466″ W,33.3831066667,-111.3704072222,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2123,5.750792,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.468″ W,33.3831066667,-111.3704077778,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2175,5.752695,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.469″ W,33.3831066667,-111.3704080556,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2201,5.753646,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.477″ W,33.3831066667,-111.3704102778,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2408,5.761259,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.183″ N 111°22′13.467″ W,33.3831063889,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2455,5.751629,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.487″ W,33.3831066667,-111.3704130556,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2668,5.770774,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.182″ N 111°22′13.467″ W,33.3831061111,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2762,5.751515,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.497″ W,33.3831066667,-111.3704158333,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.2928,5.780288,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.181″ N 111°22′13.467″ W,33.3831058333,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.3068,5.751401,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.180″ N 111°22′13.467″ W,33.3831055556,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.3375,5.751286,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.567″ W,33.3831066667,-111.3704352778,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.4761,5.846882,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.174″ N 111°22′13.467″ W,33.3831038889,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.5214,5.750601,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.667″ W,33.3831066667,-111.3704630556,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.7415,5.941989,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.164″ N 111°22′13.467″ W,33.3831011111,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1548.828,5.749459,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.767″ W,33.3831066667,-111.3704908333,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.0112,6.037062,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.154″ N 111°22′13.467″ W,33.3830983333,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.1345,5.748317,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.867″ W,33.3831066667,-111.3705186111,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.2851,6.132102,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.144″ N 111°22′13.467″ W,33.3830955556,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.441,5.747176,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′13.967″ W,33.3831066667,-111.3705463889,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.5634,6.227109,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.134″ N 111°22′13.467″ W,33.3830927778,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1549.7476,5.746036,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.124″ N 111°22′13.467″ W,33.3830900000,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1550.0541,5.744896,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.114″ N 111°22′13.467″ W,33.3830872222,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1550.3607,5.743756,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.104″ N 111°22′13.467″ W,33.3830844444,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1550.6672,5.742617,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′14.467″ W,33.3831066667,-111.3706852778,27294,Carney Springs Campground,33.3969954,-111.3687397,1551.0183,6.701615,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.084″ N 111°22′13.467″ W,33.3830788889,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1551.2803,5.740339,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′15.467″ W,33.3831066667,-111.3709630556,27294,Carney Springs Campground,33.3969954,-111.3687397,1554.2466,7.647799,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′16.467″ W,33.3831066667,-111.3712408333,27294,Carney Springs Campground,33.3969954,-111.3687397,1557.8969,8.589805,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′56.184″ N 111°22′13.467″ W,33.3822733333,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1561.8891,189.522434,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′17.467″ W,33.3831066667,-111.3715186111,27294,Carney Springs Campground,33.3969954,-111.3687397,1561.9663,9.527155,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′18.467″ W,33.3831066667,-111.3717963889,27294,Carney Springs Campground,33.3969954,-111.3687397,1566.4517,10.459384,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′19.467″ W,33.3831066667,-111.3720741667,27294,Carney Springs Campground,33.3969954,-111.3687397,1571.3494,11.386047,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′58.184″ N 111°22′13.467″ W,33.3828288889,-111.3704075000,27294,Carney Springs Campground,33.3969954,-111.3687397,1578.8715,5.639697,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′57.184″ N 111°22′13.467″ W,33.3825511111,-111.3704075000,27020,Burns Ranch,33.368385,-111.373184,1592.2814,189.339034,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′23.467″ W,33.3831066667,-111.3731852778,27294,Carney Springs Campground,33.3969954,-111.3687397,1594.9825,15.028681,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′33.467″ W,33.3831066667,-111.3759630556,27020,Burns Ranch,33.368385,-111.373184,1653.1495,170.999387,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′43.467″ W,33.3831066667,-111.3787408333,27020,Burns Ranch,33.368385,-111.373184,1712.7201,162.425964,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,31°22′59.184″ N 111°22′13.467″ W,31.3831066667,-111.3704075000,45611,Tres Bellotas Canyon,31.3739104,-111.3551945,1770.2764,125.164385,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,36°22′59.184″ N 111°22′13.467″ W,36.3831066667,-111.3704075000,3579,Crooked Ridge,36.3677688,-111.3637567,1803.5845,160.674639,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°22′53.467″ W,33.3831066667,-111.3815186111,27020,Burns Ranch,33.368385,-111.373184,1807.6359,154.59001,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 110°22′13.467″ W,33.3831066667,-110.3704075000,5484,Hackberry Spring,33.3676529,-110.3804308,1951.346,208.556933,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°23′13.467″ W,33.3831066667,-111.3870741667,27020,Burns Ranch,33.368385,-111.373184,2082.4778,141.63043,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,32°22′59.184″ N 111°22′13.467″ W,32.3831066667,-111.3704075000,12814,Tucson Compressor Station,32.3631276,-111.374553,2249.6316,189.987721,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 111°24′13.467″ W,33.3831066667,-111.4037408333,33301,RRR Ranch,33.3733842,-111.428741,2564.0962,245.137565,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,35°22′59.184″ N 111°22′13.467″ W,35.3831066667,-111.3704075000,26369,Black Bottom Crater,35.3983401,-111.3951523,2812.5647,306.942694,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 113°22′13.467″ W,33.3831066667,-113.3704075000,22736,Anvil Mountain,33.3872605,-113.3396372,2899.8543,80.850074,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 114°22′13.467″ W,33.3831066667,-114.3704075000,11647,South Trigo Peaks,33.4205858,-114.3649481,4187.782,6.964188,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,37°22′59.184″ N 111°22′13.467″ W,37.3831066667,-111.3704075000,1782064,Grand Staircase-Escalante National Monument,37.4350174,-111.6519491,25582.7662,283.100334,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 115°22′13.467″ W,33.3831066667,-115.3704075000,247185,Palo Verde Valley,33.3157663,-114.7187157,61119.4363,96.83984,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,30°22′59.184″ N 111°22′13.467″ W,30.3831066667,-111.3704075000,45610,Sycamore Canyon,31.2667647,-111.3839874,97976.663,359.243631,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,38°22′59.184″ N 111°22′13.467″ W,38.3831066667,-111.3704075000,1782064,Grand Staircase-Escalante National Monument,37.4350174,-111.6519491,108106.1531,193.326307,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 118°22′13.467″ W,33.3831066667,-118.3704075000,270638,Cove Campground,34.5524903,-118.8273169,136410.1521,342.094514,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 119°22′13.467″ W,33.3831066667,-119.3704075000,270638,Cove Campground,34.5524903,-118.8273169,139081.8945,21.00303,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 116°22′13.467″ W,33.3831066667,-116.3704075000,247185,Palo Verde Valley,33.3157663,-114.7187157,153924.2559,92.32697,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 117°22′13.467″ W,33.3831066667,-117.3704075000,270638,Cove Campground,34.5524903,-118.8273169,186956.5625,314.335137,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,39°22′59.184″ N 111°22′13.467″ W,39.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,213752.0798,165.707132,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 121°22′13.467″ W,33.3831066667,-121.3704075000,270638,Cove Campground,34.5524903,-118.8273169,268434.6614,60.400229,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 101°22′13.467″ W,33.3831066667,-101.3704075000,2711505,Chihuahuan Desert,31.4408647,-105.5611492,449157.9997,242.485178,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,43°22′59.184″ N 111°22′13.467″ W,43.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,653511.8502,175.361081,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,23°22′59.184″ N 111°22′13.467″ W,23.3831066667,-111.3704075000,45610,Sycamore Canyon,31.2667647,-111.3839874,873586.6495,359.914909,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 131°22′13.467″ W,33.3831066667,-131.3704075000,270638,Cove Campground,34.5524903,-118.8273169,1165694.3992,80.127064,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,53°22′59.184″ N 111°22′13.467″ W,53.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,1764129.4801,178.264112,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,13°22′59.184″ N 111°22′13.467″ W,13.3831066667,-111.3704075000,13715,Whitewater Draw,31.075,-109.3041667,1970603.7585,5.834553,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 141°22′13.467″ W,33.3831066667,-141.3704075000,270638,Cove Campground,34.5524903,-118.8273169,2083142.7408,80.128985,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,63°22′59.184″ N 111°22′13.467″ W,63.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,2877642.1635,178.912972,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 151°22′13.467″ W,33.3831066667,-151.3704075000,270638,Cove Campground,34.5524903,-118.8273169,2997413.271,78.333803,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,03°22′59.184″ N 111°22′13.467″ W,3.3831066667,-111.3704075000,13715,Whitewater Draw,31.075,-109.3041667,3072870.1399,3.825563,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 011°22′13.467″ W,33.3831066667,-11.3704075000,14702,Lowland Canal (historical),0.0,0.0,3882251.5639,159.824001,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 161°22′13.467″ W,33.3831066667,-161.3704075000,270638,Cove Campground,34.5524903,-118.8273169,3904568.6335,75.924196,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,73°22′59.184″ N 111°22′13.467″ W,73.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,3992881.9739,179.191196,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,33°22′59.184″ N 171°22′13.467″ W,33.3831066667,-171.3704075000,270638,Cove Campground,34.5524903,-118.8273169,4801398.4762,73.156216,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+one digit,83°22′59.184″ N 111°22′13.467″ W,83.3831066667,-111.3704075000,23865,Glen Canyon National Recreation Area,37.5155535,-110.7736021,5109247.5486,179.340198,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°25′59.184″ N 111°22′13.467″ W,33.4331066667,-111.3704075000,35931,Weavers Needle,33.4331056,-111.3704066,0.1449,144.722909,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°48′59.184″ N 111°08′13.467″ W,33.8164400000,-111.1370741667,32661,Panther Mountain,33.8164297,-111.1370582,1.8683,127.698803,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°13′59.184″ N 111°50′13.467″ W,33.2331066667,-111.8370741667,24610,Serape,33.2328291,-111.8370823,30.7939,181.41065,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°26′59.184″ N 111°03′13.467″ W,33.4497733333,-111.0537408333,30416,Iron House Spring,33.45006,-111.05379,32.1219,351.818368,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°01′59.184″ N 111°23′13.467″ W,33.0331066667,-111.3870741667,2721206,Arriola Square,33.0332593,-111.3874218,36.6223,297.530962,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°36′59.184″ N 111°55′13.467″ W,33.6164400000,-111.9204075000,45495,Air Commerce Center Heliport,33.6167085,-111.9207007,40.3384,317.584661,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°34′59.184″ N 111°21′13.467″ W,33.5831066667,-111.3537408333,37004,Horse Mesa Accommodation School,33.5828252,-111.3534628,40.507,140.416903,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°22′59.184″ N 111°52′13.467″ W,33.3831066667,-111.8704075000,25224,Woodcreek,33.3833803,-111.8706967,40.5607,318.438009,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°36′59.184″ N 111°10′13.467″ W,33.6164400000,-111.1704075000,37018,Lion Spring,33.6165366,-111.1708352,41.1104,285.107309,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+all minutes,33°41′59.184″ N 111°53′13.467″ W,33.6997733333,-111.8870741667,2671128,Highlands Church,33.699844,-111.886555,48.7652,80.750464,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+comparison,"May 2023, west presumed",33.3802777778,-111.3600000000,32792,Peralta Canyon,33.3895975,-111.3502427,1375.75,41.290305,http://www.maydaymystery.org/mayday/offsite/mayday2023/005.PNG
+comparison,"December 2023, Children",33.4644444444,-111.2077777778,40881,Angel Basin,33.4636622,-111.2117907,383.0013,256.908306,http://www.maydaymystery.org/mayday/offsite/mayday12022023/001.jpg
+comparison,"December 2023, Bradwardine",33.4344000000,-111.3719000000,35931,Weavers Needle,33.4331056,-111.3704066,199.7434,135.95063,http://www.maydaymystery.org/mayday/offsite/mayday12022023/001.jpg
+landmark,35931,33.3831066667,-111.3704075000,35931,Weavers Needle,33.4331056,-111.3704066,5545.4688,0.000865,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+landmark,31914,33.3831066667,-111.3704075000,31914,Miners Needle,33.4087468,-111.3219526,5329.97,57.741282,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg
+landmark,2057450,33.3831066667,-111.3704075000,2057450,Peralta Trailhead,33.3978291,-111.3437391,2970.308,56.64374,http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg

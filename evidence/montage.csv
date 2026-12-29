@@ -1,0 +1,5 @@
+position,original,target,features,pairs,inliers,scale,clockwise_deg,x0,y0,inlier_median_error_px,opencv
+NW,http://www.maydaymystery.org/mayday/offsite/letter2_032000/032000pic1.jpg,http://www.maydaymystery.org/mayday/offsite/letter06252023/003.JPG,3684,440,366,0.5146,-0.0115,21.8903,47.3895,0.3382,5.1.0
+NE,http://www.maydaymystery.org/mayday/offsite/letter2_032000/032000pic3.jpg,http://www.maydaymystery.org/mayday/offsite/letter06252023/003.JPG,4563,337,272,0.4007,-0.1669,374.4993,58.1711,0.3261,5.1.0
+SW,http://www.maydaymystery.org/mayday/offsite/letter1_032000/032000tunnel.jpg,http://www.maydaymystery.org/mayday/offsite/letter06252023/003.JPG,5411,316,285,0.3949,89.9954,357.9668,547.9802,0.3723,5.1.0
+SE,http://www.maydaymystery.org/mayday/offsite/letter2_032000/032000pic2.jpg,http://www.maydaymystery.org/mayday/offsite/letter06252023/003.JPG,2865,360,328,0.5098,0.3078,387.7909,544.0935,0.302,5.1.0

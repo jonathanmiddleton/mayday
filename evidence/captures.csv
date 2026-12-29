@@ -1,0 +1,7 @@
+UTC_timestamp,url,bytes,test,result
+20010703110709,https://web.archive.org/web/20010703110709id_/http://www.maydaymystery.org:80/mayday/texts/00-sept20.html,17105,contains 42.3508002 W 71.062206 W and Dunkin,True
+20010703110348,https://web.archive.org/web/20010703110348id_/http://www.maydaymystery.org:80/mayday/texts/00-oct10.html,4116,contains 42.3508002 W 71.062206 W,True
+20010707152418,https://web.archive.org/web/20010707152418id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html,46052,contains 42.358002 N 71.062206 W and mistyped and Dunkin,True
+20040428090232,https://web.archive.org/web/20040428090232id_/http://www.maydaymystery.org/mayday/texts/87-april8.html,9732,contains Juls and 04.20.2003 and Les Morts Dansant and 24th path and Netzach and Tiphareth,True
+20040603114130,https://web.archive.org/web/20040603114130id_/http://www.maydaymystery.org/mayday/texts/87-april8.html,10450,contains Juls and 04.20.2003 and Les Morts Dansant and 24th path and Netzach and Tiphareth,True
+20050512090711,https://web.archive.org/web/20050512090711id_/http://www.maydaymystery.org:80/mayday/offsite/05-april29_big.jpg,1185838,byte for byte equal to live archive image in local cache,True

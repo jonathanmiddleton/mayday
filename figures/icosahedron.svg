@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="481" viewBox="0 0 1100 481" role="img" aria-labelledby="icoTitle icoDesc" id="may93solid">
+<title id="icoTitle">The four rings of the May 1993 sphere</title>
+<desc id="icoDesc">A regular icosahedron viewed almost edge on has four levels of three vertices each. Each group is shown on a separate ring. I and J have no vertices.</desc>
+<rect width="1100" height="481" fill="#f6f4ed"/>
+<circle cx="249" cy="233" r="198" stroke="#b7c6c6" fill="#fcfbf7" stroke-width="1.6"/>
+<ellipse cx="249" cy="80.4" rx="120.2" ry="29.2" stroke="#075865" stroke-width="2.2" opacity=".67" fill="none" />
+<ellipse cx="249" cy="197.0" rx="194.5" ry="47.2" stroke="#a03e22" stroke-width="2.2" opacity=".67" fill="none" />
+<ellipse cx="249" cy="269.0" rx="194.5" ry="47.2" stroke="#4a539a" stroke-width="2.2" opacity=".67" fill="none" />
+<ellipse cx="249" cy="385.6" rx="120.2" ry="29.2" stroke="#256446" stroke-width="2.2" opacity=".67" fill="none" />
+<line x1="135.8" y1="90.2" x2="270.5" y2="51.7" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="0,1"/>
+<line x1="135.8" y1="90.2" x2="340.7" y2="99.2" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="0,2"/>
+<line x1="135.8" y1="90.2" x2="214.2" y2="243.4" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="0,3"/>
+<line x1="135.8" y1="90.2" x2="100.7" y2="166.4" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="0,4"/>
+<line x1="135.8" y1="90.2" x2="65.9" y2="284.9" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="0,8"/>
+<line x1="270.5" y1="51.7" x2="340.7" y2="99.2" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="1,2"/>
+<line x1="270.5" y1="51.7" x2="100.7" y2="166.4" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="1,4"/>
+<line x1="270.5" y1="51.7" x2="432.1" y2="181.1" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="1,5"/>
+<line x1="270.5" y1="51.7" x2="283.8" y2="222.6" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="1,6"/>
+<line x1="340.7" y1="99.2" x2="214.2" y2="243.4" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="2,3"/>
+<line x1="340.7" y1="99.2" x2="432.1" y2="181.1" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="2,5"/>
+<line x1="340.7" y1="99.2" x2="397.3" y2="299.6" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="2,7"/>
+<line x1="214.2" y1="243.4" x2="397.3" y2="299.6" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="3,7"/>
+<line x1="214.2" y1="243.4" x2="65.9" y2="284.9" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="3,8"/>
+<line x1="214.2" y1="243.4" x2="227.5" y2="414.3" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="3,11"/>
+<line x1="100.7" y1="166.4" x2="283.8" y2="222.6" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="4,6"/>
+<line x1="100.7" y1="166.4" x2="65.9" y2="284.9" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="4,8"/>
+<line x1="100.7" y1="166.4" x2="157.3" y2="366.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="4,9"/>
+<line x1="432.1" y1="181.1" x2="283.8" y2="222.6" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="5,6"/>
+<line x1="432.1" y1="181.1" x2="397.3" y2="299.6" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="5,7"/>
+<line x1="432.1" y1="181.1" x2="362.2" y2="375.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="5,10"/>
+<line x1="283.8" y1="222.6" x2="157.3" y2="366.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="6,9"/>
+<line x1="283.8" y1="222.6" x2="362.2" y2="375.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="6,10"/>
+<line x1="397.3" y1="299.6" x2="362.2" y2="375.8" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="7,10"/>
+<line x1="397.3" y1="299.6" x2="227.5" y2="414.3" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="7,11"/>
+<line x1="65.9" y1="284.9" x2="157.3" y2="366.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="8,9"/>
+<line x1="65.9" y1="284.9" x2="227.5" y2="414.3" stroke="#304752" stroke-width="2.35" stroke-dasharray="none" fill="none" stroke-linecap="round" data-pair="8,11"/>
+<line x1="157.3" y1="366.8" x2="362.2" y2="375.8" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="9,10"/>
+<line x1="157.3" y1="366.8" x2="227.5" y2="414.3" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="9,11"/>
+<line x1="362.2" y1="375.8" x2="227.5" y2="414.3" stroke="#9cadad" stroke-width="1.9" stroke-dasharray="4 5" fill="none" stroke-linecap="round" data-pair="10,11"/>
+<g transform="translate(135.8,90.2)" data-letter="0" data-vector="-0.52573111,0.303531,0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#075865" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">A</text>
+</g>
+<g transform="translate(270.5,51.7)" data-letter="1" data-vector="-0.0,-0.607062,0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#075865" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">B</text>
+</g>
+<g transform="translate(340.7,99.2)" data-letter="2" data-vector="0.52573111,0.303531,0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#075865" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">C</text>
+</g>
+<g transform="translate(214.2,243.4)" data-letter="3" data-vector="0.0,0.98224695,0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#a03e22" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">D</text>
+</g>
+<g transform="translate(100.7,166.4)" data-letter="4" data-vector="-0.85065081,-0.49112347,0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#a03e22" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">E</text>
+</g>
+<g transform="translate(432.1,181.1)" data-letter="5" data-vector="0.85065081,-0.49112347,0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#a03e22" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">F</text>
+</g>
+<g transform="translate(283.8,222.6)" data-letter="6" data-vector="-0.0,-0.98224695,-0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#4a539a" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">G</text>
+</g>
+<g transform="translate(397.3,299.6)" data-letter="7" data-vector="0.85065081,0.49112347,-0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#4a539a" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">H</text>
+</g>
+<g transform="translate(65.9,284.9)" data-letter="8" data-vector="-0.85065081,0.49112347,-0.18759247">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#4a539a" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">K</text>
+</g>
+<g transform="translate(157.3,366.8)" data-letter="9" data-vector="-0.52573111,-0.303531,-0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#256446" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">L</text>
+</g>
+<g transform="translate(362.2,375.8)" data-letter="10" data-vector="0.52573111,-0.303531,-0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#256446" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">M</text>
+</g>
+<g transform="translate(227.5,414.3)" data-letter="11" data-vector="0.0,0.607062,-0.79465447">
+<circle cx="0" cy="0" r="15" stroke="white" fill="#256446" stroke-width="2"/>
+<text x="0" y="6" font-family="Arial,sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">N</text>
+</g>
+<text x="249" y="462" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">The same 30 edges on a regular solid</text>
+<line x1="491" y1="26" x2="491" y2="453" stroke="#c8d2d0" stroke-width="1.2" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<text x="534" y="57" font-family="Arial,sans-serif" font-size="25" fill="#162f3b" font-weight="700" text-anchor="start">Four rings, twelve vertices</text>
+<text x="534" y="86" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="start">Starting at the upper face and moving down</text>
+<line x1="534" y1="171" x2="1068" y2="171" stroke="#c8d2d0" stroke-width="1.05" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<circle cx="548" cy="140" r="13" stroke="white" fill="#075865" stroke-width="0"/>
+<text x="548" y="145.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">A</text>
+<text x="567" y="146" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Flacius</text>
+<circle cx="730" cy="140" r="13" stroke="white" fill="#075865" stroke-width="0"/>
+<text x="730" y="145.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">B</text>
+<text x="749" y="146" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Owsley</text>
+<circle cx="887" cy="140" r="13" stroke="white" fill="#075865" stroke-width="0"/>
+<text x="887" y="145.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">C</text>
+<text x="906" y="146" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Winthrop</text>
+<line x1="534" y1="242" x2="1068" y2="242" stroke="#c8d2d0" stroke-width="1.05" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<circle cx="548" cy="211" r="13" stroke="white" fill="#a03e22" stroke-width="0"/>
+<text x="548" y="216.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">D</text>
+<text x="567" y="217" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Gerhard</text>
+<circle cx="730" cy="211" r="13" stroke="white" fill="#a03e22" stroke-width="0"/>
+<text x="730" y="216.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">E</text>
+<text x="749" y="217" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Farragut</text>
+<circle cx="887" cy="211" r="13" stroke="white" fill="#a03e22" stroke-width="0"/>
+<text x="887" y="216.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">F</text>
+<text x="906" y="217" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Schrödinger</text>
+<line x1="534" y1="313" x2="1068" y2="313" stroke="#c8d2d0" stroke-width="1.05" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<circle cx="548" cy="282" r="13" stroke="white" fill="#4a539a" stroke-width="0"/>
+<text x="548" y="287.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">G</text>
+<text x="567" y="288" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Bradwardine</text>
+<circle cx="730" cy="282" r="13" stroke="white" fill="#4a539a" stroke-width="0"/>
+<text x="730" y="287.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">H</text>
+<text x="749" y="288" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Kitchener</text>
+<circle cx="887" cy="282" r="13" stroke="white" fill="#4a539a" stroke-width="0"/>
+<text x="887" y="287.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">K</text>
+<text x="906" y="288" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Melanchthon</text>
+<line x1="534" y1="384" x2="1068" y2="384" stroke="#c8d2d0" stroke-width="1.05" stroke-dasharray="none" fill="none" stroke-linecap="round" />
+<circle cx="548" cy="353" r="13" stroke="white" fill="#256446" stroke-width="0"/>
+<text x="548" y="358.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">L</text>
+<text x="567" y="359" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Albrecht</text>
+<circle cx="730" cy="353" r="13" stroke="white" fill="#256446" stroke-width="0"/>
+<text x="730" y="358.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">M</text>
+<text x="749" y="359" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Kurtz</text>
+<circle cx="887" cy="353" r="13" stroke="white" fill="#256446" stroke-width="0"/>
+<text x="887" y="358.7" font-family="Arial,sans-serif" font-size="16" fill="white" font-weight="700" text-anchor="middle">N</text>
+<text x="906" y="359" font-family="Arial,sans-serif" font-size="17.8" fill="#162f3b" font-weight="500" text-anchor="start">Latimer + Ridley</text>
+<text x="534" y="416" font-family="Arial,sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="start">Two letters in the triangles have no vertex</text>
+<text x="534" y="448" font-family="Arial,sans-serif" font-size="19" fill="#162f3b" font-weight="700" text-anchor="start">I  ·  Chemnitz</text>
+<text x="727" y="448" font-family="Arial,sans-serif" font-size="19" fill="#162f3b" font-weight="700" text-anchor="start">J  ·  Captain Morgan</text>
+</svg>

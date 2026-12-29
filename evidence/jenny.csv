@@ -1,0 +1,19 @@
+site,printed_latitude,printed_longitude,landmark,source,inside_outline,distance_to_point_or_nearest_edge_m
+Vegas,36.1147,-115.1728,Fountains,https://www.openstreetmap.org/way/22971030/history/38,0,69.4
+Vegas,36.1147,-115.1728,Bellagio,https://www.openstreetmap.org/way/25723909/history/21,0,295.1
+Vegas,36.1147,-115.1728,Spa Tower,https://www.openstreetmap.org/way/25723910/history/10,0,533.5
+Vegas,36.1147,-115.1728,Paris,https://www.openstreetmap.org/way/27831697/history/7,0,246.7
+Vegas,36.1147,-115.1728,Eiffel replica,https://www.openstreetmap.org/way/27831699/history/13,0,224.3
+Vegas,36.1147,-115.1728,Tower west,https://www.openstreetmap.org/way/27897921/history/12,0,148.9
+Vegas,36.1147,-115.1728,Tower east,https://www.openstreetmap.org/way/27897922/history/12,0,241.4
+Vegas,36.1147,-115.1728,Casino on the NE corner,https://www.openstreetmap.org/way/61239326/history/29,0,26.7
+Vegas,36.1147,-115.1728,Octavius,https://www.openstreetmap.org/way/126267789/history/10,0,324.4
+Vegas,36.1147,-115.1728,East Flamingo Road,https://www.openstreetmap.org/way/423686458/history/20,0,7.0
+Vegas,36.1147,-115.1728,South Las Vegas Boulevard,https://www.openstreetmap.org/way/674621870/history/17,0,2.4
+Vegas,36.1147,-115.1728,Augustus,https://www.openstreetmap.org/way/1176928048/history/3,0,168.6
+Los Angeles,34.0536,-118.243,Los Angeles place label,https://www.openstreetmap.org/node/1738808199/history/107,0,23.8
+Los Angeles,34.0536,-118.243,Homeboy Diner,https://www.openstreetmap.org/node/6818222557/history/2,0,8.6
+Julian,33.0787,-116.602,Mom’s Pie House,https://www.openstreetmap.org/way/526639033/history/4,0,49.3
+Julian,33.0787,-116.602,Apple Alley Bakery,https://www.openstreetmap.org/way/526639084/history/3,0,25.1
+Julian,33.0787,-116.602,Miner’s Diner,https://www.openstreetmap.org/way/759476829/history/4,1,0.6
+Julian,33.0787,-116.602,Julian Pie Company,https://www.openstreetmap.org/way/1190963683/history/3,0,104.3

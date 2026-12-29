@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="478" viewBox="0 0 1100 478" role="img" aria-labelledby="graphTitle graphDesc">
+<title id="graphTitle">How the June 2025 figure works</title>
+<desc id="graphDesc">The blue cycle goes in numerical order, the red in steps of two. Four colours suffice for all edges when same numbers connect. The tiny dashed link between the two ones is an assumption.</desc>
+<rect width="1100" height="478" fill="#f6f4ed"/>
+<path d="M 367 21 L 367 450" stroke="#cdd6d5" stroke-width="1.5" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 733 21 L 733 450" stroke="#cdd6d5" stroke-width="1.5" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<text x="184" y="38" font-family="Arial, sans-serif" font-size="22" fill="#162f3b" font-weight="700" text-anchor="middle">01   Two circuits</text>
+<path d="M 204 195 L 187 374" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 187 374 L 266 303" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 266 303 Q 119 324 108 146" stroke="#105967" stroke-width="2.9" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 108 146 L 187 76" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 187 76 L 204 195" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 157 232 L 334 225" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 334 225 L 266 146" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 266 146 Q 90 147 108 303" stroke="#be4122" stroke-width="2.9" stroke-dasharray="2 5" fill="none" stroke-linecap="round"/>
+<path d="M 108 303 L 40 225" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 40 225 L 157 232" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 204 195 L 157 232" stroke="#78888e" stroke-width="3" stroke-dasharray="3 5" fill="none" stroke-linecap="round"/>
+<path d="M 187 374 L 108 303" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 266 303 L 334 225" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 108 146 L 40 225" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 187 76 L 266 146" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="204" cy="195" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="204" y="201" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="157" cy="232" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="157" y="238" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="187" cy="374" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="187" y="380" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<circle cx="266" cy="303" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="266" y="309" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<circle cx="108" cy="146" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="108" y="152" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">4</text>
+<circle cx="187" cy="76" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="187" y="82" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<circle cx="108" cy="303" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="108" y="309" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<circle cx="334" cy="225" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="334" y="231" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<circle cx="40" cy="225" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="40" y="231" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">4</text>
+<circle cx="266" cy="146" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="266" y="152" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="184" y="424" font-family="Arial, sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">The two 1s are pulled apart.</text>
+<text x="184" y="451" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="500" text-anchor="middle">Gray dashes mark a possible link.</text>
+<text x="550" y="38" font-family="Arial, sans-serif" font-size="22" fill="#162f3b" font-weight="700" text-anchor="middle">02   Same numbers paired</text>
+<path d="M 550.0 83.0 L 693.6095339605681 187.33843384938294" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 693.6095339605681 187.33843384938294 L 638.7555730961635 356.16156615061703" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 638.7555730961635 356.16156615061703 L 461.2444269038366 356.1615661506171" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 461.2444269038366 356.1615661506171 L 406.3904660394318 187.33843384938297" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 406.3904660394318 187.33843384938297 L 550.0 83.0" stroke="#105967" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 550.0 159.0 L 594.0838939219354 294.676274578121" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 594.0838939219354 294.676274578121 L 478.67076127786345 210.82372542187895" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 478.67076127786345 210.82372542187895 L 621.3292387221366 210.82372542187895" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 621.3292387221366 210.82372542187895 L 505.9161060780645 294.6762745781211" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 505.9161060780645 294.6762745781211 L 550.0 159.0" stroke="#be4122" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 550.0 83.0 L 550.0 159.0" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 693.6095339605681 187.33843384938294 L 621.3292387221366 210.82372542187895" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 638.7555730961635 356.16156615061703 L 594.0838939219354 294.676274578121" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 461.2444269038366 356.1615661506171 L 505.9161060780645 294.6762745781211" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<path d="M 406.3904660394318 187.33843384938297 L 478.67076127786345 210.82372542187895" stroke="#78888e" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="550.0" cy="83.0" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="550.0" y="89.0" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="550.0" cy="159.0" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="550.0" y="165.0" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="693.6095339605681" cy="187.33843384938294" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="693.6095339605681" y="193.33843384938294" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<circle cx="621.3292387221366" cy="210.82372542187895" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="621.3292387221366" y="216.82372542187895" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<circle cx="638.7555730961635" cy="356.16156615061703" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="638.7555730961635" y="362.16156615061703" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<circle cx="594.0838939219354" cy="294.676274578121" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="594.0838939219354" y="300.676274578121" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<circle cx="461.2444269038366" cy="356.1615661506171" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="461.2444269038366" y="362.1615661506171" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">4</text>
+<circle cx="505.9161060780645" cy="294.6762745781211" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="505.9161060780645" y="300.6762745781211" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">4</text>
+<circle cx="406.3904660394318" cy="187.33843384938297" r="15" stroke="#f6f4ed" fill="#105967" stroke-width="2"/>
+<text x="406.3904660394318" y="193.33843384938297" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<circle cx="478.67076127786345" cy="210.82372542187895" r="15" stroke="#f6f4ed" fill="#be4122" stroke-width="2"/>
+<text x="478.67076127786345" y="216.82372542187895" font-family="Arial, sans-serif" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="550" y="424" font-family="Arial, sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">Outer pentagon, inner star.</text>
+<text x="550" y="451" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="500" text-anchor="middle">Five matching edges in gray.</text>
+<text x="916" y="38" font-family="Arial, sans-serif" font-size="22" fill="#162f3b" font-weight="700" text-anchor="middle">03   One valid coloring</text>
+<path d="M 916.0 83.0 L 1059.6095339605681 187.33843384938294" stroke="#155593" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="987.8047669802841" cy="135.16921692469145" r="10" stroke="#f6f4ed" fill="#155593" stroke-width="1"/>
+<text x="987.8047669802841" y="139.86921692469144" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">1</text>
+<path d="M 1059.6095339605681 187.33843384938294 L 1004.7555730961635 356.16156615061703" stroke="#ac421d" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="1032.1825535283658" cy="271.75" r="10" stroke="#f6f4ed" fill="#ac421d" stroke-width="1"/>
+<text x="1032.1825535283658" y="276.45" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">2</text>
+<path d="M 1004.7555730961635 356.16156615061703 L 827.2444269038366 356.1615661506171" stroke="#155593" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="916.0" cy="356.1615661506171" r="10" stroke="#f6f4ed" fill="#155593" stroke-width="1"/>
+<text x="916.0" y="360.8615661506171" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">1</text>
+<path d="M 827.2444269038366 356.1615661506171 L 772.3904660394318 187.33843384938297" stroke="#ac421d" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="799.8174464716342" cy="271.75" r="10" stroke="#f6f4ed" fill="#ac421d" stroke-width="1"/>
+<text x="799.8174464716342" y="276.45" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">2</text>
+<path d="M 772.3904660394318 187.33843384938297 L 916.0 83.0" stroke="#237757" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="844.1952330197159" cy="135.16921692469148" r="10" stroke="#f6f4ed" fill="#237757" stroke-width="1"/>
+<text x="844.1952330197159" y="139.86921692469147" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">3</text>
+<path d="M 916.0 159.0 L 960.0838939219354 294.676274578121" stroke="#155593" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="938.0419469609677" cy="226.8381372890605" r="10" stroke="#f6f4ed" fill="#155593" stroke-width="1"/>
+<text x="938.0419469609677" y="231.5381372890605" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">1</text>
+<path d="M 960.0838939219354 294.676274578121 L 844.6707612778634 210.82372542187895" stroke="#ac421d" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="902.3773275998994" cy="252.75" r="10" stroke="#f6f4ed" fill="#ac421d" stroke-width="1"/>
+<text x="902.3773275998994" y="257.45" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">2</text>
+<path d="M 844.6707612778634 210.82372542187895 L 987.3292387221366 210.82372542187895" stroke="#155593" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="916.0" cy="210.82372542187895" r="10" stroke="#f6f4ed" fill="#155593" stroke-width="1"/>
+<text x="916.0" y="215.52372542187894" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">1</text>
+<path d="M 987.3292387221366 210.82372542187895 L 871.9161060780646 294.6762745781211" stroke="#ac421d" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="929.6226724001006" cy="252.75" r="10" stroke="#f6f4ed" fill="#ac421d" stroke-width="1"/>
+<text x="929.6226724001006" y="257.45" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">2</text>
+<path d="M 871.9161060780646 294.6762745781211 L 916.0 159.0" stroke="#237757" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="893.9580530390323" cy="226.83813728906054" r="10" stroke="#f6f4ed" fill="#237757" stroke-width="1"/>
+<text x="893.9580530390323" y="231.53813728906053" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">3</text>
+<path d="M 916.0 83.0 L 916.0 159.0" stroke="#ac421d" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="916.0" cy="121.0" r="10" stroke="#f6f4ed" fill="#ac421d" stroke-width="1"/>
+<text x="916.0" y="125.7" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">2</text>
+<path d="M 1059.6095339605681 187.33843384938294 L 987.3292387221366 210.82372542187895" stroke="#237757" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="1023.4693863413523" cy="199.08107963563094" r="10" stroke="#f6f4ed" fill="#237757" stroke-width="1"/>
+<text x="1023.4693863413523" y="203.78107963563093" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">3</text>
+<path d="M 1004.7555730961635 356.16156615061703 L 960.0838939219354 294.676274578121" stroke="#237757" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="982.4197335090495" cy="325.418920364369" r="10" stroke="#f6f4ed" fill="#237757" stroke-width="1"/>
+<text x="982.4197335090495" y="330.118920364369" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">3</text>
+<path d="M 827.2444269038366 356.1615661506171 L 871.9161060780646 294.6762745781211" stroke="#813682" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="849.5802664909506" cy="325.4189203643691" r="10" stroke="#f6f4ed" fill="#813682" stroke-width="1"/>
+<text x="849.5802664909506" y="330.1189203643691" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">4</text>
+<path d="M 772.3904660394318 187.33843384938297 L 844.6707612778634 210.82372542187895" stroke="#813682" stroke-width="5.3" stroke-dasharray="none" fill="none" stroke-linecap="round"/>
+<circle cx="808.5306136586476" cy="199.08107963563094" r="10" stroke="#f6f4ed" fill="#813682" stroke-width="1"/>
+<text x="808.5306136586476" y="203.78107963563093" font-family="Arial, sans-serif" font-size="13" fill="white" font-weight="700" text-anchor="middle">4</text>
+<circle cx="916.0" cy="83.0" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="916.0" cy="159.0" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="1059.6095339605681" cy="187.33843384938294" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="987.3292387221366" cy="210.82372542187895" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="1004.7555730961635" cy="356.16156615061703" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="960.0838939219354" cy="294.676274578121" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="827.2444269038366" cy="356.1615661506171" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="871.9161060780646" cy="294.6762745781211" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="772.3904660394318" cy="187.33843384938297" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<circle cx="844.6707612778634" cy="210.82372542187895" r="6.8" stroke="#f6f4ed" fill="#162f3b" stroke-width="1.2"/>
+<text x="916" y="424" font-family="Arial, sans-serif" font-size="17" fill="#506672" font-weight="500" text-anchor="middle">Each junction has three colors.</text>
+<text x="916" y="451" font-family="Arial, sans-serif" font-size="16" fill="#506672" font-weight="500" text-anchor="middle">The numbers on edges are colors.</text>
+</svg>
