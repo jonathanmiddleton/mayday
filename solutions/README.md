@@ -1,19 +1,19 @@
 # Individual solutions
 
-21 questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+27 questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 The [prior work register](../prior/) separately covers earlier reader discoveries, including items with no further analysis here.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 1 | A public contributor already gave this answer. This file checks it. |
-| Extension | 8 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 1 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 11 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 2 | A public contributor already gave this answer. This file checks it. |
+| Extension | 9 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 3 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 13 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1988](#1988) · [1989](#1989) · [1998](#1998) · [1999](#1999) · [2001](#2001) · [2004](#2004) · [2006](#2006) · [2009](#2009) · [2017](#2017) · [2023](#2023) · [2025](#2025)
+[1988](#1988) · [1989](#1989) · [1993](#1993) · [1998](#1998) · [1999](#1999) · [2001](#2001) · [2004](#2004) · [2006](#2006) · [2009](#2009) · [2017](#2017) · [2023](#2023) · [2025](#2025)
 
 ## 1988
 
@@ -26,6 +26,17 @@ The [prior work register](../prior/) separately covers earlier reader discoverie
 | Date | Question | Result | Credit |
 | --- | --- | --- | --- |
 | 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
+
+## 1993
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 1993-12-01 | [Which Francis Bacon wrote the line on beauty?](1993/1993-12-01-bacon.md) | Verified | Correction |
+| 1993-12-01 | [What comes immediately before and after the line attributed to Blake?](1993/1993-12-01-blake.md) | Verified | No earlier match found |
+| 1993-12-01 | [Which book supplied the Winter Tour notes?](1993/1993-12-01-edition.md) | Partial | No earlier match found |
+| 1993-12-01 | [What did the writers ask readers to translate in 2000?](1993/1993-12-01-former-king.md) | Verified | Correction |
+| 1993-12-01 | [Where does the skeleton's Hebrew saying come from?](1993/1993-12-01-letters.md) | Verified | Extension |
+| 1993-12-01 | [Which Olof Petersson appears among the participants?](1993/1993-12-01-petersson.md) | Verified | Prior answer |
 
 ## 1998
 
