@@ -39,7 +39,7 @@ The second number given for identifying couriers is **D47862515B**. The middle o
 
 There are reasons for restraint.
 
-* The strings look like banknote serials, as [chester](http://www.maydaymystery.org/mayday/texts/87-may1.html) and [R.C. Christian](http://www.maydaymystery.org/mayday/texts/89-feb8.html) observed. The district is the issuing bank, which need not be where a bill was printed or handled. I have no corresponding notes.
+* [sjwk located an exact counterpart](reckoning.md) for the 1987 number on a dollar delivered in February 2000. [Craig](../prior/catalogues.md) and [R.C. Christian](http://www.maydaymystery.org/mayday/texts/89-feb8.html) extended the district reading. The district identifies the issuing bank, which need not be where a note was printed or handled. I found no matching note for either 1989 number.
 * A person looking for 625 will also find it at the end of the digits in **K90370625A** in [1987](http://www.maydaymystery.org/mayday/offsite/87-may1.jpg). The other 1989 string ends its digits with 0928, like the date of [the preceding September's deposit story](http://www.maydaymystery.org/mayday/offsite/88-sept28.jpg). The placements vary. **K74724881C** in [March 1990](http://www.maydaymystery.org/mayday/offsite/90-mar21.jpg) has neither feature.
 * I have no independent account of the final **15B** or evidence that the writers in 1989 could have anticipated where Hance would receive mail. Anyone selecting an old string later already had decades of dates, addresses and numbers to choose from.
 

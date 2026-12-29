@@ -1,19 +1,19 @@
 # Individual solutions
 
-260 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+268 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 44 | A public contributor already gave this answer. This file checks it. |
-| Extension | 110 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 48 | A public contributor already gave this answer. This file checks it. |
+| Extension | 113 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 30 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 76 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -30,11 +30,18 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1983-11-22 | [What is the doctrinal passage named in VIII?](1983/1983-11-22-doctrine.md) | Verified | Prior answer |
 | 1983-11-22 | [Why does the schedule have more than one biblical answer?](1983/1983-11-22-schedule.md) | Verified | Prior answer |
 
+## 1986
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1986-05-01 | [Whose address follows “Dead reckoning”?](1986/1986-05-01-reckoning.md) | Verified | Prior answer |
+
 ## 1987
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1987-04-08 | [Why do readers connect the swords with church and government?](1987/1987-04-08-two-swords.md) | Verified | Extension |
+| 1987-05-01 | [Does a real bill carry K90370625A?](1987/1987-05-01-dollar.md) | Verified | Prior answer |
 | 1987-09-14 | [Did the reply about the vowel precede the reader’s question?](1987/1987-09-14-reply-date.md) | Partial | Correction |
 | 1987-09-14 | [Why are there three dots under the first letter?](1987/1987-09-14-three-dots.md) | Partial | Extension |
 
@@ -52,14 +59,17 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1989-02-08 | [Do the courier numbers identify a unique issue of dollars?](1989/1989-02-08-couriers.md) | Refuted | Extension |
 | 1989-02-08 | [Which marked pier is the ship’s berth?](1989/1989-02-08-pier-nine.md) | Verified | Extension |
 | 1989-03-08 | [Where does the opening Greek about faith come from?](1989/1989-03-08-faith.md) | Verified | Prior answer |
+| 1989-03-08 | [Does D2214806 match a photographed dollar?](1989/1989-03-08-short.md) | Partial | Prior answer |
 | 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
 
 ## 1990
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1990-03-21 | [Which issuing district is common to both Washington clues?](1990/1990-03-21-dallas.md) | Verified | Prior answer |
 | 1990-05-01 | [What completes the Latin immediately after the conditions on withdrawal?](1990/1990-05-01-deposit.md) | Verified | Extension |
 | 1990-05-01 | [What distance is indicated by the line from the hexagon?](1990/1990-05-01-distance.md) | Verified | No earlier match found |
 | 1990-05-01 | [Is box 5000 a temple plan?](1990/1990-05-01-drum.md) | Refuted | Correction |
@@ -194,6 +204,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
 | 2000-02-23 | [What let Hance date the undated sword clipping?](2000/2000-02-23-box-pair.md) | Verified | Prior answer |
+| 2000-02-23 | [Which series and print run supplied the dollar in the box?](2000/2000-02-23-series.md) | Verified | Extension |
 | 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | No earlier match found |
 | 2000-03-19 | [Why do all four red triangles give 95 and 110?](2000/2000-03-19-red-triangles.md) | Verified | Extension |
 | 2000-03-19 | [What happens if the marks on the envelopes are read against the enclosure?](2000/2000-03-19-roster.md) | Conditional | Extension |
@@ -318,6 +329,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2008-06-25 | [Which photograph shows the bridge before the span is joined?](2008/2008-06-25-bridge.md) | Verified | Extension |
+| 2008-06-25 | [Is the missing bank seal Cleveland?](2008/2008-06-25-cleveland.md) | Interpretation | No earlier match found |
 | 2008-06-25 | [Who can be present in an apparently empty hall?](2008/2008-06-25-plenary.md) | Interpretation | Extension |
 | 2008-11-09 | [Where in π are the three circled groups?](2008/2008-11-09-pi-groups.md) | Verified | Prior answer |
 | 2008-11-09 | [Where do the two clippings belong on a page of π?](2008/2008-11-09-pi-layout.md) | Conditional | Extension |
