@@ -63,4 +63,4 @@ There is a verifiable parallel in Luther's [*Bondage of the Will*, §25](https:/
 
 The stronger observation is the combination. Two writers, or one writer in two voices, can move from a horse to grace to the relation between **solving and being saved**. In the 2003 package a reader who checks the Greek against the letter can solve the incidental puzzle and encounter the sentence about perseverance in the same act. That is a small demonstration of what the whole undertaking could be for.
 
-[What the reply implies about election](profile.md) · [A warning about accepting the technical details](mistake.md) · [The argument from the worksheets](workbooks.md) · [Dated checks](../evidence/captures.csv)
+[The two riders and the warning to Thomasson](choice.md) · [What the reply implies about election](profile.md) · [A warning about accepting the technical details](mistake.md) · [The argument from the worksheets](workbooks.md) · [Dated checks](../evidence/captures.csv)

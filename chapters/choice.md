@@ -1,0 +1,43 @@
+# Who gets to choose?
+
+Cover the dates on [the last sheet of June 2025](http://www.maydaymystery.org/mayday/offsite/letter06242025/009.JPG). Read down from the underlining. God knows. God led me like an old, blind horse. No third possibility. A blast with a smiling face.
+
+Two messages to actual readers give a reason to put those things together.
+
+## The promises that disappear from the page
+
+* [May 22, 2001](https://web.archive.org/web/20020703191907id_/http://www.maydaymystery.org:80/mayday/texts/freaks125.html). Discussing a reader's alienation, U Bud quotes the sentence about the horse, **including the comma after old**, and attributes it to Luther. Even a reluctant animal can be led. The writer goes on to defend the final perseverance of the saints. Then comes an assurance to **Jessica**. If a meeting here proves impossible, they will see her at the right hand of the Father.
+* [June 3, 2006](https://web.archive.org/web/20071026212007id_/http://www.maydaymystery.org/mayday/texts/freaks189.html). Again under the name U Bud, an account of the **third level** breach gives the energy distribution of an explosion and explicitly tells Hance to take it as an analogy. Then a warning against delay, a division into two sides, and **“No middle ground.”** Hance appends a second email. The writer forgot half the message. They expect to meet **Mr. Thomasson** at the right hand of the Father.
+
+The two messages share the **destination**. The sheet takes a line from the first, then gives the equivalent of the second in reverse. The Latin excludes a third possibility, then come Level III and the explosion. Neither reader's name nor the destination appears on the sheet.
+
+This is a reading one can check without treating every similar phrase as a signal. In [420 files of readable text](../scripts/check_turn.py) the words *at the right hand of the Father* occur in six. One is [a reader](http://www.maydaymystery.org/mayday/texts/letter06162004.html) repeating [an earlier message](http://www.maydaymystery.org/mayday/texts/freaks168.html). The others include [Jenny Geddes](elect.md) and [Endecott](http://www.maydaymystery.org/mayday/texts/freaks217.html). The only *old blind horse* in those texts is the one in the message about Jessica.
+
+The [middle reviewer](../prior/mail-middle-notes.md#w279--the-missing-middle-and-the-ides-of-march) already paired June 2006 with [December 6, 2007](https://web.archive.org/web/20080723212807id_/http://www.maydaymystery.org/mayday/texts/freaks199.html). Chemnitz tells Hance never to forget those **three words**. Only one more file has them. It is [Hance himself on the film *Magnolia*](http://www.maydaymystery.org/mayday/texts/magnolia062100.html). People love it or hate it.
+
+The [late reviewer](../prior/late-notes.md#121-and-125--what-the-underline-selects) checked the picture. On [May Day 2023, sheet 6](http://www.maydaymystery.org/mayday/offsite/mayday2023/006.PNG), the same explosion appears with another pointer to May 2008. Then it was Level IV. The 2025 copy is cropped, with the face added. A writer reusing the image had a reason close at hand. I would give the pair of letters considerably more weight as evidence for **what readers were offered** than for how the artist picked a picture.
+
+## The book named just before the explosion
+
+Two earlier reports of the same breach survive. The [March 24, 2006 letter](https://web.archive.org/web/20071024204606id_/http://www.maydaymystery.org/mayday/texts/freaks187.html) warns all contributors against waiting too long, specifies Luke 11:23, and names *Either/Or*. On [April 14](https://web.archive.org/web/20071026213217id_/http://www.maydaymystery.org/mayday/texts/freaks188.html) the writer wonders if the usual May Day notice can appear. [The sequence through December](turn.md) leads to the helmsman who loses the chance to choose while his ship keeps moving.
+
+Stay with the letter to the young man in *Either/Or*. Eight pages after the helmsman, [the judge distinguishes *liberum arbitrium* from positive freedom](https://github.com/kb-dk/SKS_tei/blob/27a6b110c24e97b381e010595b50f3ca3d4ca8c9/data/v1.9/ee2/txt.xml#L474). Freedom grows as it excludes evil. The last opposition is between exclusion and mediation. Read the [two adjacent notes in the Danish edition, pp. 169–170](https://github.com/kb-dk/SKS_tei/blob/27a6b110c24e97b381e010595b50f3ca3d4ca8c9/data/v1.9/ee2/kom.xml#L3968-L3979). They explain **free choice** and **the law of the excluded middle**, in that order. The second name comes from the editors. The passage is one character's argument. Neither the judge nor the editors make it a proof of Luther's view.
+
+## An even closer pair in Luther
+
+The [earlier page about a hinge](graph.md#a-hinge-a-field-and-a-horse) suggested checking *The Bondage of the Will*, published in 1525. Its [conclusion, line 30](https://archive.org/download/werkekritischege18luthuoft/page/786.jpg), has the hinge. Two passages earlier in the book make it worth testing that suggestion against the exact Gospel address.
+
+1. [Luke 11:21–22](https://biblehub.com/kjv/luke/11.htm) describes an armed man guarding his property until a stronger man overcomes him and divides the spoils. See the margin of [Luther, Weimar edition 18, p. 635, lines 9–22](https://archive.org/download/werkekritischege18luthuoft/page/635.jpg). **We are the spoils.** In the very next sentence the will is a beast *in medio*, in the middle. The riders contest possession. The beast cannot select its rider. [English, §25](https://www.ccel.org/ccel/luther/bondage.ix.xvii.html).
+2. **Luke 11:23**, the very next verse, is the one assigned in March. Turn to [p. 670, lines 1–8](https://archive.org/download/werkekritischege18luthuoft/page/670.jpg). Luther quotes the saying about being with Christ or against him. He then spells out what Jesus could have said to allow a neutral will. Again the words are *in medio*. This time the proposed middle is a logical fiction. The [English version, §49](https://www.ccel.org/ccel/l/luther/bondage/cache/bondage.pdf#page=105), cites Matthew 12:30. An [earlier passage, §20](https://www.ccel.org/ccel/l/luther/bondage/cache/bondage.pdf#page=50), cites Luke 11:23 in English too. The two Gospel verses have identical Greek words in both [texts tested](turn.md#check-the-limits-of-the-word-matches).
+
+A beast can be between two riders without having a neutral place to stand. **The warning that there are two sides leaves open who gets to decide which side you are on.** The judge urges the young man to choose. Luther makes the rider decisive. The message about Jessica allows for someone like the reluctant Luther. That tension is more interesting than treating the old horse as an illustration of indecision.
+
+The [English horse saying](horse.md#how-much-is-really-luther) circulated independently. I have no evidence that it was translated from this passage. And [Luke 9:49–50](https://biblehub.com/kjv/luke/9.htm) gives a salutary check. Speaking about a man outside the disciples' company, Jesus puts the presumption the other way round.
+
+## Two controls on the interpretation
+
+**The Christian comparison is older than either book.** The March message starts with Adam's descendants and the Pelagians. [Augustine, *On the Merits and Forgiveness of Sins*, I.55](https://www.newadvent.org/fathers/15011.htm), quotes 1 Corinthians 15:22, Romans 5:18 and Matthew 12:30 in that order. He rules out a middle state for unbaptized infants. The first two passages are the [pair suggested by an earlier request for a worksheet](measure.md). That lends the reading a historical precedent. Nothing here establishes agreement with Augustine about infants.
+
+**There is a real question in logic.** [Rich on 1991](http://www.maydaymystery.org/mayday/texts/91-may1.html) translated *tertium non datur*. [Eri on 1992](http://www.maydaymystery.org/mayday/texts/92-may1.html) named the law. The [Mayday Manual](https://mayday-manual.tfcastro.chatgpt.site/editorial-discoveries.js) compares both with 2025, including the earlier simulation of delay. The [manual's 2025 entry](https://mayday-manual.tfcastro.chatgpt.site/data/s1.json) is right to resist a shortcut here. A formal theory can prove a disjunction **P or not P** while proving neither disjunct on its own. [Gödel's incompleteness results](https://plato.stanford.edu/entries/goedel/) are compatible with [classical excluded middle](https://plato.stanford.edu/entries/logic-intuitionistic/). There is no warrant for transferring a theorem about formal proof to salvation.
+
+[What the readers were promised](right.md) · [Hearing the invitation](recruitment.md) · [What kind of Protestant?](profile.md) · [Chapter guide](README.md)

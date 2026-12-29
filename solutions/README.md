@@ -1,13 +1,13 @@
 # Individual solutions
 
-377 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+381 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 64 | A public contributor already gave this answer. This file checks it. |
-| Extension | 198 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 65 | A public contributor already gave this answer. This file checks it. |
+| Extension | 201 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 78 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -414,7 +414,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
 | 2006-02-03 | [Which two spirals finish at White 58?](2006/2006-02-03-spirals.md) | Verified | Extension |
 | 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
+| 2006-03-24 | [Where does the book named in March bring the December order and the warning together?](2006/2006-03-24-helmsman.md) | Verified | Extension |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
+| 2006-06-03 | [What assurance follows both the old horse and the warning about the explosion?](2006/2006-06-03-right-hand.md) | Verified | Extension |
 | 2006-12-06 | [What else did the 2006 notice bring back from April 2005 besides an investment?](2006/2006-12-06-impunity.md) | Verified | Extension |
 
 ## 2008
@@ -553,6 +555,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
 | 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | Extension |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
+| 2025-06-24 | [Why might a horse and the denial of a third possibility appear on adjacent lines?](2025/2025-06-24-choice.md) | Interpretation | Extension |
+| 2025-06-24 | [Does Gödel’s 1931 result refute the law named beside him?](2025/2025-06-24-excluded.md) | Refuted | Prior answer |
 | 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
 | 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
