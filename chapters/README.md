@@ -63,6 +63,9 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [The reader who did both assignments](workbooks.md)
 * [What do two right answers leave out?](gestalt.md) follows two rows of the spreadsheet through an old reference book.
 * [What Socrates asks next](dialogue.md)
+* [The question about a virtual meeting](room.md)
+* [The horse that finally ran](horse.md) connects a warning to Hance with one sentence in Hebrews.
+* [The wrong number in a reply about mistakes](mistake.md)
 * [What the Grand Design asks us to do](directive.md)
 * [Instructions for a real meeting](meeting.md)
 * [How a reader's website got into the puzzle](margins.md)

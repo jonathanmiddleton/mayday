@@ -32,7 +32,7 @@ readings = [
 expected = {'21b':['MAT 13:44'], '22b':['1CO 13:12'], '23':['MAT 10:22','MAR 13:13']}
 
 
-def check(edition):
+def verses(edition):
     path = Path('.research/ext') / (edition + '_vpl.zip')
     with zipfile.ZipFile(path) as z:
         lines = z.read(edition + '_vpl.txt').decode('utf-8-sig').splitlines()
@@ -43,6 +43,11 @@ def check(edition):
             ref = ' '.join(parts[:2])
             assert ref not in refs
             refs[ref] = words(parts[2]) if len(parts) == 3 else []
+    return refs
+
+
+def check(edition):
+    refs = verses(edition)
     for side, sample in readings:
         tokens = words(sample)
         hits = [(ref, start) for ref, verse in refs.items() for start in contains(verse, tokens)]

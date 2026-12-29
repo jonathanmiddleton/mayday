@@ -42,6 +42,8 @@ Look especially at rows 57 and 58. What happens to someone who sorts by book? **
 
 The reply separates three things that a search for a final solution might conflate. It affirms that reasoning can explain a real puzzle. It says “Only grace will bring you Home.” And it says the events already underway will outlast the present correspondents. The last claim is about **their** lifetimes. The [earlier promise](game.md) concerned **the reader's** lifetime. If the senders are posing as people already dead, the force of those words becomes still less literal.
 
+[Two years later](horse.md) an actual drawing turned up. The tired horse just before the sentence on grace in this letter is now running. A handwritten page with the drawing repeats the claim about grace and home. It explains how mastery can draw a reader away from the goal.
+
 There is also a later check outside the archive. The reply recommends using a *Gestalt*, in a remark about women which the February note had already anticipated. In [a 2022 interview](https://www.deseret.com/magazine/2022/11/10/23404444/may-day-mystery-true-crime-arizona-campus-paper/) Hungerford says the reporter would have to experience the *Gestalt* personally and describes the aim as “total social/theological transformation”. Shared terminology and a consistent aim are relevant. They don't establish who composed either message or whether the experience occurred.
 
 There is [a second test in the only two rows from Mark](gestalt.md). The two chapters are recalled together in a single scene. The disciples can give the right counts and still come up short.

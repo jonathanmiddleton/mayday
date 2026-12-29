@@ -16,6 +16,8 @@ This goes a step beyond matching the illustrations. A copy of the paper actually
 
 Credit belongs to [dave on May 15 and 29, and mikey on May 23, 2001](https://web.archive.org/web/20010718103827id_/http://www.maydaymystery.org/mayday/texts/93-may1.html), [Bob on October 15](http://www.maydaymystery.org/mayday/texts/93-mar10.html) and [November 6](http://www.maydaymystery.org/mayday/texts/93-may1.html). The correspondence gives a rare check that the writers cared. A [message preserved by May 2002](https://web.archive.org/web/20020510182753id_/http://www.maydaymystery.org/mayday/texts/freaks124.html) praises the person who found the Swiss diagrams and, in the same paragraph, urges attention to mistakes and Blake. The [third ad of 1993](http://www.maydaymystery.org/mayday/offsite/93-dec1.gif) puts error and expulsion in God's design.
 
+An unusual use of this diagram now has some independent support. [A correspondent singled out Dave's find](room.md) and, in a follow-up, approved another reader's suggestion of a virtual meeting. One of Mattern's own examples is how to count a population consistently. The relationship of his paper to the guests in the other part of the ad remains an inference.
+
 ### Who is in the past?
 
 In the two large May triangles six corners explicitly pair letters with events. Use the list below Cantor, at top left.

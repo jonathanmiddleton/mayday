@@ -1,15 +1,15 @@
 # Individual solutions
 
-307 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+313 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 139 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 36 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 143 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 83 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -123,6 +123,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1993-05-01 | [What is the other half of Chaucer’s analogy?](1993/1993-05-01-old-fields.md) | Verified | Extension |
+| 1993-05-01 | [Did the correspondent accept Jessica’s Pendulum Room theory?](1993/1993-05-01-virtual.md) | Verified | Extension |
 | 1993-12-01 | [Which Francis Bacon wrote the line on beauty?](1993/1993-12-01-bacon.md) | Verified | Correction |
 | 1993-12-01 | [What comes immediately before and after the line attributed to Blake?](1993/1993-12-01-blake.md) | Verified | No earlier match found |
 | 1993-12-01 | [Which book supplied the Winter Tour notes?](1993/1993-12-01-edition.md) | Partial | No earlier match found |
@@ -290,6 +292,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2001-02-14 | [Was the request for a Scripture spreadsheet sent in 2000?](2001/2001-02-14-february-request.md) | Verified | Correction |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
 | 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |
+| 2001-05-22 | [Does busulfan have a mass of 114?](2001/2001-05-22-wrong-unit.md) | Refuted | Correction |
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
 | 2001-10-19 | [Why is Matthew numbered 59 in Jessica’s list?](2001/2001-10-19-book-order.md) | Verified | Extension |
 | 2001-10-19 | [How soon after the request was the Bible workbook created?](2001/2001-10-19-start-date.md) | Verified | No earlier match found |
@@ -317,6 +320,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2003-05-01 | [Why take a seat beyond the brass at 240 California?](2003/2003-05-01-brass-rail.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
+| 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Extension |
+| 2003-11-18 | [Does the sentence before Perseverance uniquely identify the wedding feast?](2003/2003-11-18-wages.md) | Conditional | Extension |
 
 ## 2004
 
@@ -479,6 +484,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | No earlier match found |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
+| 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | No earlier match found |
 | 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | No earlier match found |

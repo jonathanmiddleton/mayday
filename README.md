@@ -12,7 +12,7 @@ The surviving series begins in [1981](http://www.maydaymystery.org/mayday/offsit
 
 The writers give that fellowship a name. The [2022 *Report to Sally*](http://www.maydaymystery.org/mayday/offsite/22_july4.JPG) opens with the **communion of saints**. In Christian worship, it says, believers share a meal with disciples past, present and future. Then come scattered ashes and the promise of reunion. That gives a surprisingly direct answer to [the empty hall](chapters/assembly.md) and a reason why [people who died centuries ago still get assignments](comparative/report.md).
 
-That explains the scene. To infer what the writers wanted from real readers, we can watch what happened when a reader did the work.
+In 2001 [a reader named Jessica proposed that the meeting might be virtual](chapters/room.md). The reply tells her where they would meet if they never saw one another in this life. Then it endorses her suggestion.
 
 ## Jessica’s two assignments
 
@@ -22,7 +22,9 @@ That explains the scene. To infer what the writers wanted from real readers, we 
 
 Try [the only two rows from Mark](chapters/gestalt.md). Read on in those chapters. The disciples recall both numbers Jesus asks for, twelve baskets and seven. He still asks why they don’t understand.
 
-The same letter expects the undertaking to outlive its correspondents. [A puzzle can have an answer even if the larger work has no last page.](chapters/game.md)
+Two years later [a parcel for Hance](chapters/horse.md) came with a warning. As you get better at this, the discoveries along the way can distract you from your goal. The letter underlines *perseverance*. The Greek word beside a drawing of a horse helps explain why.
+
+The earlier reply expects the undertaking to outlive its correspondents. [A puzzle can have an answer even if the larger work has no last page.](chapters/game.md)
 
 ## What the puzzles establish
 
