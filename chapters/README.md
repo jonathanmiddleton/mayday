@@ -1,6 +1,6 @@
 # Reading guide
 
-[The investigation](../README.md) · [Questions by date](../solutions/README.md) · [The comparative study](../comparative/README.md) · [Prior work](../prior/index.md)
+[Main conclusion](../CONCLUSION.md) · [Independent conclusion](../comparative/conclusion.md) · [The investigation](../README.md) · [Questions by date](../solutions/README.md) · [The comparative study](../comparative/README.md) · [Prior work](../prior/index.md)
 
 For the argument about purpose, start with [the two letters](game.md), [Jessica's workbooks](workbooks.md) and [the assembly](assembly.md). For the strongest objection, compare [the guest lists](../comparative/guest-list.md) and [the tests that failed](../comparative/results.md).
 

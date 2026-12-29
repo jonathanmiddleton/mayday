@@ -12,6 +12,8 @@ Go back to [the exchange with Hungerford](http://www.maydaymystery.org/mayday/of
 
 That reversal feels characteristic. It is also easy to imitate. The interview was public and [the archive carried scans](http://www.maydaymystery.org/mayday/texts/article05142003.html). The people reading it took up the problem almost at once. In [June and October 2003](https://web.archive.org/web/20031103110657id_/http://www.maydaymystery.org:80/mayday/texts/letter06112003.html) the handle *near a terminal* both raises a question for the newspaper man about letters from Paris and South Jersey and offers an answer about how easily two people could pass for one, or one for two. Even the continuity of that handle is an assumption.
 
+There is earlier evidence for the device. [Hance’s January 2000 account, preserved that October](https://web.archive.org/web/20001020095649id_/http://azstarnet.com:80/~bhance/mayday/meeting.html), gives the filename of a [letter about the Tucson meeting](meeting.md). The [surviving WordPerfect text](http://www.maydaymystery.org/mayday/texts/HanceHowtodothemeeting.wpd) opens by claiming that a native speaker has checked it and that a final pass through a program gives the impression of a single writer. The 2000 copy establishes the filename. It cannot establish the text of that particular paragraph. The claim is worth taking seriously as a warning about counting voices, even though a single author could make it and the existence of the program is unverified.
+
 ### What independent witnesses establish
 
 | Witness | How far the testimony reaches |

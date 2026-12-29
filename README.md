@@ -6,6 +6,8 @@ A [letter to a reader](http://www.maydaymystery.org/mayday/texts/hance.html) des
 
 The surviving series begins in [1981](http://www.maydaymystery.org/mayday/offsite/81-may1.jpg) with a small notice in the *Arizona Daily Wildcat* in Tucson. Over decades it grew into elaborate newspaper pages, letters, gifts, calls and exchanges with readers. [Bryan Hance’s archive](http://www.maydaymystery.org/mayday/) preserves the material. This repository investigates what it means.
 
+**[Read the conclusion](CONCLUSION.md)** · [A second investigation and the tests that failed](comparative/conclusion.md)
+
 ## Our best answer
 
 **The work appears designed to change its readers through repeated practice. Its clearest aim is religious.** Readers learn to recognize people across centuries, recover what has been left out and bring their findings to one another. In doing so they take part in a small version of the fellowship the announcements describe.
@@ -30,7 +32,7 @@ The earlier reply expects the undertaking to outlive its correspondents. [A puzz
 
 ## What the puzzles establish
 
-One result shows that the exchange went both ways. Open [Hance’s index in April 2000](https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html) beside [the next May Day ad](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg). Start at link 1 and move down four at a time. Those dates run down the right edge of the ad. Start at link 48 and move up five at a time. Those dates run up the left edge. [All 18 match](chapters/margins.md), including two repetitions. **A reader’s arrangement of the archive became material for a new puzzle.**
+One result shows that the exchange went both ways. Open [Hance’s index in April 2000](https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html) beside [the next May Day ad](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg). Each margin has nine dates. Start at link 1 and move down four at a time. Those dates run down the right edge of the ad. Start at link 48 and move up five at a time. Those dates run up the left edge. [All 18 match](chapters/margins.md), including two repetitions. **A reader’s arrangement of the archive became material for a new puzzle.**
 
 The exchange left a physical trace too. [A note Hance scribbled on his copy of a 1988 ad turned up in a 2008 newspaper.](chapters/hilt.md)
 
