@@ -1,15 +1,15 @@
 # Individual solutions
 
-207 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+219 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 36 | A public contributor already gave this answer. This file checks it. |
-| Extension | 89 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 26 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 56 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 40 | A public contributor already gave this answer. This file checks it. |
+| Extension | 95 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 57 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -84,6 +84,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1991-12-04 | [What number follows Winthrop?](1991/1991-12-04-next.md) | Verified | Prior answer |
 | 1991-12-04 | [How many square roots bring the separate boxed number near π/2?](1991/1991-12-04-roots.md) | Verified | Correction |
 | 1991-12-04 | [What does the shaded block labelled a, b, c depict?](1991/1991-12-04-solid.md) | Verified | Extension |
+| 1991-12-04 | [Why should a block and a ladder appear together?](1991/1991-12-04-stone-ladder.md) | Interpretation | Extension |
 | 1991-12-04 | [What changes at Winthrop if the numbers are cube volumes?](1991/1991-12-04-volumes.md) | Conditional | Extension |
 
 ## 1992
@@ -215,11 +216,17 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-09-02 | [Where did Euler live?](2000/2000-09-02-cities.md) | Verified | No earlier match found |
 | 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
 | 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
+| 2000-09-20 | [Where had Hance already seen the September heading?](2000/2000-09-20-first-catch.md) | Verified | Prior answer |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
 | 2000-10-21 | [Why does a message about delayed clues cite Romans 8:29?](2000/2000-10-21-calling.md) | Interpretation | Extension |
 | 2000-10-21 | [Where does the distinction between being on and off the Bus come from?](2000/2000-10-21-whose-bus.md) | Partial | Extension |
+| 2000-12-05 | [Which older advertisement supplies the promised ladder?](2000/2000-12-05-jacob.md) | Verified | Prior answer |
+| 2000-12-05 | [What connects Jacob’s ladder to the wedding in the next day’s ad?](2000/2000-12-05-ladder-wedding.md) | Verified | No earlier match found |
+| 2000-12-06 | [How often does the English phrase by the arrow occur?](2000/2000-12-06-count-cana.md) | Verified | Correction |
 | 2000-12-06 | [Can the lower Hebrew caption be assigned to only one verse?](2000/2000-12-06-many-waters.md) | Verified | Extension |
 | 2000-12-06 | [Which verse supplies the people eating, drinking and rejoicing?](2000/2000-12-06-many.md) | Verified | Correction |
+| 2000-12-06 | [Who appears when the two small words left of the arrow trade places?](2000/2000-12-06-nathanael.md) | Interpretation | Extension |
+| 2000-12-08 | [How early was the later card’s verse in the reader record?](2000/2000-12-08-dinner.md) | Verified | Extension |
 
 ## 2001
 
@@ -247,6 +254,10 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2004-04-17 | [What happens when Hance turns the number around?](2004/2004-04-17-reverse.md) | Verified | Prior answer |
+| 2004-04-23 | [Why 153 dollar coins?](2004/2004-04-23-fish.md) | Verified | Prior answer |
+| 2004-04-23 | [Which old reading connects both catches, the shore and the sum to 17?](2004/2004-04-23-two-nets.md) | Interpretation | Extension |
+| 2004-04-23 | [Does 1044 on the white object specify a second verse?](2004/2004-04-23-white-tab.md) | Partial | Extension |
 | 2004-04-30 | [Where do the verses next to the 474th anniversary take the sailors?](2004/2004-04-30-haven.md) | Verified | Extension |
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
 | 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
@@ -333,6 +344,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2016-04-30 | [Does Augustine distinguish entering the feast from final admission?](2016/2016-04-30-compelled.md) | Verified | Extension |
 | 2016-04-30 | [Why does the series use April 30 for May Day 2016?](2016/2016-04-30-weekend.md) | Verified | Correction |
 | 2016-07-22 | [What ties the Jacobs photograph to Las Vegas?](2016/2016-07-22-justice.md) | Partial | Extension |
 

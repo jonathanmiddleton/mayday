@@ -1,0 +1,32 @@
+rank,triangular,reverse,reverse_rank,result
+14,105,501,,reverse is not triangular
+15,120,21,6,shorter
+16,136,631,,reverse is not triangular
+17,153,351,26,different with same length
+18,171,171,18,equal
+19,190,91,13,shorter
+20,210,12,,reverse is not triangular
+21,231,132,,reverse is not triangular
+22,253,352,,reverse is not triangular
+23,276,672,,reverse is not triangular
+24,300,3,2,shorter
+25,325,523,,reverse is not triangular
+26,351,153,17,different with same length
+27,378,873,,reverse is not triangular
+28,406,604,,reverse is not triangular
+29,435,534,,reverse is not triangular
+30,465,564,,reverse is not triangular
+31,496,694,,reverse is not triangular
+32,528,825,,reverse is not triangular
+33,561,165,,reverse is not triangular
+34,595,595,34,equal
+35,630,36,8,shorter
+36,666,666,36,equal
+37,703,307,,reverse is not triangular
+38,741,147,,reverse is not triangular
+39,780,87,,reverse is not triangular
+40,820,28,7,shorter
+41,861,168,,reverse is not triangular
+42,903,309,,reverse is not triangular
+43,946,649,,reverse is not triangular
+44,990,99,,reverse is not triangular

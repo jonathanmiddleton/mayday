@@ -16,6 +16,8 @@ Read the [question sent to Carlos](chapters/euler.md) about the two margins. Pos
 
 The strongest answer I have found turns on the difference between **an assignment and a promise**. [A ticket and a chart](chapters/probation.md) offer Hance a trial. In the following year [a gift, a promised phone call and an Ark](chapters/call.md) give different answers to who can help and who will arrive. The best evidence for [a meeting across time](chapters/assembly.md) comes from identifying the document the notices tell us to read. [The guest lists](comparative/guest-list.md) complicate that reading. [The independent test](comparative/results.md) found useful regularities in the calendar and missed its predictions about purpose.
 
+The writer’s [hint about Jacob's ladder](chapters/ladder.md) and a reader's answer about a wedding lead to the **153 dollar coins** Hance received in 2004. [The two catches](chapters/catch.md) supply an old way to distinguish people brought into the net from people ultimately kept. The same account tests how much of that explanation survives Calvin’s objections.
+
 ## Try the three pages from December 2026
 
 * [The tablet and the menu](chapters/eagle.md) tests a connection between a Babylonian game, an unseen eagle and the name of the host at dinner.
