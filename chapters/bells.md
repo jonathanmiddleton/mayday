@@ -4,7 +4,7 @@ Why does a paragraph about **Lenin** interrupt a love letter? One biography can 
 
 ## A prediction that predates its test
 
-On [May 1, 2015](https://web.archive.org/web/20160523064928id_/http://maydaymystery.org/mayday/offsite/15_may1.jpg) the Russian words *первый звонок* are signed Lenin. First ring, first call or first bell. At least three interpretations came up. A call for revolutionary action. A reference to someone named Bell. Or a warning of death.
+In the [May 1, 2015 ad](https://web.archive.org/web/20160523064928id_/http://maydaymystery.org/mayday/offsite/15_may1.jpg) the Russian words *первый звонок* are signed Lenin. The [first printing](https://image.isu.pub/150501041651-2c81412c60fb453e0babf96a700f9a59/jpg/page_14.jpg) has a logo across the clue. Use the [May 4 reprint, page 5](https://image.isu.pub/150504062150-ebf83ebb3b0b6b67f851ea227899b8f1/jpg/page_5.jpg). See the [two-edition check](calendar.md). First ring, first call or first bell. At least three interpretations came up. A call for revolutionary action. A reference to someone named Bell. Or a warning of death.
 
 On June 17 a reader signing as **emin** proposed a train about to leave. Lenin was ill. He had heard the first signal. At the third the train would move. Locke also recognized the illness. I checked the [October 2016 copy of the discussion](https://web.archive.org/web/20161024204822id_/http://www.maydaymystery.org/mayday/texts/15-may1.html). The reading was public years before the next bell. The readers left a useful test. Look for a second bell, and see what sort of event it accompanies.
 

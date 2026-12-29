@@ -19,7 +19,7 @@ These letters are mine. The outside goes clockwise from the upper left. The midd
 | E | [5/1/00](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg), IV | Red | B |
 | F | 8/25/17, I | Blue | C |
 
-The two dates I cannot match in the main chronology are the two ends of **one diameter**, C–F. Both are Fridays. Their month and day also resemble [August 24, 1981](http://www.maydaymystery.org/mayday/texts/81-aug24.html) and [October 25, 2017](http://www.maydaymystery.org/mayday/texts/17-oct25.html). I see insufficient reason to replace them.
+The two dates I cannot match in the main chronology are the two ends of **one diameter**, C–F. Both are Fridays. Their month and day also resemble [August 24, 1981](http://www.maydaymystery.org/mayday/texts/81-aug24.html) and [October 25, 2017](http://www.maydaymystery.org/mayday/texts/17-oct25.html). I found no matching ad in the [32 digital pages of the August 21–29, 2017 edition](https://issuu.com/arizonadailywildcat/docs/complete_issue_95cd33bad1b744). See the [newspaper search](calendar.md). A date can refer to an event or another venue. I see insufficient reason to replace either date.
 
 ## A proof by inspection
 

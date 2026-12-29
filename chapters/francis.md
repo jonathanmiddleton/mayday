@@ -1,0 +1,29 @@
+# The Wednesday when the pope spoke about atheists
+
+**Who is the target of the date 5/22/13?** The best match is **Pope Francis**, speaking at morning Mass on May 22, 2013. A subsequent mailing supplies the date in full, the name of the speaker and a marked passage within a report on that very talk.
+
+## The question before the answer arrived
+
+Open [the Arizona Summer Wildcat of June 19, 2013, page 12](https://image.isu.pub/130619082344-e9e9c6c49c6c24b2994e3ccadc89a87d/jpg/page_12.jpg), beneath the basketball photograph. The [larger copy](http://www.maydaymystery.org/mayday/offsite/13-jun19.jpg) puts the date after a charge about the Pelagians and points from it to Revelation 19:2. The last word in the parenthesis, *statim*, means at once. Earlier on that same page the speaker announces the 483rd anniversary of the Augsburg Confession.
+
+In the [copy saved on August 23, 2013](https://web.archive.org/web/20130823002206id_/http://www.maydaymystery.org/mayday/texts/13-jun19.html), **Tom S.** had already recognized the demand for immediate judgment. **Sarah T.** had identified Babylon and called the date a mystery. Their suggestions for the date turned to Deuteronomy and Moses. There is a reason to wonder about another newspaper, too. It was a Wednesday, four weeks before the ad. The local publisher's surviving digital run around that period includes [May 8](https://issuu.com/arizonadailywildcat/docs/5.8.13reduced) and [June 5](https://issuu.com/arizonadailywildcat/docs/6.5.13). It leaves a gap.
+
+## A date inside a different date
+
+Look at [the second of three enclosures in September](http://www.maydaymystery.org/mayday/offsite/letter09102013/letter09102013BROBRY002_up.jpg). The header gives **May 31**, which is when the article appeared. Its first sentence dates the event **22 mai 2013**. The speaker is Pope Francis. The underlining picks out a distinction between faith in red and duty in black, followed by a second emphasis on doing good.
+
+This is [David Rand's article 29 in French](https://www.atheologie.ca/blogue-029/). The [English version](https://www.atheology.ca/blog-029/) makes the same distinction between what the pope said and what the commentator thought it might imply. [The report published by the Vatican](https://press.vatican.va/content/francesco/en/cotidie/2013/documents/papa-francesco-cotidie_20130522_to-do-good.html) independently fixes **Wednesday, May 22**. The disciples in Mark 9 object to a man outside their group. Francis argues that everyone can and must do good, that Christ shed his blood for everyone including atheists, and that killing in God's name is blasphemy.
+
+**Mr. No one** translated the underlining and **Jaime** recognized the pope and the argument about atheists. Their readings are present in [a May 2015 capture](https://web.archive.org/web/20150503221922id_/http://www.maydaymystery.org/mayday/texts/letter09102013.html). The [December 2015 copy of the sheet](https://web.archive.org/web/20151226050452id_/http://www.maydaymystery.org/mayday/offsite/letter09102013/letter09102013BROBRY002_up.jpg) is byte-for-byte identical to today's file. Hance's heading and the updates list disagree on the September day. None of this depends on choosing between the 10th and the 30th.
+
+## Why the arrow points to Revelation
+
+Three independent details line up.
+
+1. **The doctrine.** Read the confession the ad celebrates. [Augsburg XVIII, §§1–2 and 8–9](https://bookofconcord.org/augsburg-confession/of-free-will/) grants some freedom in ordinary civil life but denies that unaided human powers can achieve spiritual righteousness. It names the **Pelagians** as the opponents on exactly this question. [Article VI](https://bookofconcord.org/augsburg-confession/of-new-obedience/) calls for good works while denying that they earn justification. The [Reformed side, Westminster XVI.7](https://www.opc.org/wcf.html), distinguishes outwardly useful actions from works proceeding from faith. Compare [the correspondent's insistence on faith alone](http://www.maydaymystery.org/mayday/texts/freaks227.html).
+2. **The opponent.** [Revelation 19:1–2](https://biblehub.com/kjv/revelation/19.htm) describes heavenly rejoicing at the judgment of the great prostitute. In [John Gill's Protestant exposition of verse 2](https://biblehub.com/commentaries/gill/revelation/19.htm) she is explicitly identified with Rome. This reading is historical and polemical. The passage does not name Francis. The series itself ties Luther to liberation from 666 in the message just cited.
+3. **The reversal.** In the homily it is Christ's blood for all. In the chosen verse it is the blood of the servants for which judgment is exacted. The ad immediately proceeds to a problem involving blood. That last echo is suggestive. The date, the marked passage and the doctrinal dispute carry the identification.
+
+There is a limit here. Francis's claim about doing good does not say people buy salvation with their works. Rand marks his broader reading as an inference. The ad gives us the writer's hostile classification of an opponent, with all the risk of caricature that entails. For another case where the writers use an actual date to single out a papal action, compare [the Lund meeting of October 31, 2016](politics.md).
+
+**Standing.** The document and the address are verified. I regard the reference from June to that address as very strong. Neither the [June thread](http://www.maydaymystery.org/mayday/texts/13-jun19.html), the [September thread](http://www.maydaymystery.org/mayday/texts/letter09102013.html) nor the [wiki entry](https://www.maydaymystery.com/index.php?title=6/19/13) gave me the date-to-enclosure link. The two halves of it were in readers' hands in 2013. This is an extension of their work. The independent comparison flagged the question of the missing date during our exchange about [calendar discrepancies](calendar.md).
