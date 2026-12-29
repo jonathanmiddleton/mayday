@@ -29,6 +29,8 @@ There is also a material check. [The October 22, 2000 capture of the letter to R
 * In [X](https://www.gutenberg.org/cache/epub/2226/pg2226-images.html#chap10), his teachers contemplate a time when he will be in a larger game running day and night. They are forming an agent for work already in progress.
 * In [XII](https://www.gutenberg.org/cache/epub/2226/pg2226-images.html#chap12) the old business of the stallion's pedigree comes up again. Kim thinks it long finished. Hurree Babu replies, **“When everyone is dead the Great Game is finished. Not before.”** The mission had a result, but that result has consequences. The next task grows out of them.
 
+There is also a much smaller joke available to the writer. [Repubgirl signs herself Kim](http://www.maydaymystery.org/mayday/texts/repub021401.html) in a later forward. It would be hard to get the training sequence from her name alone.
+
 The timing matters. This is a book that one letter actually recommends and a reader actually took up. The writer admits to quoting from memory. There is no claim to have the volume at hand, much less a reference to XII. The parallel also favors a real recruitment reading. Kim acquires a skill **and** a job. Using the book as evidence for a specific intelligence service or covert operation in Tucson would go well beyond the sources.
 
 ## A second book gives a different reason to practise
@@ -43,6 +45,11 @@ Read the two passages that frame Part I of *The Pilgrim's Progress*.
 Bunyan is hardly a random name. His [story about grapes making sleepers talk](../prior/by-notice/012.md#q-grapes) occurs in the 1986 trail, his [own experience of reading Luther](walls.md) in 2010, and the [assault on Doubting Castle](../comparative/triangle.md) in the grid of 2004. A [message of March 23, 1999](http://www.maydaymystery.org/mayday/texts/friend15.txt) already invited Hance to consider a life's work and decide whether to persevere. A [February 2026 reprise](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) even restores the odd collective name *Various & Sundry* from W018. Its [second page](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) asks each reader to do the work and then to share it.
 
 I am proposing a literary precedent here. Neither the meeting letter nor W018 explicitly says to open Bunyan's Apology. His prize could furnish an answer to [the first correspondent's claim about scale](http://www.maydaymystery.org/mayday/texts/hance.html), but using the same noun cannot identify the promised Prize.
+
+## Two checks on the interpretation
+
+* Craig had already considered **education as an end in itself**. Under *Who might the Orphanage be?* in [his 2003 notes](http://www.maydaymystery.org/mayday/offsite/12252003craig/Summary.doc), the second possibility is an educator fishing for bright students and teaching curiosity. His first is an ongoing role-playing club that cultivates outsiders without letting them all the way in. He noticed the gap between deadlines and consequences. The third takes the writers at their word. Jessica’s actual [work and its reception](workbooks.md) let us compare the first two with a more specifically religious form of education.
+* The paradox in W018 cuts both ways. The enemies are pictured as a corpse that can speak engagingly and look young. The writer **calls this a metaphor**. If we read the dead protagonists with equal care, their ability to speak and act in the present is a literary fact, a poor test of which side they are on and a very poor guide to what the author thinks is happening bodily in Tucson. Compare the [disagreements even among the named participants](../comparative/dow.md). Both checks owe something to the independent reader's objections.
 
 ## What would persuade me otherwise?
 
