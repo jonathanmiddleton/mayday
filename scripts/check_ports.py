@@ -12,8 +12,8 @@ from pathlib import Path
 import re
 from zipfile import ZipFile
 
-from check_course import (W, MEAN, direct, inverse, rhumb, exchange, mombasa,
-                          points, usno)
+from check_course import (Geodesic, W, MEAN, direct, inverse, rhumb, exchange, mombasa,
+                          points, usno, repeat)
 
 OUT = Path('evidence')
 MORA = (18 + 55/60, 72 + 56/60)
@@ -110,6 +110,62 @@ def angles(path):
         assert all(abs(v - 51.157) < 0.005 for v in dst)
 
 
+def church(path):
+    """Compare the 2011 polygon with both printed coordinates.
+
+    Input: https://api.openstreetmap.org/api/0.6/way/114008282/full
+    Local coordinates in metres from geodesic distance and true azimuth.
+    """
+    from xml.etree import ElementTree
+    from math import sin, cos, radians
+    from shapely.geometry import Point, Polygon
+
+    tree = ElementTree.parse(path)
+    coords = {}
+    for node in tree.findall('node'):
+        coords[node.get('id')] = (float(node.get('lat')), float(node.get('lon')))
+    way = tree.find("way[@id='114008282']")
+    assert way.get('version') == '1'
+
+    def local(p):
+        d = W.Inverse(*repeat, *p)
+        a = radians(d['azi1'])
+        return (d['s12']*sin(a), d['s12']*cos(a))
+
+    corners = [local(coords[nd.get('ref')]) for nd in way.findall('nd')]
+    assert corners[0] == corners[-1] and len(corners) == 13
+    building = Polygon(corners)
+    assert building.is_valid and building.contains(Point(local(repeat)))
+    gap = building.distance(Point(local(mombasa)))
+    print('May decimal position to building (m)', round(gap, 3))
+    assert round(gap, 1) == 1.6
+    print('May decimal position to tide station (NM)',
+          round(inverse(W, mombasa, (-4.0833, 39.65))[1], 4))
+
+
+def stations():
+    # Two shorelines, three published stations, fixed starting position.
+    google_sphere = Geodesic(6378137, 0)
+    for model, g in [('WGS84', W), ('mean sphere', MEAN), ('equatorial sphere', google_sphere)]:
+        matches = []
+        for name, p in [('Apollo Bandar', (18+55/60, 72+50/60)),
+                        ('Mora', MORA), ('Trombay', (19+2/60, 72+57/60))]:
+            az, d = inverse(g, mombasa, p)
+            print(name, model, round(az, 4), round(d, 4))
+            if round(az) == 54 and round(d) == 2399:
+                matches.append(name)
+        assert matches == {'WGS84': ['Mora'], 'mean sphere': [],
+                           'equatorial sphere': ['Apollo Bandar']}[model]
+    legacy = (-4.0833, 39.6500)
+    bombay = (18.9167, 72.8333)
+    for mode, calculation in [('WGS84', lambda x, y: inverse(W, x, y)),
+                              ('mean sphere', lambda x, y: inverse(MEAN, x, y)),
+                              ('rhumb', rhumb)]:
+        a, b = calculation(legacy, bombay)
+        print('Legacy tide stations', mode, round(a, 4), round(b, 4))
+        assert (round(a), round(b)) != (54, 2399)
+
+
 def comparison():
     for site, dest in [('Mora', MORA), ('BSE', exchange), ('February 1989', (19,72.8))]:
         print(site, 'rhumb', rhumb(mombasa, dest), 'WGS84', inverse(W, mombasa, dest))
@@ -126,8 +182,12 @@ if __name__ == '__main__':
     p.add_argument('ports', nargs='?', type=Path,
                    default=Path('.research/ext/coast/unlocode2025.zip'))
     p.add_argument('--art', type=Path)
+    p.add_argument('--church', type=Path, help='OpenStreetMap full way XML, needs shapely')
     a = p.parse_args()
+    if a.church:
+        church(a.church)
     if a.art:
         angles(a.art)
     comparison()
+    stations()
     distances(loadports(a.ports))

@@ -20,7 +20,7 @@ In another examination, the questions are reversed. How is it that you have the 
 
 ## A second passage, a different pupil
 
-Glaucon's short response at [VII, 531c](https://scriptura.si/works/plato-republic/22/) is the line attributed to Plato under two enormous braces on [May 2025, page 2](http://www.maydaymystery.org/mayday/offsite/mayday05012025/002.JPG). The words mean something like *What an extraordinary undertaking you're describing!* The divisions are close enough to check in minutes.
+Glaucon's short response at [VII, 531c](https://scriptura.si/works/plato-republic/22/) is the line attributed to Plato under two enormous braces on [May 2025, page 2](http://www.maydaymystery.org/mayday/offsite/mayday05012025/002.JPG). [The Portuguese workbook, cell N125](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx) already gives the passage and translates the line. The [public catalogue, row 701](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-006.json) also reports a May 3, 2025 direction concerning 531c. The catalogue entry gives no text of the direction. The identity of the respondent is checkable a little farther on, where Socrates addresses Glaucon by name. The words mean something like *What an extraordinary undertaking you're describing!* The divisions are close enough to check in minutes.
 
 | Passage | What the passage adds |
 | --- | --- |

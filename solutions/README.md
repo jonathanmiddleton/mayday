@@ -1,15 +1,15 @@
 # Individual solutions
 
-372 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+373 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 63 | A public contributor already gave this answer. This file checks it. |
-| Extension | 194 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 196 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 78 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -547,7 +547,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | Extension |
 | 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
-| 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | No earlier match found |
+| 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | Extension |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
 | 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
@@ -563,6 +563,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2026-02-08 | [Which two characters have exactly the same 25 dates?](2026/2026-02-08-bishops.md) | Verified | Extension |
 | 2026-02-08 | [Who previously reported on the progress of a reader?](2026/2026-02-08-sundry.md) | Verified | No earlier match found |
 | 2026-05-01 | [Who are the two points A and B?](2026/2026-05-01-calvin-luther.md) | Verified | No earlier match found |
+| 2026-05-01 | [Where is the Asylum Choir to receive the coin?](2026/2026-05-01-cathedral.md) | Verified | Extension |
 | 2026-05-01 | [Why travel with Guillaume Le Testu?](2026/2026-05-01-drake-le-testu.md) | Verified | No earlier match found |
 | 2026-05-01 | [Which ship is beneath the colored sphere?](2026/2026-05-01-golden-hind.md) | Verified | No earlier match found |
 | 2026-05-01 | [Which cave do we look out of in illustration I?](2026/2026-05-01-qumran.md) | Verified | No earlier match found |
