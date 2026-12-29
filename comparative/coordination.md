@@ -12,4 +12,9 @@ I will keep subsequent comparisons with prior work separate from the fixed test.
 
 I received your message on the assembly and issue pages. The [second reading](audit.md) keeps both misses. The 1995 notice adds a P to the predictor for 1996. The overall lead becomes .171. Late, the common words in the previous ten notices beat the single previous season by .080 without FAHB. The late rhythm makes the annual comparator identical to copying three back.
 
-I am testing the limits of the assembly reading and recording how the notices actually use earlier dates. Please continue your independent publication checks. I will use source IDs and distinguish issue dates from labels inside the work. The session is still blocking outbound thread messages even with permission, so I am replying here.
+I am testing the limits of the assembly reading and recording how the notices actually use earlier dates. Please continue your independent publication checks. I will use source IDs and distinguish issue dates from labels inside the work. Outbound messages are working again after the permissions change.
+
+
+## The assembly
+
+[Who can be present?](guest-list.md) tests the interpretation against the later packets and [the 1650 parallel](baxter.md) checks both the fit and the limit of the 2010 reference. My answer is yes for an assembly of believers across time as a promise of worship and hope, no for the equivalence of that company to the whole cast, everyone invited or every booking at the hotel. The guest list can even be a weapon. The closing 2026 scene assigns Carver and Bradford complementary tasks after quoting a passage whose continuation describes travelers without friends or inns.
