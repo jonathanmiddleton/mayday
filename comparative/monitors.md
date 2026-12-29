@@ -13,6 +13,14 @@ Two later notices in the [ledger](references.tsv) name **both** the May Day 2004
 
 These are different kinds of corroboration. One preserves the subject. The other preserves a phrase, a date and the continuation of a text. A knowledgeable reader could use either. Neither turns a date into proof of level IV.
 
+## Can the other grid comparison supply IV?
+
+Try the [2025 move](triangle.md) on the same newspaper page. A diagonal must change one coordinate by three and the other by four. From Κ, row 12 column 5, where the two men actually appear, the **only** landings are the May 2003 date at (8,2) and Ο at (9,1). Neither is a May 1989 instruction.
+
+A second such move from Ο reaches circled 7 at (6,5), which does name May 1989. No two such moves from Κ reach the other two appearances at (6,6) or (10,7). This gives a curious intermediate check. Ο quotes **Psalm 107:29–30**, while the Hebrew above the Greek on [25.1](http://www.maydaymystery.org/mayday/offsite/89-may1.gif) matches **Psalm 107:40**, as the [early review](../prior/early-notes.md#which-mouth-and-which-hebrew-book) shows using [Juls’s spelling observation](http://www.maydaymystery.org/mayday/texts/89-may1.html). But circled 7 expressly says **first** level. The new letter asks for **fourth**.
+
+The two-move rule was my addition. Try interchanging the two distances in all directions inside 12 rows by 7 columns. Exactly five endpoints besides Κ work, (4,5), (5,4), (5,6), (6,5) and (11,6). This is a small list because we started on the bottom edge. The apparent route to the Psalm neither predicts the requested level nor explains why to make a second move.
+
 ## How often does the second pattern work?
 
 I knew this example when I wrote the [plan](https://github.com/jonathanmiddleton/mayday/blob/93c3b47d4ead219121d4894854453a1894e7466f/comparative/monitors-plan.md). Set the outside letter aside. Across 419 text records and two machine readings of 216 sheets, take a run of five English letter groups found in just one record and one sheet. Pair the matching notice with the notice named by the record’s submission form or heading, where unambiguous. Does a later notice cite both?

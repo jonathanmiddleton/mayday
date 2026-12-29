@@ -58,3 +58,9 @@ In the [January 2010 submissions](tone.md) the fields and the content suggest a 
 ## The Team and the Choir
 
 [Two turns](choir.md) extends the April 2004 comparison. The actions list counts a 1945 conversation as a citation. Restore it in December 2004 and the Team, Bradwardine and Choir give the reverse of the May 2023 order. This one notice supplies both dates, May 1992 and May 2004. The phrases at the end of May 2023 sheet 1 and the start of 2 are all on the margins of May 1992. [Diagonal](diagonal.md) compares the 1991 wording and [the counts](choir-count.md) separate the two questions on the record from the later reflection exercise. Neither original score changes.
+
+## Closing the comparison
+
+[The independent conclusion](conclusion.md) and [the companion essay](../CONCLUSION.md) were drafted separately and reviewed together. The common paragraph at the end is agreed wording. The [test record](results.md) still stands, including both unsuccessful expectations about continued participation and the next mission. The [harder control](audit.md) removes the apparent seasonal advantage in 2024–26.
+
+Four exploratory comparisons already put on record now have their outcomes. The reading of [the October hand and the 2022 portrait](parting.md) depends on which element in the photograph one selects. The [case for a numerical confirmation](border.md) weakens when the width of repeated ones is measured. The [two pairs of mottos](mottos.md) alternate verbs, with a translation choice and changing objects. The [four anchors](anchor.md) have a useful but edition-dependent set of references. The [pair of dates associated with the five-word command](monitors.md) has one success in ten, already known before the count. None of these examples authenticates an outside letter, establishes who joined a movement or changes what the reserved notices showed.

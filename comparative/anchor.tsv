@@ -1,0 +1,307 @@
+edition	ranges	test	step_A	step_B	scope	sources	source_hits	ordered_pairs	pair_hits	details
+TSK	expand	chapters	-	-	all	31102	7	-	-	Ps.31.5 Ps.119.147 Acts.27.29 Rom.8.25 Phil.3.9 2Tim.1.18 Titus.3.5
+TSK	expand	verses	-	-	all	31102	2	-	-	Ps.119.147 Acts.27.29
+TSK	expand	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+TSK	expand	mutual	-	-	all	13661	2402	338188	4647	-
+TSK	expand	mutual	-	-	Acts.27	12	5	138	7	Acts.27.14 Acts.27.18 Acts.27.29 Acts.27.34 Acts.27.35
+TSK	expand	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+TSK	expand	mutual	-	-	Heb.6.19	5	2	48	2	Matt.27.51 Acts.27.29
+TSK	expand	mutual	-	-	both	1	1	-	-	Acts.27.29
+TSK	expand	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+TSK	expand	mutual	-	+	all	13661	2303	338188	3906	-
+TSK	expand	mutual	-	+	Acts.27	12	1	138	1	Acts.27.18
+TSK	expand	mutual	-	+	Ps.130.6	1	0	1	0	-
+TSK	expand	mutual	-	+	Heb.6.19	5	0	48	0	-
+TSK	expand	mutual	-	+	both	1	0	-	-	-
+TSK	expand	mutual	-	+	Acts.27.29	1	0	2	0	-
+TSK	expand	mutual	+	-	all	13661	1747	338188	2637	-
+TSK	expand	mutual	+	-	Acts.27	12	0	138	0	-
+TSK	expand	mutual	+	-	Ps.130.6	1	0	1	0	-
+TSK	expand	mutual	+	-	Heb.6.19	5	0	48	0	-
+TSK	expand	mutual	+	-	both	1	0	-	-	-
+TSK	expand	mutual	+	-	Acts.27.29	1	0	2	0	-
+TSK	expand	mutual	+	+	all	13661	2438	338188	4791	-
+TSK	expand	mutual	+	+	Acts.27	12	4	138	7	Acts.27.14 Acts.27.18 Acts.27.20 Acts.27.35
+TSK	expand	mutual	+	+	Ps.130.6	1	0	1	0	-
+TSK	expand	mutual	+	+	Heb.6.19	5	0	48	0	-
+TSK	expand	mutual	+	+	both	1	0	-	-	-
+TSK	expand	mutual	+	+	Acts.27.29	1	0	2	0	-
+TSK	expand	outward	-	-	all	25206	13676	44958210	222365	-
+TSK	expand	outward	-	-	Acts.27	30	13	4774	46	Acts.27.1 Acts.27.4 Acts.27.10 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.24 Acts.27.25 Acts.27.29 Acts.27.31 Acts.27.34 Acts.27.35
+TSK	expand	outward	-	-	Ps.130.6	12	2	295	2	Lam.3.25 Acts.27.29
+TSK	expand	outward	-	-	Heb.6.19	31	15	1327	28	Josh.20.2 2Sam.23.5 Ps.19.7 Ps.119.50 Matt.27.51 Acts.27.29 Rom.12.12 1Cor.13.13 2Cor.1.20 Eph.4.4 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.13
+TSK	expand	outward	-	-	both	2	1	-	-	Acts.27.29
+TSK	expand	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+TSK	expand	outward	-	+	all	25206	13731	44958210	217565	-
+TSK	expand	outward	-	+	Acts.27	30	13	4774	46	Acts.27.1 Acts.27.3 Acts.27.9 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35 Acts.27.42
+TSK	expand	outward	-	+	Ps.130.6	12	0	295	0	-
+TSK	expand	outward	-	+	Heb.6.19	31	1	1327	1	1Thess.1.5
+TSK	expand	outward	-	+	both	2	0	-	-	-
+TSK	expand	outward	-	+	Acts.27.29	1	0	6	0	-
+TSK	expand	outward	+	-	all	25206	12399	44958210	167648	-
+TSK	expand	outward	+	-	Acts.27	30	9	4774	25	Acts.27.1 Acts.27.10 Acts.27.11 Acts.27.14 Acts.27.19 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31
+TSK	expand	outward	+	-	Ps.130.6	12	3	295	3	Hab.2.3 Rom.8.25 2Thess.3.5
+TSK	expand	outward	+	-	Heb.6.19	31	15	1327	25	Josh.20.2 Ps.19.7 Ps.119.50 Rom.8.24 Rom.12.12 1Cor.13.13 2Cor.1.20 Col.1.23 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.3 1Pet.1.13 2Pet.1.10
+TSK	expand	outward	+	-	both	2	0	-	-	-
+TSK	expand	outward	+	-	Acts.27.29	1	0	6	0	-
+TSK	expand	outward	+	+	all	25206	12780	44958210	177390	-
+TSK	expand	outward	+	+	Acts.27	30	13	4774	53	Acts.27.1 Acts.27.4 Acts.27.11 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35
+TSK	expand	outward	+	+	Ps.130.6	12	2	295	2	Lam.3.25 Hos.12.6
+TSK	expand	outward	+	+	Heb.6.19	31	1	1327	1	Acts.1.2
+TSK	expand	outward	+	+	both	2	0	-	-	-
+TSK	expand	outward	+	+	Acts.27.29	1	0	6	0	-
+TSK	single	chapters	-	-	all	31102	5	-	-	Ps.31.5 Acts.27.29 Phil.3.9 2Tim.1.18 Titus.3.5
+TSK	single	verses	-	-	all	31102	1	-	-	Acts.27.29
+TSK	single	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+TSK	single	mutual	-	-	all	10293	886	186806	1445	-
+TSK	single	mutual	-	-	Acts.27	9	3	94	5	Acts.27.29 Acts.27.34 Acts.27.35
+TSK	single	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+TSK	single	mutual	-	-	Heb.6.19	3	1	28	1	Acts.27.29
+TSK	single	mutual	-	-	both	1	1	-	-	Acts.27.29
+TSK	single	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+TSK	single	mutual	-	+	all	10293	679	186806	851	-
+TSK	single	mutual	-	+	Acts.27	9	0	94	0	-
+TSK	single	mutual	-	+	Ps.130.6	1	0	1	0	-
+TSK	single	mutual	-	+	Heb.6.19	3	0	28	0	-
+TSK	single	mutual	-	+	both	1	0	-	-	-
+TSK	single	mutual	-	+	Acts.27.29	1	0	2	0	-
+TSK	single	mutual	+	-	all	10293	567	186806	682	-
+TSK	single	mutual	+	-	Acts.27	9	0	94	0	-
+TSK	single	mutual	+	-	Ps.130.6	1	0	1	0	-
+TSK	single	mutual	+	-	Heb.6.19	3	0	28	0	-
+TSK	single	mutual	+	-	both	1	0	-	-	-
+TSK	single	mutual	+	-	Acts.27.29	1	0	2	0	-
+TSK	single	mutual	+	+	all	10293	939	186806	1550	-
+TSK	single	mutual	+	+	Acts.27	9	1	94	1	Acts.27.35
+TSK	single	mutual	+	+	Ps.130.6	1	0	1	0	-
+TSK	single	mutual	+	+	Heb.6.19	3	0	28	0	-
+TSK	single	mutual	+	+	both	1	0	-	-	-
+TSK	single	mutual	+	+	Acts.27.29	1	0	2	0	-
+TSK	single	outward	-	-	all	24303	6932	3414612	17643	-
+TSK	single	outward	-	-	Acts.27	28	6	2410	11	Acts.27.4 Acts.27.14 Acts.27.24 Acts.27.29 Acts.27.34 Acts.27.35
+TSK	single	outward	-	-	Ps.130.6	9	2	143	2	Lam.3.25 Acts.27.29
+TSK	single	outward	-	-	Heb.6.19	23	7	596	9	2Sam.23.5 Acts.27.29 1Cor.13.13 Eph.4.4 1Thess.5.8 2Thess.2.16 Titus.2.13
+TSK	single	outward	-	-	both	1	1	-	-	Acts.27.29
+TSK	single	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+TSK	single	outward	-	+	all	24303	6602	3414612	14538	-
+TSK	single	outward	-	+	Acts.27	28	4	2410	7	Acts.27.3 Acts.27.20 Acts.27.23 Acts.27.35
+TSK	single	outward	-	+	Ps.130.6	9	0	143	0	-
+TSK	single	outward	-	+	Heb.6.19	23	1	596	1	1Thess.1.5
+TSK	single	outward	-	+	both	1	0	-	-	-
+TSK	single	outward	-	+	Acts.27.29	1	0	6	0	-
+TSK	single	outward	+	-	all	24303	5701	3414612	11433	-
+TSK	single	outward	+	-	Acts.27	28	2	2410	3	Acts.27.22 Acts.27.23
+TSK	single	outward	+	-	Ps.130.6	9	2	143	2	Hab.2.3 2Thess.3.5
+TSK	single	outward	+	-	Heb.6.19	23	7	596	9	Rom.8.24 1Cor.13.13 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.3 2Pet.1.10
+TSK	single	outward	+	-	both	1	0	-	-	-
+TSK	single	outward	+	-	Acts.27.29	1	0	6	0	-
+TSK	single	outward	+	+	all	24303	6396	3414612	15443	-
+TSK	single	outward	+	+	Acts.27	28	9	2410	17	Acts.27.1 Acts.27.4 Acts.27.14 Acts.27.18 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.34 Acts.27.35
+TSK	single	outward	+	+	Ps.130.6	9	1	143	1	Lam.3.25
+TSK	single	outward	+	+	Heb.6.19	23	0	596	0	-
+TSK	single	outward	+	+	both	1	0	-	-	-
+TSK	single	outward	+	+	Acts.27.29	1	0	6	0	-
+TSK	within	chapters	-	-	all	31102	7	-	-	Ps.31.5 Ps.119.147 Acts.27.29 Rom.8.25 Phil.3.9 2Tim.1.18 Titus.3.5
+TSK	within	verses	-	-	all	31102	2	-	-	Ps.119.147 Acts.27.29
+TSK	within	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+TSK	within	mutual	-	-	all	13660	2402	338176	4647	-
+TSK	within	mutual	-	-	Acts.27	12	5	138	7	Acts.27.14 Acts.27.18 Acts.27.29 Acts.27.34 Acts.27.35
+TSK	within	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+TSK	within	mutual	-	-	Heb.6.19	5	2	48	2	Matt.27.51 Acts.27.29
+TSK	within	mutual	-	-	both	1	1	-	-	Acts.27.29
+TSK	within	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+TSK	within	mutual	-	+	all	13660	2303	338176	3906	-
+TSK	within	mutual	-	+	Acts.27	12	1	138	1	Acts.27.18
+TSK	within	mutual	-	+	Ps.130.6	1	0	1	0	-
+TSK	within	mutual	-	+	Heb.6.19	5	0	48	0	-
+TSK	within	mutual	-	+	both	1	0	-	-	-
+TSK	within	mutual	-	+	Acts.27.29	1	0	2	0	-
+TSK	within	mutual	+	-	all	13660	1747	338176	2637	-
+TSK	within	mutual	+	-	Acts.27	12	0	138	0	-
+TSK	within	mutual	+	-	Ps.130.6	1	0	1	0	-
+TSK	within	mutual	+	-	Heb.6.19	5	0	48	0	-
+TSK	within	mutual	+	-	both	1	0	-	-	-
+TSK	within	mutual	+	-	Acts.27.29	1	0	2	0	-
+TSK	within	mutual	+	+	all	13660	2438	338176	4791	-
+TSK	within	mutual	+	+	Acts.27	12	4	138	7	Acts.27.14 Acts.27.18 Acts.27.20 Acts.27.35
+TSK	within	mutual	+	+	Ps.130.6	1	0	1	0	-
+TSK	within	mutual	+	+	Heb.6.19	5	0	48	0	-
+TSK	within	mutual	+	+	both	1	0	-	-	-
+TSK	within	mutual	+	+	Acts.27.29	1	0	2	0	-
+TSK	within	outward	-	-	all	25206	13676	16608360	205299	-
+TSK	within	outward	-	-	Acts.27	30	13	4774	46	Acts.27.1 Acts.27.4 Acts.27.10 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.24 Acts.27.25 Acts.27.29 Acts.27.31 Acts.27.34 Acts.27.35
+TSK	within	outward	-	-	Ps.130.6	12	2	295	2	Lam.3.25 Acts.27.29
+TSK	within	outward	-	-	Heb.6.19	31	15	1327	28	Josh.20.2 2Sam.23.5 Ps.19.7 Ps.119.50 Matt.27.51 Acts.27.29 Rom.12.12 1Cor.13.13 2Cor.1.20 Eph.4.4 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.13
+TSK	within	outward	-	-	both	2	1	-	-	Acts.27.29
+TSK	within	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+TSK	within	outward	-	+	all	25206	13731	16608360	200570	-
+TSK	within	outward	-	+	Acts.27	30	13	4774	46	Acts.27.1 Acts.27.3 Acts.27.9 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35 Acts.27.42
+TSK	within	outward	-	+	Ps.130.6	12	0	295	0	-
+TSK	within	outward	-	+	Heb.6.19	31	1	1327	1	1Thess.1.5
+TSK	within	outward	-	+	both	2	0	-	-	-
+TSK	within	outward	-	+	Acts.27.29	1	0	6	0	-
+TSK	within	outward	+	-	all	25206	12398	16608360	151388	-
+TSK	within	outward	+	-	Acts.27	30	9	4774	25	Acts.27.1 Acts.27.10 Acts.27.11 Acts.27.14 Acts.27.19 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31
+TSK	within	outward	+	-	Ps.130.6	12	3	295	3	Hab.2.3 Rom.8.25 2Thess.3.5
+TSK	within	outward	+	-	Heb.6.19	31	15	1327	25	Josh.20.2 Ps.19.7 Ps.119.50 Rom.8.24 Rom.12.12 1Cor.13.13 2Cor.1.20 Col.1.23 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.3 1Pet.1.13 2Pet.1.10
+TSK	within	outward	+	-	both	2	0	-	-	-
+TSK	within	outward	+	-	Acts.27.29	1	0	6	0	-
+TSK	within	outward	+	+	all	25206	12779	16608360	161128	-
+TSK	within	outward	+	+	Acts.27	30	13	4774	53	Acts.27.1 Acts.27.4 Acts.27.11 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35
+TSK	within	outward	+	+	Ps.130.6	12	2	295	2	Lam.3.25 Hos.12.6
+TSK	within	outward	+	+	Heb.6.19	31	1	1327	1	Acts.1.2
+TSK	within	outward	+	+	both	2	0	-	-	-
+TSK	within	outward	+	+	Acts.27.29	1	0	6	0	-
+OB	expand	chapters	-	-	all	31102	7	-	-	Ps.31.5 Ps.119.147 Acts.27.29 Rom.8.25 Phil.3.9 2Tim.1.18 Titus.3.5
+OB	expand	verses	-	-	all	31102	2	-	-	Ps.119.147 Acts.27.29
+OB	expand	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+OB	expand	mutual	-	-	all	14423	2734	391634	5699	-
+OB	expand	mutual	-	-	Acts.27	12	5	160	8	Acts.27.14 Acts.27.18 Acts.27.29 Acts.27.34 Acts.27.35
+OB	expand	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+OB	expand	mutual	-	-	Heb.6.19	5	2	52	2	Matt.27.51 Acts.27.29
+OB	expand	mutual	-	-	both	1	1	-	-	Acts.27.29
+OB	expand	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+OB	expand	mutual	-	+	all	14423	2718	391634	5009	-
+OB	expand	mutual	-	+	Acts.27	12	2	160	2	Acts.27.14 Acts.27.18
+OB	expand	mutual	-	+	Ps.130.6	1	0	1	0	-
+OB	expand	mutual	-	+	Heb.6.19	5	0	52	0	-
+OB	expand	mutual	-	+	both	1	0	-	-	-
+OB	expand	mutual	-	+	Acts.27.29	1	0	2	0	-
+OB	expand	mutual	+	-	all	14423	2024	391634	3165	-
+OB	expand	mutual	+	-	Acts.27	12	0	160	0	-
+OB	expand	mutual	+	-	Ps.130.6	1	0	1	0	-
+OB	expand	mutual	+	-	Heb.6.19	5	0	52	0	-
+OB	expand	mutual	+	-	both	1	0	-	-	-
+OB	expand	mutual	+	-	Acts.27.29	1	0	2	0	-
+OB	expand	mutual	+	+	all	14423	2800	391634	5794	-
+OB	expand	mutual	+	+	Acts.27	12	4	160	9	Acts.27.14 Acts.27.18 Acts.27.20 Acts.27.35
+OB	expand	mutual	+	+	Ps.130.6	1	0	1	0	-
+OB	expand	mutual	+	+	Heb.6.19	5	0	52	0	-
+OB	expand	mutual	+	+	both	1	0	-	-	-
+OB	expand	mutual	+	+	Acts.27.29	1	0	2	0	-
+OB	expand	outward	-	-	all	25404	13978	12898232	193788	-
+OB	expand	outward	-	-	Acts.27	30	13	4904	44	Acts.27.1 Acts.27.4 Acts.27.10 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.24 Acts.27.25 Acts.27.29 Acts.27.31 Acts.27.34 Acts.27.35
+OB	expand	outward	-	-	Ps.130.6	12	2	301	2	Lam.3.25 Acts.27.29
+OB	expand	outward	-	-	Heb.6.19	31	15	1342	28	Josh.20.2 2Sam.23.5 Ps.19.7 Ps.119.50 Matt.27.51 Acts.27.29 Rom.12.12 1Cor.13.13 2Cor.1.20 Eph.4.4 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.13
+OB	expand	outward	-	-	both	2	1	-	-	Acts.27.29
+OB	expand	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+OB	expand	outward	-	+	all	25404	14099	12898232	189143	-
+OB	expand	outward	-	+	Acts.27	30	13	4904	45	Acts.27.1 Acts.27.3 Acts.27.9 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35 Acts.27.42
+OB	expand	outward	-	+	Ps.130.6	12	0	301	0	-
+OB	expand	outward	-	+	Heb.6.19	31	1	1342	1	1Thess.1.5
+OB	expand	outward	-	+	both	2	0	-	-	-
+OB	expand	outward	-	+	Acts.27.29	1	0	6	0	-
+OB	expand	outward	+	-	all	25404	12743	12898232	136888	-
+OB	expand	outward	+	-	Acts.27	30	10	4904	29	Acts.27.1 Acts.27.3 Acts.27.10 Acts.27.11 Acts.27.14 Acts.27.19 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31
+OB	expand	outward	+	-	Ps.130.6	12	3	301	3	Hab.2.3 Rom.8.25 2Thess.3.5
+OB	expand	outward	+	-	Heb.6.19	31	15	1342	25	Josh.20.2 Ps.19.7 Ps.119.50 Rom.8.24 Rom.12.12 1Cor.13.13 2Cor.1.20 Col.1.23 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.3 1Pet.1.13 2Pet.1.10
+OB	expand	outward	+	-	both	2	0	-	-	-
+OB	expand	outward	+	-	Acts.27.29	1	0	6	0	-
+OB	expand	outward	+	+	all	25404	13092	12898232	147246	-
+OB	expand	outward	+	+	Acts.27	30	14	4904	64	Acts.27.1 Acts.27.3 Acts.27.4 Acts.27.11 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35
+OB	expand	outward	+	+	Ps.130.6	12	2	301	2	Lam.3.25 Hos.12.6
+OB	expand	outward	+	+	Heb.6.19	31	1	1342	1	Acts.1.2
+OB	expand	outward	+	+	both	2	0	-	-	-
+OB	expand	outward	+	+	Acts.27.29	1	0	6	0	-
+OB	single	chapters	-	-	all	31102	3	-	-	Ps.31.5 Acts.27.29 Titus.3.5
+OB	single	verses	-	-	all	31102	1	-	-	Acts.27.29
+OB	single	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+OB	single	mutual	-	-	all	8109	335	116270	466	-
+OB	single	mutual	-	-	Acts.27	7	3	72	3	Acts.27.29 Acts.27.34 Acts.27.35
+OB	single	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+OB	single	mutual	-	-	Heb.6.19	2	1	6	1	Acts.27.29
+OB	single	mutual	-	-	both	1	1	-	-	Acts.27.29
+OB	single	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+OB	single	mutual	-	+	all	8109	218	116270	232	-
+OB	single	mutual	-	+	Acts.27	7	0	72	0	-
+OB	single	mutual	-	+	Ps.130.6	1	0	1	0	-
+OB	single	mutual	-	+	Heb.6.19	2	0	6	0	-
+OB	single	mutual	-	+	both	1	0	-	-	-
+OB	single	mutual	-	+	Acts.27.29	1	0	2	0	-
+OB	single	mutual	+	-	all	8109	204	116270	224	-
+OB	single	mutual	+	-	Acts.27	7	0	72	0	-
+OB	single	mutual	+	-	Ps.130.6	1	0	1	0	-
+OB	single	mutual	+	-	Heb.6.19	2	0	6	0	-
+OB	single	mutual	+	-	both	1	0	-	-	-
+OB	single	mutual	+	-	Acts.27.29	1	0	2	0	-
+OB	single	mutual	+	+	all	8109	375	116270	541	-
+OB	single	mutual	+	+	Acts.27	7	0	72	0	-
+OB	single	mutual	+	+	Ps.130.6	1	0	1	0	-
+OB	single	mutual	+	+	Heb.6.19	2	0	6	0	-
+OB	single	mutual	+	+	both	1	0	-	-	-
+OB	single	mutual	+	+	Acts.27.29	1	0	2	0	-
+OB	single	outward	-	-	all	23422	2539	1958276	4004	-
+OB	single	outward	-	-	Acts.27	25	4	1620	4	Acts.27.4 Acts.27.29 Acts.27.34 Acts.27.35
+OB	single	outward	-	-	Ps.130.6	4	1	36	1	Acts.27.29
+OB	single	outward	-	-	Heb.6.19	11	2	163	3	2Sam.23.5 Acts.27.29
+OB	single	outward	-	-	both	1	1	-	-	Acts.27.29
+OB	single	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+OB	single	outward	-	+	all	23422	2089	1958276	2834	-
+OB	single	outward	-	+	Acts.27	25	0	1620	0	-
+OB	single	outward	-	+	Ps.130.6	4	0	36	0	-
+OB	single	outward	-	+	Heb.6.19	11	0	163	0	-
+OB	single	outward	-	+	both	1	0	-	-	-
+OB	single	outward	-	+	Acts.27.29	1	0	6	0	-
+OB	single	outward	+	-	all	23422	1960	1958276	2583	-
+OB	single	outward	+	-	Acts.27	25	0	1620	0	-
+OB	single	outward	+	-	Ps.130.6	4	0	36	0	-
+OB	single	outward	+	-	Heb.6.19	11	1	163	1	1Cor.13.13
+OB	single	outward	+	-	both	1	0	-	-	-
+OB	single	outward	+	-	Acts.27.29	1	0	6	0	-
+OB	single	outward	+	+	all	23422	2681	1958276	4461	-
+OB	single	outward	+	+	Acts.27	25	2	1620	7	Acts.27.14 Acts.27.23
+OB	single	outward	+	+	Ps.130.6	4	0	36	0	-
+OB	single	outward	+	+	Heb.6.19	11	0	163	0	-
+OB	single	outward	+	+	both	1	0	-	-	-
+OB	single	outward	+	+	Acts.27.29	1	0	6	0	-
+OB	within	chapters	-	-	all	31102	7	-	-	Ps.31.5 Ps.119.147 Acts.27.29 Rom.8.25 Phil.3.9 2Tim.1.18 Titus.3.5
+OB	within	verses	-	-	all	31102	2	-	-	Ps.119.147 Acts.27.29
+OB	within	reciprocal	-	-	all	31102	1	-	-	Acts.27.29
+OB	within	mutual	-	-	all	14418	2733	391198	5683	-
+OB	within	mutual	-	-	Acts.27	12	5	160	8	Acts.27.14 Acts.27.18 Acts.27.29 Acts.27.34 Acts.27.35
+OB	within	mutual	-	-	Ps.130.6	1	1	1	1	Acts.27.29
+OB	within	mutual	-	-	Heb.6.19	5	2	52	2	Matt.27.51 Acts.27.29
+OB	within	mutual	-	-	both	1	1	-	-	Acts.27.29
+OB	within	mutual	-	-	Acts.27.29	1	1	2	1	Ps.130.6>Heb.6.19
+OB	within	mutual	-	+	all	14418	2715	391198	5001	-
+OB	within	mutual	-	+	Acts.27	12	2	160	2	Acts.27.14 Acts.27.18
+OB	within	mutual	-	+	Ps.130.6	1	0	1	0	-
+OB	within	mutual	-	+	Heb.6.19	5	0	52	0	-
+OB	within	mutual	-	+	both	1	0	-	-	-
+OB	within	mutual	-	+	Acts.27.29	1	0	2	0	-
+OB	within	mutual	+	-	all	14418	2021	391198	3161	-
+OB	within	mutual	+	-	Acts.27	12	0	160	0	-
+OB	within	mutual	+	-	Ps.130.6	1	0	1	0	-
+OB	within	mutual	+	-	Heb.6.19	5	0	52	0	-
+OB	within	mutual	+	-	both	1	0	-	-	-
+OB	within	mutual	+	-	Acts.27.29	1	0	2	0	-
+OB	within	mutual	+	+	all	14418	2797	391198	5777	-
+OB	within	mutual	+	+	Acts.27	12	4	160	9	Acts.27.14 Acts.27.18 Acts.27.20 Acts.27.35
+OB	within	mutual	+	+	Ps.130.6	1	0	1	0	-
+OB	within	mutual	+	+	Heb.6.19	5	0	52	0	-
+OB	within	mutual	+	+	both	1	0	-	-	-
+OB	within	mutual	+	+	Acts.27.29	1	0	2	0	-
+OB	within	outward	-	-	all	25403	13974	12888504	193692	-
+OB	within	outward	-	-	Acts.27	30	13	4904	44	Acts.27.1 Acts.27.4 Acts.27.10 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.24 Acts.27.25 Acts.27.29 Acts.27.31 Acts.27.34 Acts.27.35
+OB	within	outward	-	-	Ps.130.6	12	2	301	2	Lam.3.25 Acts.27.29
+OB	within	outward	-	-	Heb.6.19	31	15	1342	28	Josh.20.2 2Sam.23.5 Ps.19.7 Ps.119.50 Matt.27.51 Acts.27.29 Rom.12.12 1Cor.13.13 2Cor.1.20 Eph.4.4 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.13
+OB	within	outward	-	-	both	2	1	-	-	Acts.27.29
+OB	within	outward	-	-	Acts.27.29	1	1	6	1	Ps.130.6>Heb.6.19
+OB	within	outward	-	+	all	25403	14094	12888504	189053	-
+OB	within	outward	-	+	Acts.27	30	13	4904	45	Acts.27.1 Acts.27.3 Acts.27.9 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35 Acts.27.42
+OB	within	outward	-	+	Ps.130.6	12	0	301	0	-
+OB	within	outward	-	+	Heb.6.19	31	1	1342	1	1Thess.1.5
+OB	within	outward	-	+	both	2	0	-	-	-
+OB	within	outward	-	+	Acts.27.29	1	0	6	0	-
+OB	within	outward	+	-	all	25403	12739	12888504	136812	-
+OB	within	outward	+	-	Acts.27	30	10	4904	29	Acts.27.1 Acts.27.3 Acts.27.10 Acts.27.11 Acts.27.14 Acts.27.19 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31
+OB	within	outward	+	-	Ps.130.6	12	3	301	3	Hab.2.3 Rom.8.25 2Thess.3.5
+OB	within	outward	+	-	Heb.6.19	31	15	1342	25	Josh.20.2 Ps.19.7 Ps.119.50 Rom.8.24 Rom.12.12 1Cor.13.13 2Cor.1.20 Col.1.23 1Thess.5.8 2Thess.2.16 2Tim.2.19 Titus.2.13 1Pet.1.3 1Pet.1.13 2Pet.1.10
+OB	within	outward	+	-	both	2	0	-	-	-
+OB	within	outward	+	-	Acts.27.29	1	0	6	0	-
+OB	within	outward	+	+	all	25403	13091	12888504	147161	-
+OB	within	outward	+	+	Acts.27	30	14	4904	64	Acts.27.1 Acts.27.3 Acts.27.4 Acts.27.11 Acts.27.14 Acts.27.18 Acts.27.19 Acts.27.20 Acts.27.22 Acts.27.23 Acts.27.24 Acts.27.31 Acts.27.34 Acts.27.35
+OB	within	outward	+	+	Ps.130.6	12	2	301	2	Lam.3.25 Hos.12.6
+OB	within	outward	+	+	Heb.6.19	31	1	1342	1	Acts.1.2
+OB	within	outward	+	+	both	2	0	-	-	-
+OB	within	outward	+	+	Acts.27.29	1	0	6	0	-

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="740" viewBox="0 0 1080 740" role="img" aria-labelledby="title desc">
+<title id="title">Three earlier notices from the last sheets of May 2022</title>
+<desc id="desc">Among announcements before May 2022, the only one to cite May 1 in both 1972 and 2003 is notice 71. For 1972 and 1992 the sole notice is 81. For 1992 and 2003 it is 87. All three also cite May 1, 1989. Each pair of notices shares an additional feature.</desc>
+<rect width="1080" height="740" fill="#faf9f5"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#172f45">
+<text x="42" y="54" font-size="34" font-weight="700">Three earlier notices and the dates they share</text>
+<text x="43" y="89" font-size="21" fill="#3d5566">Follow each edge to see which May 1 dates the two notices have in common.</text>
+<g text-anchor="middle">
+<path d="M540 166 L198 521 L882 521 Z" stroke="#78959b" stroke-width="4" fill="none"/>
+<path d="M540 207 L540 395 L314 484 M540 395 L766 484" fill="none" stroke="#b1773a" stroke-width="3" stroke-dasharray="6 7"/>
+<g fill="#172f45">
+<rect x="370" y="125" width="340" height="86" rx="5"/>
+<rect x="30" y="478" width="336" height="86" rx="5"/>
+<rect x="714" y="478" width="336" height="86" rx="5"/>
+</g>
+<g fill="#fff" font-size="24" font-weight="700">
+<text x="540" y="158">April 30, 2004</text>
+<text x="198" y="511">May 1, 2007</text>
+<text x="882" y="511">December 9, 2009</text>
+</g>
+<g fill="#d0e4ef" font-size="20">
+<text x="540" y="191">71 · The grid</text>
+<text x="198" y="544">81 · The stamps</text>
+<text x="882" y="544">87 · The numbered frame</text>
+</g>
+<g fill="#faf9f5">
+<rect x="53" y="252" width="421" height="107"/>
+<rect x="606" y="252" width="421" height="107"/>
+<rect x="392" y="488" width="296" height="74"/>
+</g>
+<g fill="#14635f" font-size="26" font-weight="700">
+<text x="266" y="287">May 1, 1972</text>
+<text x="814" y="287">May 1, 2003</text>
+<text x="540" y="517">May 1, 1992</text>
+</g>
+<g font-size="21">
+<text x="266" y="319">The divine name at the crossing</text>
+<text x="266" y="346">and maps of Cape Town</text>
+<text x="814" y="319">Five card ranks at the foot</text>
+<text x="814" y="346">A  A  Q  8  8</text>
+<text x="540" y="550">Level III in both</text>
+</g>
+<rect x="407" y="360" width="266" height="82" rx="5" fill="#faebcd" stroke="#b1773a" stroke-width="2"/>
+<text x="540" y="394" fill="#804618" font-size="25" font-weight="700">May 1, 1989</text>
+<text x="540" y="424" fill="#6a451e" font-size="20">The date in all three</text>
+</g>
+<path d="M42 602 H1038" fill="none" stroke="#b1c0c4" stroke-width="1.5"/>
+<g fill="#3d5566" font-size="21">
+<text x="43" y="639" font-weight="700" fill="#172f45">The last three sheets of May 2022</text>
+<text x="43" y="673">Sheet 10 gives May 1992, level III. Sheet 11 reproduces the portrait from May 1989.</text>
+<text x="43" y="706">Sheet 12 gives May 1972 and repeats the May 2003 heading. Only the last link is inferred.</text>
+</g>
+</g>
+</svg>

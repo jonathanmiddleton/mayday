@@ -63,3 +63,8 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Can dates connect three lines of Eliot? | [The hand between two quotations](hollow.md) · [The comparison set](hollow.tsv) |
 | What survives from 2004 in 2025? | [The underline in Ω and two earlier readers](omega.md) · [Testing the quotation against 133 discussions](omega-count.md) |
 | How do the two later packets use the same grid? | [Two turns and the older writing](choir.md) · [Which diagonal?](diagonal.md) · [Other distances and the reversed names](choir-count.md) |
+| How do the four anchors connect to the oath? | [Waiting and the oath on consecutive pages](anchor.md) · [The full cross-reference comparison](anchor.tsv) |
+| What did the writers leave out of a French sentence? | [The word after *et*](montreal.md) · [Ridley and Latimer, five words and two dates](monitors.md) |
+| Why these three sheets at the end of May 2022? | [The cards, the portrait and the place name](parting.md) · [Testing the alternatives](three-pairs.md) · [The width of a numeral](border.md) · [The New York convention](convention.md) |
+| What did the readers already see? | [David and the June 2004 notice](madness.md) · [Jenny on screen](northwest.md) · [Four pairs of covers and messages](covers.md) |
+| Is the gap in the 2008 design an instruction? | [The three seals](seals.md) · [Four consecutive mottos](mottos.md) |
