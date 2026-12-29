@@ -24,3 +24,13 @@ entry	item	clue	result	standing	credit	when	source	check	note
 A reader may mention a name, transcribe a line, propose a resemblance, or document a genuine solution. The first two alone do not count as a solve. Each credit refers to publicly available material located during this investigation. Private exchanges, conversations in closed groups, lost pages and unindexed material can contain earlier work. Absence from this register cannot establish priority. The original site sometimes combines notices, letters and comments or gives inconsistent dates. Where necessary the publication index preserves these distinctions.
 
 The scope is public interpretation of the printed puzzles, including their mathematical, historical, visual, linguistic, geographical and literary questions. This register does not publish personal contact details, secret messages, methods of attacking cryptographic protections, private source files or scans of copyrighted works.
+
+## Review by period
+
+| Publication records | Individual findings | Sources, corrections and tests |
+| --- | --- | --- |
+| 1–42, 1981 to 1992 | [Early register](early.tsv) | [Early notes](early-notes.md) · [nuclear diagram](cno.py) · [Iceland map](iceland.py) |
+
+The first 42 records have 1,110 solved items, 108 partial answers, 157 proposals and 166 rejected readings. The 151 distinct source URLs often contain comments by many different readers. Counts refer to questions within records, so a repeated clue may count more than once. This includes the disputed 1988 entry and separate discussion of a second copy of a 1990 notice.
+
+[Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to the publication index. Run `python3 scripts/check_prior.py prior/early.tsv` from the repository root to inspect the first register. A structural check cannot establish that a claim is true.
