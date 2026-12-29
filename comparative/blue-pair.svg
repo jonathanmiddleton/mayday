@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 666" role="img" aria-labelledby="t d"><title id="t">The same signs, two sets of names</title><desc id="d">The blue pair, Calvin and Cromwell, occupies one row using the May 2017 assignments. With the October assignments the pair occupies the left column.</desc><rect width="1060" height="666" fill="#fffdf9"/><g font-family="Arial, sans-serif">
+<text x="28" y="42" fill="#132a44" font-size="31" font-weight="700" text-anchor="start">Two ways to read the signs on the globes</text>
+<text x="28" y="76" fill="#384f64" font-size="20" font-weight="400" text-anchor="start">Each name carries the color of the name in the June 2025 list on sheet 8.</text>
+<text x="28" y="125" fill="#384f64" font-size="22" font-weight="700" text-anchor="start">1</text>
+<text x="56" y="125" fill="#a53522" font-size="23" font-weight="700" text-anchor="start">Luther</text>
+<text x="56" y="155" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">May 1981  ·  IV</text>
+<text x="282" y="125" fill="#384f64" font-size="22" font-weight="700" text-anchor="start">2</text>
+<text x="310" y="125" fill="#165c9a" font-size="23" font-weight="700" text-anchor="start">Calvin</text>
+<text x="310" y="155" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">May 1990  ·  II</text>
+<text x="536" y="125" fill="#384f64" font-size="22" font-weight="700" text-anchor="start">3</text>
+<text x="564" y="125" fill="#a53522" font-size="23" font-weight="700" text-anchor="start">Gustavus</text>
+<text x="564" y="155" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">May 1998  ·  III</text>
+<text x="790" y="125" fill="#384f64" font-size="22" font-weight="700" text-anchor="start">4</text>
+<text x="818" y="125" fill="#165c9a" font-size="23" font-weight="700" text-anchor="start">Cromwell</text>
+<text x="818" y="155" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">May 2017  ·  I</text>
+<path d="M28 179H1030M28 585H1030" stroke="#d0d9df" stroke-width="2"/>
+<text x="28" y="219" fill="#384f64" font-size="19" font-weight="600" text-anchor="start">Use the signs of</text>
+<text x="438" y="219" fill="#132a44" font-size="20" font-weight="700" text-anchor="middle">Sheet 3</text>
+<text x="839" y="219" fill="#132a44" font-size="20" font-weight="700" text-anchor="middle">Sheet 4</text>
+<text x="28" y="282" fill="#132a44" font-size="22" font-weight="700" text-anchor="start">May 2017</text>
+<text x="28" y="312" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">Cited in the pair</text>
+<text x="28" y="344" fill="#165c9a" font-size="19" font-weight="700" text-anchor="start">One row</text>
+<rect x="249" y="240" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="274" y="282" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">;</text>
+<text x="298" y="281" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Gustavus</text>
+<rect x="439" y="240" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="464" y="282" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">!</text>
+<text x="488" y="281" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Luther</text>
+<rect x="249" y="309" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="274" y="351" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">#</text>
+<text x="298" y="350" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Calvin</text>
+<rect x="439" y="309" width="187" height="66" rx="4" fill="#e0eefb"/>
+<path transform="translate(464 342)" d="M0 -14L3 -4L14 -4L5 2L9 13L0 6L-9 13L-5 2L-14 -4L-3 -4Z" fill="#132a44"/>
+<text x="488" y="350" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Cromwell</text>
+<rect x="649" y="240" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="674" y="282" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">#</text>
+<text x="698" y="281" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Calvin</text>
+<rect x="839" y="240" width="187" height="66" rx="4" fill="#e0eefb"/>
+<path transform="translate(864 273)" d="M0 -14L3 -4L14 -4L5 2L9 13L0 6L-9 13L-5 2L-14 -4L-3 -4Z" fill="#132a44"/>
+<text x="888" y="281" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Cromwell</text>
+<rect x="649" y="309" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="674" y="351" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">;</text>
+<text x="698" y="350" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Gustavus</text>
+<rect x="839" y="309" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="864" y="351" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">!</text>
+<text x="888" y="350" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Luther</text>
+<text x="28" y="452" fill="#132a44" font-size="22" font-weight="700" text-anchor="start">October 2017</text>
+<text x="28" y="482" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">Submission page</text>
+<text x="28" y="514" fill="#165c9a" font-size="19" font-weight="700" text-anchor="start">One column</text>
+<rect x="249" y="410" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="274" y="452" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">;</text>
+<text x="298" y="451" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Calvin</text>
+<rect x="439" y="410" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="464" y="452" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">!</text>
+<text x="488" y="451" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Gustavus</text>
+<rect x="249" y="479" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="274" y="521" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">#</text>
+<text x="298" y="520" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Cromwell</text>
+<rect x="439" y="479" width="187" height="66" rx="4" fill="#faefe8"/>
+<path transform="translate(464 512)" d="M0 -14L3 -4L14 -4L5 2L9 13L0 6L-9 13L-5 2L-14 -4L-3 -4Z" fill="#132a44"/>
+<text x="488" y="520" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Luther</text>
+<rect x="649" y="410" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="674" y="452" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">#</text>
+<text x="698" y="451" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Cromwell</text>
+<rect x="839" y="410" width="187" height="66" rx="4" fill="#faefe8"/>
+<path transform="translate(864 443)" d="M0 -14L3 -4L14 -4L5 2L9 13L0 6L-9 13L-5 2L-14 -4L-3 -4Z" fill="#132a44"/>
+<text x="888" y="451" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Luther</text>
+<rect x="649" y="479" width="187" height="66" rx="4" fill="#e0eefb"/>
+<text x="674" y="521" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">;</text>
+<text x="698" y="520" fill="#165c9a" font-size="21" font-weight="600" text-anchor="start">Calvin</text>
+<rect x="839" y="479" width="187" height="66" rx="4" fill="#faefe8"/>
+<text x="864" y="521" fill="#132a44" font-size="29" font-weight="700" text-anchor="middle">!</text>
+<text x="888" y="520" fill="#a53522" font-size="21" font-weight="600" text-anchor="start">Gustavus</text>
+<text x="28" y="620" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">The printed signs on sheets 3 and 4 are all blue. The names shown beside them here are inferred.</text>
+<text x="28" y="649" fill="#384f64" font-size="18" font-weight="400" text-anchor="start">The two rows of signs trade places from sheet 3 to sheet 4. Neither reading fixes a permanent pairing.</text>
+</g></svg>

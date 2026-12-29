@@ -1,0 +1,43 @@
+# Two words for the same blow
+
+At the foot of [119.1](http://www.maydaymystery.org/mayday/offsite/letter06252023/001.JPG), June 2023, Margaret is ordered to **“strike at the kairotic moment.”** Then comes an odd afterthought about **surviving** the strike. She is the one who is supposed to give it.
+
+One half of the expression would be easy to explain. [W095, June 14, 2000](http://www.maydaymystery.org/mayday/texts/freaks100.html), actually tells Bryan Hance to search for **kairotic moment** and recommends [a definition preserved four days later](https://web.archive.org/web/20000618095628/http://www.csl.edu/JFJAddrs.htm). It is a favorable or appointed time. This is the sole exact match to those two words in the [419 archive texts checked here](echoes.md). The definition gives us an occasion to act. It does not supply a weapon or risk of death.
+
+**Now read the next line of a play and the next page of a dictionary.** Both are independently specified in the pictures.
+
+## An arrow, an answer and an excuse
+
+1. On [112.1](http://www.maydaymystery.org/mayday/offsite/21-aug23_001.jpg), August 23, 2021, the red arrows at the top show *καίριος* and **727**. The one at the bottom singles out **Aesch. Ag. 1343**. On [112.2](http://www.maydaymystery.org/mayday/offsite/21-aug23_002.jpg) the next number **728** is underlined. [The original investigator identified the dictionary and the king’s cry](../chapters/levels.md#the-type-left-around-the-edges). [Open the bottom of Liddell and Scott 727](https://archive.org/download/greekenglishlexi00lidd_0/page/727.jpg). This first sense concerns a vital **place**, including the place where someone is struck.
+2. At [*Agamemnon* 1343](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.perseus-grc2/card%3A1343/) the king cries out from inside. He has received a mortal blow, **καιρίαν πληγήν**. Turn one line further, to [1344](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.perseus-grc2/card%3A1344/). The chorus asks who is crying out, mortally wounded. The adjective is now an adverb, **καιρίως**.
+3. On [728, upper left](https://archive.org/download/greekenglishlexi00lidd_0/page/728.jpg) the entry continues with time and opportunity. Read its final subdivision, **IV**, just above καιρολουσία. It prints **exactly this adverb**. The first example is Clytemnestra’s explanation after the killing, [1372](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.perseus-grc2/card%3A1372/). What she said before **suited the occasion**, and now she can contradict it. The last line comes back to **1344**, quoting two words from the chorus, under **mortally**. The two senses appear in the order of Margaret's opportunity and the warning about survival.
+4. Is any other instance in this play competing for that pairing? I checked the verse lines in [Perseus’s Greek text](https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg005/tlg0085.tlg005.perseus-grc2.xml). **1344 and 1372 are the only occurrences of καιρίως.** Elsewhere there is a noun, a negative form, and four forms of the adjective. Several concern wounds. The dictionary even has **1122** under **II**, for an exact or fatal moment. It explicitly marks a textual restoration there. See [Dindorf’s text](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.dindorf1882-grc2%3A1114/).
+
+There is a useful qualification in translation. Compare the [chorus in Smyth](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.perseus-eng3/card%3A1344/) with Clytemnestra in [Swanwick](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.swanwick1886-eng2/card%3A1372/) and [Smyth](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0085.tlg005.perseus-eng3/card%3A1372/). For the latter the point can be **expediency**. The queen continues by explaining how to trap someone who seems a friend. On the following sheet of 2023, [119.2](http://www.maydaymystery.org/mayday/offsite/letter06252023/002.JPG), some invitations to dinner are bait. In the [story actually named there](../chapters/banquet.md#two-more-dinners) the host stages his own funeral. It takes no borrowing from Aeschylus to construct a deceptive dinner.
+
+The case is strongest for a writer who knew the **two senses**. Both are in the book, and the king has his own arrow in 2021. We cannot tell that the author read to line 1372 or meant to assign the part of the queen to Margaret. The speaker, victim, weapon and situation differ. [The paired reversals from 2022](tracks.md) account for the wording about survival especially well. The dictionary explains why the **timing** can be put in the same word as a **fatality**.
+
+## What is actually visible?
+
+The **1343** citation is exposed. Neither of the two **adverb** examples is readable on the 2021 sheet. I checked which text would be covered, using only the narrow bands still visible at the top and bottom of each original image. A useful way to check without any software is to compare the beginning and end of the lines in the outer strips, including the column breaks, and follow the entry down the left column on the second page.
+
+| Reference box on the 1889 pages | Position on the 1,200 × 1,553 notices, pixels from the upper left | What the notice shows |
+|---|---|---|
+| [727](https://archive.org/download/greekenglishlexi00lidd_0/page/727.jpg), 1343 | x 718–821, y 1,487–1,505 | The tip of the arrow at about (735, 1,503) is at *Aesch.* on [112.1](http://www.maydaymystery.org/mayday/offsite/21-aug23_001.jpg). |
+| [728](https://archive.org/download/greekenglishlexi00lidd_0/page/728.jpg), 1122 | x 444–555, y 269–287 | Covered on [112.2](http://www.maydaymystery.org/mayday/offsite/21-aug23_002.jpg). |
+| Same entry, 1372 | x 150–263, y 353–371 | Covered. |
+| Same entry, 1344 | x 189–305, y 388–406 | Covered. |
+
+The small boxes are hand measurements of the **references**, followed by projection. They do not mark hidden marks made by the author. Compare [1883](https://archive.org/download/greekenglishlexi00lidd_1/page/n749.jpg) and [1897](https://archive.org/download/greekenglishlexi00lidd_2/page/728.jpg). Each has the same pair in subdivision IV. At this resolution I would identify the setting of the type and leave open the specific volume used.
+
+### How to reproduce it
+
+```
+python3 comparative/blow.py /tmp/mayday-lexicon --download --out /tmp/blow.tsv
+python3 comparative/blow.py /tmp/mayday-lexicon --scale 1 --out /tmp/blow-small.tsv
+```
+
+* [Code](blow.py) and [file names, URLs and hashes](blow-inputs.tsv). With the two advertisements in a local copy of the archive add `--archive .research` to both commands. The Greek line count uses only *l* elements, ignoring accents, with the [Perseus Digital Library](https://www.perseus.tufts.edu/) text of Aeschylus, *Agamemnon*, H. W. Smyth, vol. II, 1926, [PerseusDL file](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0085/tlg005/tlg0085.tlg005.perseus-grc2.xml). This is a reading of that edition.
+* [Image results](blow.tsv). I used OpenCV 5.1.0 and NumPy 2.5.5. For each advertisement, take only the top 102 rows and the part below the white text panel, from row 1468 or 1454. Compare them to the outer 10.8% and 10.9% of each dictionary page, at a nominal dictionary width of 1,085 ad pixels, enlarging both by 1.6 for detection. Use mutual SIFT neighbors with distance less than 77% of the next choice in the source. Fit one affine map per comparison by RANSAC and count pairs within three notice pixels. The scores count image features, many on the same character.
+* All **12** corresponding pages across six scans give **178–613** such pairs each. All **20** others, swapping the two or trying [724](https://archive.org/download/greekenglishlexi00lidd_1/page/n745.jpg), [725](https://archive.org/download/greekenglishlexi00lidd_1/page/n746.jpg), [726](https://archive.org/download/greekenglishlexi00lidd_1/page/n747.jpg) and [729](https://archive.org/download/greekenglishlexi00lidd_1/page/n750.jpg), give **8–22**. On 1889 the top and bottom counts are **85 and 220**, then **100 and 396**. Median errors among the retained pairs are 0.75 and 0.71 pixels.
+* [Without enlargement](blow-small.tsv) the ranges still separate, **85–326** and **7–12**. But three of the six fits to page 728 then have no supporting points in the upper band. On 1889 the projected 1344 box shifts about four pixels left and eleven down. The arrow on 727 stays put. This is why I would trust the attribution and the covered status much more than precision within the white panel.
