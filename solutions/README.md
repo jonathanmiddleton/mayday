@@ -1,15 +1,15 @@
 # Individual solutions
 
-278 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+290 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 48 | A public contributor already gave this answer. This file checks it. |
-| Extension | 120 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 31 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 79 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
+| Extension | 125 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 34 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 81 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -176,6 +176,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1999-04-16 | [Which airmail label covers part of the chart?](1999/1999-04-16-airmail-label.md) | Partial | Extension |
 | 1999-04-16 | [Which exact chart was copied into the envelope?](1999/1999-04-16-alaska.md) | Verified | Extension |
 | 1999-04-16 | [Did the chart and ticket arrive after May Day?](1999/1999-04-16-april-letter.md) | Conditional | Correction |
+| 1999-04-16 | [When is the Great Game finished?](1999/1999-04-16-great-game.md) | Interpretation | Extension |
 | 1999-04-16 | [What are the two stamps on the April letter?](1999/1999-04-16-pacific.md) | Verified | Prior answer |
 | 1999-04-16 | [What does the word across the ticket mean?](1999/1999-04-16-proeftyd.md) | Verified | Prior answer |
 | 1999-04-16 | [How close are the two numbers on the tickets?](1999/1999-04-16-two-tickets.md) | Verified | Prior answer |
@@ -214,6 +215,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
 | 2000-02-23 | [What let Hance date the undated sword clipping?](2000/2000-02-23-box-pair.md) | Verified | Prior answer |
+| 2000-02-23 | [What verb is missing from the back of the dark photograph?](2000/2000-02-23-door-verb.md) | Verified | Extension |
+| 2000-02-23 | [Does the blue slip splice two quotations from Matthew 24?](2000/2000-02-23-endurance.md) | Verified | Correction |
 | 2000-02-23 | [Which series and print run supplied the dollar in the box?](2000/2000-02-23-series.md) | Verified | Extension |
 | 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | No earlier match found |
 | 2000-03-19 | [Why do all four red triangles give 95 and 110?](2000/2000-03-19-red-triangles.md) | Verified | Extension |
@@ -268,6 +271,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
 | 2000-10-21 | [Why does a message about delayed clues cite Romans 8:29?](2000/2000-10-21-calling.md) | Interpretation | Extension |
 | 2000-10-21 | [Where does the distinction between being on and off the Bus come from?](2000/2000-10-21-whose-bus.md) | Partial | Extension |
+| 2000-11-29 | [Did anyone carry out the two sorts proposed to Repubgirl?](2000/2000-11-29-two-sorts.md) | Verified | Prior answer |
 | 2000-12-05 | [Which older advertisement supplies the promised ladder?](2000/2000-12-05-jacob.md) | Verified | Prior answer |
 | 2000-12-05 | [What connects Jacob’s ladder to the wedding in the next day’s ad?](2000/2000-12-05-ladder-wedding.md) | Verified | No earlier match found |
 | 2000-12-06 | [How often does the English phrase by the arrow occur?](2000/2000-12-06-count-cana.md) | Verified | Correction |
@@ -280,9 +284,15 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2001-02-14 | [Where does the hint about a smaller magnitude lead?](2001/2001-02-14-de-morgan.md) | Verified | Extension |
+| 2001-02-14 | [Was the request for a Scripture spreadsheet sent in 2000?](2001/2001-02-14-february-request.md) | Verified | Correction |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
 | 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
+| 2001-10-19 | [Why is Matthew numbered 59 in Jessica’s list?](2001/2001-10-19-book-order.md) | Verified | Extension |
+| 2001-10-19 | [How soon after the request was the Bible workbook created?](2001/2001-10-19-start-date.md) | Verified | No earlier match found |
+| 2001-10-31 | [Does the writer expect reason to solve the puzzle?](2001/2001-10-31-grace.md) | Verified | Prior answer |
+| 2001-10-31 | [Where does the new hint lead in Jessica’s Bible list?](2001/2001-10-31-parable.md) | Interpretation | Extension |
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
 | 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |
 
@@ -291,6 +301,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
+| 2002-10-03 | [Which photograph returned beside a hidden door in October 2002?](2002/2002-10-03-allen-keys.md) | Verified | Correction |
 | 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
 
 ## 2003
@@ -456,6 +467,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2026-02-08 | [Which two characters have exactly the same 25 dates?](2026/2026-02-08-bishops.md) | Verified | Extension |
+| 2026-02-08 | [Who previously reported on the progress of a reader?](2026/2026-02-08-sundry.md) | Verified | No earlier match found |
 | 2026-05-01 | [Who are the two points A and B?](2026/2026-05-01-calvin-luther.md) | Verified | No earlier match found |
 | 2026-05-01 | [Why travel with Guillaume Le Testu?](2026/2026-05-01-drake-le-testu.md) | Verified | No earlier match found |
 | 2026-05-01 | [Which ship is beneath the colored sphere?](2026/2026-05-01-golden-hind.md) | Verified | No earlier match found |

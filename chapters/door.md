@@ -4,6 +4,8 @@ A message signed [The Orphanage](http://www.maydaymystery.org/mayday/texts/hance
 
 The shortest answer I now see is **the blind prophet who hears a disguised visitor at the door and bids her come in**. The first numbered biblical quotation above Hamlet on the requested edge comes from his speech. See [the invitation and its two independent points of entry](threshold.md) and [the two wives](visitors.md). The longer route below was found first. It leads to a second invitation with an unusually close parallel to the first.
 
+The mail also contains [a dark photograph of a door](mirror.md) with a passage about seeing on the back. The first word has been left out.
+
 ## From the clock to the door
 
 1. The [preceding message](http://www.maydaymystery.org/mayday/texts/hance.html) explains what the writer means by *littoral*. Start at the edges and work inward. It says someone might see an empty hall on June 25 while the entire assembly was in session.

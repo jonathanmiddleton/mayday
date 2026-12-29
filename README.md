@@ -2,6 +2,12 @@
 
 An investigation of the notices published in the *Arizona Daily Wildcat* and the later packages preserved by [Bryan Hance](http://www.maydaymystery.org/mayday/). This is an independent research record. It distinguishes answers that can be checked exactly from interpretations of the work as a whole.
 
+## What does a solution mean here?
+
+[When is the Game over?](chapters/game.md) The writers recommend two books in which learning to read signs changes what a person can do. [One reader did both assignments](chapters/workbooks.md). Her files and the reply to her work distinguish explaining a puzzle, being changed by the experience and seeing the whole project completed. In one of the actual packages, [a photograph of a door](chapters/mirror.md) has a line about seeing in a riddle on the back. One word has been cut from the start. It means **we see**.
+
+Read the [independent conclusion](comparative/report.md) alongside [the original tests](comparative/results.md). The evidence for an invitation to a religious fellowship is stronger than the evidence that readers joined an organization.
+
 ## Try a solution in five minutes
 
 Open [May 1, 2000](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg) and [the 48 links Hance had posted in April](https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html). The **right edge** of the ad takes links 1, 5, 9, 13 and so on. The **left edge**, from the bottom, takes 48, 43, 38, 33 and so on. This gives **18 dates out of 18**, including both repetitions. Removing those links gives the first ten dates in the roster under Luther. Follow [the full check and its two exceptions](chapters/margins.md) or open the [interactive walkthrough](explore/may-2000.html) locally. This is the strongest evidence I have found that the reader's own work became part of a later puzzle.

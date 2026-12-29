@@ -30,6 +30,11 @@ def scan(path):
             anchors.add(s)
         elif token.type == 'inline':
             for t in token.children:
+                # The generated prior-work indexes use explicit question anchors.
+                if t.type == 'html_inline':
+                    anchor = re.fullmatch(r'<a id="([\w.-]+)">', t.content)
+                    if anchor:
+                        anchors.add(anchor[1])
                 if t.type in ('link_open', 'image'):
                     links.append(t.attrGet('src' if t.type == 'image' else 'href'))
     return anchors, links
