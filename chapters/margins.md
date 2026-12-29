@@ -4,6 +4,8 @@ Open the [May 1, 2000 ad](http://www.maydaymystery.org/mayday/offsite/00-may1.jp
 
 Move four links down the list. May 1, 1986. Move another four. January 20, 1988. **Keep doing this and you get the entire right margin.** On the left side start at the bottom with the last link on Hance's page. Move up five at a time.
 
+A [message dated April 29](http://www.maydaymystery.org/mayday/texts/freaks94.html) actually says the work of Hance and his readers had led to a change of format, then singles out the edges. [The questions put to Carlos](dialogue.md) followed in September.
+
 All **18** dates match. There is a reason that two dates occur on both sides. The two counts cross twice.
 
 [Step through the count in your browser](../explore/may-2000.html) by opening the file locally. Try the older index and the two omissions, then switch to the roster to see the first miss.

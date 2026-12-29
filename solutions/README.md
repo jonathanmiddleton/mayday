@@ -1,15 +1,15 @@
 # Individual solutions
 
-290 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+293 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 125 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 127 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 34 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 81 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -146,6 +146,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1996-05-01 | [Why is one South African mark round and the other rectangular?](1996/1996-05-01-frank.md) | Partial | No earlier match found |
 | 1996-05-01 | [Is the background above Cromwell a Greek Bible?](1996/1996-05-01-slavonic.md) | Verified | Correction |
 | 1996-05-01 | [Which text is behind the lower right of the cross?](1996/1996-05-01-tibetan.md) | Verified | Extension |
+| 1996-12-04 | [What does Socrates ask after the line about how to live?](1996/1996-12-04-eyes.md) | Verified | Extension |
 | 1996-12-04 | [Where does the German physics citation lead in the next issue?](1996/1996-12-04-next-volume.md) | Verified | Extension |
 
 ## 1997
@@ -456,6 +457,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | No earlier match found |
+| 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
+| 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | No earlier match found |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Conditional | No earlier match found |
