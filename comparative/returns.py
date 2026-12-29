@@ -1,6 +1,7 @@
 """Check the transcription and reproduce the post-test date study. Python 3.10+."""
 from collections import Counter
 from datetime import date
+from itertools import combinations
 from statistics import median
 import re
 
@@ -179,5 +180,33 @@ def study(dates, data):
             print(k, sorted(j for i, j in q if i == k))
 
 
+def coverage(dates, data):
+    """Post-test comparison to the public seven, see other-readings.md."""
+    q = links(data)
+    print("\nFirst and last source, total links, links to 25 and 84")
+    for a, b in [(26, 101), (85, 101), (102, 109), (110, 117), (118, 129)]:
+        counts = Counter(j for i, j in q if a <= i <= b)
+        print(a, b, sum(counts.values()), counts[25], counts[84])
+    seven = {118, 120, 121, 122, 124, 127, 128}
+    levels = {i for i, j in q if i >= 118 and j == 25}
+    # Each full date here carries a visible Roman numeral.
+    if levels != {119, 123, 129}:
+        raise ValueError("Recheck which printed dates cite a level")
+    portrait = {126}  # visual evidence on sheet three, no full date
+    print("Cutoff, test, cases present, misses in same mix, sets with that mix")
+    for end in (128, 129):
+        pool = {i for i in dates if 118 <= i <= end}
+
+        def mix(ids):
+            return Counter(dates[i].month for i in ids)
+
+        same = [s for s in combinations(sorted(pool), len(seven)) if mix(s) == mix(seven)]
+        for test, present in [("P21", levels | portrait), ("P22", levels)]:
+            hits = pool & present
+            print(end, test, sorted(hits), sum(hits.isdisjoint(s) for s in same), len(same))
+
+
 if __name__ == "__main__":
-    study(*ledger())
+    records = ledger()
+    study(*records)
+    coverage(*records)
