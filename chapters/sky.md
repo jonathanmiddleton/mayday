@@ -59,3 +59,5 @@ The sky above the table is quite precise. I measured 21 star positions in the or
 Why put a returning comet here? In the March 1993 diagram, one of four Russian words is **память**, memory. Above the chart [Aaron identified](http://www.maydaymystery.org/mayday/texts/24-dec7.html) [James 1:17](https://biblehub.com/text/james/1-17.htm), the Father of lights, unchanged amid shifting shadows. Below, the White Queen of [*Through the Looking-Glass*, chapter V](https://www.gutenberg.org/files/12/12-h/12-h.htm) remembers the future. An almanac does just that. It can tell us when to look for the return of something we last saw long ago.
 
 There is a further test of the 1989 angles. [A drawing labelled with two reformers' names](projection.md) gives one striking match and one clear miss.
+
+Another [partially clipped illustration in 1991](sights.md) once came with a complete problem about finding latitude at local noon. That ship gets as far as **44.79° N**. The star in the **1992** table supplies an independent check on whether a single voyage can be read straight from these figures.

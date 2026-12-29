@@ -17,6 +17,8 @@ An investigation of the notices published in the *Arizona Daily Wildcat* and the
 | Question | What to test |
 | --- | --- |
 | [When is the 1989 appointment?](chapters/sky.md) | Four printed angles give one matching midnight in the advertised year. The printed Julian date falls a day later. |
+| [What follows the builders in December 1991?](chapters/mason.md) | The author of the equation right under the Greek has a particularly apt name. |
+| [Where is gamma?](chapters/gamma.md) | A missing caption distinguishes a measured angle from the direction of its arrow. Compare the [three navigation exercises](chapters/sights.md) in 1991 and 1992. |
 | [What time does the December 2004 wheel show?](chapters/wheel.md) | One whole hour in two centuries fits all ten bodies. The house divisions also suggest a city. |
 | [What survives the destruction of a square?](chapters/winter.md) | Earlier readers found the full square. Seven interior clues of a later notice let us recover the whole thing independently. |
 | [Why four names with five numbers?](chapters/graph.md) | Trace ten vertices and ask how many colors are needed for the lines. |

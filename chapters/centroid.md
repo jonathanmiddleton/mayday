@@ -10,6 +10,8 @@ Start below the wheel in [Winter 1999](http://www.maydaymystery.org/mayday/offsi
 
 The three verbal matches identify a source with high confidence. The article explicitly mentions triangles, a possible fourth connection to the three places at β. The article gives no procedure for turning a place into a point on an integer lattice.
 
+There is [a second printed source for the center of gravity](mason.md). The 1991 block is figure 8.2-8 in a book that explains just below the picture that all four space diagonals meet at that point.
+
 ## What the answer of 19 means
 
 Replace each coordinate by its remainder on division by three. That leaves 27 types, from 000 to 222. To get an integer average in any one coordinate the three remainders must be **all equal or all different**. Apply this test separately in x, y and z.

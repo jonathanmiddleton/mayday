@@ -1,15 +1,15 @@
 # Individual solutions
 
-129 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+150 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 21 | A public contributor already gave this answer. This file checks it. |
-| Extension | 55 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 18 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 35 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 24 | A public contributor already gave this answer. This file checks it. |
+| Extension | 62 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 20 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 44 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -58,7 +58,11 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1990-05-01 | [What completes the Latin immediately after the conditions on withdrawal?](1990/1990-05-01-deposit.md) | Verified | Extension |
+| 1990-05-01 | [What distance is indicated by the line from the hexagon?](1990/1990-05-01-distance.md) | Verified | No earlier match found |
+| 1990-05-01 | [Is box 5000 a temple plan?](1990/1990-05-01-drum.md) | Refuted | Correction |
+| 1990-05-01 | [What angle is doubled in box 2500?](1990/1990-05-01-optics.md) | Verified | Prior answer |
 | 1990-05-01 | [Which of the four items numbered 3 does the left edge cite?](1990/1990-05-01-photographs.md) | Verified | Extension |
+| 1990-05-01 | [What do the eight large numbers around the dial measure?](1990/1990-05-01-slide.md) | Verified | Extension |
 
 ## 1991
 
@@ -67,13 +71,27 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1991-01-16 | [Does the Stateside clearing line match Dallas?](1991/1991-01-16-clearing.md) | Conditional | Correction |
 | 1991-01-16 | [What preceded KfW at the Berlin address?](1991/1991-01-16-predecessor.md) | Verified | Extension |
 | 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
+| 1991-05-01 | [Where is the ship in the original exercise?](1991/1991-05-01-ship.md) | Verified | No earlier match found |
+| 1991-05-01 | [Which two objects are plotted beside Luther?](1991/1991-05-01-suns.md) | Verified | Extension |
+| 1991-12-04 | [Why is there an asterisk at the lower limit of the inner sum?](1991/1991-12-04-asterisk.md) | Verified | No earlier match found |
+| 1991-12-04 | [Does the next number in radians point to the tip of the arc?](1991/1991-12-04-clock.md) | Conditional | Extension |
 | 1991-12-04 | [What does the Greek immediately below the cube leave out?](1991/1991-12-04-corner.md) | Verified | Prior answer |
+| 1991-12-04 | [Who wrote the formula immediately below the builders?](1991/1991-12-04-formula.md) | Verified | No earlier match found |
+| 1991-12-04 | [Where is γ, and what is its measure?](1991/1991-12-04-gamma.md) | Verified | No earlier match found |
+| 1991-12-04 | [Which book supplies the altered Leitmotiv?](1991/1991-12-04-motto.md) | Verified | Prior answer |
+| 1991-12-04 | [What number follows Winthrop?](1991/1991-12-04-next.md) | Verified | Prior answer |
+| 1991-12-04 | [How many square roots bring the separate boxed number near π/2?](1991/1991-12-04-roots.md) | Verified | Correction |
+| 1991-12-04 | [What does the shaded block labelled a, b, c depict?](1991/1991-12-04-solid.md) | Verified | Extension |
+| 1991-12-04 | [What changes at Winthrop if the numbers are cube volumes?](1991/1991-12-04-volumes.md) | Conditional | Extension |
 
 ## 1992
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1992-05-01 | [What does the last sentence tell the bondholders to consult?](1992/1992-05-01-bond.md) | Verified | Extension |
+| 1992-05-01 | [From which direction does the diagram measure azimuth?](1992/1992-05-01-horizon.md) | Verified | No earlier match found |
+| 1992-05-01 | [Could that star sight come from any northern label on the page?](1992/1992-05-01-latitude.md) | Refuted | No earlier match found |
+| 1992-05-01 | [What observation gave the table ending in 27°46.3′?](1992/1992-05-01-star.md) | Verified | No earlier match found |
 | 1992-09-02 | [Which date is actually printed on the September 1992 paper?](1992/1992-09-02-september-day.md) | Verified | Correction |
 | 1992-12-02 | [Which of three December 1992 dates is the newspaper date?](1992/1992-12-02-december-day.md) | Partial | Extension |
 
@@ -112,6 +130,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
 | 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
 | 1999-12-01 | [What does θ have in common with χ and ע?](1999/1999-12-01-article.md) | Verified | Extension |
 | 1999-12-01 | [What 1996 work by Shimomura contains the Swiss address?](1999/1999-12-01-berne.md) | Verified | Extension |
@@ -137,6 +156,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [Where could the reader put the fulcrum?](2000/2000-01-23-lever.md) | Partial | Extension |
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
+| 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
 | 2000-12-06 | [Can the lower Hebrew caption be assigned to only one verse?](2000/2000-12-06-many-waters.md) | Verified | Extension |
 | 2000-12-06 | [Which verse supplies the people eating, drinking and rejoicing?](2000/2000-12-06-many.md) | Verified | Correction |
@@ -282,6 +302,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2023-05-01 | [Where is the blue face for December 2, 2022?](2023/2023-05-01-dispatch.md) | Verified | Prior answer |
 | 2023-06-25 | [Can we predict the colors of the three undated dots?](2023/2023-06-25-three-colors.md) | Conditional | No earlier match found |
 | 2023-06-25 | [Does the icosahedron force a unique back?](2023/2023-06-25-unseen-dots.md) | Conditional | No earlier match found |
+| 2023-06-25 | [Was the zeta in the December 1991 illustration part of the original diagram?](2023/2023-06-25-zeta.md) | Verified | Extension |
 
 ## 2024
 
