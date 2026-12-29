@@ -1,0 +1,93 @@
+edition	books	unit	total	test	hits	locations
+deu1912	66	verse	31102	glass	7	JOB 28:17 | PRO 23:31 | MAT 26:7 | MAR 14:3 | LUK 7:37 | REV 21:18 | REV 21:21
+deu1912	66	verse	31102	glass gold	3	JOB 28:17 | REV 21:18 | REV 21:21
+deu1912	66	verse	31102	mole	2	LEV 11:30 | ISA 2:20
+deu1912	66	verse	31102	mole gold silver	1	ISA 2:20
+deu1912	66	verse	31102	eagle	34	EXO 19:4 | LEV 11:13 | DEU 14:12 | DEU 28:49 | DEU 32:11 | 2SA 1:23 | JOB 9:26 | JOB 28:7 | JOB 39:27 | PSA 103:5 | PRO 23:5 | PRO 30:17 | PRO 30:19 | ISA 40:31 | ISA 46:11 | JER 4:13 | JER 48:40 | JER 49:16 | JER 49:22 | LAM 4:19 | EZE 1:10 | EZE 10:14 | EZE 17:3 | EZE 17:7 | DAN 4:33 | DAN 7:4 | HOS 8:1 | OBA 1:4 | MIC 1:16 | HAB 1:8 | MAT 24:28 | LUK 17:37 | REV 4:7 | REV 12:14
+deu1912	66	chapter	1189	eagle gold silver	4	JOB 28 | ISA 40 | ISA 46 | HOS 8
+deu1912	66	chapter	1189	eagle gold silver wisdom	1	JOB 28
+deu1912	66	chapter	1189	eagle gold silver wisdom glass	1	JOB 28
+deu1912	66	chapter	1189	eagle gold silver wisdom love	0	-
+deu1912	66	chapter	1189	eagle mole	1	LEV 11
+deu1912	66	chapter	1189	bird gold silver wisdom	2	JOB 28 | DAN 2
+deu1912	66	chapter	1189	gold silver wisdom	20	EXO 31 | EXO 35 | EXO 36 | 1KI 7 | 1KI 10 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 105 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | ECC 2 | JER 10 | EZE 28 | DAN 2 | DAN 5 | 1CO 3
+deu1912	66	chapter	1189	gold silver bowl	2	EXO 25 | NUM 7
+grcbrent	52	verse	28597	glass	1	JOB 28:17
+grcbrent	52	verse	28597	glass gold	1	JOB 28:17
+grcbrent	52	verse	28597	mirror	2	WIS 7:26 | SIR 12:11
+grcbrent	52	verse	28597	trace	4	JOB 5:9 | JOB 9:10 | JOB 34:24 | PRM 1:6
+grcbrent	52	verse	28597	eagle	26	EXO 19:4 | LEV 11:13 | DEU 14:12 | DEU 28:49 | DEU 32:11 | 2SA 1:23 | JOB 9:26 | JOB 39:27 | PSA 102:5 | PRO 23:5 | PRO 24:22e | PRO 24:37 | PRO 24:39 | ISA 40:31 | JER 4:13 | JER 30:10 | JER 30:16 | LAM 4:19 | EZE 1:10 | EZE 17:3 | EZE 17:7 | HOS 8:1 | OBA 1:4 | MIC 1:16 | HAB 1:8 | DNG 7:4
+grcbrent	52	chapter	1103	eagle gold silver	2	LAM 4 | HOS 8
+grcbrent	52	chapter	1103	eagle gold silver wisdom	0	-
+grcbrent	52	chapter	1103	eagle gold silver wisdom glass	0	-
+grcbrent	52	chapter	1103	gold silver wisdom	26	EXO 31 | EXO 35 | 1CH 22 | 1CH 28 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 104 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | PRO 22 | ECC 2 | JER 10 | JDT 8 | WIS 7 | SIR 40 | SIR 51 | BAR 3 | 2MA 2 | 1ES 4 | 1ES 8 | DNG 2 | DNG 5
+grcsbl	27	verse	7939	glass	4	REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+grcsbl	27	verse	7939	glass gold	2	REV 21:18 | REV 21:21
+grcsbl	27	verse	7939	mirror	2	1CO 13:12 | JAM 1:23
+grcsbl	27	verse	7939	trace	2	ROM 11:33 | EPH 3:8
+grcsbl	27	verse	7939	eagle	5	MAT 24:28 | LUK 17:37 | REV 4:7 | REV 8:13 | REV 12:14
+grcsbl	27	chapter	260	eagle gold silver	0	-
+grcsbl	27	chapter	260	eagle gold silver wisdom	0	-
+grcsbl	27	chapter	260	eagle gold silver wisdom glass	0	-
+grcsbl	27	chapter	260	gold silver wisdom	1	1CO 3
+grcbyz	27	verse	7958	glass	4	REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+grcbyz	27	verse	7958	glass gold	2	REV 21:18 | REV 21:21
+grcbyz	27	verse	7958	mirror	2	1CO 13:12 | JAM 1:23
+grcbyz	27	verse	7958	trace	2	ROM 11:33 | EPH 3:8
+grcbyz	27	verse	7958	eagle	5	MAT 24:28 | LUK 17:37 | REV 4:7 | REV 8:13 | REV 12:14
+grcbyz	27	chapter	260	eagle gold silver	0	-
+grcbyz	27	chapter	260	eagle gold silver wisdom	0	-
+grcbyz	27	chapter	260	eagle gold silver wisdom glass	0	-
+grcbyz	27	chapter	260	gold silver wisdom	1	1CO 3
+eng-asv	66	verse	31102	glass	5	JOB 28:17 | REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+eng-asv	66	verse	31102	glass gold	3	JOB 28:17 | REV 21:18 | REV 21:21
+eng-asv	66	verse	31102	mole	1	ISA 2:20
+eng-asv	66	verse	31102	mole gold silver	1	ISA 2:20
+eng-asv	66	verse	31102	eagle	33	EXO 19:4 | LEV 11:13 | DEU 14:12 | DEU 28:49 | DEU 32:11 | 2SA 1:23 | JOB 9:26 | JOB 39:27 | PSA 103:5 | PRO 23:5 | PRO 30:17 | PRO 30:19 | ISA 40:31 | JER 4:13 | JER 48:40 | JER 49:16 | JER 49:22 | LAM 4:19 | EZE 1:10 | EZE 10:14 | EZE 17:3 | EZE 17:7 | DAN 4:33 | DAN 7:4 | HOS 8:1 | OBA 1:4 | MIC 1:16 | HAB 1:8 | MAT 24:28 | LUK 17:37 | REV 4:7 | REV 8:13 | REV 12:14
+eng-asv	66	chapter	1189	eagle gold silver	2	ISA 40 | HOS 8
+eng-asv	66	chapter	1189	eagle gold silver wisdom	0	-
+eng-asv	66	chapter	1189	eagle gold silver wisdom glass	0	-
+eng-asv	66	chapter	1189	eagle gold silver wisdom love	0	-
+eng-asv	66	chapter	1189	eagle mole	0	-
+eng-asv	66	chapter	1189	bird gold silver wisdom	2	JOB 28 | DAN 2
+eng-asv	66	chapter	1189	gold silver wisdom	20	EXO 31 | EXO 35 | EXO 36 | 1KI 7 | 1KI 10 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 105 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | ECC 2 | JER 10 | EZE 28 | DAN 2 | DAN 5 | 1CO 3
+eng-asv	66	chapter	1189	gold silver bowl	10	EXO 25 | NUM 7 | 1KI 7 | 1CH 28 | EZR 1 | EZR 8 | ECC 12 | JER 52 | ZEC 9 | ZEC 14
+eng-kjv	80	verse	36822	glass	9	JOB 37:18 | ISA 3:23 | 1CO 13:12 | 2CO 3:18 | JAM 1:23 | REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+eng-kjv	80	verse	36822	glass gold	2	REV 21:18 | REV 21:21
+eng-kjv	80	verse	36822	mole	2	LEV 11:30 | ISA 2:20
+eng-kjv	80	verse	36822	mole gold silver	1	ISA 2:20
+eng-kjv	80	verse	36822	eagle	45	over 35
+eng-kjv	80	chapter	1362	eagle gold silver	2	ISA 40 | HOS 8
+eng-kjv	80	chapter	1362	eagle gold silver wisdom	0	-
+eng-kjv	80	chapter	1362	eagle gold silver wisdom glass	0	-
+eng-kjv	80	chapter	1362	eagle gold silver wisdom love	0	-
+eng-kjv	80	chapter	1362	eagle mole	1	LEV 11
+eng-kjv	80	chapter	1362	bird gold silver wisdom	3	JOB 28 | DAN 2 | BAR 3
+eng-kjv	80	chapter	1362	gold silver wisdom	28	EXO 31 | EXO 35 | EXO 36 | 1KI 7 | 1KI 10 | 1CH 22 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 105 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | ECC 2 | JER 10 | EZE 28 | DAN 2 | DAN 5 | JDT 8 | WIS 7 | SIR 40 | SIR 50 | BAR 3 | 1ES 4 | 1ES 8 | 1CO 3
+eng-kjv	80	chapter	1362	gold silver bowl	10	EXO 25 | NUM 7 | 1KI 7 | 2KI 12 | 2KI 25 | 1CH 28 | ECC 12 | JER 52 | ZEC 9 | ZEC 14
+engwebp	66	verse	31103	glass	5	JOB 28:17 | REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+engwebp	66	verse	31103	glass gold	3	JOB 28:17 | REV 21:18 | REV 21:21
+engwebp	66	verse	31103	mole	1	ISA 2:20
+engwebp	66	verse	31103	mole gold silver	1	ISA 2:20
+engwebp	66	verse	31103	eagle	30	EXO 19:4 | LEV 11:13 | DEU 14:12 | DEU 28:49 | DEU 32:11 | 2SA 1:23 | JOB 9:26 | JOB 39:27 | PSA 103:5 | PRO 23:5 | PRO 30:17 | PRO 30:19 | ISA 40:31 | JER 4:13 | JER 48:40 | JER 49:16 | JER 49:22 | LAM 4:19 | EZE 1:10 | EZE 10:14 | EZE 17:3 | EZE 17:7 | DAN 4:33 | DAN 7:4 | HOS 8:1 | OBA 1:4 | HAB 1:8 | REV 4:7 | REV 8:13 | REV 12:14
+engwebp	66	chapter	1189	eagle gold silver	2	ISA 40 | HOS 8
+engwebp	66	chapter	1189	eagle gold silver wisdom	0	-
+engwebp	66	chapter	1189	eagle gold silver wisdom glass	0	-
+engwebp	66	chapter	1189	eagle gold silver wisdom love	0	-
+engwebp	66	chapter	1189	eagle mole	0	-
+engwebp	66	chapter	1189	bird gold silver wisdom	2	JOB 28 | DAN 2
+engwebp	66	chapter	1189	gold silver wisdom	20	EXO 31 | EXO 35 | EXO 36 | 1KI 7 | 1KI 10 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 105 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | ECC 2 | JER 10 | EZE 28 | DAN 2 | DAN 5 | 1CO 3
+engwebp	66	chapter	1189	gold silver bowl	10	EXO 25 | NUM 7 | 1KI 7 | 1CH 28 | EZR 1 | EZR 8 | ECC 12 | JER 52 | ZEC 9 | ZEC 14
+engDRA	73	verse	35811	glass	8	PRO 23:31 | ISA 3:23 | 1CO 13:12 | JAM 1:23 | REV 4:6 | REV 15:2 | REV 21:18 | REV 21:21
+engDRA	73	verse	35811	glass gold	2	REV 21:18 | REV 21:21
+engDRA	73	verse	35811	mole	2	LEV 11:30 | ISA 2:20
+engDRA	73	verse	35811	mole gold silver	1	ISA 2:20
+engDRA	73	verse	35811	eagle	33	EXO 19:4 | LEV 11:13 | DEU 14:12 | DEU 28:49 | DEU 32:11 | 2SA 1:23 | JOB 9:26 | JOB 39:27 | PSA 102:5 | PRO 23:5 | PRO 30:17 | PRO 30:19 | ISA 40:31 | JER 4:13 | JER 48:40 | JER 49:16 | JER 49:22 | LAM 4:19 | EZE 1:10 | EZE 10:14 | EZE 17:3 | EZE 17:7 | DAN 4:30 | DAN 7:4 | HOS 8:1 | OBA 1:4 | MIC 1:16 | HAB 1:8 | MAT 24:28 | LUK 17:37 | REV 4:7 | REV 8:13 | REV 12:14
+engDRA	73	chapter	1334	eagle gold silver	2	ISA 40 | HOS 8
+engDRA	73	chapter	1334	eagle gold silver wisdom	1	ISA 40
+engDRA	73	chapter	1334	eagle gold silver wisdom glass	0	-
+engDRA	73	chapter	1334	eagle gold silver wisdom love	0	-
+engDRA	73	chapter	1334	eagle mole	1	LEV 11
+engDRA	73	chapter	1334	bird gold silver wisdom	4	JOB 28 | PRO 27 | DAN 2 | BAR 3
+engDRA	73	chapter	1334	gold silver wisdom	31	EXO 31 | EXO 35 | EXO 36 | 1KI 7 | 1KI 10 | 1CH 22 | 2CH 1 | 2CH 9 | EZR 7 | JOB 28 | PSA 104 | PRO 3 | PRO 8 | PRO 16 | PRO 17 | PRO 27 | ECC 2 | ISA 40 | JER 10 | EZE 28 | DAN 2 | DAN 5 | WIS 7 | SIR 6 | SIR 8 | SIR 40 | SIR 47 | SIR 51 | BAR 3 | 2MA 2 | 1CO 3
+engDRA	73	chapter	1334	gold silver bowl	11	EXO 25 | NUM 7 | 1KI 7 | 2KI 12 | 2KI 25 | 1CH 28 | 2CH 24 | EZR 1 | NEH 7 | JER 52 | ZEC 9

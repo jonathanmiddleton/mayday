@@ -45,6 +45,7 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Who can attend? | [The guest list](guest-list.md) · [Baxter's parliament](baxter.md) · [Peggy Dow's dissent](dow.md) · [The Cambridge graves](parish.md) · [The family portrait](portrait.md) |
 | What do the writers ask readers to do? | [The Prize](prize.md) · [Twelve June notices](audience.md) · [The newspaper as organizer](organizer.md) · [A Facebook submission](collage.md) · [Jessica's book](reader.md) · [Advance notices](warnings.md) · [A warning about hoaxes](magnolia.md) |
 | How did a reader put the Bible list together? | [Two orders in the 2001 workbook](order.md) · [A comparison with 62 newspaper discussions](worksheet.md) · [The 53 nonblue entries](rows.md) · [The ten blue entries and the mail](ink.md) |
+| Why put a 2008 advertisement under glass in 2024? | [The man who forgot his face](glass.md) · [The July letter and 13,269 passages](way.md) · [Blake's question about the eagle](pit.md) |
 | What do the 2002 clippings cover? | [Names beneath 666](under.md) · [Redemption in gold](gold.md) · [The two Greek rings and 19/5](winepress.md) |
 | Who is speaking? | [The historical cast in action](actors.md) · [Masks](masks.md) · [Luther and Hegel](prefaces.md) · [Grendel and his enemy](grendel.md) · [The use of rust](splendor.md) |
 | What can a reference book explain? | [Where the bread comes from](whence.md) · [The servant who could not see](servant.md) · [Checks across 31,102 verses](treasury-methods.md) |
