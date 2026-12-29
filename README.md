@@ -6,9 +6,9 @@ A [letter to a reader](http://www.maydaymystery.org/mayday/texts/hance.html) des
 
 The surviving series begins in [1981](http://www.maydaymystery.org/mayday/offsite/81-may1.jpg) with a small notice in the *Arizona Daily Wildcat* in Tucson. Over decades it grew into elaborate newspaper pages, letters, gifts, calls and exchanges with readers. [Bryan Hance’s archive](http://www.maydaymystery.org/mayday/) preserves the material. This repository investigates what it means.
 
-**[Read the conclusion](CONCLUSION.md)** · [The independent test](comparative/conclusion.md) · [Both essays in one PDF](output/pdf/mayday-mystery.pdf)
-
 ## Our best answer
+
+**[Read the seven-page essay (PDF)](output/pdf/mayday-mystery-v2.pdf)** · [Read it online](ESSAY.md)
 
 **The work appears designed to change its readers through repeated practice. Its clearest aim is religious.** Readers learn to recognize people across centuries, recover what has been left out and bring their findings to one another. In doing so they take part in a small version of the fellowship the announcements describe.
 
@@ -50,6 +50,7 @@ This is why we keep solving individual puzzles. Each can test a claim about how 
 
 | If you want to… | Start here |
 | --- | --- |
+| Compare the original conclusions | [First edition (PDF)](output/pdf/mayday-mystery.pdf) · [Main conclusion](CONCLUSION.md) · [The independent test](comparative/conclusion.md) · [How independent were the readings?](chapters/independence.md) |
 | Follow an argument | [Reading guide](chapters/README.md) · [Independent study](comparative/README.md) |
 | Weigh the case for a single author | [Witnesses and file history](chapters/voices.md) · [Two elections](chapters/elect.md) |
 | Assess the writer’s education and religious outlook | [What sort of reader wrote this?](chapters/profile.md) · [Evidence for mathematical understanding](chapters/profile.md#what-would-demonstrate-mathematical-understanding) |

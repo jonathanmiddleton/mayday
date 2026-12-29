@@ -78,7 +78,7 @@ if __name__ == '__main__':
     parser.add_argument('--cache', action='store_true')
     args = parser.parse_args()
     targets = [Path(p).resolve() for p in args.paths] if args.paths else [
-        ROOT / 'README.md', *sorted((ROOT / 'chapters').glob('*.md')),
+        *sorted(ROOT.glob('*.md')), *sorted((ROOT / 'chapters').glob('*.md')),
         *sorted((ROOT / 'solutions').rglob('*.md')),
         *sorted((ROOT / 'prior').rglob('*.md')),
         *sorted((ROOT / 'evidence').glob('*.md')),

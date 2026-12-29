@@ -23,7 +23,7 @@ For coordination, use paths inside `comparative/` and keep changes in this activ
 
 [**Read the conclusion**](conclusion.md) · [Longer argument and objections](report.md) · [See the original predictions](first-reading.md) · [Find later references to an earlier notice](directory.md)
 
-[**Read both investigations in one PDF**](../output/pdf/mayday-mystery.pdf). The [companion essay](../CONCLUSION.md) opens the collection. This comparison begins on page 5, the test results appear on page 6 and the two investigations close together on page 8.
+The [standalone essay (PDF)](../output/pdf/mayday-mystery-v2.pdf) brings the evidence together in one account. See [how independent the two readings were](../chapters/independence.md). The [first edition (PDF)](../output/pdf/mayday-mystery.pdf) preserves both essays separately, with the [companion essay](../CONCLUSION.md) first and this comparison beginning on page 5.
 
 A number before the dot is the entry in the source index. The number after it is the sheet in that entry. Follow a numbered link to inspect the actual image or PDF. **S** marks a supplement. The numbering was supplied by the investigators.
 
