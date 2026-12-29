@@ -1,19 +1,19 @@
 # Individual solutions
 
-354 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+358 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 54 | A public contributor already gave this answer. This file checks it. |
-| Extension | 176 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 55 | A public contributor already gave this answer. This file checks it. |
+| Extension | 179 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1995](#1995) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1995](#1995) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2019](#2019) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -138,6 +138,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1994-05-01 | [When was the Sunday May Day of 1994 advertised?](1994/1994-05-01-april-date.md) | Verified | Prior answer |
+| 1994-05-01 | [What date was under the label in the handwritten cycle problem?](1994/1994-05-01-cycle-date.md) | Partial | Extension |
 
 ## 1995
 
@@ -174,6 +175,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1998-05-01 | [What comes into view as the pilgrims lose sight of Doubting Castle?](1998/1998-05-01-beulah.md) | Verified | Extension |
 | 1998-05-01 | [What is printed beneath the quotations on the right?](1998/1998-05-01-burmese.md) | Verified | Extension |
 | 1998-05-01 | [Has the Greek in the center actually been used on a timepiece?](1998/1998-05-01-dial-inscription.md) | Verified | Prior answer |
 | 1998-05-01 | [Where does the visitor at the door get invited in?](1998/1998-05-01-greeting.md) | Interpretation | Extension |
@@ -197,6 +199,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1999-04-29 | [What are the two Julian dates for the elevator and the trial period?](1999/1999-04-29-probation-dates.md) | Verified | Prior answer |
 | 1999-04-29 | [Was the 1999 May Day announcement actually printed on Saturday?](1999/1999-04-29-report.md) | Verified | Prior answer |
 | 1999-04-29 | [Where does the other wife hear the news of a child?](1999/1999-04-29-sarah.md) | Verified | Extension |
+| 1999-04-29 | [Which constant could generate the Summer Tour?](1999/1999-04-29-tour.md) | Conditional | Extension |
 | 1999-04-29 | [Why compare the two dates labeled c on opposite sides of the globe?](1999/1999-04-29-two-cs.md) | Verified | Extension |
 | 1999-05-18 | [What can the man in Görlitz contribute to the question about Cana?](1999/1999-05-18-boehme.md) | Interpretation | Extension |
 | 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
@@ -350,7 +353,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
 | 2003-05-14 | [What graduate project matches the report's description?](2003/2003-05-14-drew.md) | Partial | No earlier match found |
-| 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Extension |
+| 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Prior answer |
 | 2003-11-18 | [Where do the words on the horse and the February gift meet?](2003/2003-11-18-two-references.md) | Verified | Extension |
 | 2003-11-18 | [Does the sentence before Perseverance uniquely identify the wedding feast?](2003/2003-11-18-wages.md) | Conditional | Extension |
 | 2003-12-03 | [Which earlier warning does the ship's surgeon repeat?](2003/2003-12-03-return-voyage.md) | Verified | Extension |
@@ -488,6 +491,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2018-04-25 | [Why call the April 25, 2018 ad May Day?](2018/2018-04-25-week-ending-may.md) | Verified | Extension |
+
+## 2019
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2019-05-01 | [How can the Summer Tour go straight through the Slough of Despond?](2019/2019-05-01-steps.md) | Verified | Extension |
 
 ## 2021
 

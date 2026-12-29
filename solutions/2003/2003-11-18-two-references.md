@@ -10,6 +10,6 @@ Both verses have forms of the noun for perseverance. They both refer back to Luk
 
 ## Prior work and limits
 
-Juls identified the banner and read the verb on the drawing. Carlos identified the [1988 Luke quotation](http://www.maydaymystery.org/mayday/offsite/88-sept28.jpg). The two references are printed facts. Use of this particular printing remains uncertain.
+Juls identified the banner and read the verb on the drawing. The [manual](https://mayday-manual.tfcastro.chatgpt.site/editorial-correspondence.js) already pairs the verb and the underlining at Hebrews 12:1. Carlos identified the [1988 Luke quotation](http://www.maydaymystery.org/mayday/offsite/88-sept28.jpg). The two references are printed facts. Use of this particular printing remains uncertain.
 
 [Full analysis](../../chapters/hebrews.md) · [The horse](../../chapters/horse.md) · [Solution index](../README.md)

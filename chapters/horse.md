@@ -20,7 +20,7 @@ Read up from the bottom beside [the horse's tail](https://web.archive.org/web/20
 
 * [Beacon, November 30, 2003](http://www.maydaymystery.org/mayday/texts/delivery11182003.html), read the last six as a word, *let us have*. This is a genuinely tempting solution. [Romans 15:4](https://biblehub.com/text/romans/15-4.htm) puts that word in a verse about perseverance and the value of old writings. It leaves ΤΡ behind.
 * Juls, in the same discussion, supplied the full word and translated it as *run*. The link in the comment preserves the Greek omega in the search spelling. Eri had already recognized the saying about those called and chosen on sheet three.
-* Our reviewer of the middle years noticed that [Hebrews 12:1](https://biblehub.com/text/hebrews/12-1.htm) supplies **both objects in sequence**. The underlined English noun points to δι’ ὑπομονῆς, *with perseverance*. The drawing gives the very next word, τρέχωμεν, *let us run*. It is an invitation in the first person plural.
+* The [May Day Mystery Manual, MED-IMG-00203](https://mayday-manual.tfcastro.chatgpt.site/editorial-correspondence.js) and our reviewer of the middle years independently noticed that [Hebrews 12:1](https://biblehub.com/text/hebrews/12-1.htm) supplies **both objects in sequence**. The underlined English noun points to δι’ ὑπομονῆς, *with perseverance*. The drawing gives the very next word, τρέχωμεν, *let us run*. It is an invitation in the first person plural.
 
 I checked these as **whole words** in the [SBL and Byzantine texts](https://ebible.org/Scriptures/), ignoring accents and case. The [search](../scripts/check_pony.py) uses the same files as the [mirror check](mirror.md). [All results](../evidence/pony.csv) include the following.
 

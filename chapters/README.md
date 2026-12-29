@@ -139,6 +139,8 @@ The [prior work register](../prior/) credits **4,267 answers to individual quest
 * [What the four levels do](levels.md)
 * [The past can be drawn twice](order.md)
 * [Why four names go with five numbers](graph.md)
+* [The date under the Summer Tour](cycle.md) uses two scraps of the 1994 page and a missing digit in 1999.
+* [The step through the Slough of Despond](steps.md) compares two directions for the same map with Bunyan’s marginal notes.
 * [The only way to color the three inside dots](riddle.md)
 * [Three pairs of letters on nine envelopes](envelopes.md)
 * [Where should Archimedes rest the lever?](polar.md)

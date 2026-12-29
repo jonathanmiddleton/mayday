@@ -44,6 +44,8 @@ Read the two passages that frame Part I of *The Pilgrim's Progress*.
 
 Bunyan is hardly a random name. His [story about grapes making sleepers talk](../prior/by-notice/012.md#q-grapes) occurs in the 1986 trail, his [own experience of reading Luther](walls.md) in 2010, and the [assault on Doubting Castle](../comparative/triangle.md) in the grid of 2004. A [message of March 23, 1999](http://www.maydaymystery.org/mayday/texts/friend15.txt) already invited Hance to consider a life's work and decide whether to persevere. A [February 2026 reprise](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) even restores the odd collective name *Various & Sundry* from W018. Its [second page](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) asks each reader to do the work and then to share it.
 
+Two of the traveler’s problems have the same solution in [the facsimile margins](steps.md). What serves as steps through the slough and as the key to the castle is a promise.
+
 I am proposing a literary precedent here. Neither the meeting letter nor W018 explicitly says to open Bunyan's Apology. His prize could furnish an answer to [the first correspondent's claim about scale](http://www.maydaymystery.org/mayday/texts/hance.html), but using the same noun cannot identify the promised Prize.
 
 ## Two checks on the interpretation
