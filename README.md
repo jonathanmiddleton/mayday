@@ -8,6 +8,10 @@ Open [May 1, 2000](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg) and 
 
 Read the [question sent to Carlos](chapters/euler.md) about the two margins. Position eight on the left and position eight on the right have something in common. One sends us back to the [1997 light cone](figures/greiner.svg), which contains pieces of five consecutive equations from a single textbook page.
 
+## What had readers already solved?
+
+The [prior work register](prior/) credits **4,266 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,197 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. The first check on a new interpretation should be the earlier readers’ evidence.
+
 ## Start with the author's challenge
 
 [February 2026, sheets one](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) and [two](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) ask readers to look across notices, group related elements and follow a cast through time. Try the [early sequence](chapters/early.md), the [chronological register](evidence/cast.tsv), [who comes back](chapters/cast.md) and [the page before Luther's quotation](chapters/sermon.md). The sermon offers a way to understand a cast that includes living, dead and fictional people and yet stays active together.
