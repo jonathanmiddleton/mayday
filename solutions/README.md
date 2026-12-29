@@ -1,25 +1,37 @@
 # Individual solutions
 
-14 questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+21 questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 The [prior work register](../prior/) separately covers earlier reader discoveries, including items with no further analysis here.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 1 | A public contributor already gave this answer. This file checks it. |
-| Extension | 6 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 0 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 7 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 8 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 1 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 11 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1989](#1989) · [1999](#1999) · [2001](#2001) · [2004](#2004) · [2017](#2017) · [2023](#2023) · [2025](#2025)
+[1988](#1988) · [1989](#1989) · [1998](#1998) · [1999](#1999) · [2001](#2001) · [2004](#2004) · [2006](#2006) · [2009](#2009) · [2017](#2017) · [2023](#2023) · [2025](#2025)
+
+## 1988
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 1988-04-27 | [Can White win against every legal defense?](1988/1988-04-27-immortal-problem.md) | Verified | Extension |
 
 ## 1989
 
 | Date | Question | Result | Credit |
 | --- | --- | --- | --- |
 | 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
+
+## 1998
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 1998-12-02 | [How can 54 stones on the 1998 board represent 50 moves?](1998/1998-12-02-go.md) | Verified | Extension |
 
 ## 1999
 
@@ -41,6 +53,19 @@ The [prior work register](../prior/) separately covers earlier reader discoverie
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
 | 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
 
+## 2006
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
+
+## 2009
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2009-06-25 | [Which game is on the newspaper clipping?](2009/2009-06-25-game.md) | Verified | No earlier match found |
+| 2009-06-25 | [Which edition carried the Japanese clipping?](2009/2009-06-25-paper.md) | Partial | Correction |
+
 ## 2017
 
 | Date | Question | Result | Credit |
@@ -59,7 +84,9 @@ The [prior work register](../prior/) separately covers earlier reader discoverie
 
 | Date | Question | Result | Credit |
 | --- | --- | --- | --- |
+| 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | No earlier match found |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Conditional | No earlier match found |
 | 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | No earlier match found |
+| 2025-12-07 | [What can we recover of Ireton's six Go plays?](2025/2025-12-07-ireton.md) | Partial | No earlier match found |
