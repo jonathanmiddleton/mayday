@@ -6,7 +6,7 @@ A [letter to a reader](http://www.maydaymystery.org/mayday/texts/hance.html) des
 
 The surviving series begins in [1981](http://www.maydaymystery.org/mayday/offsite/81-may1.jpg) with a small notice in the *Arizona Daily Wildcat* in Tucson. Over decades it grew into elaborate newspaper pages, letters, gifts, calls and exchanges with readers. [Bryan Hance’s archive](http://www.maydaymystery.org/mayday/) preserves the material. This repository investigates what it means.
 
-**[Read the conclusion](CONCLUSION.md)** · [A second investigation and the tests that failed](comparative/conclusion.md)
+**[Read the conclusion](CONCLUSION.md)** · [The independent test](comparative/conclusion.md) · [Both essays in one PDF](output/pdf/mayday-mystery.pdf)
 
 ## Our best answer
 
