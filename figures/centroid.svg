@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="435" viewBox="0 0 1100 435" role="img" aria-labelledby="cgTitle cgText">
+<title id="cgTitle">The effect of interchanging two coordinates</title>
+<desc id="cgText">The article gives a locally maximal eight-type example and a largest nine-type example. Swapping the first and last coordinates of the latter gives a nine-type example missing from all six published families.</desc>
+<defs>
+  <g id="cgMat">
+    <rect width="195" height="195" rx="3" fill="#fff"/>
+    <path d="M0 0h195v195H0ZM65 0v195m65 0V0M0 65h195M0 130h195" stroke="#88a0a0" fill="none"/>
+    <g font-size="16" fill="#44666d">
+      <text y="-12" x="32.5">0</text><text y="-12" x="97.5">1</text><text y="-12" x="162.5">2</text>
+      <text x="-18" y="38">0</text><text x="-18" y="103">1</text><text x="-18" y="168">2</text>
+    </g>
+  </g>
+</defs>
+<rect width="1100" height="435" fill="#f8f5ec"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#173c46" text-anchor="middle">
+<text x="550" y="40" font-size="27" font-weight="bold">A change of axes leaves the average test unchanged</text>
+<text x="550" y="72" font-size="19">Each row gives x, each column gives y and each entry gives a possible height z.</text>
+<g transform="translate(87.5,136)" font-size="26">
+<use href="#cgMat"/>
+<rect x="1" y="1" width="63" height="63" fill="#f6dfc9"/>
+<text x="32.5" y="42" fill="#9b3b1b">1,2</text><text x="97.5" y="42">2</text>
+<text x="32.5" y="107">1</text><text x="97.5" y="107">2</text><text x="162.5" y="107">2</text>
+<text x="97.5" y="172">1</text><text x="162.5" y="172">1</text>
+</g>
+<g transform="translate(452.5,136)" font-size="26">
+<use href="#cgMat"/>
+<text x="32.5" y="42">0</text><text x="97.5" y="42">0</text><text x="162.5" y="42">1</text>
+<text x="32.5" y="107">0</text><text x="97.5" y="107">0</text><text x="162.5" y="107">1</text>
+<text x="32.5" y="172">1</text><text x="97.5" y="172">1</text><text x="162.5" y="172">2</text>
+</g>
+<g transform="translate(817.5,136)" font-size="26">
+<use href="#cgMat"/>
+<path fill="#f6dfc9" d="M1 1h63v63H1ZM66 1h63v63H66ZM131 66h63v63h-63Z"/>
+<text x="32.5" y="42" fill="#9b3b1b">0,1</text><text x="97.5" y="42" fill="#9b3b1b">0,1</text>
+<text x="32.5" y="107">2</text><text x="97.5" y="107">2</text><text x="162.5" y="107" fill="#9b3b1b">0,1</text>
+<text x="162.5" y="172">2</text>
+</g>
+<path d="M671 231h96m-10-10 10 10-10 10" stroke="#9b3b1b" stroke-width="2.5" fill="none"/>
+<text x="719" y="212" font-size="19" fill="#9b3b1b">x ↔ z</text>
+<g font-size="21" font-weight="bold">
+<text x="185" y="371">Eight types</text>
+<text x="550" y="371">Nine types</text>
+<text x="915" y="371">Nine types</text></g>
+<g font-size="18">
+<text x="185" y="401">No room for one more</text>
+<text x="550" y="401">The article’s example I</text>
+<text x="915" y="401">Outside all six listed families</text>
+</g></g></svg>

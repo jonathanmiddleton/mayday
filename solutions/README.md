@@ -1,15 +1,15 @@
 # Individual solutions
 
-111 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+115 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 19 | A public contributor already gave this answer. This file checks it. |
-| Extension | 45 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 15 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 32 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 20 | A public contributor already gave this answer. This file checks it. |
+| Extension | 46 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 16 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 33 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -102,8 +102,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-12-01 | [What does θ have in common with χ and ע?](1999/1999-12-01-article.md) | Verified | Extension |
 | 1999-12-01 | [What 1996 work by Shimomura contains the Swiss address?](1999/1999-12-01-berne.md) | Verified | Extension |
 | 1999-12-01 | [What was behind the 44-number frame?](1999/1999-12-01-border.md) | Verified | Prior answer |
+| 1999-12-01 | [How many points force a triple with an integer average?](1999/1999-12-01-nineteen.md) | Verified | Prior answer |
+| 1999-12-01 | [Do the cited tables give the sixteen-point example directly?](1999/1999-12-01-sixteen.md) | Refuted | No earlier match found |
+| 1999-12-01 | [Are the six families in the linked article exhaustive?](1999/1999-12-01-thirteen.md) | Verified | Correction |
 | 1999-12-01 | [Which question does the signature on the polar graph paper answer?](1999/1999-12-01-who-can-stand.md) | Interpretation | Extension |
 
 ## 2000
