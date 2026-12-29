@@ -1,0 +1,12 @@
+# One reference, two successive pairs
+
+On [70.1](http://www.maydaymystery.org/mayday/offsite/03-dec3.jpg) the Asylum Choir receives instructions from Ireton and the writer quotes Psalm 130:1 in Hebrew. The page ends with a command about waiting. On [71.1](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg), Ε₂ at row 7, column 6, the City of Richmond drops its anchors and Ireton gets Acts 27:29. That page ends with a command to honor the oath. In the [old printed Treasury, scan 709](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=709), Acts 27:29 sends readers to Psalm 130:6 and Hebrews 6:19. Hebrews 6:16–17 describes an oath. In [scan 414](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=414), Psalm 130:5 sends readers to Hebrews 6:18 and the next verse to Acts 27:29. Both digital editions also give the return from Hebrews. I know those references in advance, including other Psalms attached to Acts 27.
+
+How much is this saying? Before counting the full background, keep the [same conventions and two digital texts](treasury-methods.md).
+
+* Count all 31,102 verses with references to both Psalm 130 and Hebrews 6, both to the exact verses, then both exact links in both directions.
+* Call the two ordered destinations A and B. Check whether the verse immediately before A refers to the verse immediately before B. Compare **every** such pair of reciprocal destinations for each source verse, using three distinct books. Report counts by source verse as well as by ordered match. Check the longer and shorter range readings separately. Check how the results change if references to A and B need only go outward.
+* Test other adjacent directions by changing the sign on either or both of the steps from A and B. This is a check on the freedom of moving back or forward, without crossing chapters. Also test the other references from Acts 27:29 and all starting points in Acts 27.
+* For the control on the words, assess waiting and the oath, the hand of cards and the competing readings of the closing verse of [70.1](http://www.maydaymystery.org/mayday/offsite/03-dec3.jpg) separately on the pages. A numerical comparison cannot supply an interpretation for either command.
+
+This is a comparison of readers’ options after the earlier work on the [anchors](triangle.md) and [Psalm 130](prize.md). The reference book is an external bridge. I know of no instruction from the notices to consult it here.
