@@ -24,8 +24,8 @@ Before reading existing explanations, I read [86 notices](sample.md), recorded [
 |---|---|
 | The most recent comparable occasion should predict recurring words and motifs better than the previous installment. | It won **16 of 21** eligible comparisons, lost two and tied three. In a [harder comparison](audit.md) against other seasons of the same prior year, the advantage survived in the earlier sample and disappeared in 2024–26. |
 | The June anniversaries of the Augsburg Confession should keep count. | [494](http://www.maydaymystery.org/mayday/offsite/mayday06242024/001.JPG), [495](http://www.maydaymystery.org/mayday/offsite/letter06242025/001.JPG), [496](http://www.maydaymystery.org/mayday/offsite/mayday06222026/6_25_26_%20Presentation-1.pdf#page=1) in the three Junes from 2024 to 2026. |
-| At least two of the last nine notices should explicitly join death and continued participation in new writing under the [original rule](first-reading.md). | **Zero.** The [2026 promise to Sally](http://www.maydaymystery.org/mayday/offsite/mayday06222026/6_25_26_%20Presentation-1.pdf#page=3) is a [2021 reprint](http://www.maydaymystery.org/mayday/offsite/21-june25003.JPG). I had mistaken a striking concentration in [2021–23](calibration.md) for a regular feature. |
-| My rival account treated the series as an adventure in dispatches. At least four of the nine should advance a specific mission from the previous installment. | **Two**, counting a borderline case. The clearest is the ship in [126.1](http://www.maydaymystery.org/mayday/offsite/letter12072025/001.png) and [127.7](http://www.maydaymystery.org/mayday/offsite/mayday05012026/MDM_%205_1_26__%20Complete.pdf#page=7). |
+| At least two of the last nine notices should explicitly join death and continued participation in new writing under the [original rule](first-reading.md). | **Zero.** The [2026 promise to Sally](http://www.maydaymystery.org/mayday/offsite/mayday06222026/6_25_26_%20Presentation-1.pdf#page=3) reprints [a 2021 passage](http://www.maydaymystery.org/mayday/offsite/21-june25003.JPG). I had mistaken a striking concentration in [2021–23](calibration.md) for a regular feature. |
+| My rival account treated the series as an adventure in dispatches. At least four of the nine should advance a specific mission from the previous installment. | **Two**, counting a borderline case. The clearest is the ship in [December 2025](http://www.maydaymystery.org/mayday/offsite/letter12072025/001.png) and [May 2026](http://www.maydaymystery.org/mayday/offsite/mayday05012026/MDM_%205_1_26__%20Complete.pdf#page=7). |
 
 Neither account won its strongest test of purpose. The calendar predicts ceremonies. To understand what the ceremonies mean, I put more weight on passages where the writers explain a meeting or answer a reader.
 
@@ -53,4 +53,4 @@ We can show that the makers read their readers. A reader’s question could draw
 
 ---
 
-[Longer argument and objections](report.md) · [Original test and misses](results.md) · [Reading guide and evidence](README.md)
+[Companion conclusion](../CONCLUSION.md) · [Longer argument and objections](report.md) · [Original test and misses](results.md) · [Reading guide and evidence](README.md)
