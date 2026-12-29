@@ -71,8 +71,12 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [The question about a virtual meeting](room.md)
 * [Four lines in a margin](hebrews.md) uses a reference book named in an ad to find four of Jessica’s passages in succession.
 * [A reward that asks a question](reward.md) compares two gifts of gold with what was sent alongside them.
+* [What would count as reading the letter?](letter.md) follows the Danish words in the corner to two kinds of ignorance.
+* [Which Petersen?](petersens.md) is an example of a striking coincidence with too little support.
 * [The horse that finally ran](horse.md) connects a warning to Hance with one sentence in Hebrews.
 * [While the ship is still moving](turn.md) follows a command to turn to the warning in *Either/Or*.
+* [Why Luke on a Friday in March?](oculi.md) tests a possible Sunday connection against the other messages.
+* [Did Kierkegaard give that reason?](gift.md) looks for the Gospel saying in the Danish texts.
 * [Who gets to choose?](choice.md) compares the promises to Jessica and Thomasson with the beast between two riders.
 * [What the two poets leave for you to supply](plow.md) follows a question about plowing through Luke, Longfellow and Chaucer.
 * [The wrong number in a reply about mistakes](mistake.md)

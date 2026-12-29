@@ -1,13 +1,13 @@
 # Individual solutions
 
-390 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+393 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 72 | A public contributor already gave this answer. This file checks it. |
-| Extension | 217 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 220 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 38 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 63 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -52,6 +52,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1988-02-22 | [Is the decimal ticket number equal to the printed octal number?](1988/1988-02-22-ticket.md) | Verified | Prior answer |
 | 1988-04-27 | [Which passage did the ellipsis below Luther remove?](1988/1988-04-27-abraham.md) | Verified | Extension |
 | 1988-04-27 | [Why is April 27 also May 1?](1988/1988-04-27-effective-date.md) | Verified | Prior answer |
+| 1988-04-27 | [What is Kierkegaard distinguishing just before the Danish sentence?](1988/1988-04-27-ignorance.md) | Verified | Extension |
 | 1988-04-27 | [Can White win against every legal defense?](1988/1988-04-27-immortal-problem.md) | Verified | Extension |
 | 1988-04-27 | [What does the Danish first item in the upper left say?](1988/1988-04-27-purity.md) | Verified | Prior answer |
 
@@ -415,6 +416,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2006-02-03 | [Which two spirals finish at White 58?](2006/2006-02-03-spirals.md) | Verified | Extension |
 | 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | Prior answer |
 | 2006-03-24 | [Where does the book named in March bring the December order and the warning together?](2006/2006-03-24-helmsman.md) | Verified | Extension |
+| 2006-03-24 | [Why might Luke 11:23 have come to mind that week?](2006/2006-03-24-oculi.md) | Partial | Extension |
+| 2006-03-24 | [Is the Gospel saying attributed to Kierkegaard actually in Either/Or?](2006/2006-03-24-saying.md) | Partial | Extension |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
 | 2006-05-01 | [Who already put the plowman and the burial saying together?](2006/2006-05-01-plow.md) | Verified | Prior answer |
 | 2006-06-03 | [What assurance follows both the old horse and the warning about the explosion?](2006/2006-06-03-right-hand.md) | Verified | Extension |

@@ -6,6 +6,8 @@ A reader who followed the directions in [March 1993](http://www.maydaymystery.or
 
 A comment signed **cingularity**, headed November 4, 2015, asks if that might be the point. The viewer can catch a reflection of **themselves** in the glass. See the [discussion as archived on February 17, 2023](https://arquivo.pt/wayback/20230217020336id_/http://maydaymystery.org/mayday/texts/93-mar10.html), near the bottom. The earlier review [recorded the suggestion](../prior/by-notice/043.md#q-painting-glare). We can now ask what a later announcement did with the problem.
 
+There is also [a reason to compare the two mirrors in a book named years before the photographs](letter.md).
+
 ## Four odd-numbered pages in December 2024
 
 | Sheet | What to try |

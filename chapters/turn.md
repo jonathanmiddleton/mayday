@@ -8,6 +8,8 @@ In the interval before the next advertisement, [a letter addressed to Hance and 
 
 The order in the paper and the warning in the letter make the two halves of that example.
 
+[The wording of the verse](gift.md) and [the week it was sent](oculi.md) can be checked separately.
+
 ## Where to look
 
 Find *Styrmand* in [the Royal Danish Library text, volume 3, p. 161, lines 6–7](https://github.com/kb-dk/SKS_tei/blob/27a6b110c24e97b381e010595b50f3ca3d4ca8c9/data/v1.9/ee2/txt.xml#L461). Both occurrences of that word in the two volumes are in this one paragraph. The editors gloss [the maneuver as a turn](https://github.com/kb-dk/SKS_tei/blob/27a6b110c24e97b381e010595b50f3ca3d4ca8c9/data/v1.9/ee2/kom.xml#L3703-L3717). In [English, search for “helmsman”](https://www.uecf.net/books/either-or/chapter13.html). The letter in the book is from B to his younger friend A, under the heading about the balance between the aesthetic and the ethical.
