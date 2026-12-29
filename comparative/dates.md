@@ -85,6 +85,10 @@ Two examples show why the distinction matters. [16.1](http://www.maydaymystery.o
 
 There is one unusually good reason to take correspondence seriously as a destination. [118.2](http://www.maydaymystery.org/mayday/offsite/mayday2023/002.PNG) prints **blue, 12/2/2022, III** above a face with one blue ear. The [December letter](http://www.maydaymystery.org/mayday/texts/letter12032022.html) carries a December 3 heading. Its very first line gives **December 2** as the date sent. Open [S2.3](http://www.maydaymystery.org/mayday/offsite/letter12032022/003.JPG). The face is on a blue ground and the page number is blue. The three features work together. This is a candidate outside the main run even if III can also designate something besides a sheet number.
 
+## A partial date found later
+
+On [46.1](http://www.maydaymystery.org/mayday/offsite/94-may1.gif) the writing after *cycle* in the repeated background is cut off. The [early mail review](../prior/mail-early-notes.md#which-number-could-generate-a-summer-tour) and the [comparison of the letter shapes](../chapters/cycle.md) in the [second scan, p. 16](https://archive.org/download/MayDayMystery/scans/1994-04-29_page16.pdf) make **5/1/89** a good candidate. I keep it out of the 380 distinct pairs. Adding the date would raise the **number of citing notices** for [25.1](http://www.maydaymystery.org/mayday/offsite/89-may1.gif) by one and leave the [two successes when following a reference twice](routes.md) unchanged.
+
 ## Limits and reproduction
 
 The date total understates editorial reuse and overstates how many times we know what the reader was expected to do. The five leading spring pages are durable points of reference. We can sometimes test a direction against a numbered item or see a person being reassigned. A label alone cannot tell us that the actions described really happened, or that every date is a pointer to a published page.

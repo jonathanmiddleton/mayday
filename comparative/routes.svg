@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" role="img" aria-labelledby="t d">
+<title id="t">Both sets of directions lead to May 1990</title>
+<desc id="d">December 2004 cites four earlier notices. February 2005 cites two, sharing September 20, 2000. All five older notices refer to May 1, 1990. They contain other references as well.</desc>
+<rect width="1100" height="460" fill="#fafbf9"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#17344b">
+<text x="29" y="41" font-size="26" font-weight="bold">Two successive notices point back to May 1990 in six ways</text>
+<g fill="#56707e" font-size="14" font-weight="bold" letter-spacing="1.1">
+<text x="30" y="84">START</text>
+<text x="351" y="84">FIRST REFERENCE</text>
+<text x="848" y="84">COMMON DESTINATION</text>
+</g>
+<g stroke-width="2.8" fill="none" stroke="#437894">
+<path d="M233 182 C276 182 294 124 344 124 M233 182 C274 182 298 183 344 183 M233 182 C276 182 294 242 344 242 M233 182 C282 182 296 297 344 297"/>
+<path stroke="#aa4725" d="M233 331 C283 331 298 305 344 305 M233 331 C283 331 298 360 344 360"/>
+<path stroke="#39796e" d="M712 124 C774 124 781 218 836 218 M712 183 C774 183 781 230 836 230 M712 242 H836 M712 301 C774 301 781 254 836 254 M712 360 C774 360 781 266 836 266"/>
+</g>
+<rect x="28" y="145" width="207" height="74" rx="5" fill="#235878"/>
+<rect x="28" y="294" width="207" height="74" rx="5" fill="#963f21"/>
+<rect x="834" y="191" width="238" height="102" rx="5" fill="#176357"/>
+<g fill="white" text-anchor="middle">
+<g font-size="20" font-weight="bold"><text x="131" y="176">Dec 1, 2004</text><text x="131" y="325">Feb 9, 2005</text><text x="953" y="237" font-size="24">May 1, 1990</text></g>
+<g font-size="16"><text x="131" y="199">74 · Four dates</text><text x="131" y="348">75 · Two dates</text><text x="953" y="263">29 · The only match</text></g>
+</g>
+<g fill="white" stroke="#c7d6dd">
+<rect x="344" y="101" width="370" height="46" rx="4"/>
+<rect x="344" y="160" width="370" height="46" rx="4"/>
+<rect x="344" y="219" width="370" height="46" rx="4"/>
+<rect x="344" y="278" width="370" height="46" rx="4" fill="#fbecd9" stroke="#d2a976"/>
+<rect x="344" y="337" width="370" height="46" rx="4"/>
+</g>
+<g font-size="17">
+<g font-weight="bold" fill="#385a73">
+<text x="358" y="130">39</text><text x="358" y="189">40</text><text x="358" y="248">71</text><text x="358" y="307" fill="#8b3c17">59</text><text x="358" y="366">48</text>
+</g>
+<text x="396" y="130">Jan 22, 1992</text><text x="396" y="189">May 1, 1992</text><text x="396" y="248">Apr 30, 2004</text><text x="396" y="307" font-weight="bold">Sep 20, 2000</text><text x="396" y="366">May 1, 1995</text>
+<g fill="#3c5360">
+<text x="546" y="130">Flacius, 1600</text><text x="546" y="189">Items 16 and 18</text><text x="546" y="248">Second level</text><text x="546" y="307">Course correction</text><text x="546" y="366">One star</text>
+</g>
+</g>
+<path d="M29 401 H1072" stroke="#cedcdf"/>
+<text x="29" y="429" font-size="16" fill="#425f6d">All first references are shown. Only the shared second step is drawn. The December notice labels April 30 as May 1.</text>
+</g>
+</svg>
