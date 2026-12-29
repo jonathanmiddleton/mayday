@@ -4,6 +4,8 @@
 
 [In January 2005, Juls](http://www.maydaymystery.org/mayday/texts/04-dec1.html) proposed May Day from the approximate constellations and in February 2006 asked for a precise check. Juls had also correctly identified the two lunar nodes. The solution comes from using those two observations together. [Beacon in March 2005](http://www.maydaymystery.org/mayday/texts/delivery02282005.html) considered going on to recover Earth coordinates by reversing a projection. It turns out that the angles of the outer divisions will do.
 
+The [*May Day Mystery* manual, calculation s1-75, rows 1044–46](https://mayday-manual.tfcastro.chatgpt.site/canon-calculations.js) gives all four parts of the answer, **true node, 19:00 UTC, Koch houses and Las Vegas**. I found the same result independently. The checks below ask how many other hours fit, whether a separate lunar calculation agrees, and how much freedom a small error in time leaves on the map. The panel's own publication date is unclear.
+
 ## Change the zero of the scale
 
 There is a ship on a stamp at the center. Immediately to the right of the Sun, the symbol like headphones is the Moon's ascending node, the direction in which its orbit crosses the plane of Earth's orbit heading north. The diagram puts it exactly at 0° Aries and the opposite node at 0° Libra. That is characteristic of a [draconic chart](https://www.astro.com/astrowiki/en/Draconic_zodiac). In this convention all the angles are measured from the ascending node. The astronomy needed to check that convention is independent of any belief in astrological prediction.

@@ -12,6 +12,8 @@ The translated letters are especially useful. Check **E** on the horizon in plac
 
 ## The table with the star above it
 
+The [*May Day Mystery* manual](https://mayday-manual.tfcastro.chatgpt.site/), [calculation s1-41, rows 1064–67](https://mayday-manual.tfcastro.chatgpt.site/canon-calculations.js), matches all five figures and signs and names **Miaplacidus**. Its comparison edition postdates the announcement. We can now put the exercise in print **fifteen years before** the announcement and test whether the ship could have seen the star from the places on the page.
+
 Compare the table beginning **IC** in the May ad with the left of the two solutions on [Bowditch, *American Practical Navigator*, 1977, volume I, p. 433, §1624](https://archive.org/download/DTIC_ADA082196/page/433.jpg) ([bound volume](https://archive.org/download/DTIC_ADA082196/DTIC_ADA082196.pdf#page=453)). Even the plus sign, star and minus sign at the head, and the arrangement of the little minute marks are the same. The missing question gives a **50-foot height of eye**, a marine sextant, a reading of **27°54.0′** and the name of the star. It asks for the observed altitude using each of two almanacs.
 
 | Line | Operation | Minutes of arc |

@@ -16,6 +16,8 @@ This goes a step beyond matching the illustrations. A copy of the paper actually
 
 Credit belongs to [dave on May 15 and 29, and mikey on May 23, 2001](https://web.archive.org/web/20010718103827id_/http://www.maydaymystery.org/mayday/texts/93-may1.html), [Bob on October 15](http://www.maydaymystery.org/mayday/texts/93-mar10.html) and [November 6](http://www.maydaymystery.org/mayday/texts/93-may1.html). The correspondence gives a rare check that the writers cared. A [message preserved by May 2002](https://web.archive.org/web/20020510182753id_/http://www.maydaymystery.org/mayday/texts/freaks124.html) praises the person who found the Swiss diagrams and, in the same paragraph, urges attention to mistakes and Blake. The [third ad of 1993](http://www.maydaymystery.org/mayday/offsite/93-dec1.gif) puts error and expulsion in God's design.
 
+[The manual's Mattern panel, s1-44](https://mayday-manual.tfcastro.chatgpt.site/editorial-models.js) already identifies the two repeated labels, the unique one-event repair of the past and the eleven possible sequences. It goes further. Only one of the 55 pairs of sequences agrees on *exactly* the required comparisons. The panel's date is uncertain. The 2001 [archived illustration](https://web.archive.org/web/20010614012126id_/http://www.inf.ethz.ch/vs/publ/papers/VirtTimeGlobStates.figs.pdf) dates the faulty labels independently.
+
 An unusual use of this diagram now has some independent support. [A correspondent singled out Dave's find](room.md) and, in a follow-up, approved another reader's suggestion of a virtual meeting. One of Mattern's own examples is how to count a population consistently. The relationship of his paper to the guests in the other part of the ad remains an inference.
 
 ### Who is in the past?
@@ -45,6 +47,8 @@ This gives a second way to check membership. A person on the front has an opposi
 
 ## The triangle that should not be there
 
+[Hyacinth](https://www.maydaymystery.com/index.php?title=12/2/15&oldid=167) suggested the mathematician Helmut Hasse among other candidates. The [*May Day Mystery* manual, s1-99](https://mayday-manual.tfcastro.chatgpt.site/data/archive-reading.json) calls for a check of the covering relations. We can do that without knowing what the relation means to the people in the story.
+
 The word in brackets on [December 2, 2015](http://www.maydaymystery.org/mayday/offsite/15-dec2.jpg) has a technical reading that can be tested. A [Hasse diagram](https://web.stanford.edu/class/archive/cs/cs103/cs103.1184/notes/Mathematical%20Foundations%20of%20Computing.pdf#page=284) is just the kind of drawing that the May 1993 cut produced. It shows only the relations you need to reconstruct the whole order. It cannot contain a triangle. Any orientation of those three edges either goes in a circle or repeats a relation.
 
 Read upwards. One link alone can be removed without losing any comparison. It runs directly from **May 1, 2004** to **June 19, 2013**. The path through **June 25, 2014** already does the job. The middle date is the only one fully underlined, and the point at its lower left is the only one written with four year digits, two of them underlined. The dates make the distinction between order and calendar especially clear. The path goes forward ten years and back one.
@@ -55,5 +59,21 @@ There are two checks against overinterpretation.
 2. Both March 1993 and December 2015 have seven points, nine direct links and 16 ordered pairs. They are **different orders**. March permits 11 sequences, December nine. March has two possible final events. December has only May 1989. Transferring the names from one drawing to the other has no unique justification.
 
 The following [spring's page](http://www.maydaymystery.org/mayday/offsite/16-apr30.jpg) refers to the December sheet at level II in connection with a hyperspace and Riemannian space. The writers may have wanted a graph with a deliberate extra path, or may simply have drawn a loose version of a Hasse diagram. There is a firm result either way. The triangle gives a reason to read three of the notices together. [May 2004](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg) opens with a work that death cannot diminish. [June 2013](http://www.maydaymystery.org/mayday/offsite/13-jun19.jpg) has Kurtz attend by way of a burial ground. [June 2014](http://www.maydaymystery.org/mayday/offsite/14_june25.jpg) marks the next anniversary of the same confession.
+
+### Can one recover a pair of readings?
+
+There really is only **one pair of ways through each of the two orders** if the two readings have to agree on exactly what the diagram requires. This is the [manual's Mattern test](https://mayday-manual.tfcastro.chatgpt.site/editorial-models.js) applied to the later page too. Think of two people each putting the events on a timeline. Where the drawing leaves the order open, they have to disagree.
+
+| Page | One reader | The other reader | Pairs tested |
+| --- | --- | --- | ---: |
+| March and May 1993 | 11 41 31 12 21 42 22 | 11 41 42 31 21 22 12 | 55 |
+| December 2015 | A B C D E F G | A D E B F C G | 36 |
+
+The letters are ours. **A** is February 2, 1988. **B, C** go up the left side through May 1991 and April 1983. **D, E, F** go up the other side through May 2004, June 2014 and June 2013. **G** is May 1989. Notice that the two readers put **B** on opposite sides of **E**, but both must put **E before F**. The [date at A is disputed](needle.md).
+
+Should the unique pair count as another intended link? I would give it little weight. [Enumerate](../scripts/check_realizers.py) all **2,045** shapes of partial orders on seven points. Add one new maximal point at a time, try each subset closed under predecessors below that point and merge equivalent labelings. The program checks both the [number of shapes](https://oeis.org/A000112) and the [number with distinct labels](https://oeis.org/A001035) at every size.
+
+* Of the 83 shapes with sixteen comparisons, 25 have exactly one such pair. If we instead give equal weight to orders on seven named points, 126,000 of 242,550 have it.
+* Keep the number of possible timelines too. **All seven** shapes with eleven timelines and **all ten** with nine give a unique pair. Once we have counted the timelines on the two pages, this apparent extra agreement comes free.
 
 [Edges and every implied pair](../evidence/orders.csv) · [Independent enumeration](../scripts/check_hasse.py) · [Redraw the figure](../scripts/figure_order.py)

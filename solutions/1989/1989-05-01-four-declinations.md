@@ -12,6 +12,6 @@ The separate Julian date in item 1 is **2447703.5**, which is 00:00 UT on June 2
 
 ## Prior work and limits
 
-[Readers](http://www.maydaymystery.org/mayday/texts/89-may1.html) had already recognized the anniversary, the Julian date issue and a possible use of celestial navigation. The additional result is that one row of the almanac recovers all four numbers in order. The test is over midnights in the advertised year with a fixed order, sign convention and precision.
+[Readers](http://www.maydaymystery.org/mayday/texts/89-may1.html) had already recognized the anniversary, the Julian date issue and a possible use of celestial navigation. The [manual's wharf files, `unique.py` and `ephemeris.csv`](https://mayday-manual.tfcastro.chatgpt.site/downloads/mayday-repro-209.zip) use this midnight and these four bodies. The check here uses JPL and all 365 days. The test is over midnights in the advertised year with a fixed order, sign convention and precision.
 
 [Full analysis](../../chapters/sky.md) · [All 365 dates](../../evidence/sky-1989.csv) · [Two epochs](../../evidence/sky-midnights.csv) · [Recompute](../../scripts/check_sky.py) · [Solution index](../README.md)

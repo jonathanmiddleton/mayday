@@ -1,15 +1,15 @@
 # Individual solutions
 
-368 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+370 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 56 | A public contributor already gave this answer. This file checks it. |
-| Extension | 187 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 57 | A public contributor already gave this answer. This file checks it. |
+| Extension | 191 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 88 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 85 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -107,8 +107,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1992-01-22 | [What are the two points marked on the January 1992 quotation?](1992/1992-01-22-same-line.md) | Verified | Correction |
 | 1992-05-01 | [What does the last sentence tell the bondholders to consult?](1992/1992-05-01-bond.md) | Verified | Extension |
 | 1992-05-01 | [From which direction does the diagram measure azimuth?](1992/1992-05-01-horizon.md) | Verified | No earlier match found |
-| 1992-05-01 | [Could that star sight come from any northern label on the page?](1992/1992-05-01-latitude.md) | Refuted | No earlier match found |
-| 1992-05-01 | [What observation gave the table ending in 27°46.3′?](1992/1992-05-01-star.md) | Verified | No earlier match found |
+| 1992-05-01 | [Could that star sight come from any northern label on the page?](1992/1992-05-01-latitude.md) | Refuted | Extension |
+| 1992-05-01 | [What observation gave the table ending in 27°46.3′?](1992/1992-05-01-star.md) | Verified | Extension |
 | 1992-09-02 | [What data belong in the four columns at the left?](1992/1992-09-02-bicubic.md) | Verified | Extension |
 | 1992-09-02 | [Which end of the building does the red door point toward?](1992/1992-09-02-east.md) | Verified | Extension |
 | 1992-09-02 | [Which two verses combine a door, hearing and the words “come in”?](1992/1992-09-02-hearing.md) | Verified | No earlier match found |
@@ -123,6 +123,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1993-03-10 | [Can the March and May diagrams tell the same story?](1993/1993-03-10-seven-events.md) | Verified | Prior answer |
 | 1993-05-01 | [Did the May 1993 notice run on Saturday or Monday?](1993/1993-05-01-monday.md) | Partial | Extension |
 | 1993-05-01 | [What is the other half of Chaucer’s analogy?](1993/1993-05-01-old-fields.md) | Verified | Extension |
 | 1993-05-01 | [Did the correspondent accept Jessica’s Pendulum Room theory?](1993/1993-05-01-virtual.md) | Verified | Extension |
@@ -383,7 +384,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2004-04-30 | [Which words supply the subject of the unfinished sentence in cell Κ?](2004/2004-04-30-derivatives.md) | Verified | Prior answer |
 | 2004-04-30 | [Where do the verses next to the 474th anniversary take the sailors?](2004/2004-04-30-haven.md) | Verified | Extension |
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
-| 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
+| 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | Extension |
 
 ## 2005
 
@@ -476,6 +477,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2015-05-01 | [What was wrong with the first bell in 2015?](2015/2015-05-01-reprint.md) | Verified | Extension |
+| 2015-12-02 | [Can all nine strokes be edges of a Hasse diagram?](2015/2015-12-02-hasse.md) | Verified | Extension |
 
 ## 2016
 
