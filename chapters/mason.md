@@ -10,6 +10,8 @@ Start in the middle of [December 4, 1991](http://www.maydaymystery.org/mayday/of
 
 A [mason](https://www.merriam-webster.com/dictionary/mason) builds with stone or brick. [A July 24, 1999 message](http://www.maydaymystery.org/mayday/texts/friend33.html) signed The Orphanage asks for the Greek in context, then tells Hance to proceed **down the page**, applying what he has learned to CUBE. Identifying the author of the next item produces an answer in a single word. I think that juxtaposition was deliberate. The attribution of the formula can be checked independently of this reading.
 
+The [May Day Mystery manual, panel s1-39](../prior/by-notice/038.md#q-mason-equation), identifies Mason, the page and the equation. It leaves the full visual check open. We can confirm the selection from the type and read the small star precisely. The proposed play on the name is a further step.
+
 ## How to tell two neighboring equations apart
 
 Geoffrey Mason, [*G-elliptic systems and the genus zero problem for M₂₄*](https://doi.org/10.1090/S0273-0979-1991-16021-0), vol. 25, no. 1, pp. 45–53. The [archived typeset page](https://web.archive.org/web/20250328143929id_/https://www.ams.org/journals/bull/1991-25-01/S0273-0979-1991-16021-0/S0273-0979-1991-16021-0.pdf#page=4) is the clearest check. In the ad the equation is framed and its number is gone.

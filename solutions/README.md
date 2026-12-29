@@ -6,10 +6,10 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 67 | A public contributor already gave this answer. This file checks it. |
-| Extension | 203 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 72 | A public contributor already gave this answer. This file checks it. |
+| Extension | 211 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 38 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 63 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -50,7 +50,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1988-02-22 | [Is the decimal ticket number equal to the printed octal number?](1988/1988-02-22-ticket.md) | Verified | Prior answer |
-| 1988-04-27 | [Which passage did the ellipsis below Luther remove?](1988/1988-04-27-abraham.md) | Verified | No earlier match found |
+| 1988-04-27 | [Which passage did the ellipsis below Luther remove?](1988/1988-04-27-abraham.md) | Verified | Extension |
 | 1988-04-27 | [Why is April 27 also May 1?](1988/1988-04-27-effective-date.md) | Verified | Prior answer |
 | 1988-04-27 | [Can White win against every legal defense?](1988/1988-04-27-immortal-problem.md) | Verified | Extension |
 | 1988-04-27 | [What does the Danish first item in the upper left say?](1988/1988-04-27-purity.md) | Verified | Prior answer |
@@ -85,13 +85,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1991-01-16 | [Does the Stateside clearing line match Dallas?](1991/1991-01-16-clearing.md) | Conditional | Correction |
 | 1991-01-16 | [What does the verb in the small circle have to do with Cana?](1991/1991-01-16-knowing.md) | Verified | Extension |
 | 1991-01-16 | [What preceded KfW at the Berlin address?](1991/1991-01-16-predecessor.md) | Verified | Extension |
-| 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
+| 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | Prior answer |
 | 1991-05-01 | [Where is the ship in the original exercise?](1991/1991-05-01-ship.md) | Verified | No earlier match found |
 | 1991-05-01 | [Which two objects are plotted beside Luther?](1991/1991-05-01-suns.md) | Verified | Extension |
-| 1991-12-04 | [Why is there an asterisk at the lower limit of the inner sum?](1991/1991-12-04-asterisk.md) | Verified | No earlier match found |
+| 1991-12-04 | [Why is there an asterisk at the lower limit of the inner sum?](1991/1991-12-04-asterisk.md) | Verified | Extension |
 | 1991-12-04 | [Does the next number in radians point to the tip of the arc?](1991/1991-12-04-clock.md) | Conditional | Extension |
 | 1991-12-04 | [What does the Greek immediately below the cube leave out?](1991/1991-12-04-corner.md) | Verified | Prior answer |
-| 1991-12-04 | [Who wrote the formula immediately below the builders?](1991/1991-12-04-formula.md) | Verified | No earlier match found |
+| 1991-12-04 | [Who wrote the formula immediately below the builders?](1991/1991-12-04-formula.md) | Verified | Prior answer |
 | 1991-12-04 | [Where is γ, and what is its measure?](1991/1991-12-04-gamma.md) | Verified | No earlier match found |
 | 1991-12-04 | [Which book supplies the altered Leitmotiv?](1991/1991-12-04-motto.md) | Verified | Prior answer |
 | 1991-12-04 | [What number follows Winthrop?](1991/1991-12-04-next.md) | Verified | Prior answer |
@@ -129,8 +129,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1993-05-01 | [What is the other half of Chaucer’s analogy?](1993/1993-05-01-old-fields.md) | Verified | Extension |
 | 1993-05-01 | [Did the correspondent accept Jessica’s Pendulum Room theory?](1993/1993-05-01-virtual.md) | Verified | Extension |
 | 1993-12-01 | [Which Francis Bacon wrote the line on beauty?](1993/1993-12-01-bacon.md) | Verified | Correction |
-| 1993-12-01 | [What comes immediately before and after the line attributed to Blake?](1993/1993-12-01-blake.md) | Verified | No earlier match found |
-| 1993-12-01 | [Which book supplied the Winter Tour notes?](1993/1993-12-01-edition.md) | Partial | No earlier match found |
+| 1993-12-01 | [What comes immediately before and after the line attributed to Blake?](1993/1993-12-01-blake.md) | Verified | Extension |
+| 1993-12-01 | [Which book supplied the Winter Tour notes?](1993/1993-12-01-edition.md) | Partial | Correction |
 | 1993-12-01 | [What did the writers ask readers to translate in 2000?](1993/1993-12-01-former-king.md) | Verified | Correction |
 | 1993-12-01 | [Where does the skeleton's Hebrew saying come from?](1993/1993-12-01-letters.md) | Verified | Extension |
 | 1993-12-01 | [Which Olof Petersson appears among the participants?](1993/1993-12-01-petersson.md) | Verified | Prior answer |
@@ -169,7 +169,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1997-05-01 | [Does the matrix in the background have three negative eigenvalues?](1997/1997-05-01-eigenvalues.md) | Refuted | Correction |
 | 1997-05-01 | [Where else are the four corners numbered in this order?](1997/1997-05-01-four-corners.md) | Verified | No earlier match found |
 | 1997-05-01 | [Which page is cut up behind the light cone?](1997/1997-05-01-greiner.md) | Verified | Extension |
-| 1997-05-01 | [Where are the four columns of the 1997 matrix?](1997/1997-05-01-spinors.md) | Verified | No earlier match found |
+| 1997-05-01 | [Where are the four columns of the 1997 matrix?](1997/1997-05-01-spinors.md) | Verified | Extension |
 | 1997-05-01 | [What did the four-star formula illustrate one issue earlier?](1997/1997-05-01-time-reversal.md) | Verified | Extension |
 | 1997-12-03 | [What nearly identical words begin two scenes just before the verses cited in 1997?](1997/1997-12-03-prophets.md) | Verified | Extension |
 
@@ -237,7 +237,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-02-23 | [What verb is missing from the back of the dark photograph?](2000/2000-02-23-door-verb.md) | Verified | Extension |
 | 2000-02-23 | [Does the blue slip splice two quotations from Matthew 24?](2000/2000-02-23-endurance.md) | Verified | Correction |
 | 2000-02-23 | [Which series and print run supplied the dollar in the box?](2000/2000-02-23-series.md) | Verified | Extension |
-| 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | No earlier match found |
+| 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | Extension |
 | 2000-03-19 | [Why do all four red triangles give 95 and 110?](2000/2000-03-19-red-triangles.md) | Verified | Extension |
 | 2000-03-19 | [What happens if the marks on the envelopes are read against the enclosure?](2000/2000-03-19-roster.md) | Conditional | Extension |
 | 2000-03-19 | [Which film was made in the large wheel?](2000/2000-03-19-set.md) | Verified | Prior answer |
@@ -263,7 +263,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-05-01 | [Why do the same two dates appear on both edges?](2000/2000-05-01-two-crossings.md) | Verified | No earlier match found |
 | 2000-05-01 | [Does counting off every fourth link generate all 18 roster dates?](2000/2000-05-01-two-misses.md) | Refuted | No earlier match found |
 | 2000-06-10 | [Was the $50 a fee for a job Hance performed?](2000/2000-06-10-two-contacts.md) | Verified | Extension |
-| 2000-06-12 | [Why might there be fifty separate bills?](2000/2000-06-12-fiftieth.md) | Interpretation | No earlier match found |
+| 2000-06-12 | [Why might there be fifty separate bills?](2000/2000-06-12-fiftieth.md) | Interpretation | Extension |
 | 2000-06-12 | [Why end a courier delivery with a verse about gifts and calling?](2000/2000-06-12-gifts.md) | Interpretation | Extension |
 | 2000-06-12 | [What can the bills tell us about their origin?](2000/2000-06-12-minneapolis.md) | Verified | Extension |
 | 2000-06-12 | [If Hance is on the roster, does he have to locate the ship?](2000/2000-06-12-roster.md) | Verified | Extension |
@@ -413,7 +413,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
 | 2006-02-03 | [Which two spirals finish at White 58?](2006/2006-02-03-spirals.md) | Verified | Extension |
-| 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
+| 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | Prior answer |
 | 2006-03-24 | [Where does the book named in March bring the December order and the warning together?](2006/2006-03-24-helmsman.md) | Verified | Extension |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
 | 2006-05-01 | [Who already put the plowman and the burial saying together?](2006/2006-05-01-plow.md) | Verified | Prior answer |
@@ -502,7 +502,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2017-05-01 | [Which of the two posted solutions fits both layers of the square?](2017/2017-05-01-completion.md) | Conditional | Extension |
-| 2017-05-01 | [Can the four asymmetric clues be predicted?](2017/2017-05-01-mirror.md) | Verified | No earlier match found |
+| 2017-05-01 | [Can the four asymmetric clues be predicted?](2017/2017-05-01-mirror.md) | Verified | Extension |
 
 ## 2018
 
@@ -563,7 +563,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | Extension |
 | 2025-06-24 | [Where do the two English headings appear together?](2025/2025-06-24-past.md) | Verified | No earlier match found |
-| 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | No earlier match found |
+| 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | Extension |
 | 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | Prior answer |
 | 2025-12-07 | [What can we recover of Ireton's six Go plays?](2025/2025-12-07-ireton.md) | Partial | No earlier match found |
 
@@ -582,8 +582,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2026-05-01 | [Which formula made the rainbow sphere?](2026/2026-05-01-sphere.md) | Verified | No earlier match found |
 | 2026-05-01 | [What meets at infinity on the pictured globe?](2026/2026-05-01-two-rows.md) | Verified | No earlier match found |
 | 2026-05-01 | [How does Francis Vere fit illustration IV?](2026/2026-05-01-vere.md) | Verified | No earlier match found |
-| 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | No earlier match found |
-| 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | No earlier match found |
+| 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | Prior answer |
+| 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | Prior answer |
 | 2026-11-28 | [Does the Ridley and Latimer letter have a dated predecessor?](2026/2026-11-28-mandate.md) | Partial | Extension |
 | 2026-12-06 | [Does the line on the face have a measured bearing of 54 degrees?](2026/2026-12-06-diagonal.md) | Verified | Prior answer |
 | 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Prior answer |

@@ -4,7 +4,9 @@ The [June 2025 packet](http://www.maydaymystery.org/mayday/texts/25-jun24.html) 
 
 ## The missing line is real
 
-Our first pass identified the Petersen graph and predicted an unprinted connection between the two 1s. We calculated the alternatives below. Then a reader of this investigation asked whether the technical material might have been copied whole.
+[The May Day Mystery manual, decisions 195–196](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-001.json), had identified the two cycles and the Petersen graph **conditional on a fifth connection**. [Decisions 203, 223, 229 and 231](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-002.json) give the edge-coloring argument, both of the first two counts below and the important limitation that Class 2 cannot distinguish these readings. The entries are dated October 12, 2026. My first pass reproduced the graph and the counts independently. I missed the manual’s decisions until I checked the separate research logs.
+
+A reader of this investigation asked whether the technical material might have been copied whole. That turned out to be the right question for deciding between the first two readings.
 
 The [independent comparative investigator](../comparative/petersen.md) found [Mark Jason Dominus’s original diagram](https://pic.blog.plover.com/math/petersen-graph/Petersen-fourcycle-pentagons.svg). Compare the two 1s, the positions and colors of the other eight numbers and the dotted arc. At the end of [his February 7, 2018 essay](https://blog.plover.com/math/petersen-graph.html) Dominus explains that each of the two shapes in the cross stands for a **single point**. Only 14 edges are drawn. **Edge 15 joins those two points.** He asks the reader to find the hidden pentagons. Page 8 of Mayday uses the illustration behind his *Spoiler* link, the one that gives the answer.
 
@@ -36,6 +38,8 @@ Before we knew the source, I enumerated the colorings under alternate readings o
 | Two 1s, no join and no dotted arc | 3 | 24 | 56,352 | 1 |
 
 The exact Petersen graph requires that central connection. **The four-color conclusion and Class 2 both survive its omission** as long as the two 1s remain distinct and the dotted arc counts. A four-entry legend fits. The four men already recur together elsewhere, and page 6 explicitly points to May 2004. Reading its instruction across to page 8 is an inference. There is considerable freedom in assigning the colors. The diagram alone gives no unique assignment of individual names to particular lines. See [all variants](../evidence/graph.csv) and [the check](../scripts/check_graph.py).
+
+The [manual also checked all nine sheets, decisions 457–458](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-004.json). No fifth name is assigned to the two 5s. Calling the fifth person Chemnitz, Geddes or Ireton would satisfy the same printed constraints. The source illustration explains why there are two 5s in the first place.
 
 What the writer actually labels is worth preserving.
 
