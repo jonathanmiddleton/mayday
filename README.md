@@ -20,7 +20,7 @@ In 2001 [a reader named Jessica proposed that the meeting might be virtual](chap
 2. Another reader, Jessica, [did both sorts](chapters/workbooks.md). After a [second request](http://www.maydaymystery.org/mayday/texts/repub021401.html) she arranged 63 biblical references in the order of the books of the Bible.
 3. [The reply](http://www.maydaymystery.org/mayday/texts/freaks128.html) praises her work and points to two passages absent from her list. Both concern people who have eyes and ears yet fail to see or hear. The writer says reason can explain the puzzle. Only grace can bring the reader home.
 
-Try [the only two rows from Mark](chapters/gestalt.md). Read on in those chapters. The disciples recall both numbers Jesus asks for, twelve baskets and seven. He still asks why they don’t understand.
+Try [the three arrangements of Jessica’s list](chapters/neighbors.md), especially [the only two rows from Mark](chapters/gestalt.md). Read on in those chapters. The disciples recall both numbers Jesus asks for, twelve baskets and seven. He still asks why they don’t understand.
 
 Two years later [a parcel for Hance](chapters/horse.md) came with a warning. As you get better at this, the discoveries along the way can distract you from your goal. The letter underlines *perseverance*. The Greek word beside a drawing of a horse helps explain why.
 

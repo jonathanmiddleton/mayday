@@ -31,6 +31,10 @@ There is a revealing wrinkle in this file. On the *Books* sheet, Malachi is 39 a
 
 Look especially at rows 57 and 58. What happens to someone who sorts by book? **The holder of David's key comes immediately before the open door in heaven**. In the paper they occur [in 1990 and 1992](door.md). This is a concrete example of what the exercise can do. Jessica does not claim it was the sought answer. By November 20, 2001, [Bob was already asking](http://www.maydaymystery.org/mayday/texts/01-may1.html) if the new file suggested an agenda.
 
+The [file itself preserves another order](../comparative/order.md). The first two phrases in Excel’s internal list of quotations about Daniel follow a reader's comment, down to putting chapter 12 before 7. Compare 28 quotations that can already be found word for word in early copies of discussion pages. Of 367 pairs with different first matching issues, the position in the file agrees with issue order **340 times**. Their position on the visible sheet agrees 171 times. One late restatement accounts for most exceptions. The internal list records no times.
+
+[Rearrange the 63 entries](neighbors.md) to see what this changes. The open door still follows the key if you group by book alone. The [Gospel sequence](gestalt.md) requires the fuller sort. And the [ten blue entries](../comparative/ink.md) connect to correspondence, even though Jessica herself describes the color in terms of translation.
+
 ## How did the writers respond?
 
 [The reply on October 31](http://www.maydaymystery.org/mayday/texts/freaks128.html) praises Jessica's workbook, explicitly recalling the February message to Repubgirl. It adds **Matthew 13:13** and **Jeremiah 5:21** as guides to interpretation. Neither is a numbered entry in her file. Her single Jeremiah quotation is 12:12. Her Matthew quotations jump directly from 12:40 to 14:28, across the entire chapter about parables.

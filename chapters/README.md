@@ -61,6 +61,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 
 * [When is the Game over?](game.md)
 * [The reader who did both assignments](workbooks.md)
+* [What did Jessica’s sort change?](neighbors.md) includes an interactive comparison of all 63 rows.
 * [What do two right answers leave out?](gestalt.md) follows two rows of the spreadsheet through an old reference book.
 * [What Socrates asks next](dialogue.md)
 * [The question about a virtual meeting](room.md)

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jessica’s 63 passages · The Mayday Mystery</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf8f0;--ink:#193939;--muted:#486364;--rule:#c0cebf;--panel:#fffdf7;--tile:#e6ede5;--green:#055954;--accent:#f5d799;--goldtext:#573514;--on:#fff;--link:#025f69;--focus:#a8421d;--pick:#932f15}
+@media(prefers-color-scheme:dark){:root{--paper:#142426;--ink:#f0f0de;--muted:#b6cfc9;--rule:#495d5e;--panel:#1c3032;--tile:#263e3d;--green:#a6e4cf;--accent:#724621;--goldtext:#fff2cc;--on:#102a2c;--link:#8bd7dc;--focus:#ffd393;--pick:#f7a088}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:1290px;margin:auto;padding:26px clamp(14px,4vw,52px) 34px}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.12}
+h1{font-size:clamp(2rem,4.3vw,3.7rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.55rem,2.7vw,2.3rem)}
+a{color:var(--link);text-underline-offset:.2em}
+p{max-width:75ch}
+header{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:4px 0 22px;border-bottom:1px solid var(--rule)}
+.cap{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+header .cap{margin-bottom:7px}
+button,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:10px 16px;cursor:pointer}
+button:hover,select:hover{border-color:var(--link)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+#controls{display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px;padding:22px 0 6px}
+#controls>div,#controls label{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#group{max-width:100%;padding-right:8px}
+#orders{display:flex;gap:3px}
+#orders button{font-size:15px;font-weight:550;padding:10px 14px}
+#orders button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--on);text-decoration:underline;text-underline-offset:.33em}
+#hint{font-size:14px;color:var(--muted);margin:6px 0 18px}
+#workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(266px,27%);gap:clamp(18px,3vw,36px);align-items:start}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+#board button{padding:5px 0;font-size:clamp(12px,1.25vw,15px);font-variant-numeric:tabular-nums;min-height:clamp(42px,3.7vw,54px);white-space:normal;line-height:1.3;background:var(--tile);border:1px solid transparent}
+#board .marked{background:var(--accent);color:var(--goldtext);font-weight:650;border-bottom:3px solid var(--goldtext);padding-top:7px}
+#board button[aria-pressed=true]{color:var(--on);background:var(--pick);border-color:var(--pick);font-weight:700;text-decoration:underline;text-underline-offset:.24em}
+#board button:hover{border-color:var(--ink)}
+#lesson{display:grid;gap:10px}
+#lesson p{font-size:15px}
+#lens{padding:14px 0;border-top:1px solid var(--rule);display:grid;gap:7px}
+#record{background:var(--panel);border-left:4px solid var(--pick);padding:14px 16px;display:grid;gap:5px}
+#record h2{font-size:24px}
+#positions{font-size:13px!important;color:var(--muted)}
+#resolve,#link{font-size:13px}
+#guide{padding:13px 0 0;display:flex;flex-wrap:wrap;gap:5px 20px;font-size:13px;color:var(--muted)}
+#guide span{display:inline-flex;align-items:center;gap:7px}
+#guide span:before{content:"";display:block;width:16px;height:11px;background:var(--accent);border-bottom:3px solid var(--goldtext)}
+#guide span+span:before{background:var(--pick);border:0;height:14px}
+footer{border-top:1px solid var(--rule);margin-top:25px;padding-top:18px;display:flex;flex-wrap:wrap;align-items:start;gap:15px 40px;color:var(--muted);font-size:14px}
+footer p{max-width:75ch}
+nav{display:flex;gap:6px 20px;flex-wrap:wrap}
+header nav{font-size:14px}
+@media(max-width:1080px){#board{grid-template-columns:repeat(6,minmax(0,1fr))}#board button{font-size:13px}}
+@media(max-width:876px){
+#workspace{display:flex;flex-direction:column-reverse;gap:16px}
+#workspace>*{width:100%}
+#lesson{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+#lesson h2{font-size:23px}#lens{border:0;padding:0}
+#board{grid-template-columns:repeat(7,minmax(0,1fr))}
+}
+@media(max-width:710px){#board{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:565px){
+main{padding-top:16px}header{gap:10px;padding-bottom:13px}
+#controls{gap:10px;padding-top:14px}
+#controls>div,#controls label{gap:5px;width:100%}
+#group{font-size:16px;padding:8px;flex:1}
+#orders{width:100%}#orders button{flex:1;padding:10px 3px;font-size:14px}
+#board{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+#lesson{display:flex;flex-direction:column;gap:12px}#lens{gap:5px}
+#record{padding:11px 13px}#hint{margin-bottom:13px}
+#guide{gap:4px 14px}
+}
+@media(max-width:415px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(pointer:coarse){#board button,button,select{min-height:44px}}
+</style></head>
+<body>
+<main>
+<header>
+<div><div class="cap">Mayday Mystery &nbsp; / &nbsp; A reader’s work, 2001</div>
+<h1>Jessica’s 63 passages</h1></div>
+<nav aria-label="Research"><a href="https://github.com/jonathanmiddleton/mayday/blob/main/chapters/neighbors.md">What changed?</a>
+<a href="https://web.archive.org/web/20040725184651id_/http://www.maydaymystery.org:80/mayday/texts/Scriptures.xls">Original workbook</a></nav>
+</header>
+<noscript>This comparison needs JavaScript. The research link above also gives the results as text.</noscript>
+<div id="controls">
+ <div><span class="cap" id="ord">Order</span>
+ <div id="orders" role="group" aria-labelledby="ord">
+  <button type="button" data-key="stored" aria-pressed="false">Stored text</button>
+  <button type="button" data-key="by_book" aria-pressed="false">By book</button>
+  <button type="button" data-key="display" aria-pressed="true">Worksheet</button>
+ </div></div>
+ <label><span class="cap">Follow</span><select id="group"></select></label>
+</div>
+<p id="hint"></p>
+<div id="workspace">
+ <div>
+  <div id="board" role="group" aria-label="Passages in reading order"></div>
+  <div id="guide"><span>Group</span><span>Selected row</span>Choose any passage for its source.</div>
+ </div>
+ <div id="lesson" aria-live="polite" aria-atomic="true">
+  <section id="lens"><div class="cap" id="focus"></div><h2 id="title"></h2>
+  <p id="note"></p><p id="positions"></p></section>
+  <section id="record"><div class="cap" id="meta"></div><h2 id="reference"></h2>
+    <p id="desc"></p><p id="resolve"></p>
+    <div id="link"><a id="source"></a></div>
+  </section>
+ </div>
+</div>
+<footer>
+<p>Read across each row. The labels identify the passages in the file, including eight places where the reference needed clarification. The descriptions summarize the scenes. Each link gives a possible source or a related use. Working links require internet access.</p>
+<nav aria-label="Evidence">
+ <a href="https://github.com/jonathanmiddleton/mayday/blob/main/comparative/order.md">Stored order</a>
+ <a href="https://github.com/jonathanmiddleton/mayday/blob/main/comparative/rows.md">Print sources</a>
+ <a href="https://github.com/jonathanmiddleton/mayday/blob/main/comparative/ink.md">Letters</a>
+ <a href="https://github.com/jonathanmiddleton/mayday/blob/main/chapters/gestalt.md">The two meals</a>
+</nav>
+</footer>
+</main>
+<script>
+"use strict";
+const {passages,layout}={"passages":{"2":{"short":"Gen 12:1","ref":"Genesis 12:1","title":"Abram is called away from home","index":132,"ink":"bold","note":"","src":["Issue 53","http://www.maydaymystery.org/mayday/offsite/97-dec1.gif"]},"3":{"short":"Gen 29:20","ref":"Genesis 29:20","title":"Jacob serves seven years for Rachel","index":113,"ink":"plain","note":"","src":["Issue 29","http://www.maydaymystery.org/mayday/offsite/90-may1.gif"]},"4":{"short":"Gen 41:7","ref":"Genesis 41:7","title":"Pharaoh wakes from a dream","index":112,"ink":"plain","note":"","src":["Issue 39","http://www.maydaymystery.org/mayday/offsite/92-jan22.gif"]},"5":{"short":"Exod 7:7","ref":"Exodus 7:7","title":"The ages of Moses and Aaron","index":127,"ink":"plain","note":"","src":["Issue 49","http://www.maydaymystery.org/mayday/offsite/95-dec6.gif"]},"6":{"short":"Exod 8:2","ref":"Exodus 8:2","title":"The warning about frogs","index":152,"ink":"blue","note":"","src":["W098","http://www.maydaymystery.org/mayday/texts/magnolia062100.html"]},"7":{"short":"Deut 4:24","ref":"Deuteronomy 4:24","title":"God as a consuming fire","index":97,"ink":"plain","note":"","src":["Issue 20","http://www.maydaymystery.org/mayday/offsite/88-may1.gif"]},"8":{"short":"Judg 16:28,30","ref":"Judges 16:28,30","title":"Samson asks for strength","index":92,"ink":"plain","note":"vv.28 and 30","src":["Issue 16","http://www.maydaymystery.org/mayday/offsite/88-jan20.gif"]},"9":{"short":"1Kgs 14:10,11","ref":"1 Kings 14:10,11","title":"Judgment on Jeroboam’s household","index":131,"ink":"bold","note":"vv.10–11","src":["Issue 53","http://www.maydaymystery.org/mayday/offsite/97-dec1.gif"]},"10":{"short":"1Kgs 19:18","ref":"1 Kings 19:18","title":"Seven thousand have resisted Baal","index":140,"ink":"bold","note":"v.18","src":["Issue 58","http://www.maydaymystery.org/mayday/offsite/00-may1.jpg"]},"11":{"short":"2Kgs 6:16","ref":"2 Kings 6:16","title":"Elisha tells his servant they outnumber the enemy","index":139,"ink":"bold","note":"v.16","src":["Issue 58","http://www.maydaymystery.org/mayday/offsite/00-may1.jpg"]},"12":{"short":"2Kgs 10:25,27","ref":"2 Kings 10:25,27","title":"Jehu destroys the worshippers of Baal","index":98,"ink":"plain","note":"vv.25 and 27","src":["Issue 20","http://www.maydaymystery.org/mayday/offsite/88-may1.gif"]},"13":{"short":"Ezra 3:13","ref":"Ezra 3:13","title":"Celebration and weeping sound alike","index":118,"ink":"plain","note":"","src":["Issue 38","http://www.maydaymystery.org/mayday/offsite/envelope/91-dec4.jpg"]},"14":{"short":"Ps 39:12","ref":"Psalm 39:12","title":"A guest who will soon be gone","index":134,"ink":"plain","note":"","src":["Issue 54","http://www.maydaymystery.org/mayday/offsite/98-may1.gif"]},"15":{"short":"Ps 76:10","ref":"Psalm 76:10","title":"Human anger serves a divine purpose","index":151,"ink":"blue","note":"","src":["W110","http://www.maydaymystery.org/mayday/texts/freaks107.html"]},"16":{"short":"Ps 118:22","ref":"Psalm 118:22","title":"The rejected stone becomes the cornerstone","index":116,"ink":"plain","note":"","src":["Issue 38","http://www.maydaymystery.org/mayday/offsite/envelope/91-dec4.jpg"]},"17":{"short":"Isa 61:3","ref":"Isaiah 61:3","title":"Mourning turns to joy","index":94,"ink":"plain","note":"","src":["Issue 19","http://www.maydaymystery.org/mayday/offsite/letter020800/thepage.gif"]},"18":{"short":"Jer 12:12","ref":"Jeremiah 12:12","title":"No one has peace","index":90,"ink":"plain","note":"","src":["Issue 11","http://www.maydaymystery.org/mayday/offsite/85-may1.gif"]},"19":{"short":"Dan 7:25","ref":"Daniel 7:25","title":"The allotted time of oppression","index":88,"ink":"plain","note":"","src":["Issue 7","http://www.maydaymystery.org/mayday/offsite/83-nov22.jpg"]},"20":{"short":"Dan 12:7","ref":"Daniel 12:7","title":"An oath about the end of the interval","index":86,"ink":"plain","note":"","src":["Issue 7","http://www.maydaymystery.org/mayday/offsite/83-nov22.jpg"]},"21":{"short":"Joel 2:31","ref":"Joel 2:31","title":"The sun goes dark","index":148,"ink":"blue","note":"","src":["W114","http://www.maydaymystery.org/mayday/texts/freaks111.html"]},"22":{"short":"Hab 2:3","ref":"Habakkuk 2:3","title":"A vision has its appointed time","index":156,"ink":"blue","note":"","src":["W080","http://www.maydaymystery.org/mayday/texts/letters031900.html"]},"23":{"short":"Hab 2:4","ref":"Habakkuk 2:4","title":"The righteous live by faith","index":154,"ink":"blue","note":"","src":["W090","http://www.maydaymystery.org/mayday/offsite/letter060400/page1.jpg"]},"24":{"short":"Matt 7:8","ref":"Matthew 7:8","title":"A door opens to a knock","index":143,"ink":"plain","note":"","src":["Issue 59","http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg"]},"25":{"short":"Matt 9:27","ref":"Matthew 9:27","title":"Two blind men ask for mercy","index":93,"ink":"plain","note":"","src":["Issue 16","http://www.maydaymystery.org/mayday/offsite/88-jan20.gif"]},"26":{"short":"Matt 12:40","ref":"Matthew 12:40","title":"Jonah and the three days","index":129,"ink":"bold","note":"","src":["Issue 53","http://www.maydaymystery.org/mayday/offsite/97-dec1.gif"]},"27":{"short":"Matt 14:28","ref":"Matthew 14:28","title":"Peter asks to walk on the water","index":145,"ink":"plain","note":"","src":["Issue 62","http://www.maydaymystery.org/mayday/offsite/01-jan17.jpg"]},"28":{"short":"Mark 6:20","ref":"Mark 6:20","title":"Herod listens to John","index":136,"ink":"plain","note":"","src":["Issue 56","http://www.maydaymystery.org/mayday/offsite/99-may1.gif"]},"29":{"short":"Mark 8:4","ref":"Mark 8:4","title":"The disciples ask where to find bread","index":121,"ink":"plain","note":"","src":["Issue 41, p. 2","http://www.maydaymystery.org/mayday/offsite/envelope/92-sep1.jpg"]},"30":{"short":"Luke 5:5","ref":"Luke 5:5","title":"Peter reports a night of fishing","index":142,"ink":"plain","note":"","src":["Issue 59","http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg"]},"31":{"short":"Luke 5:5","ref":"Luke 5:5","title":"The same words again in blue","index":142,"ink":"blue","note":"","src":["W102","http://www.maydaymystery.org/mayday/offsite/letters072000/letter7/page.jpg"]},"32":{"short":"Luke 7:35","ref":"Luke 7:35","title":"Wisdom and her children","index":120,"ink":"plain","note":"","src":["Issue 40","http://www.maydaymystery.org/mayday/offsite/92-may1.gif"]},"33":{"short":"Luke 8:15","ref":"Luke 8:15","title":"Patience bears fruit","index":99,"ink":"plain","note":"","src":["Issue 21","http://www.maydaymystery.org/mayday/offsite/88-sept28.jpg"]},"34":{"short":"Luke 10:19","ref":"Luke 10:19","title":"Power over the enemy","index":119,"ink":"plain","note":"","src":["Issue 39","http://www.maydaymystery.org/mayday/offsite/92-jan22.gif"]},"35":{"short":"Luke 12:48","ref":"Luke 12:48","title":"The greater gift brings a greater demand","index":115,"ink":"plain","note":"","src":["Issue 37","http://www.maydaymystery.org/mayday/offsite/91-aug28.gif"]},"36":{"short":"Luke 20:38","ref":"Luke 20:38","title":"The dead live to God","index":110,"ink":"plain","note":"","src":["Issue 30","http://www.maydaymystery.org/mayday/offsite/envelope/90-sep5.jpg"]},"37":{"short":"John 3:10","ref":"John 3:10","title":"A teacher of Israel fails to understand","index":138,"ink":"plain","note":"","src":["Issue 57","http://www.maydaymystery.org/mayday/offsite/99-dec1.jpg"]},"38":{"short":"Acts 2:20","ref":"Acts 2:20","title":"Peter quotes Joel on the darkened sun","index":149,"ink":"blue","note":"","src":["W114","http://www.maydaymystery.org/mayday/texts/freaks111.html"]},"39":{"short":"Acts 12:10","ref":"Acts 12:10","title":"The gate opens by itself","index":155,"ink":"blue","note":"","src":["W060","http://www.maydaymystery.org/mayday/texts/letter020800.html"]},"40":{"short":"Rom 3:19","ref":"Romans 3:19","title":"Every mouth falls silent","index":103,"ink":"plain","note":"","src":["Issue 25","http://www.maydaymystery.org/mayday/offsite/89-may1.gif"]},"41":{"short":"Rom 8:29","ref":"Romans 8:29","title":"Foreknowledge and election","index":147,"ink":"blue","note":"","src":["W114","http://www.maydaymystery.org/mayday/texts/freaks111.html"]},"42":{"short":"Rom 11:15","ref":"Romans 11:15","title":"Life from the dead","index":95,"ink":"plain","note":"","src":["Issue 20","http://www.maydaymystery.org/mayday/offsite/88-may1.gif"]},"43":{"short":"Rom 11:29","ref":"Romans 11:29","title":"God’s call stands","index":153,"ink":"blue","note":"","src":["W094","http://www.maydaymystery.org/mayday/offsite/letter061200/note.jpg"]},"44":{"short":"1Cor 1:28","ref":"1 Corinthians 1:28","title":"What is nothing undoes what is","index":101,"ink":"plain","note":"","src":["Issue 25","http://www.maydaymystery.org/mayday/offsite/89-may1.gif"]},"45":{"short":"1Cor 4:2","ref":"1 Corinthians 4:2","title":"Stewards must be faithful","index":144,"ink":"plain","note":"","src":["Issue 60","http://www.maydaymystery.org/mayday/offsite/00-oct10.jpg"]},"46":{"short":"1Cor 4:20","ref":"1 Corinthians 4:20","title":"God’s kingdom and power","index":96,"ink":"plain","note":"","src":["Issue 20","http://www.maydaymystery.org/mayday/offsite/88-may1.gif"]},"47":{"short":"1Cor 4:20","ref":"1 Corinthians 4:20","title":"A second rendering of the same contrast","index":89,"ink":"plain","note":"as row 46","src":["Issue 7","http://www.maydaymystery.org/mayday/offsite/83-nov22.jpg"]},"48":{"short":"2Cor 2:16","ref":"2 Corinthians 2:16","title":"One scent brings death or life","index":135,"ink":"bold","note":"","src":["Issue 55","http://www.maydaymystery.org/mayday/offsite/98-dec2.gif"]},"49":{"short":"2Cor 2:16","ref":"2 Corinthians 2:16","title":"Who is equal to the task?","index":91,"ink":"plain","note":"","src":["Issue 12","http://www.maydaymystery.org/mayday/offsite/86-may1.gif"]},"50":{"short":"Eph 1:7","ref":"Ephesians 1:7","title":"Redemption by blood","index":125,"ink":"plain","note":"1:7 from wording, sheet also names chapter 2","src":["Issue 47","http://www.maydaymystery.org/mayday/offsite/94-dec7.gif"]},"51":{"short":"Col 4:5","ref":"Colossians 4:5","title":"Wisdom toward outsiders","index":133,"ink":"bold","note":"","src":["Issue 53","http://www.maydaymystery.org/mayday/offsite/97-dec1.gif"]},"52":{"short":"2Tim 1:12","ref":"2 Timothy 1:12","title":"Knowing whom one has trusted","index":105,"ink":"plain","note":"1:12 from wording","src":["Issue 29","http://www.maydaymystery.org/mayday/offsite/90-may1.gif"]},"53":{"short":"Heb 3:12","ref":"Hebrews 3:12","title":"A warning against unbelief","index":123,"ink":"plain","note":"","src":["Issue 43","http://www.maydaymystery.org/mayday/offsite/93-mar10.gif"]},"54":{"short":"Heb 9:11","ref":"Hebrews 9:11","title":"A tent beyond human workmanship","index":114,"ink":"plain","note":"","src":["Issue 29","http://www.maydaymystery.org/mayday/offsite/90-may1.gif"]},"55":{"short":"Heb 11:6","ref":"Hebrews 11:6","title":"Faith is necessary","index":100,"ink":"plain","note":"","src":["Issue 24","http://www.maydaymystery.org/mayday/offsite/XX-mar8.gif"]},"56":{"short":"Heb 11:33","ref":"Hebrews 11:33","title":"Faith and the conquest of kingdoms","index":124,"ink":"bold","note":"","src":["Issue 44","http://www.maydaymystery.org/mayday/offsite/93-may1.gif"]},"57":{"short":"Rev 3:7","ref":"Revelation 3:7","title":"David’s key","index":111,"ink":"plain","note":"","src":["Issue 31","http://www.maydaymystery.org/mayday/offsite/90-oct24.gif"]},"58":{"short":"Rev 4:1","ref":"Revelation 4:1","title":"An open door in heaven","index":122,"ink":"plain","note":"","src":["Issue 41, p. 2","http://www.maydaymystery.org/mayday/offsite/envelope/92-sep1.jpg"]},"59":{"short":"Rev 6:16","ref":"Revelation 6:16","title":"The plea to the mountains","index":137,"ink":"bold","note":"","src":["Issue 57","http://www.maydaymystery.org/mayday/offsite/99-dec1.jpg"]},"60":{"short":"Rev 12:14","ref":"Revelation 12:14","title":"Three and a half times","index":146,"ink":"plain","note":"","src":["Issue 7","http://www.maydaymystery.org/mayday/offsite/83-nov22.jpg"]},"61":{"short":"Rev 17:5","ref":"Revelation 17:5","title":"A name on the forehead","index":141,"ink":"plain","note":"","src":["Issue 58","http://www.maydaymystery.org/mayday/offsite/00-may1.jpg"]},"62":{"short":"Rev 20:8","ref":"Revelation 20:8","title":"A host as numerous as sand","index":102,"ink":"plain","note":"","src":["Issue 25","http://www.maydaymystery.org/mayday/offsite/89-may1.gif"]},"63":{"short":"Rev 21:5","ref":"Revelation 21:5","title":"All things made new","index":104,"ink":"plain","note":"","src":["Issue 29","http://www.maydaymystery.org/mayday/offsite/90-may1.gif"]},"64":{"short":"Rev 21:21","ref":"Revelation 21:21","title":"The pearl gates","index":128,"ink":"bold","note":"","src":["Issue 49","http://www.maydaymystery.org/mayday/offsite/95-dec6.gif"]}},"layout":{"stored":[20,19,47,18,49,8,25,17,42,46,7,12,33,55,44,62,40,63,52,36,57,4,3,54,35,16,13,34,32,29,58,53,56,50,5,64,26,9,2,51,14,48,28,59,37,11,10,61,30,31,24,45,27,60,41,21,38,15,6,43,23,39,22],"by_book":[4,3,2,5,6,7,8,9,10,12,11,13,16,14,15,17,18,20,19,21,23,22,25,26,24,27,29,28,33,36,35,34,32,30,31,37,38,39,42,40,41,43,47,46,44,45,49,48,50,51,52,55,54,53,56,62,63,57,58,64,59,61,60],"display":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64]}};
+const notes={
+ stored:"The file stores each distinct phrase once. That order often tracks the discussions, but it gives no dates of entry.",
+ by_book:"This experiment groups the stored phrases by book, preserving their order within each book.",
+ display:"This is how Jessica left the sheet, ordered by book, chapter and verse. Change the order to see where the lines came from."
+};
+const groups=[
+ {label:"Two meals", rows:[26,27,28,29,30,31], pick:29,
+  display:"The two passages in Mark bring two meals together. Later Jesus asks about both. The disciples get both counts right and still miss his point.",
+  by_book:"The two Mark passages are together, in reverse order. The first passage from Luke now concerns patience. The fishing scene has moved to the end of Luke.",
+  stored:"The first Mark passage in this view is the second meal. Next comes an open door in Revelation, and the other Mark passage is thirteen places away."},
+ {label:"Seven years", rows:[3,4], pick:4,
+  display:"Jacob works seven years for Rachel, then seven more. Their son Joseph interprets Pharaoh’s dream as seven years of plenty followed by seven of famine.",
+  by_book:"Grouping leaves the order of the two stories intact. The call of Abram now comes after them.",
+  stored:"First a dream, then seven years. Two different notices suggest these lines. The discussion of the dream concerns the ending of Bunyan’s first part."},
+ {label:"The hidden army", rows:[10,11], pick:11,
+  display:"Both references appear on opposite sides of the May 2000 notice. Read one verse farther in each. Elisha is called, then Elisha asks for his servant’s eyes to be opened.",
+  by_book:"The reference to seven thousand is two rows away from its partner. A different verse from 2 Kings has come between them.",
+  stored:"The two citations on the May 2000 notice are together in reverse order. Both were printed in bold on the worksheet."},
+ {label:"Divided time", rows:[19,20,60], pick:60,
+  display:"Daniel’s two versions of the interval are next to each other. The third, assigned to Revelation, is forty rows away.",
+  by_book:"The order within Daniel remains unchanged. The shorter form is still last in Revelation.",
+  stored:"The first two quotations and the last one before the run of blue entries share the time formula. The movement in just the last row accounts for many apparent reversals."},
+ {label:"Key and door", rows:[57,58], pick:57,
+  display:"David’s key immediately precedes an open door. The sort puts these two lines at the start of Revelation.",
+  by_book:"The key and the open door already touch when grouped by book alone, after two passages from near the end of Revelation.",
+  stored:"The key appears near the dream. The door appears near a question about bread. Those last two lines appear together on a 1992 page."},
+ {label:"A reader’s three lines", rows:[41,21,38], pick:41,
+  display:"The three lines are dispersed again. Joel and Acts both describe the sun going dark. Romans concerns predestination.",
+  by_book:"The three passages are in three different books. Only their color on the worksheet still groups them.",
+  stored:"These three entries come together in the order of a note on Hance’s site. All three reproduce its English, even the punctuation."},
+ {label:"Every blue entry",rows:[6,15,21,22,23,31,38,39,41,43],pick:31,
+  display:"Every blue entry has a parallel in correspondence. One shares its words with a plain row. Both rows are kept here.",
+  by_book:"Both Luke rows move together when we group by book. Their internal order cannot be recovered from the shared words.",
+  stored:"Nine of these ten occupy the last nine quotation slots. Luke 5:5 shares one slot with the plain entry, so the tie is displayed in sheet order."}
+];
+const elem=id=>document.getElementById(id);
+let kind="display",sel=29,current=groups[0];
+const board=elem("board");
+const orderKeys=Array.from(elem("orders").querySelectorAll("button"));
+for(const [i,group] of groups.entries())elem("group").add(new Option(group.label,i));
+function select(row){
+ sel=row;
+ const p=passages[row];
+ elem("meta").textContent="Row "+row+" · "+p.ink+" · Text "+p.index;
+ elem("reference").textContent=p.ref;
+ elem("desc").textContent=p.title;
+ elem("resolve").textContent=p.note?"Reading used here — "+p.note:"";
+ elem("resolve").hidden=!p.note;
+ elem("source").href=p.src[1];
+ elem("source").textContent="Compare "+p.src[0]+" ↗";
+ for(const b of board.children)b.setAttribute("aria-pressed",String(+b.dataset.row===row));
+}
+function draw(){
+ const seq=layout[kind];
+ elem("hint").textContent=notes[kind];
+ elem("title").textContent=current.label;
+ const pos=seq.flatMap((k,i)=>current.rows.includes(k)?[i+1]:[]);
+ elem("focus").textContent="Worksheet rows "+current.rows.join(", ");
+ elem("note").textContent=current[kind];
+ elem("positions").textContent="Positions in this view · "+pos.join(", ");
+ for(const b of orderKeys)b.setAttribute("aria-pressed",String(b.dataset.key===kind));
+ board.replaceChildren();
+ for(const row of seq){
+   const p=passages[row],b=document.createElement("button");
+   b.dataset.row=row;
+   b.type="button";
+   b.textContent=p.short;
+   const inside=current.rows.includes(row);
+   b.classList.toggle("marked",inside);
+   b.setAttribute("aria-label","Worksheet row "+row+", "+p.ref+(inside?", in highlighted group":""));
+   b.addEventListener("click",()=>{
+     select(row);
+     const rec=elem("record");
+     if (matchMedia("(max-width:876px)").matches && rec.getBoundingClientRect().top<0)
+         rec.scrollIntoView({block:"start"});
+   });
+   board.append(b);
+ }
+ select(sel);
+}
+for (const btn of orderKeys)btn.addEventListener("click",()=>{kind=btn.dataset.key;draw()});
+elem("group").addEventListener("change",e=>{current=groups[Number(e.target.value)];sel=current.pick;draw()});
+draw();
+</script>
+</body></html>

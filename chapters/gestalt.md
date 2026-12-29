@@ -4,6 +4,8 @@ Suppose you gave someone a file of mysterious announcements and told them to put
 
 Here is one answer you can test. Open [Jessica’s workbook](http://www.maydaymystery.org/mayday/texts/Scriptures.xls), sheet *Quotes*, rows 28 and 29. These are **the only two entries from Mark**. One contains a man who enjoys listening but is perplexed by what he hears. The other asks how to feed a multitude in the wilderness. They appeared in different years. [The instruction of February 2001](http://www.maydaymystery.org/mayday/texts/repub021401.html) brings them together.
 
+[Compare the file’s three orders](neighbors.md). The Mark chapters already touch if we group by book alone, but they run in reverse. Ordering the chapters too puts them between two passages about Peter on the water. The two Mark passages are one of **58 new neighboring pairs** compared with the order of phrases in the file, counting the pairs that did not previously touch in either direction.
+
 ## Two questions, followed by a third
 
 Read on in those two chapters.
@@ -55,7 +57,7 @@ A counterexample is worth taking seriously. The rival reading rejected in item 1
 
 ## How far does this take us?
 
-The workbook records **one reader’s reconstruction**. It can preserve other readers’ mistakes. For example, the [comparative reviewer](../comparative/worksheet-plan.md) noticed that row 50 repeats the English in the [unsigned June 24, 2000 follow-up](http://www.maydaymystery.org/mayday/texts/94-dec7.html). The comment says 1:8. Its wording belongs to [Ephesians 1:7](https://biblehub.com/kjv/ephesians/1.htm). The sheet gives chapters “1 and 2” and verse 7. Look instead at the [Greek under the heading](http://www.maydaymystery.org/mayday/offsite/94-dec7.gif). It is [Ephesians 2:8](https://biblehub.com/interlinear/ephesians/2-8.htm), as the [middle review](../prior/by-notice/047.md) found. The counts use 1:7 for the words in the workbook. Both Mark entries can be checked directly against the notices.
+The workbook records **one reader’s reconstruction**. It can preserve other readers’ mistakes. For example, the [comparative reviewer](../comparative/worksheet.md) noticed that row 50 repeats the English in the [unsigned June 24, 2000 follow-up](http://www.maydaymystery.org/mayday/texts/94-dec7.html). The comment says 1:8. Its wording belongs to [Ephesians 1:7](https://biblehub.com/kjv/ephesians/1.htm). The sheet gives chapters “1 and 2” and verse 7. Look instead at the [Greek under the heading](http://www.maydaymystery.org/mayday/offsite/94-dec7.gif). It is [Ephesians 2:8](https://biblehub.com/interlinear/ephesians/2-8.htm), as the [middle review](../prior/by-notice/047.md) found. The counts use 1:7 for the words in the workbook. Both Mark entries can be checked directly against the notices.
 
 The [full comparison](../evidence/gestalt.md) includes checks I would have missed by picking only attractive examples.
 
