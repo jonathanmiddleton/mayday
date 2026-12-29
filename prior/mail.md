@@ -1,6 +1,6 @@
 # Earlier answers in the correspondence and other sources
 
-**2,800 supported earlier answers** on 395 of 427 files. The review uses 512 public source URLs. Each W number opens the questions, credits, checks and a link to the original file. Some documents contain several messages or reader comments. Others are photographs or working notes. One finding may apply to several items.
+**2,810 supported earlier answers** on 395 of 427 files. The review uses 515 public source URLs. Each W number opens the questions, credits, checks and a link to the original file. Some documents contain several messages or reader comments. Others are photographs or working notes. One finding may apply to several items.
 
 [Newspaper and supplements](index.md) · [Scope](README.md) · [Solved items](../evidence/prior-mail.tsv) · [Offline search](../explore/readers.html) · [How to read the dates](witnesses.md#how-to-read-the-dates)
 
@@ -67,8 +67,8 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W048](by-witness/W048.md) | — | friend39 | 6 | 1 | 0 | 0 | 0 |
 | [W049](by-witness/W049.md) | 1999-08-23 | friend40 | 2 | 0 | 0 | 0 | 0 |
 | [W050](by-witness/W050.md) | — | friend41 | 4 | 0 | 1 | 0 | 0 |
-| [W051](by-witness/W051.md) | — | lettercoin | 9 | 1 | 5 | 2 | 0 |
-| [W052](by-witness/W052.md) | — | hallmark | 1 | 1 | 0 | 0 | 0 |
+| [W051](by-witness/W051.md) | — | lettercoin | 10 | 1 | 5 | 2 | 0 |
+| [W052](by-witness/W052.md) | — | hallmark | 1 | 2 | 0 | 0 | 0 |
 | [W053](by-witness/W053.md) | — | letter1200 | 4 | 0 | 1 | 0 | 0 |
 | [W054](by-witness/W054.md) | — | letter1500 | 5 | 1 | 1 | 2 | 0 |
 | [W055](by-witness/W055.md) | — | kim12600 | 1 | 1 | 0 | 0 | 0 |
@@ -77,7 +77,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W058](by-witness/W058.md) | 2000-01-28 | freaks62 | 4 | 0 | 0 | 0 | 0 |
 | [W059](by-witness/W059.md) | 2000-01-28 | freaks63 | 2 | 0 | 0 | 0 | 0 |
 | [W060](by-witness/W060.md) | — | letter020800 | 9 | 0 | 0 | 0 | 0 |
-| [W061](by-witness/W061.md) | — | box022300 | 57 | 5 | 10 | 11 | 0 |
+| [W061](by-witness/W061.md) | — | box022300 | 58 | 5 | 11 | 11 | 0 |
 | [W062](by-witness/W062.md) | — | letter022900 | 4 | 0 | 1 | 0 | 0 |
 | [W063](by-witness/W063.md) | 2000-03-01 | freaks73 | 2 | 1 | 1 | 0 | 0 |
 | [W064](by-witness/W064.md) | 2000-03-01 | freaks74 | 0 | 1 | 0 | 0 | 0 |
@@ -96,7 +96,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W077](by-witness/W077.md) | 2000-03-23 | freaks87 | 5 | 0 | 0 | 0 | 0 |
 | [W078](by-witness/W078.md) | 2000-03-23 | freaks88 | 1 | 0 | 0 | 0 | 0 |
 | [W079](by-witness/W079.md) | 1999-09-20 | lettertomartin | 6 | 0 | 0 | 0 | 0 |
-| [W080](by-witness/W080.md) | — | letters031900 | 29 | 3 | 9 | 4 | 0 |
+| [W080](by-witness/W080.md) | — | letters031900 | 30 | 3 | 9 | 4 | 0 |
 | [W081](by-witness/W081.md) | — | letters032100 | 27 | 8 | 1 | 0 | 0 |
 | [W082](by-witness/W082.md) | 2000-04-04 | freaks90 | 2 | 0 | 0 | 0 | 0 |
 | [W083](by-witness/W083.md) | 2000-04-08 | freaks91 | 1 | 2 | 0 | 0 | 0 |
@@ -118,7 +118,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W099](by-witness/W099.md) | 2000-07-18 | freaks102 | 1 | 2 | 0 | 0 | 0 |
 | [W100](by-witness/W100.md) | 2000-07-25 | freaks103 | 9 | 0 | 2 | 0 | 0 |
 | [W101](by-witness/W101.md) | 2000-07-29 | freaks104 | 3 | 0 | 0 | 0 | 0 |
-| [W102](by-witness/W102.md) | — | letters072000 | 24 | 0 | 3 | 6 | 0 |
+| [W102](by-witness/W102.md) | — | letters072000 | 25 | 0 | 3 | 6 | 0 |
 | [W103](by-witness/W103.md) | 2000-08-01 | freaks105 | 3 | 1 | 0 | 0 | 0 |
 | [W104](by-witness/W104.md) | — | carlos081300 | 2 | 2 | 0 | 0 | 0 |
 | [W105](by-witness/W105.md) | — | robert081300 | 1 | 0 | 0 | 0 | 0 |
@@ -167,8 +167,8 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W148](by-witness/W148.md) | 2001-12-04 | freaks130 | 4 | 0 | 1 | 0 | 0 |
 | [W149](by-witness/W149.md) | — | dreams120501 | 21 | 4 | 6 | 4 | 0 |
 | [W150](by-witness/W150.md) | 2001-12-20 | freaks131 | 7 | 4 | 0 | 0 | 0 |
-| [W151](by-witness/W151.md) | 2001-12-31 | freaks132 | 6 | 1 | 0 | 1 | 0 |
-| [W152](by-witness/W152.md) | — | letter011502 | 49 | 6 | 4 | 2 | 0 |
+| [W151](by-witness/W151.md) | 2001-12-31 | freaks132 | 6 | 1 | 1 | 1 | 0 |
+| [W152](by-witness/W152.md) | — | letter011502 | 52 | 6 | 4 | 2 | 0 |
 | [W153](by-witness/W153.md) | 2002-01-30 | letter013002 | 20 | 1 | 7 | 1 | 0 |
 | [W154](by-witness/W154.md) | 2002-02-14 | freaks133 | 2 | 0 | 0 | 0 | 0 |
 | [W155](by-witness/W155.md) | 2002-02-25 | freaks134 | 2 | 0 | 0 | 0 | 0 |
@@ -205,12 +205,12 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W186](by-witness/W186.md) | 2003-06-25 | delivery062503 | 27 | 2 | 7 | 2 | 0 |
 | [W187](by-witness/W187.md) | 2003-06-11 | freaks151 | 11 | 1 | 1 | 1 | 0 |
 | [W188](by-witness/W188.md) | 2003-08-06 | email080603 | 3 | 1 | 0 | 0 | 0 |
-| [W189](by-witness/W189.md) | — | delivery08132003 | 54 | 4 | 18 | 11 | 0 |
+| [W189](by-witness/W189.md) | — | delivery08132003 | 54 | 5 | 18 | 11 | 0 |
 | [W190](by-witness/W190.md) | 2003-08-04 | kairoschronos | 7 | 1 | 0 | 0 | 0 |
 | [W191](by-witness/W191.md) | 2003-09-23 | delivery09232003 | 17 | 2 | 2 | 0 | 0 |
 | [W192](by-witness/W192.md) | 2003-10-10 | freaks152 | 2 | 0 | 0 | 0 | 0 |
 | [W193](by-witness/W193.md) | — | freaks153 | 0 | 1 | 0 | 0 | 0 |
-| [W194](by-witness/W194.md) | — | delivery11182003 | 71 | 4 | 10 | 12 | 0 |
+| [W194](by-witness/W194.md) | — | delivery11182003 | 74 | 4 | 10 | 12 | 0 |
 | [W195](by-witness/W195.md) | 2003-12-02 | freaks154 | 9 | 1 | 1 | 0 | 0 |
 | [W196](by-witness/W196.md) | 2003-12-15 | freaks155 | 2 | 0 | 1 | 0 | 0 |
 | [W197](by-witness/W197.md) | 2003-12-23 | freaks156 | 3 | 0 | 0 | 0 | 0 |
@@ -444,4 +444,4 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W425](by-witness/W425.md) | — | read | 3 | 0 | 0 | 0 | 0 |
 | [W426](by-witness/W426.md) | — | 01\_may1\_O | 6 | 0 | 1 | 0 | 0 |
 | [W427](by-witness/W427.md) | — | 030700envelope | 2 | 0 | 0 | 0 | 0 |
-| **Total** | | | **2,800** | **413** | **499** | **317** | **8** |
+| **Total** | | | **2,810** | **415** | **501** | **317** | **8** |

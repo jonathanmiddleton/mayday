@@ -30,7 +30,7 @@ p{margin:0 0 12px}
 aside{border-left:3px solid #bb8830;padding:1px 0 1px 18px;margin-bottom:3px;font-size:14px;color:#385354}
 form{margin:0}
 .controls{padding:17px 18px 14px;border:1px solid var(--rule);border-radius:9px;background:var(--light)}
-.filters{display:grid;grid-template-columns:minmax(180px,2fr) minmax(135px,1fr) minmax(180px,1.35fr) minmax(135px,1fr);gap:12px}
+.filters{display:grid;grid-template-columns:minmax(171px,1.7fr) minmax(124px,1fr) minmax(174px,1.35fr) minmax(127px,.96fr) minmax(145px,1.36fr);gap:12px}
 .controls label{display:block;margin:0 0 5px;letter-spacing:.055em}
 select,input{width:100%;min-width:0;background:var(--white);border-radius:5px;border:1px solid #acbcb1;padding:9px 11px;min-height:45px;font-size:15px;text-overflow:ellipsis}
 input[type=search]{padding-right:6px}
@@ -74,8 +74,9 @@ footer{border-top:1px solid var(--rule);padding:20px 0 30px;color:var(--muted);f
 summary{cursor:pointer;font-weight:650;color:var(--ink)}
 dl{display:grid;grid-template-columns:95px 1fr;gap:8px 9px}dt{font-weight:650}dd{margin:0}
 footer p{max-width:830px;margin:12px 0}
-@media(max-width:890px){
-.filters{grid-template-columns:1.25fr 1fr}
+@media(max-width:940px){
+.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.filters div:first-child{grid-column:1/-1}
 article{grid-template-columns:133px 1fr;gap:9px 17px}
 .stamp{grid-row:1/3}
 .source{grid-column:2;display:flex;flex-direction:row;gap:4px 12px;align-items:baseline;flex-wrap:wrap}
@@ -89,8 +90,9 @@ h1{margin-top:15px;font-size:33px}
 .intro{margin-bottom:12px}.intro p{display:none}
 aside{padding-left:10px;margin-top:6px;font-size:13px}
 .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
-.filters div:first-child,.filters div:nth-child(3){grid-column:1/-1}
-.filters div:nth-child(3){grid-row:3}
+.filters div:nth-child(5){grid-row:2;grid-column:2}
+.filters div:nth-child(3){grid-column:1/-1;grid-row:3}
+.filters div:nth-child(4){grid-column:1/-1;grid-row:4}
 .controls{padding:12px}
 select,input{font-size:16px}
 .controls label{font-size:11px}
@@ -141,6 +143,8 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <option value="supplement">Supplements</option><option value="disputed">Disputed</option><option value="duplicate">Second copy</option></select></div>
 <div><label for="entry">Source date or entry</label><select id="entry"></select></div>
 <div><label for="who">Contributor</label><input type="search" autocomplete="off" id="who" placeholder="Any name"></div>
+<div><label for="site">Credit site</label><select id="site">
+<option value="">All sites</option></select></div>
 </div>
 <p class="caption" id="help">Use quotes for a phrase. Try
 <button type="button" data-example="K90370625A">K90370625A</button>,
@@ -170,7 +174,7 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <dt>Refuted</dt><dd>A check contradicts a suggested reading. Read the explanation for what failed.</dd>
 <dt>No claim</dt><dd>A file was checked and no separate earlier solution was located.</dd>
 </dl>
-<p>The credits identify documented public contributions. A credit date can be incomplete or reflect the date on the archive. Undated or missing work makes absolute priority uncertain. A later notice can reuse a clue that readers had answered years before.</p>
+<p>The credits identify documented public contributions. The site filter uses the address of the credited source. A Wayback copy can come from any of the sites. The Survey link opens the notes for a follow-up review. A credit date can be incomplete or reflect the date on the archive. Undated or missing work makes absolute priority uncertain. A later notice can reuse a clue that readers had answered years before.</p>
 <p>Publication dates follow the archive. A W file gets a sort date only if its available index labels and mail headers yield just one day. Choose its number to see both fields and the present researchers’ reading note. A blank may mean several dates. Sorting places these files last. Some labels are mistaken.</p>
 <p>Sorting by credit date puts year-only or month-only dates at the beginning of their period. Ambiguous, qualified and undated records follow the dated answers. The exported file is tab-separated UTF-8. It includes every match across all result pages.</p>
 <p>All searches run locally. Only opening a source link requests a web page. The underlying records and detailed checks are in the <a href="https://github.com/jonathanmiddleton/mayday/tree/main/prior" target="_blank" rel="noopener noreferrer">research repository</a>.</p></details></footer>
@@ -179,7 +183,7 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const {meta,order,rows}=JSON.parse($('register').textContent);
+const {meta,order,rows,additions}=JSON.parse($('register').textContent);
 const kinds={main:'Main',supplement:'Supplement',duplicate:'Second copy',disputed:'Disputed',mail:'File'};
 const states={solved:'Solved',partial:'Partial',proposed:'Proposed',refuted:'Refuted',none:'No claim','':'All'};
 const size=25, fmt=n=>n.toLocaleString('en-US');
@@ -219,9 +223,17 @@ function addText(node,s){
   }
 }
 const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’‘]/g,"'").replace(/ß/g,'ss');
-const keys=rows.map(r=>{
+const sites=rows.map(r=>new URL(r[7]).hostname.replace(/^www\./,''));
+const siteNames={
+  'maydaymystery.org':'Hance archive', 'maydaymystery.com':'Reader wiki',
+  'mayday-manual.tfcastro.chatgpt.site':'Portuguese manual',
+  'web.archive.org':'Wayback copies', 'raw.githubusercontent.com':'GitHub files'
+};
+const siteList=Array.from(new Set(sites),host=>[siteNames[host]||host,host]).sort((a,b)=>a[0].localeCompare(b[0]));
+for(const [title,host] of siteList) $('site').append(new Option(title,host));
+const keys=rows.map((r,i)=>{
   const m=meta[r[0]];
-  return norm([m.date,m.label,m.index,m.headers,...r].join(' '));
+  return norm([m.date,m.label,m.index,m.headers,siteNames[sites[i]],additions[r[0]+'/'+r[1]],...r].join(' '));
 });
 const kindMatches=(filter,m)=>!filter || (filter==='print' ? m.kind!=='mail' : m.kind===filter);
 const byDay=[...order].sort((a,b)=>(meta[a].date||'9999').localeCompare(meta[b].date||'9999'));
@@ -236,7 +248,7 @@ const compare={
   contrib:(i,j)=>cmp(dates[i],dates[j])||i-j,
   name:(i,j)=>cmp(names[i],names[j])||i-j
 };
-const filters=['q','who','kind','entry','sort'];
+const filters=['q','who','kind','entry','sort','site'];
 const stateButtons={};
 let state='solved',page=0,found=[],activeTimer;
 function options(selection){
@@ -284,6 +296,8 @@ function showRow(i){
   else{
     const c=el('p',undefined,'check');c.append(el('strong','Check '));addText(c,check);main.append(c);
   }
+  const extra=additions[k+'/'+item];
+  if(extra) links.append(web('Survey','https://github.com/jonathanmiddleton/mayday/blob/main/prior/'+extra+'.md'));
   links.append(web('Record ↗','https://github.com/jonathanmiddleton/mayday/blob/main/prior/'+(m.kind==='mail'?'by-witness/':'by-notice/')+m.file+'#q-'+item));
   src.append(links);
   card.append(stamp,main,src);
@@ -324,12 +338,14 @@ function search(){
   clearTimeout(activeTimer);
   const words=Array.from(norm($('q').value).matchAll(/"([^"]+)"|([^\s"]+)/g),m=>m[1]||m[2]);
   const author=norm($('who').value.trim()), kind=$('kind').value, entry=$('entry').value;
+  const site=$('site').value;
   const counts={solved:0,partial:0,proposed:0,refuted:0,none:0,'':0};
   found=[];
   for(let i=0;i<rows.length;i++){
     const k=rows[i][0], st=rows[i][4];
     if(!kindMatches(kind,meta[k])) continue;
     if(entry && entry!==k && entry!=='y'+(meta[k].date.slice(0,4)||'unresolved')) continue;
+    if(site && sites[i]!==site) continue;
     if(author && !names[i].includes(author)) continue;
     if(!words.every(word=>keys[i].includes(word))) continue;
     counts[st]++;counts['']++;
@@ -352,6 +368,8 @@ function load(){
   if($('kind').selectedIndex<0)$('kind').selectedIndex=0;
   options(par.get('entry')||'');
   $('q').value=par.get('q')||'';$('who').value=par.get('who')||'';
+  $('site').value=par.get('site')||'';
+  if($('site').selectedIndex<0)$('site').selectedIndex=0;
   $('sort').value=par.get('sort')||'';
   if($('sort').selectedIndex<0)$('sort').selectedIndex=0;
   const st=par.get('status');
@@ -369,7 +387,7 @@ $('find').onsubmit=e=>{e.preventDefault();page=0;search()};
 for(const n of ['q','who']){
   $(n).oninput=()=>{clearTimeout(activeTimer);page=0;activeTimer=setTimeout(search,85)};
 }
-for(const n of ['kind','entry','sort']){
+for(const n of ['kind','entry','sort','site']){
   $(n).onchange=()=>{if(n==='kind')options($('entry').value);page=0;search()};
 }
 for(const b of document.querySelectorAll('[data-example]')){

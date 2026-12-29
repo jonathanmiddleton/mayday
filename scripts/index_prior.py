@@ -14,7 +14,7 @@ from datetime import datetime
 import re
 from urllib.parse import urlsplit
 
-from check_prior import FIELDS, PRINT, ROOT, STATES, print_index, read_tsv, validate
+from check_prior import FIELDS, ROOT, STATES, SUPPLEMENTS, print_index, read_tsv, registers, validate
 
 KINDS = {'main': 'Main notice', 'duplicate': 'Second copy', 'disputed': 'Disputed',
          'supplement': 'Supplement'}
@@ -107,6 +107,8 @@ def entry_page(k, meta, items, prev, after, group):
                 line += ' · ' + reference('Check', check)
             else:
                 lines.extend(['**Check**', '', annotated(check, mail), ''])
+            if r.get('survey'):
+                line += ' · [Further research](../' + r['survey'] + '.md)'
             lines.extend([line, ''])
     lines.append(' · '.join(nav))
     return '\n'.join(lines) + '\n'
@@ -198,21 +200,35 @@ def mail_summary(index, by_id, solved):
 
 def products():
     catalogue, data, order = {}, [], []
+    paths = registers()
+    records = validate(paths, all_print=True, all_mail=True)
+    # Keep the original reading guide for each entry. Later inventories can
+    # include individual questions from any period and either source type.
+    origins = {}
+    additions = {}
+    for path in paths:
+        for r in read_tsv(path):
+            k = r['entry']
+            if path.stem in SUPPLEMENTS:
+                additions[k + '/' + r['item']] = path.stem
+            elif origins.setdefault(k, path.stem) != path.stem:
+                raise ValueError('Entry in multiple base registers ' + k)
+    by_id = defaultdict(list)
+    for row in records:
+        k = row['entry']
+        extra = additions.get(k + '/' + row['item'])
+        if extra:
+            row['survey'] = extra
+        by_id[k].append(row)
     for prefix, index, subdir, contents, export, overview in (
         ('', print_index(), 'by-notice', 'index', 'prior-answers', summary),
         ('mail-', mail_index(), 'by-witness', 'mail', 'prior-mail', mail_summary),
     ):
-        files = [ROOT / 'prior' / f'{prefix}{part}.tsv' for part in PRINT]
-        rows = validate(files, all_print=not prefix, all_mail=bool(prefix))
-        origins = {}
-        for path in files:
-            for r in read_tsv(path):
-                if origins.setdefault(r['entry'], path.stem) != path.stem:
-                    raise ValueError('Entry in multiple registers ' + r['entry'])
-        by_id = defaultdict(list)
-        for r in rows:
-            by_id[r['entry']].append(r)
         keys = list(index)
+        groups = {k: by_id[k] for k in keys}
+        if any(any(r['standing'] == 'none' for r in group) and len(group) > 1
+               for group in groups.values()):
+            raise ValueError("Remove the no-claim placeholder when an answer is found")
         order.extend(keys)
         solved = []
         for n, (k, meta) in enumerate(index.items()):
@@ -237,14 +253,15 @@ def products():
         writer = csv.writer(out, delimiter='\t', quoting=csv.QUOTE_NONE, quotechar=None, lineterminator='\n')
         writer.writerow(['source_date', 'kind', *FIELDS])
         writer.writerows(solved)
-        yield f'prior/{contents}.md', overview(index, by_id, len(solved))
+        yield f'prior/{contents}.md', overview(index, groups, len(solved))
         yield f'evidence/{export}.tsv', out.getvalue()
     # All display text is created as DOM text nodes. Keep HTML out of script tags as well.
     def pack(obj):
         return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     template = (ROOT / 'scripts/readers.template.html').read_text(encoding='utf8')
     assert template.count('@@DATA@@') == 1
-    text = '{"order":' + pack(order) + ',"meta":' + pack(catalogue) + ',"rows":[\n'
+    text = '{"order":' + pack(order) + ',"meta":' + pack(catalogue)
+    text += ',"additions":' + pack(additions) + ',"rows":[\n'
     text += ',\n'.join(pack(row) for row in data) + ']}'
     yield 'explore/readers.html', template.replace('@@DATA@@', text)
 

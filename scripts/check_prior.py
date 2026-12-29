@@ -1,7 +1,7 @@
 """Check individual rows in the public answer register. No network access required.
 
-With no files named, examine the three print registers and any mail registers
-present. Use --all-print or --all-mail to require every entry in the named index.
+With no files named, examine the print, correspondence and supplementary
+registers. Use --all-print or --all-mail to require every entry in the named index.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PRINT = ('early', 'middle', 'late')
+SUPPLEMENTS = ('external-long',)
 FIELDS = 'entry item clue result standing credit when source check note'.split()
 STATES = ('solved', 'partial', 'proposed', 'refuted', 'none')
 CONTACT = re.compile(r'[\w.+-]+@[\w.-]+\.\w+|(?<!\d)\d{3}-\d{3}-\d{4}(?!\d)')
@@ -21,6 +22,11 @@ CONTACT = re.compile(r'[\w.+-]+@[\w.-]+\.\w+|(?<!\d)\d{3}-\d{3}-\d{4}(?!\d)')
 def read_tsv(path):
     with path.open(encoding='utf8', newline='') as stream:
         yield from csv.DictReader(stream, delimiter='\t', quoting=csv.QUOTE_NONE)
+
+
+def registers():
+    return [ROOT / 'prior' / (name + '.tsv')
+            for name in (*PRINT, *('mail-' + p for p in PRINT), *SUPPLEMENTS)]
 
 
 def print_index():
@@ -116,10 +122,7 @@ if __name__ == '__main__':
     parser.add_argument('--all-print', action='store_true')
     parser.add_argument('--all-mail', action='store_true')
     args = parser.parse_args()
-    files = args.paths or [
-        p for group in ('', 'mail-') for part in PRINT
-        if (p := ROOT / 'prior' / (group + part + '.tsv')).is_file()
-    ]
+    files = args.paths or registers()
     try:
         validate(files, all_print=args.all_print, all_mail=args.all_mail)
     except ValueError as e:

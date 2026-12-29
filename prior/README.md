@@ -1,38 +1,41 @@
 # What was already known
 
-The [publication index](index.md) and [correspondence index](mail.md) together contain **7,067 supported earlier answers** across 560 public records. There are 9,907 entries when partial results, proposals, refutations and eight files with no claim are included. The credits cite 634 distinct public URLs. Repetitions are counted where they occur. One question can be answered again in a different source.
+The [publication index](index.md) and [correspondence index](mail.md) together contain **7,277 supported earlier answers** across 560 public records. There are 10,162 entries when partial results, proposals, refutations and eight files with no claim are included. The primary credits cite 691 distinct public URLs. Repetitions are counted where they occur. One question can be answered again in a different source.
 
 ## Announcements
 
-**4,267 prior answers** to questions across all 133 indexed publication records, with 484 partial answers, 566 proposals and 553 refuted readings separately recorded. These numbers describe 5,870 question records from 325 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
+**4,467 prior answers** to questions across all 133 indexed publication records, with 500 partial answers, 580 proposals and 564 refuted readings separately recorded. These numbers describe 6,111 question records from 380 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
 
 | Publication set | Records | Solved | Partial | Proposed | Refuted |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Main notices | 127 | 4,198 | 473 | 561 | 551 |
+| Main notices | 127 | 4,394 | 489 | 575 | 562 |
 | Disputed February 1988 clipping | 1 | 1 | 0 | 1 | 1 |
-| Second copy of December 5, 1990 | 1 | 7 | 1 | 1 | 1 |
-| Supplements S1–S4 | 4 | 61 | 10 | 3 | 0 |
+| Second copy of December 5, 1990 | 1 | 8 | 1 | 1 | 1 |
+| Supplements S1–S4 | 4 | 64 | 10 | 3 | 0 |
 
 Every main notice has at least one previously identified component. Some later notices repeat known material without receiving comments of their own. These are counts of **answers as they apply to individual notices**. Neither the set of unique discoveries nor the number of complete advertisements solved can be inferred from this total. The [calendar](../chapters/calendar.md) explains the dates and the two nonstandard records. The correspondence has its own table below.
 
 ## Letters, deliveries and records of the investigation
 
-**2,800 prior answers** on 395 of the [427 correspondence and supporting files](witnesses.md). A W number identifies a public file. The [register of copies](witnesses.tsv) keeps the site’s dates separate from those in the messages. The files include enclosures, replies, readers’ notes and independent articles. Some files repeat one another or contain comments on an ad. The registration of a fact in both places does not establish two independent discoveries.
+**2,810 prior answers** on 395 of the [427 correspondence and supporting files](witnesses.md). A W number identifies a public file. The [register of copies](witnesses.tsv) keeps the site’s dates separate from those in the messages. The files include enclosures, replies, readers’ notes and independent articles. Some files repeat one another or contain comments on an ad. The registration of a fact in both places does not establish two independent discoveries.
 
 | Correspondence review | Files | Solved | Partial | Proposed | Refuted | No claim | Checks |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Early](mail-early.tsv) | 176 | 1,020 | 164 | 99 | 93 | 7 | [Notes](mail-early-notes.md) |
 | [Middle](mail-middle.tsv) | 158 | 1,424 | 199 | 344 | 185 | 1 | [Notes](mail-middle-notes.md) |
 | [Late](mail-late.tsv) | 93 | 356 | 50 | 56 | 39 | 0 | [Notes](mail-late-notes.md) |
+| [Further work · reader sites](external-long.tsv) | 9 | 10 | 2 | 2 | 0 | 0 | [Notes](external-long.md) |
 
 Try [the early letter about the Game](by-witness/W019.md), [the reader who made the lists](by-witness/W122.md) and [the response to the biblical worksheet](by-witness/W146.md). Compare [the invitations and the offers that readers actually received](../chapters/recruitment.md).
+
+The follow-up rows above count additional questions about files already present in the first three rows. Count each file once for the total of 427.
 
 ## Find a question
 
 * [Choose a notice](index.md) to see the answers, earlier suggestions and checks for that date. Each question has its own section.
 * [Choose a letter or delivery](mail.md). Dates at the top belong to the file. The date beside a reader's name belongs to the reported answer.
 * Download just the supported earlier answers as a TSV for [publications](../evidence/prior-answers.tsv) or [correspondence](../evidence/prior-mail.tsv). Uncertain source dates are blank in the second file.
-* Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. Select **Save results** to export just the matching rows. Select a reader’s name for the public record or **Check** for the evidence.
+* Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. **Credit site** filters by the host of the source URL. The Wayback entries include archived pages from several sites. Select **Save results** to export just the matching rows. Select a reader’s name for the public record or **Check** for the evidence.
 
 ## Reading one row
 
@@ -61,7 +64,13 @@ A reader may mention a name, transcribe a line, propose a resemblance, or docume
 
 The scope is public interpretation of the notices, letters, deliveries and related sources, including their mathematical, historical, visual, linguistic, geographical and literary questions. This register does not publish personal contact details, secret messages, methods of attacking cryptographic protections, private source files or scans of copyrighted works.
 
-## Review by period
+## Later checks of public sources
+
+The [second search](external-long.md) covers older reader sites, blogs, a podcast, 738 revisions of the reader wiki and a Portuguese inventory. The [255 questions](external-long.tsv) it adds include 241 on publications and 14 on correspondence. They contribute 210 of the supported answers in the totals above. The undated parts of the inventory document that an answer is in circulation. They cannot establish who reached it first. The notes also give evidence of additional contributors to existing questions. Additional credits carry no additional points in the totals.
+
+## Original review by period
+
+The period totals below describe the initial six registers. The two indexes at the top of this page and the offline search incorporate the later additions.
 
 | Publication records | Individual findings | Sources, corrections and tests |
 | --- | --- | --- |
@@ -75,6 +84,6 @@ The 28 middle records have 1,408 solved items, 147 partial answers, 180 proposal
 
 The 63 late records have 1,749 solved items, 229 partial answers, 229 proposals and 180 rejected readings. Readers commented on 55 of these on their own pages. Two more received substantive responses elsewhere. Six supply only previously identified material that recurs. The [scope note](late-notes.md#how-to-read-this-register) explains the coverage.
 
-[Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to both indexes. Run `python3 scripts/check_prior.py --all-print --all-mail` from the repository root to check all six registers. A structural check cannot establish that a claim is true.
+[Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to both indexes. Run `python3 scripts/check_prior.py --all-print --all-mail` from the repository root to check the original and supplementary registers together. A structural check cannot establish that a claim is true.
 
 Run `python3 scripts/index_prior.py` after changing a register or the participation notes. It regenerates the individual pages, both indexes, the two solved exports and the offline search. Add `--check` to compare the published files with a fresh build. The [browser check](../scripts/check_readers.py) uses Playwright with Chromium and compares the two sets of exported answers with the TSVs and tests the links between questions.

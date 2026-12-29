@@ -20,6 +20,9 @@ def check_targets():
              for k, m in register['meta'].items()}
     for k, tag, _, _, _, _, when, source, _, _ in register['rows']:
         block = pages[k].split('<a id="q-' + tag + '"></a>')[1].split('<a id=')[0]
+        extra = register['additions'].get(f'{k}/{tag}')
+        if extra:
+            assert '../' + extra + '.md' in block, (k, tag)
         assert source in block and escaping.escape(when, quote=False) in block, (k, tag)
     assert sum(s.count('<a id="q-') for s in pages.values()) == len(register['rows'])
     print(f"{len(register['rows'])} questions linked to the right public credits on {len(pages)} pages.")
@@ -49,6 +52,24 @@ def test(browser, capture=False):
         with p.expect_download() as received:
             p.click('#download')
         assert received.value.path().read_bytes() == path.read_bytes()
+    p.select_option('#kind', '')
+    site = 'mayday-manual.tfcastro.chatgpt.site'
+    p.select_option('#site', site)
+    p.fill('#q', 'Glaucon')
+    p.press('#q', 'Enter')
+    p.wait_for_selector('#r-124-glaucon')
+    assert 'external-long.md' in p.locator('#r-124-glaucon .links a:has-text("Survey")').get_attribute('href')
+    p.reload()
+    assert p.input_value('#site') == site
+    p.fill('#q', '')
+    p.press('#q', 'Enter')
+    with p.expect_download() as manual:
+        p.click('#download')
+    lines = manual.value.path().read_text(encoding='utf8').splitlines()
+    assert lines[1:] == [row for row in combined[1:] if site in row.split('\t')[9]]
+    p.click('#states button:has-text("Reset")')
+    assert not p.input_value('#site')
+    p.select_option('#kind','mail')
     p.select_option('#entry','W159')
     assert '05.14.02' in p.inner_text('#reading') and 'May 14' in p.inner_text('#reading')
     assert p.locator('article').first.locator('.links a').last.get_attribute('href').split('#')[0].endswith('/by-witness/W159.md')

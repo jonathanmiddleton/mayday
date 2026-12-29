@@ -55,7 +55,7 @@ The writer’s [hint about Jacob's ladder](ladder.md) and a reader's answer abou
 
 ## What earlier readers found
 
-The [prior work register](../prior/) credits **4,267 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,198 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. [Pick a notice by date](../prior/index.md), [open the solved items](../evidence/prior-answers.tsv) or download [the offline search](../explore/readers.html) and open it in a browser.
+The [prior work register](../prior/) credits **4,467 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,394 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. [Pick a notice by date](../prior/index.md), [open the solved items](../evidence/prior-answers.tsv) or download [the offline search](../explore/readers.html) and open it in a browser.
 
 ## What readers are asked to do
 
