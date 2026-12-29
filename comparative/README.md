@@ -62,3 +62,4 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | What follows the two Milton quotations? | [Two pairs of men and one unfinished quotation](legion.md) · [The changed form of Son and three earlier dates](legion-checks.md) |
 | Can dates connect three lines of Eliot? | [The hand between two quotations](hollow.md) · [The comparison set](hollow.tsv) |
 | What survives from 2004 in 2025? | [The underline in Ω and two earlier readers](omega.md) · [Testing the quotation against 133 discussions](omega-count.md) |
+| How do the two later packets use the same grid? | [Two turns and the older writing](choir.md) · [Which diagonal?](diagonal.md) · [Other distances and the reversed names](choir-count.md) |

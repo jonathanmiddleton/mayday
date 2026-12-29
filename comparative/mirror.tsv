@@ -1,0 +1,213 @@
+short	long	notice	first	turn	last	from	via	to	other	on_grid	in_order	slots	could_match	both_ends	all_three
+1	2	118	Fabius Cunctator	Chemnitz	Winthrop	7,5	7,3	8,3	9,4	1	0	-	-	-	-
+1	2	118	Winthrop	Chemnitz	Fabius Cunctator	8,3	7,3	7,5	6,4	1	0	-	-	-	-
+1	2	118	Chemnitz	Little Orphan Children	Asylum Choir	7,3	9,3	9,2	8,1	1	0	69	29 36 56 69	69	-
+1	2	118	Asylum Choir	Little Orphan Children	Chemnitz	9,2	9,3	7,3	8,4	1	0	-	29 36 56 69	-	-
+1	2	76	Ireton	Winthrop	Captain Morgan	7,6	7,7	9,7	8,8	0	0	-	-	-	-
+1	2	124	Ireton	Winthrop	Captain Morgan	7,6	7,7	9,7	8,8	0	0	-	-	-	-
+1	2	76	Ireton	de Moivre	Captain Morgan	7,6	7,7	9,7	8,8	0	0	-	-	-	-
+1	2	76	Captain Morgan	Winthrop	Ireton	9,7	7,7	7,6	8,5	1	0	-	-	-	-
+1	2	124	Captain Morgan	Winthrop	Ireton	9,7	7,7	7,6	8,5	1	0	-	-	-	-
+1	2	76	Captain Morgan	de Moivre	Ireton	9,7	7,7	7,6	8,5	1	0	-	-	-	-
+1	3	124	Ireton	Winthrop	Melanchthon	7,6	7,7	10,7	8,9	0	0	-	56 69	-	-
+1	3	124	Melanchthon	Winthrop	Ireton	10,7	7,7	7,6	9,4	1	1	-	56 69	-	-
+1	4	89	Orphanage	Bradwardine	Asylum Choir	5,1	5,2	9,2	6,5	1	0	25	25 29 36	25	-
+1	4	118	Orphanage	Bradwardine	Asylum Choir	5,1	5,2	9,2	6,5	1	0	25	25 29 36	25	-
+1	4	89	Asylum Choir	Bradwardine	Orphanage	9,2	5,2	5,1	8,-2	0	0	-	25 29 36	-	-
+1	4	118	Asylum Choir	Bradwardine	Orphanage	9,2	5,2	5,1	8,-2	0	0	-	25 29 36	-	-
+1	4	118	Bradwardine	Asylum Choir	Little Orphan Children	5,2	9,2	9,3	6,6	1	0	25	29 36	-	-
+1	4	118	Little Orphan Children	Asylum Choir	Bradwardine	9,3	9,2	5,2	8,-1	0	1	-	29 36	-	-
+1	4	89	Chemnitz	Winthrop	Endecott	7,3	7,7	8,7	11,4	1	0	-	69	-	-
+1	4	89	Endecott	Winthrop	Chemnitz	8,7	7,7	7,3	4,6	1	0	-	69	-	-
+1	4	89	Chemnitz	Winthrop	Endecott	7,3	8,3	8,7	11,4	1	0	-	69	-	-
+1	4	89	Endecott	Winthrop	Chemnitz	8,7	8,3	7,3	4,6	1	0	-	69	-	-
+1	4	76	Winthrop	Ireton	Loyal Order	7,7	7,6	11,6	8,3	1	0	-	36 59 69	-	-
+1	4	124	Winthrop	Ireton	Loyal Order	7,7	7,6	11,6	8,3	1	0	-	36 59 69	-	-
+1	4	76	de Moivre	Ireton	Loyal Order	7,7	7,6	11,6	8,3	1	0	-	69	-	-
+1	4	93	de Moivre	Ireton	Loyal Order	7,7	7,6	11,6	8,3	1	0	-	69	-	-
+1	4	76	Loyal Order	Ireton	Winthrop	11,6	7,6	7,7	10,10	0	1	-	36 59 69	-	-
+1	4	124	Loyal Order	Ireton	Winthrop	11,6	7,6	7,7	10,10	0	0	-	36 59 69	-	-
+1	4	76	Loyal Order	Ireton	de Moivre	11,6	7,6	7,7	10,10	0	1	-	69	-	-
+1	4	93	Loyal Order	Ireton	de Moivre	11,6	7,6	7,7	10,10	0	0	-	69	-	-
+1	4	76	de Moivre	Endecott	Winthrop	7,7	8,7	8,3	11,6	1	0	-	69	-	-
+1	4	76	Winthrop	Endecott	de Moivre	8,3	8,7	7,7	4,4	1	0	-	69	-	-
+1	4	76	Endecott	Winthrop	Little Orphan Children	8,7	8,3	9,3	12,6	1	0	-	-	-	-
+1	4	86	Endecott	Winthrop	Little Orphan Children	8,7	8,3	9,3	12,6	1	0	-	-	-	-
+1	4	76	Little Orphan Children	Winthrop	Endecott	9,3	8,3	8,7	5,4	1	1	-	-	-	-
+1	4	86	Little Orphan Children	Winthrop	Endecott	9,3	8,3	8,7	5,4	1	1	-	-	-	-
+1	4	76	Winthrop	Endecott	Captain Morgan	8,3	8,7	9,7	12,4	1	0	-	29 36 59	-	-
+1	4	76	Captain Morgan	Endecott	Winthrop	9,7	8,7	8,3	5,6	1	0	-	29 36 59	-	-
+1	4	76	Winthrop	Little Orphan Children	Captain Morgan	8,3	9,3	9,7	12,4	1	0	-	29 36 59	-	-
+1	4	118	Winthrop	Little Orphan Children	Captain Morgan	8,3	9,3	9,7	12,4	1	0	-	29 36 59	-	-
+1	4	124	Winthrop	Little Orphan Children	Captain Morgan	8,3	9,3	9,7	12,4	1	0	-	29 36 59	-	-
+1	4	76	Captain Morgan	Little Orphan Children	Winthrop	9,7	9,3	8,3	5,6	1	0	-	29 36 59	-	-
+1	4	118	Captain Morgan	Little Orphan Children	Winthrop	9,7	9,3	8,3	5,6	1	0	-	29 36 59	-	-
+1	4	124	Captain Morgan	Little Orphan Children	Winthrop	9,7	9,3	8,3	5,6	1	0	-	29 36 59	-	-
+1	4	76	Endecott	Captain Morgan	Little Orphan Children	8,7	9,7	9,3	12,6	1	0	-	-	-	-
+1	4	76	Little Orphan Children	Captain Morgan	Endecott	9,3	9,7	8,7	5,4	1	1	-	-	-	-
+1	4	124	Little Orphan Children	Captain Morgan	Melanchthon	9,3	9,7	10,7	13,4	0	0	-	29 36 56	-	-
+1	4	124	Melanchthon	Captain Morgan	Little Orphan Children	10,7	9,7	9,3	6,6	1	1	25	29 36 56	-	-
+1	4	118	Little Orphan Children	Loyal Order	Asylum Choir	11,1	12,1	12,5	15,2	0	0	-	29 36 56	-	-
+1	4	100	Little Orphan Children	Loyal Order	Latimer	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	107	Little Orphan Children	Loyal Order	Latimer	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	113	Little Orphan Children	Loyal Order	Latimer	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	123	Little Orphan Children	Loyal Order	Latimer	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	124	Little Orphan Children	Loyal Order	Latimer	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	100	Little Orphan Children	Loyal Order	Ridley	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	107	Little Orphan Children	Loyal Order	Ridley	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	113	Little Orphan Children	Loyal Order	Ridley	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	123	Little Orphan Children	Loyal Order	Ridley	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	124	Little Orphan Children	Loyal Order	Ridley	11,1	12,1	12,5	15,2	0	0	-	29 36 56 59	-	-
+1	4	118	Asylum Choir	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56	-	-
+1	4	100	Latimer	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	107	Latimer	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	113	Latimer	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	123	Latimer	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	124	Latimer	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	100	Ridley	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	107	Ridley	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	113	Ridley	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	123	Ridley	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	4	124	Ridley	Loyal Order	Little Orphan Children	12,5	12,1	11,1	8,4	1	0	-	29 36 56 59	-	-
+1	5	74	Little Orphan Children	Ireton	Winthrop	2,6	7,6	7,7	3,11	0	0	-	29 36 56 59	-	-
+1	5	76	Little Orphan Children	Ireton	Winthrop	2,6	7,6	7,7	3,11	0	1	-	29 36 56 59	-	-
+1	5	124	Little Orphan Children	Ireton	Winthrop	2,6	7,6	7,7	3,11	0	0	-	29 36 56 59	-	-
+1	5	76	Little Orphan Children	Ireton	de Moivre	2,6	7,6	7,7	3,11	0	1	-	-	-	-
+1	5	74	Winthrop	Ireton	Little Orphan Children	7,7	7,6	2,6	6,2	1	0	-	29 36 56 59	-	-
+1	5	76	Winthrop	Ireton	Little Orphan Children	7,7	7,6	2,6	6,2	1	0	-	29 36 56 59	-	-
+1	5	124	Winthrop	Ireton	Little Orphan Children	7,7	7,6	2,6	6,2	1	1	-	29 36 56 59	-	-
+1	5	76	de Moivre	Ireton	Little Orphan Children	7,7	7,6	2,6	6,2	1	0	-	-	-	-
+1	5	118	Captain Morgan	Asylum Choir	Orphanage	9,7	9,2	10,2	14,6	0	0	-	29 36	-	-
+1	5	118	Orphanage	Asylum Choir	Captain Morgan	10,2	9,2	9,7	5,3	1	1	-	29 36	-	-
+1	5	124	Captain Morgan	Melanchthon	Orphanage	9,7	10,7	10,2	14,6	0	0	-	29 36	-	-
+1	5	124	Orphanage	Melanchthon	Captain Morgan	10,2	10,7	9,7	5,3	1	1	-	29 36	-	-
+1	5	86	Jenny Geddes	Little Orphan Children	Loyal Order	11,6	11,1	12,1	16,5	0	0	-	69	-	-
+1	5	100	Jenny Geddes	Little Orphan Children	Loyal Order	11,6	11,1	12,1	16,5	0	0	-	69	-	-
+1	5	119	Jenny Geddes	Little Orphan Children	Loyal Order	11,6	11,1	12,1	16,5	0	0	-	69	-	-
+1	5	120	Jenny Geddes	Little Orphan Children	Loyal Order	11,6	11,1	12,1	16,5	0	0	-	69	-	-
+1	5	86	Loyal Order	Little Orphan Children	Jenny Geddes	12,1	11,1	11,6	7,2	1	1	56 69	69	69	-
+1	5	100	Loyal Order	Little Orphan Children	Jenny Geddes	12,1	11,1	11,6	7,2	1	1	56 69	69	69	-
+1	5	119	Loyal Order	Little Orphan Children	Jenny Geddes	12,1	11,1	11,6	7,2	1	0	56 69	69	69	-
+1	5	120	Loyal Order	Little Orphan Children	Jenny Geddes	12,1	11,1	11,6	7,2	1	1	56 69	69	69	-
+1	6	79	Bradwardine	Orphanage	Little Orphan Children	5,2	5,1	11,1	6,-4	0	0	-	29 36	-	-
+1	6	86	Bradwardine	Orphanage	Little Orphan Children	5,2	5,1	11,1	6,-4	0	0	-	29 36	-	-
+1	6	116	Bradwardine	Orphanage	Little Orphan Children	5,2	5,1	11,1	6,-4	0	0	-	29 36	-	-
+1	6	118	Bradwardine	Orphanage	Little Orphan Children	5,2	5,1	11,1	6,-4	0	0	-	29 36	-	-
+1	6	120	Bradwardine	Orphanage	Little Orphan Children	5,2	5,1	11,1	6,-4	0	0	-	29 36	-	-
+1	6	79	Little Orphan Children	Orphanage	Bradwardine	11,1	5,1	5,2	10,7	1	1	25	29 36	-	-
+1	6	86	Little Orphan Children	Orphanage	Bradwardine	11,1	5,1	5,2	10,7	1	1	25	29 36	-	-
+1	6	116	Little Orphan Children	Orphanage	Bradwardine	11,1	5,1	5,2	10,7	1	0	25	29 36	-	-
+1	6	118	Little Orphan Children	Orphanage	Bradwardine	11,1	5,1	5,2	10,7	1	0	25	29 36	-	-
+1	6	120	Little Orphan Children	Orphanage	Bradwardine	11,1	5,1	5,2	10,7	1	0	25	29 36	-	-
+2	3	118	Bradwardine	Midget Tag Team	Fabius Cunctator	5,2	5,5	7,5	8,4	1	1	-	-	-	-
+2	3	118	Fabius Cunctator	Midget Tag Team	Bradwardine	7,5	5,5	5,2	4,3	1	0	-	-	-	-
+2	4	78	Midget Tag Team	Orphanage	Alberich	5,5	5,1	7,1	9,3	1	1	69	59 69	69	-
+2	4	78	Alberich	Orphanage	Midget Tag Team	7,1	5,1	5,5	3,3	1	0	-	59 69	-	-
+2	4	118	Orphanage	Midget Tag Team	Fabius Cunctator	5,1	5,5	7,5	9,3	1	1	69	-	-	-
+2	4	118	Fabius Cunctator	Midget Tag Team	Orphanage	7,5	5,5	5,1	3,3	1	0	-	-	-	-
+2	4	118	Winthrop	Chemnitz	Little Orphan Children	7,7	7,3	9,3	11,5	1	0	-	29 36 56 59	-	-
+2	4	118	Little Orphan Children	Chemnitz	Winthrop	9,3	7,3	7,7	5,5	1	1	36	29 36 56 59	36	36
+2	4	118	Chemnitz	Winthrop	Captain Morgan	7,3	7,7	9,7	11,5	1	1	-	29 36	-	-
+2	4	118	Captain Morgan	Winthrop	Chemnitz	9,7	7,7	7,3	5,5	1	0	36	29 36	36	36
+2	4	118	Chemnitz	Little Orphan Children	Captain Morgan	7,3	9,3	9,7	11,5	1	0	-	29 36	-	-
+2	4	118	Captain Morgan	Little Orphan Children	Chemnitz	9,7	9,3	7,3	5,5	1	0	36	29 36	36	36
+2	4	76	Winthrop	Captain Morgan	Little Orphan Children	7,7	9,7	9,3	11,5	1	0	-	29 36 56 59	-	-
+2	4	118	Winthrop	Captain Morgan	Little Orphan Children	7,7	9,7	9,3	11,5	1	0	-	29 36 56 59	-	-
+2	4	124	Winthrop	Captain Morgan	Little Orphan Children	7,7	9,7	9,3	11,5	1	1	-	29 36 56 59	-	-
+2	4	76	de Moivre	Captain Morgan	Little Orphan Children	7,7	9,7	9,3	11,5	1	0	-	-	-	-
+2	4	76	Little Orphan Children	Captain Morgan	Winthrop	9,3	9,7	7,7	5,5	1	1	36	29 36 56 59	36	36
+2	4	118	Little Orphan Children	Captain Morgan	Winthrop	9,3	9,7	7,7	5,5	1	0	36	29 36 56 59	36	36
+2	4	124	Little Orphan Children	Captain Morgan	Winthrop	9,3	9,7	7,7	5,5	1	0	36	29 36 56 59	36	36
+2	4	76	Little Orphan Children	Captain Morgan	de Moivre	9,3	9,7	7,7	5,5	1	1	36	-	-	-
+2	4	80	Truman Wetmore	Latimer	Loyal Order	10,5	12,5	12,1	14,3	0	0	-	-	-	-
+2	4	80	Truman Wetmore	Ridley	Loyal Order	10,5	12,5	12,1	14,3	0	0	-	-	-	-
+2	4	80	Loyal Order	Latimer	Truman Wetmore	12,1	12,5	10,5	8,3	1	0	-	-	-	-
+2	4	80	Loyal Order	Ridley	Truman Wetmore	12,1	12,5	10,5	8,3	1	0	-	-	-	-
+2	5	78	Orphanage	Alberich	Ireton	5,1	7,1	7,6	10,3	1	0	-	-	-	-
+2	5	78	Ireton	Alberich	Orphanage	7,6	7,1	5,1	2,4	1	0	-	-	-	-
+2	5	118	Chemnitz	Fabius Cunctator	Asylum Choir	7,3	7,5	12,5	9,8	0	0	-	29 36 56 69	-	-
+2	5	118	Asylum Choir	Fabius Cunctator	Chemnitz	12,5	7,5	7,3	10,0	0	0	-	29 36 56 69	-	-
+2	5	118	Winthrop	Fabius Cunctator	Asylum Choir	7,7	7,5	12,5	9,2	1	0	-	25 29 36 56 69	-	-
+2	5	118	Asylum Choir	Fabius Cunctator	Winthrop	12,5	7,5	7,7	10,10	0	0	-	25 29 36 56 69	-	-
+2	5	118	Winthrop	Captain Morgan	Asylum Choir	7,7	9,7	9,2	12,5	1	0	-	25 29 36 56 69	-	-
+2	5	118	Asylum Choir	Captain Morgan	Winthrop	9,2	9,7	7,7	4,4	1	0	-	25 29 36 56 69	-	-
+2	6	118	Midget Tag Team	Fabius Cunctator	Chemnitz	1,5	7,5	7,3	3,-1	0	0	-	69	-	-
+2	6	118	Chemnitz	Fabius Cunctator	Midget Tag Team	7,3	7,5	1,5	5,9	0	0	-	69	-	-
+2	6	118	Midget Tag Team	Fabius Cunctator	Winthrop	1,5	7,5	7,7	3,11	0	0	-	25 59 69	-	-
+2	6	118	Winthrop	Fabius Cunctator	Midget Tag Team	7,7	7,5	1,5	5,1	1	0	-	25 59 69	-	-
+2	6	78	Orphanage	Alberich	Winthrop	5,1	7,1	7,7	11,3	1	1	-	25 29 36	-	-
+2	6	78	Winthrop	Alberich	Orphanage	7,7	7,1	5,1	1,5	1	0	48	25 29 36	-	-
+3	4	118	Midget Tag Team	Bradwardine	Asylum Choir	5,5	5,2	9,2	8,1	1	0	69	25 69	69	-
+3	4	118	Asylum Choir	Bradwardine	Midget Tag Team	9,2	5,2	5,5	6,6	1	1	25	25 69	25	-
+3	4	125	Chemnitz	Ireton	Jenny Geddes	7,3	7,6	11,6	10,7	1	0	25	69	-	-
+3	4	125	Jenny Geddes	Ireton	Chemnitz	11,6	7,6	7,3	8,2	1	1	69	69	69	69
+3	5	79	Midget Tag Team	Bradwardine	Orphanage	5,5	5,2	10,2	8,0	0	0	-	25	-	-
+3	5	118	Midget Tag Team	Bradwardine	Orphanage	5,5	5,2	10,2	8,0	0	0	-	25	-	-
+3	5	79	Orphanage	Bradwardine	Midget Tag Team	10,2	5,2	5,5	7,7	1	0	-	25	-	-
+3	5	118	Orphanage	Bradwardine	Midget Tag Team	10,2	5,2	5,5	7,7	1	1	-	25	-	-
+3	5	124	Winthrop	Melanchthon	Orphanage	7,7	10,7	10,2	12,4	1	0	-	25 29 36	-	-
+3	5	124	Orphanage	Melanchthon	Winthrop	10,2	10,7	7,7	5,5	1	1	36	25 29 36	36	36
+4	5	118	Bradwardine	Asylum Choir	Captain Morgan	5,2	9,2	9,7	10,6	1	0	-	29 36	-	-
+4	5	118	Captain Morgan	Asylum Choir	Bradwardine	9,7	9,2	5,2	4,3	1	0	-	29 36	-	-
+4	5	118	Fabius Cunctator	Asylum Choir	Loyal Order	7,5	12,5	12,1	11,0	0	0	-	-	-	-
+4	5	118	Loyal Order	Asylum Choir	Fabius Cunctator	12,1	12,5	7,5	8,6	1	1	-	-	-	-
+4	5	76	Ireton	Loyal Order	Little Orphan Children	7,6	11,6	11,1	12,2	1	0	-	56	-	-
+4	5	123	Ireton	Loyal Order	Little Orphan Children	7,6	11,6	11,1	12,2	1	0	-	56	-	-
+4	5	124	Ireton	Loyal Order	Little Orphan Children	7,6	11,6	11,1	12,2	1	0	-	56	-	-
+4	5	76	Little Orphan Children	Loyal Order	Ireton	11,1	11,6	7,6	6,5	1	0	25	56	-	-
+4	5	123	Little Orphan Children	Loyal Order	Ireton	11,1	11,6	7,6	6,5	1	0	25	56	-	-
+4	5	124	Little Orphan Children	Loyal Order	Ireton	11,1	11,6	7,6	6,5	1	0	25	56	-	-
+4	6	90	Midget Tag Team	Mistah Kurtz	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	72	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	74	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	76	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	79	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	83	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	90	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	118	Midget Tag Team	Orphanage	Little Orphan Children	5,5	5,1	11,1	9,-1	0	0	-	59	-	-
+4	6	90	Little Orphan Children	Mistah Kurtz	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	72	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	74	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	76	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	79	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	83	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	90	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+4	6	118	Little Orphan Children	Orphanage	Midget Tag Team	11,1	5,1	5,5	7,7	1	0	-	59	-	-
+5	6	90	Mistah Kurtz	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	0	25	69	-	-
+5	6	119	Mistah Kurtz	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	0	25	69	-	-
+5	6	119	Mistah Kurtz	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 59 69	-	-
+5	6	124	Mistah Kurtz	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 59 69	-	-
+5	6	86	Orphanage	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	0	25	-	-	-
+5	6	90	Orphanage	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	1	25	-	-	-
+5	6	119	Orphanage	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	0	25	-	-	-
+5	6	120	Orphanage	Little Orphan Children	Jenny Geddes	5,1	11,1	11,6	10,7	1	0	25	-	-	-
+5	6	76	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	86	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	104	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	112	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	113	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	116	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	118	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	119	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	120	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	123	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	124	Orphanage	Little Orphan Children	Loyal Order	5,1	11,1	11,6	10,7	1	0	25	36 48	-	-
+5	6	90	Jenny Geddes	Little Orphan Children	Mistah Kurtz	11,6	11,1	5,1	6,0	0	0	-	69	-	-
+5	6	119	Jenny Geddes	Little Orphan Children	Mistah Kurtz	11,6	11,1	5,1	6,0	0	1	-	69	-	-
+5	6	86	Jenny Geddes	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	-	-	-
+5	6	90	Jenny Geddes	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	-	-	-
+5	6	119	Jenny Geddes	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	-	-	-
+5	6	120	Jenny Geddes	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	-	-	-
+5	6	119	Loyal Order	Little Orphan Children	Mistah Kurtz	11,6	11,1	5,1	6,0	0	1	-	36 59 69	-	-
+5	6	124	Loyal Order	Little Orphan Children	Mistah Kurtz	11,6	11,1	5,1	6,0	0	0	-	36 59 69	-	-
+5	6	76	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	86	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	1	-	36 48	-	-
+5	6	104	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	1	-	36 48	-	-
+5	6	112	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	113	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	116	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	118	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	119	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	120	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	1	-	36 48	-	-
+5	6	123	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
+5	6	124	Loyal Order	Little Orphan Children	Orphanage	11,6	11,1	5,1	6,0	0	0	-	36 48	-	-
