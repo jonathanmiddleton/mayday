@@ -29,6 +29,8 @@ The same play on trust occurs much earlier. An [unfinished sentence beside a dep
 
 The ship, coin and couriers matter because they move ideas between eras. The [1987 notice](http://www.maydaymystery.org/mayday/offsite/87-may1.jpg) says Captain Morgan will deliver the coin. The [2000 one](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg) designates Mistah Kurtz as trustee. [May 2025](http://www.maydaymystery.org/mayday/offsite/mayday05012025/004.JPG) explicitly recalls both the 2008 notice and Kurtz while sending Ridley and Latimer with the coin again. The writers have preserved the chain of custody of an object across decades while repeatedly entrusting it to people who could never have met.
 
+[Who monitors the derivatives?](mandate.md) checks the two dated references in the December 2006 sentence, including the frequency that points back to an earlier paragraph.
+
 ## A port printed to 49 decimal places
 
 [January 17, 2001](http://www.maydaymystery.org/mayday/offsite/01-jan17.jpg) has the *Arbella* waiting off Nantucket. A long number just below it begins 1.2767796740. [Kevin W. identified it in 2004](http://www.maydaymystery.org/mayday/texts/01-jan17.html) as a **Salem number**. The [table at Simon Fraser University](https://www.cecm.sfu.ca/organics/papers/boyd/paper/html/Salem.html) gives only ten decimal places but also supplies half the coefficients of its degree-22 polynomial. Reflect them about the middle coefficient. That is enough to [compute the root](../evidence/salem.csv). It agrees with the ad when rounded to **all 49 places** after the point. The [check](../scripts/check_salem.py) uses exact rational arithmetic to bracket it.

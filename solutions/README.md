@@ -1,13 +1,13 @@
 # Individual solutions
 
-351 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+354 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 53 | A public contributor already gave this answer. This file checks it. |
-| Extension | 174 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 54 | A public contributor already gave this answer. This file checks it. |
+| Extension | 176 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -375,6 +375,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2004-04-23 | [Why 153 dollar coins?](2004/2004-04-23-fish.md) | Verified | Prior answer |
 | 2004-04-23 | [Which old reading connects both catches, the shore and the sum to 17?](2004/2004-04-23-two-nets.md) | Interpretation | Extension |
 | 2004-04-23 | [Does 1044 on the white object specify a second verse?](2004/2004-04-23-white-tab.md) | Partial | Extension |
+| 2004-04-30 | [Which words supply the subject of the unfinished sentence in cell Κ?](2004/2004-04-30-derivatives.md) | Verified | Prior answer |
 | 2004-04-30 | [Where do the verses next to the 474th anniversary take the sailors?](2004/2004-04-30-haven.md) | Verified | Extension |
 | 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
 | 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
@@ -401,6 +402,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
 | 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
+| 2006-12-06 | [What else did the 2006 notice bring back from April 2005 besides an investment?](2006/2006-12-06-impunity.md) | Verified | Extension |
 
 ## 2008
 
@@ -549,6 +551,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2026-05-01 | [How does Francis Vere fit illustration IV?](2026/2026-05-01-vere.md) | Verified | No earlier match found |
 | 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | No earlier match found |
 | 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | No earlier match found |
+| 2026-11-28 | [Does the Ridley and Latimer letter have a dated predecessor?](2026/2026-11-28-mandate.md) | Partial | Extension |
 | 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Extension |
 | 2026-12-06 | [Which prayer is broken off after “the power”?](2026/2026-12-06-doxology.md) | Verified | No earlier match found |
 | 2026-12-06 | [Is there a connection between the game, the hotel and the roast?](2026/2026-12-06-eagle.md) | Interpretation | No earlier match found |
