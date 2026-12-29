@@ -39,7 +39,7 @@ One more possibility fails a useful check. The [Federal Reserve in Washington](h
 
 ## How to repeat the check
 
-The two investigations of prior work and of comparisons converged independently on the four locations. Credit to **prior_late** for a separate feature fit, the Seattle piers and a check of building outlines. The middle period reviewer checked streets and alternative datums. My test below measures **which older positions could be in the later images**. The source credits in [120.6](http://www.maydaymystery.org/mayday/offsite/mayday12022023/006.jpg) include Google Earth. The reference views below test terrain and buildings and need not be the same exposures.
+The two investigations of prior work and of comparisons converged independently on the four locations. Credit to **prior_late** for a separate feature fit, the Seattle piers and a check of building outlines. The middle period reviewer checked streets and alternative datums. My test below measures **which older positions could be in the later images**. The [source credits](seller.md) in [120.6](http://www.maydaymystery.org/mayday/offsite/mayday12022023/006.jpg) include Google Earth. The reference views below test terrain and buildings and need not be the same exposures.
 
 | Notice | Reference view | Agreeing points / pairs tried | Median error, reference pixels | Grayscale correlation |
 |---|---|---:|---:|---:|
