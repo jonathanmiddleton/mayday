@@ -62,7 +62,11 @@ The February letter also gives a mathematical route. It points to Heath's commen
 2. On p. 170 Simson and, earlier, Saccheri flag a distinct issue. The proof assumes the existence of a fourth proportional. Can one always find a magnitude, of the appropriate kind, with the desired ratio to a given one?
 3. On [p. 171](https://www.wilbourhall.org/pdfs/heath/2_euclid_heath_2nd_ed.pdf#page=177) De Morgan gives the sketch the letter describes. If M/B is too large, some **smaller** N can still give a ratio too large. The illustration uses 15, 22 and 23. The clipped phrase in the letter begins immediately **after N**. See also the [transcription of the commentary](https://geometor.github.io/euclid/heath/volume_II/book_v/propositions/18/commentary.html).
 
-The opening of that very sketch assumes “The right to reason” about parts. The reply in October uses **Right Reason** immediately after mentioning Euclid again. I find that possible echo more interesting than assigning numbers to verses without a rule. The phrase is also a common philosophical expression. The letter's alternative uses intuition. It predicts that the two approaches would reach the same data. I can identify the page, but I have no unique application of its ratios to the workbook. The mathematical route remains open.
+The opening of that very sketch assumes “The right to reason” about parts. The reply in October uses **Right Reason** immediately after mentioning Euclid again. The phrase is also a common philosophical expression.
+
+I initially preferred that verbal echo to assigning numbers to verses. Two findings changed my mind. The proposition and the three numbers lead to [two remarkably similar sentences in Paul](measure.md), one about all dying in Adam and immediately followed by the word *order*. And [the **next step** in the proof](fourth.md) assumes just the point on which our December 1992 source says Euclid is silent. The alternative of [a woman who sees what the disciples missed](woman.md) has closer ties to the verses Jessica actually entered.
+
+The letter predicts that intuition and Euclid would reach the same data. No unique application of the ratios to the file has been established.
 
 ## Recheck
 

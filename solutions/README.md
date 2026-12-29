@@ -1,15 +1,15 @@
 # Individual solutions
 
-373 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+377 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 63 | A public contributor already gave this answer. This file checks it. |
-| Extension | 196 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 64 | A public contributor already gave this answer. This file checks it. |
+| Extension | 198 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 78 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -118,6 +118,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1992-09-02 | [What is the white square above the balcony?](1992/1992-09-02-square-dial.md) | Verified | No earlier match found |
 | 1992-09-02 | [What do the two meals have in common?](1992/1992-09-02-three-days.md) | Interpretation | Extension |
 | 1992-12-02 | [Which of three December 1992 dates is the newspaper date?](1992/1992-12-02-december-day.md) | Partial | Extension |
+| 1992-12-02 | [What is the point on which Euclid is silent?](1992/1992-12-02-dedekind.md) | Verified | Prior answer |
 
 ## 1993
 
@@ -302,8 +303,11 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2001-02-14 | [Where do V.18 and the numbers 15, 22 and 23 meet in Scripture?](2001/2001-02-14-adam.md) | Interpretation | No earlier match found |
 | 2001-02-14 | [Where does the hint about a smaller magnitude lead?](2001/2001-02-14-de-morgan.md) | Verified | Extension |
 | 2001-02-14 | [Was the request for a Scripture spreadsheet sent in 2000?](2001/2001-02-14-february-request.md) | Verified | Correction |
+| 2001-02-14 | [Which assumption in the proof can fail after the stopping point?](2001/2001-02-14-fourth.md) | Verified | Extension |
+| 2001-02-14 | [Which plea on Jessica’s worksheet has an unusual female counterpart?](2001/2001-02-14-petitioner.md) | Conditional | Extension |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
 | 2001-02-23 | [What do the three stamps on Jessica’s envelope add up to?](2001/2001-02-23-stamps.md) | Verified | No earlier match found |
 | 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |

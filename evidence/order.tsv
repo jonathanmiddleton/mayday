@@ -1,0 +1,232 @@
+edition	test	population	count	matches_when_short
+xls	blue rows, header 1	63	10	6, 15, 21, 22, 23, 31, 38, 39, 41, 43
+xls	blue triple, without wrap	55	2	(15, 22, 23), (31, 38, 39)
+xls	blue, same chapter for pair, without wrap	55	1	(15, 22, 23)
+xls	blue triple, circular	63	2	(15, 22, 23), (31, 38, 39)
+xls	blue, same chapter for pair, circular	63	1	(15, 22, 23)
+xls	blue if first quotation = 1	3	1	23
+KJV	books with 5:18	66	32	Gen.5.18, Exod.5.18, Lev.5.18, Num.5.18, Deut.5.18, Judg.5.18, 2Sam.5.18, 1Kgs.5.18, 2Kgs.5.18, 1Chr.5.18, Neh.5.18, Job.5.18, Prov.5.18, Eccl.5.18, Isa.5.18, Jer.5.18, Lam.5.18, Dan.5.18, Amos.5.18, Matt.5.18, Mark.5.18, Luke.5.18, John.5.18, Acts.5.18, Rom.5.18, 2Cor.5.18, Gal.5.18, Eph.5.18, 1Thess.5.18, 1Tim.5.18, Jas.5.18, 1John.5.18
+KJV	books with 15:22	66	19	Exod.15.22, Lev.15.22, Num.15.22, Deut.15.22, Josh.15.22, 1Sam.15.22, 2Sam.15.22, 1Kgs.15.22, 2Kgs.15.22, 1Chr.15.22, Job.15.22, Prov.15.22, Matt.15.22, Mark.15.22, Luke.15.22, John.15.22, Acts.15.22, Rom.15.22, 1Cor.15.22
+KJV	books with 15:23	66	19	Exod.15.23, Lev.15.23, Num.15.23, Deut.15.23, Josh.15.23, 1Sam.15.23, 2Sam.15.23, 1Kgs.15.23, 2Kgs.15.23, 1Chr.15.23, Job.15.23, Prov.15.23, Matt.15.23, Mark.15.23, Luke.15.23, John.15.23, Acts.15.23, Rom.15.23, 1Cor.15.23
+kjv	adam	31102	27	Gen.2.19, Gen.2.20, Gen.2.21, Gen.2.23, Gen.3.8, Gen.3.9, Gen.3.17, Gen.3.20, Gen.3.21, Gen.4.1, Gen.4.25, Gen.5.1, Gen.5.2, Gen.5.3, Gen.5.4, Gen.5.5, Deut.32.8, Josh.3.16, 1Chr.1.1, Job.31.33, Luke.3.38, Rom.5.14, 1Cor.15.22, 1Cor.15.45, 1Tim.2.13, 1Tim.2.14, Jude.1.14
+kjv	order	31102	59	
+kjv	Adam and order within a verse	31102	0	
+kjv	adam then order	29913	1	1Cor.15.22 1Cor.15.23
+kjv	order then adam	29913	0	
+kjv	as … all … even so … all	31102	2	Rom.5.18, 1Cor.15.22
+kjv	as … all … so … all	31102	6	Josh.23.15, 2Sam.17.3, Eccl.3.19, Jer.32.42, Rom.5.18, 1Cor.15.22
+kjv	all … all	31102	779	
+kjv	as … even so	31102	27	Exod.39.43, Deut.22.26, Josh.14.11, 2Sam.3.9, 1Kgs.1.30, 1Kgs.1.37, 2Chr.2.3, Esth.6.10, Eccl.11.5, John.3.14, John.5.21, John.10.15, John.14.31, John.17.18, John.20.21, Rom.5.18, Rom.5.21, Rom.6.4, Rom.6.19, 1Cor.11.12, 1Cor.15.22, 1Cor.16.1, 2Cor.7.14, 2Cor.10.7, Gal.4.29, 1Thess.2.4, 1Pet.4.10
+kjv	mercy + son of David	3779	8	Matt.9.27, Matt.15.22, Matt.20.30, Matt.20.31, Mark.10.47, Mark.10.48, Luke.18.38, Luke.18.39
+kjv	have mercy + son of David	3779	8	Matt.9.27, Matt.15.22, Matt.20.30, Matt.20.31, Mark.10.47, Mark.10.48, Luke.18.38, Luke.18.39
+asv	adam	31102	19	Gen.3.17, Gen.3.21, Gen.4.25, Gen.5.1, Gen.5.2, Gen.5.3, Gen.5.4, Gen.5.5, Josh.3.16, 1Chr.1.1, Job.31.33, Hos.6.7, Luke.3.38, Rom.5.14, 1Cor.15.22, 1Cor.15.45, 1Tim.2.13, 1Tim.2.14, Jude.1.14
+asv	order	31102	58	
+asv	Adam and order within a verse	31102	0	
+asv	adam then order	29913	1	1Cor.15.22 1Cor.15.23
+asv	order then adam	29913	0	
+asv	as … all … even so … all	31102	1	Rom.5.18
+asv	as … all … so … all	31102	5	Josh.23.15, 2Sam.17.3, Jer.32.42, Rom.5.18, 1Cor.15.22
+asv	all … all	31102	777	
+asv	as … even so	31102	23	Exod.39.43, Deut.22.26, Josh.14.11, 2Sam.3.9, 1Kgs.1.37, 2Chr.2.3, Esth.6.10, Eccl.9.12, Eccl.11.5, Luke.17.26, John.3.14, John.5.21, John.5.26, John.14.31, John.17.18, John.20.21, Rom.5.18, Rom.5.19, Rom.5.21, Rom.6.19, 2Cor.1.5, Jas.2.26, 1John.4.17
+asv	mercy + son of David	3779	8	Matt.9.27, Matt.15.22, Matt.20.30, Matt.20.31, Mark.10.47, Mark.10.48, Luke.18.38, Luke.18.39
+asv	have mercy + son of David	3779	8	Matt.9.27, Matt.15.22, Matt.20.30, Matt.20.31, Mark.10.47, Mark.10.48, Luke.18.38, Luke.18.39
+grcsbl	ἐγείρεται occurrences	all verse records	6	JOH 7:52, JOH 13:4, 1CO 15:42, 1CO 15:43, 1CO 15:43, 1CO 15:44
+grcsbl	ζωὴ ἐκ νεκρῶν occurrences	all verse records	1	ROM 11:15
+grcsbl	τάγμα forms	7939	1	1CO 15:23
+grcsbl	τάξις forms	7939	8	LUK 1:8, 1CO 14:40, COL 2:5, HEB 5:6, HEB 5:10, HEB 6:20, HEB 7:11, HEB 7:17
+grcsbl	ὡς etc … πάντας or πάντες … οὕτω(ς) και … πάντας or πάντες	7939	2	ROM 5:18, 1CO 15:22
+grcsbl	ὡς etc … πάντας or πάντες … οὕτω(ς) … πάντας or πάντες	7939	2	ROM 5:18, 1CO 15:22
+grcsbl	πάντας or πάντες twice	7939	11	ROM 5:12, ROM 5:18, ROM 11:32, 1CO 10:1, 1CO 12:13, 1CO 12:29, 1CO 12:30, 1CO 14:31, 1CO 15:22, 1CO 15:51, HEB 13:24
+grcsbl	ἐλέησον + υἱός or υἱέ + David	3768	8	MAT 9:27, MAT 15:22, MAT 20:30, MAT 20:31, MAR 10:47, MAR 10:48, LUK 18:38, LUK 18:39
+grcbyz	ἐγείρεται occurrences	all verse records	6	JOH 11:29, JOH 13:4, 1CO 15:42, 1CO 15:43, 1CO 15:43, 1CO 15:44
+grcbyz	ζωὴ ἐκ νεκρῶν occurrences	all verse records	1	ROM 11:15
+grcbyz	τάγμα forms	7958	1	1CO 15:23
+grcbyz	τάξις forms	7958	9	LUK 1:8, 1CO 14:40, COL 2:5, HEB 5:6, HEB 5:10, HEB 6:20, HEB 7:11, HEB 7:17, HEB 7:21
+grcbyz	ὡς etc … πάντας or πάντες … οὕτω(ς) και … πάντας or πάντες	7958	2	ROM 5:18, 1CO 15:22
+grcbyz	ὡς etc … πάντας or πάντες … οὕτω(ς) … πάντας or πάντες	7958	2	ROM 5:18, 1CO 15:22
+grcbyz	πάντας or πάντες twice	7958	13	ACT 2:7, ROM 3:22, ROM 5:12, ROM 5:18, ROM 11:32, 1CO 10:1, 1CO 12:13, 1CO 12:29, 1CO 12:30, 1CO 14:31, 1CO 15:22, 1CO 15:51, HEB 13:24
+grcbyz	ἐλέησον + υἱός or υἱέ + David	3779	8	MAT 9:27, MAT 15:22, MAT 20:30, MAT 20:31, MAR 10:47, MAR 10:48, LUK 18:38, LUK 18:39
+TSK expanded	5:18 to 15:22 or 23	1216	1	Rom.5.18 to 1Cor.15.22
+TSK expanded	15:22 or 23 to 5:18	1216	1	1Cor.15.22 to Rom.5.18
+TSK expanded	mercy out	2	1	Matt.9.27 to Matt.15.22
+TSK expanded	mercy back	2	1	Matt.15.22 to Matt.9.27
+TSK expanded	Psalm to worksheet	63	1	Ps.76.10 to Acts.12.10
+TSK expanded	Rom.5.18 to worksheet	63	1	Rom.5.18 to Rom.3.19
+TSK expanded	1Cor.15.22 to worksheet	63	0	
+TSK expanded	1Cor.15.23 to worksheet	63	0	
+TSK expanded	Matt.15.22 to worksheet	63	1	Matt.15.22 to Matt.9.27
+TSK expanded	Matt.15.33 to worksheet	63	1	Matt.15.33 to Mark.8.4
+TSK expanded	Matt.15.16 to selected Gospel verses	11	4	Matt.15.16 to Mark.6.52, Matt.15.16 to Mark.7.18, Matt.15.16 to Mark.8.17, Matt.15.16 to Mark.8.18
+TSK expanded	Matt.15.22 to selected Gospel verses	11	1	Matt.15.22 to Matt.9.27
+TSK expanded	Matt.15.28 to selected Gospel verses	11	2	Matt.15.28 to Matt.9.29, Matt.15.28 to Matt.14.31
+TSK expanded	Matt.15.33 to selected Gospel verses	11	1	Matt.15.33 to Mark.8.4
+TSK expanded	previous book to Exod.15.22	1533	3	Gen.16.7 to Exod.15.22, Gen.21.15 to Exod.15.22, Gen.22.4 to Exod.15.22
+TSK expanded	previous book to Lev.15.22	1213	1	Exod.3.12 to Lev.15.22
+TSK expanded	previous book to Num.15.22	859	1	Lev.4.2 to Num.15.22
+TSK expanded	previous book to Deut.15.22	1288	1	Num.18.17 to Deut.15.22
+TSK expanded	previous book to Josh.15.22	959	0	
+TSK expanded	previous book to 1Sam.15.22	85	0	
+TSK expanded	previous book to 2Sam.15.22	810	0	
+TSK expanded	previous book to 1Kgs.15.22	695	0	
+TSK expanded	previous book to 2Kgs.15.22	816	0	
+TSK expanded	previous book to 1Chr.15.22	719	0	
+TSK expanded	previous book to Job.15.22	167	1	Esth.7.6 to Job.15.22
+TSK expanded	previous book to Prov.15.22	2461	1	Ps.141.5 to Prov.15.22
+TSK expanded	previous book to Matt.15.22	55	0	
+TSK expanded	previous book to Mark.15.22	1071	1	Matt.27.33 to Mark.15.22
+TSK expanded	previous book to Luke.15.22	678	0	
+TSK expanded	previous book to John.15.22	1151	6	Luke.2.35 to John.15.22, Luke.7.41 to John.15.22, Luke.10.14 to John.15.22, Luke.12.47 to John.15.22, Luke.12.48 to John.15.22, Luke.23.34 to John.15.22
+TSK expanded	previous book to Acts.15.22	879	0	
+TSK expanded	previous book to Rom.15.22	1007	3	Acts.4.17 to Rom.15.22, Acts.27.1 to Rom.15.22, Acts.28.16 to Rom.15.22
+TSK expanded	previous book to 1Cor.15.22	433	4	Rom.5.17 to 1Cor.15.22, Rom.5.18 to 1Cor.15.22, Rom.8.1 to 1Cor.15.22, Rom.8.11 to 1Cor.15.22
+TSK expanded	5.18 to 15:22 or 23	1216	1	
+TSK expanded	5.* to 15:22 or 23	42636	30	
+TSK expanded	*.18 to 15:22 or 23	33212	19	
+TSK expanded	*.* to 15:22 or 23	1181876	770	
+TSK expanded	5:18 to 17:23 or 24	832	0	
+TSK expanded	5:18 to 17:40 or 41	128	0	
+TSK expanded	5:17 to 15:22 or 23	1292	1	Rom.5.17 to 1Cor.15.22
+TSK expanded	5:18 to c:v or v+1, 10..20 and 20..30, 0 link(s)	121	70	
+TSK expanded	5:18 to c:v or v+1, 10..20 and 20..30, 1 link(s)	121	37	
+TSK expanded	5:18 to c:v or v+1, 10..20 and 20..30, 2 link(s)	121	9	
+TSK expanded	5:18 to c:v or v+1, 10..20 and 20..30, 3 link(s)	121	2	
+TSK expanded	5:18 to c:v or v+1, 10..20 and 20..30, 4 link(s)	121	3	
+TSK expanded	5:18 to any verse in next book	19578	43	
+OB expanded	5:18 to 15:22 or 23	1216	1	Rom.5.18 to 1Cor.15.22
+OB expanded	15:22 or 23 to 5:18	1216	1	1Cor.15.22 to Rom.5.18
+OB expanded	mercy out	2	1	Matt.9.27 to Matt.15.22
+OB expanded	mercy back	2	1	Matt.15.22 to Matt.9.27
+OB expanded	Psalm to worksheet	63	1	Ps.76.10 to Acts.12.10
+OB expanded	Rom.5.18 to worksheet	63	1	Rom.5.18 to Rom.3.19
+OB expanded	1Cor.15.22 to worksheet	63	0	
+OB expanded	1Cor.15.23 to worksheet	63	0	
+OB expanded	Matt.15.22 to worksheet	63	1	Matt.15.22 to Matt.9.27
+OB expanded	Matt.15.33 to worksheet	63	1	Matt.15.33 to Mark.8.4
+OB expanded	Matt.15.16 to selected Gospel verses	11	4	Matt.15.16 to Mark.6.52, Matt.15.16 to Mark.7.18, Matt.15.16 to Mark.8.17, Matt.15.16 to Mark.8.18
+OB expanded	Matt.15.22 to selected Gospel verses	11	1	Matt.15.22 to Matt.9.27
+OB expanded	Matt.15.28 to selected Gospel verses	11	2	Matt.15.28 to Matt.9.29, Matt.15.28 to Matt.14.31
+OB expanded	Matt.15.33 to selected Gospel verses	11	1	Matt.15.33 to Mark.8.4
+OB expanded	previous book to Exod.15.22	1533	3	Gen.16.7 to Exod.15.22, Gen.21.15 to Exod.15.22, Gen.22.4 to Exod.15.22
+OB expanded	previous book to Lev.15.22	1213	0	
+OB expanded	previous book to Num.15.22	859	1	Lev.4.2 to Num.15.22
+OB expanded	previous book to Deut.15.22	1288	1	Num.18.17 to Deut.15.22
+OB expanded	previous book to Josh.15.22	959	0	
+OB expanded	previous book to 1Sam.15.22	85	0	
+OB expanded	previous book to 2Sam.15.22	810	0	
+OB expanded	previous book to 1Kgs.15.22	695	0	
+OB expanded	previous book to 2Kgs.15.22	816	0	
+OB expanded	previous book to 1Chr.15.22	719	0	
+OB expanded	previous book to Job.15.22	167	1	Esth.7.6 to Job.15.22
+OB expanded	previous book to Prov.15.22	2461	1	Ps.141.5 to Prov.15.22
+OB expanded	previous book to Matt.15.22	55	0	
+OB expanded	previous book to Mark.15.22	1071	1	Matt.27.33 to Mark.15.22
+OB expanded	previous book to Luke.15.22	678	0	
+OB expanded	previous book to John.15.22	1151	6	Luke.2.35 to John.15.22, Luke.7.41 to John.15.22, Luke.10.14 to John.15.22, Luke.12.47 to John.15.22, Luke.12.48 to John.15.22, Luke.23.34 to John.15.22
+OB expanded	previous book to Acts.15.22	879	0	
+OB expanded	previous book to Rom.15.22	1007	3	Acts.4.17 to Rom.15.22, Acts.27.1 to Rom.15.22, Acts.28.16 to Rom.15.22
+OB expanded	previous book to 1Cor.15.22	433	5	Rom.5.12 to 1Cor.15.22, Rom.5.17 to 1Cor.15.22, Rom.5.18 to 1Cor.15.22, Rom.8.1 to 1Cor.15.22, Rom.8.11 to 1Cor.15.22
+OB expanded	5.18 to 15:22 or 23	1216	1	
+OB expanded	5.* to 15:22 or 23	42636	31	
+OB expanded	*.18 to 15:22 or 23	33212	20	
+OB expanded	*.* to 15:22 or 23	1181876	716	
+OB expanded	5:18 to 17:23 or 24	832	0	
+OB expanded	5:18 to 17:40 or 41	128	0	
+OB expanded	5:17 to 15:22 or 23	1292	1	Rom.5.17 to 1Cor.15.22
+OB expanded	5:18 to c:v or v+1, 10..20 and 20..30, 0 link(s)	121	70	
+OB expanded	5:18 to c:v or v+1, 10..20 and 20..30, 1 link(s)	121	35	
+OB expanded	5:18 to c:v or v+1, 10..20 and 20..30, 2 link(s)	121	11	
+OB expanded	5:18 to c:v or v+1, 10..20 and 20..30, 3 link(s)	121	2	
+OB expanded	5:18 to c:v or v+1, 10..20 and 20..30, 4 link(s)	121	3	
+OB expanded	5:18 to any verse in next book	19578	43	
+TSK single	5:18 to 15:22 or 23	1216	1	Rom.5.18 to 1Cor.15.22
+TSK single	15:22 or 23 to 5:18	1216	0	
+TSK single	mercy out	2	1	Matt.9.27 to Matt.15.22
+TSK single	mercy back	2	1	Matt.15.22 to Matt.9.27
+TSK single	Psalm to worksheet	63	0	
+TSK single	Rom.5.18 to worksheet	63	1	Rom.5.18 to Rom.3.19
+TSK single	1Cor.15.22 to worksheet	63	0	
+TSK single	1Cor.15.23 to worksheet	63	0	
+TSK single	Matt.15.22 to worksheet	63	1	Matt.15.22 to Matt.9.27
+TSK single	Matt.15.33 to worksheet	63	1	Matt.15.33 to Mark.8.4
+TSK single	Matt.15.16 to selected Gospel verses	11	4	Matt.15.16 to Mark.6.52, Matt.15.16 to Mark.7.18, Matt.15.16 to Mark.8.17, Matt.15.16 to Mark.8.18
+TSK single	Matt.15.22 to selected Gospel verses	11	1	Matt.15.22 to Matt.9.27
+TSK single	Matt.15.28 to selected Gospel verses	11	2	Matt.15.28 to Matt.9.29, Matt.15.28 to Matt.14.31
+TSK single	Matt.15.33 to selected Gospel verses	11	1	Matt.15.33 to Mark.8.4
+TSK single	previous book to Exod.15.22	1533	2	Gen.16.7 to Exod.15.22, Gen.22.4 to Exod.15.22
+TSK single	previous book to Lev.15.22	1213	0	
+TSK single	previous book to Num.15.22	859	0	
+TSK single	previous book to Deut.15.22	1288	0	
+TSK single	previous book to Josh.15.22	959	0	
+TSK single	previous book to 1Sam.15.22	85	0	
+TSK single	previous book to 2Sam.15.22	810	0	
+TSK single	previous book to 1Kgs.15.22	695	0	
+TSK single	previous book to 2Kgs.15.22	816	0	
+TSK single	previous book to 1Chr.15.22	719	0	
+TSK single	previous book to Job.15.22	167	1	Esth.7.6 to Job.15.22
+TSK single	previous book to Prov.15.22	2461	1	Ps.141.5 to Prov.15.22
+TSK single	previous book to Matt.15.22	55	0	
+TSK single	previous book to Mark.15.22	1071	1	Matt.27.33 to Mark.15.22
+TSK single	previous book to Luke.15.22	678	0	
+TSK single	previous book to John.15.22	1151	1	Luke.12.48 to John.15.22
+TSK single	previous book to Acts.15.22	879	0	
+TSK single	previous book to Rom.15.22	1007	0	
+TSK single	previous book to 1Cor.15.22	433	3	Rom.5.17 to 1Cor.15.22, Rom.5.18 to 1Cor.15.22, Rom.8.1 to 1Cor.15.22
+TSK single	5.18 to 15:22 or 23	1216	1	
+TSK single	5.* to 15:22 or 23	42636	16	
+TSK single	*.18 to 15:22 or 23	33212	11	
+TSK single	*.* to 15:22 or 23	1181876	368	
+TSK single	5:18 to 17:23 or 24	832	0	
+TSK single	5:18 to 17:40 or 41	128	0	
+TSK single	5:17 to 15:22 or 23	1292	1	Rom.5.17 to 1Cor.15.22
+TSK single	5:18 to c:v or v+1, 10..20 and 20..30, 0 link(s)	121	74	
+TSK single	5:18 to c:v or v+1, 10..20 and 20..30, 1 link(s)	121	41	
+TSK single	5:18 to c:v or v+1, 10..20 and 20..30, 2 link(s)	121	4	
+TSK single	5:18 to c:v or v+1, 10..20 and 20..30, 3 link(s)	121	1	
+TSK single	5:18 to c:v or v+1, 10..20 and 20..30, 4 link(s)	121	1	
+TSK single	5:18 to any verse in next book	19578	30	Isa.5.18 to Jer.23.10, Isa.5.18 to Jer.23.14, Isa.5.18 to Jer.23.24, Isa.5.18 to Jer.28.15, Isa.5.18 to Jer.28.16, Isa.5.18 to Jer.5.31, Job.5.18 to Ps.147.3, Luke.5.18 to John.5.5, Luke.5.18 to John.5.6, Mark.5.18 to Luke.23.42, Mark.5.18 to Luke.23.43, Mark.5.18 to Luke.8.38, Mark.5.18 to Luke.8.39, Matt.5.18 to Mark.10.15, Matt.5.18 to Mark.10.29, Matt.5.18 to Mark.11.23, Matt.5.18 to Mark.12.43, Matt.5.18 to Mark.13.30, Matt.5.18 to Mark.14.18, Matt.5.18 to Mark.14.25, Matt.5.18 to Mark.14.30, Matt.5.18 to Mark.14.9, Matt.5.18 to Mark.3.28, Matt.5.18 to Mark.6.11, Matt.5.18 to Mark.8.12, Matt.5.18 to Mark.9.1, Matt.5.18 to Mark.9.41, Num.5.18 to Deut.29.18, Prov.5.18 to Eccl.9.9, Rom.5.18 to 1Cor.15.22
+OB single	5:18 to 15:22 or 23	1216	1	Rom.5.18 to 1Cor.15.22
+OB single	15:22 or 23 to 5:18	1216	0	
+OB single	mercy out	2	1	Matt.9.27 to Matt.15.22
+OB single	mercy back	2	1	Matt.15.22 to Matt.9.27
+OB single	Psalm to worksheet	63	0	
+OB single	Rom.5.18 to worksheet	63	0	
+OB single	1Cor.15.22 to worksheet	63	0	
+OB single	1Cor.15.23 to worksheet	63	0	
+OB single	Matt.15.22 to worksheet	63	1	Matt.15.22 to Matt.9.27
+OB single	Matt.15.33 to worksheet	63	0	
+OB single	Matt.15.16 to selected Gospel verses	11	2	Matt.15.16 to Mark.6.52, Matt.15.16 to Mark.7.18
+OB single	Matt.15.22 to selected Gospel verses	11	1	Matt.15.22 to Matt.9.27
+OB single	Matt.15.28 to selected Gospel verses	11	1	Matt.15.28 to Matt.14.31
+OB single	Matt.15.33 to selected Gospel verses	11	0	
+OB single	previous book to Exod.15.22	1533	2	Gen.16.7 to Exod.15.22, Gen.22.4 to Exod.15.22
+OB single	previous book to Lev.15.22	1213	0	
+OB single	previous book to Num.15.22	859	0	
+OB single	previous book to Deut.15.22	1288	0	
+OB single	previous book to Josh.15.22	959	0	
+OB single	previous book to 1Sam.15.22	85	0	
+OB single	previous book to 2Sam.15.22	810	0	
+OB single	previous book to 1Kgs.15.22	695	0	
+OB single	previous book to 2Kgs.15.22	816	0	
+OB single	previous book to 1Chr.15.22	719	0	
+OB single	previous book to Job.15.22	167	0	
+OB single	previous book to Prov.15.22	2461	1	Ps.141.5 to Prov.15.22
+OB single	previous book to Matt.15.22	55	0	
+OB single	previous book to Mark.15.22	1071	0	
+OB single	previous book to Luke.15.22	678	0	
+OB single	previous book to John.15.22	1151	1	Luke.12.48 to John.15.22
+OB single	previous book to Acts.15.22	879	0	
+OB single	previous book to Rom.15.22	1007	0	
+OB single	previous book to 1Cor.15.22	433	2	Rom.5.18 to 1Cor.15.22, Rom.8.1 to 1Cor.15.22
+OB single	5.18 to 15:22 or 23	1216	1	
+OB single	5.* to 15:22 or 23	42636	9	
+OB single	*.18 to 15:22 or 23	33212	11	
+OB single	*.* to 15:22 or 23	1181876	298	
+OB single	5:18 to 17:23 or 24	832	0	
+OB single	5:18 to 17:40 or 41	128	0	
+OB single	5:17 to 15:22 or 23	1292	0	
+OB single	5:18 to c:v or v+1, 10..20 and 20..30, 0 link(s)	121	75	
+OB single	5:18 to c:v or v+1, 10..20 and 20..30, 1 link(s)	121	40	
+OB single	5:18 to c:v or v+1, 10..20 and 20..30, 2 link(s)	121	4	
+OB single	5:18 to c:v or v+1, 10..20 and 20..30, 3 link(s)	121	1	
+OB single	5:18 to c:v or v+1, 10..20 and 20..30, 4 link(s)	121	1	
+OB single	5:18 to any verse in next book	19578	22	Isa.5.18 to Jer.23.10, Isa.5.18 to Jer.23.14, Isa.5.18 to Jer.23.24, Isa.5.18 to Jer.5.31, Job.5.18 to Ps.147.3, Matt.5.18 to Mark.10.15, Matt.5.18 to Mark.10.29, Matt.5.18 to Mark.11.23, Matt.5.18 to Mark.12.43, Matt.5.18 to Mark.13.30, Matt.5.18 to Mark.14.18, Matt.5.18 to Mark.14.25, Matt.5.18 to Mark.14.30, Matt.5.18 to Mark.14.9, Matt.5.18 to Mark.3.28, Matt.5.18 to Mark.6.11, Matt.5.18 to Mark.8.12, Matt.5.18 to Mark.9.1, Matt.5.18 to Mark.9.41, Num.5.18 to Deut.29.18, Prov.5.18 to Eccl.9.9, Rom.5.18 to 1Cor.15.22
