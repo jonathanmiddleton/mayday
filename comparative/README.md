@@ -59,3 +59,4 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | What can a picture establish? | [The missing edge in the 2025 graph](petersen.md) · [The grid and three names](triangle.md) · [Four maps and a campus](maps.md) · [Seller's tables](seller.md) · [Testing the star sight](ascension.md) · [The 2023 equation and its source](grid.md) |
 | Which day matters? | [The 2001 workbook and 52 Sundays](sundays.md) · [Two twenty-year returns](anniversaries.md) · [A diagram in the mail](enclosures.md) · [Postage](stamps.md) · [The 77 cents](stock.md) · [Nine judges upside down](judges.md) · [Clock and date](time-stamp.md) · [Leona Woods](blue.md) |
 | Who is at the feast? | [The fifth card](cards.md) · [Judith and the queen](judith.md) · [Lowell's fisherman](lowell.md) |
+| What follows the two Milton quotations? | [Two pairs of men and one unfinished quotation](legion.md) · [The changed form of Son and three earlier dates](legion-checks.md) |
