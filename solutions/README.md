@@ -1,15 +1,15 @@
 # Individual solutions
 
-219 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+228 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 40 | A public contributor already gave this answer. This file checks it. |
-| Extension | 95 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 42 | A public contributor already gave this answer. This file checks it. |
+| Extension | 100 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 57 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 59 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -34,6 +34,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1987-04-08 | [Why do readers connect the swords with church and government?](1987/1987-04-08-two-swords.md) | Verified | Extension |
 | 1987-09-14 | [Did the reply about the vowel precede the reader’s question?](1987/1987-09-14-reply-date.md) | Partial | Correction |
 | 1987-09-14 | [Why are there three dots under the first letter?](1987/1987-09-14-three-dots.md) | Partial | Extension |
 
@@ -190,14 +191,19 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
+| 2000-02-23 | [What let Hance date the undated sword clipping?](2000/2000-02-23-box-pair.md) | Verified | Prior answer |
+| 2000-03-21 | [What changes in the second photograph of the coin?](2000/2000-03-21-cartridges.md) | Verified | Extension |
 | 2000-03-21 | [Where had Hance just seen de Moivre?](2000/2000-03-21-moivre.md) | Verified | No earlier match found |
 | 2000-03-21 | [Where is the pagoda in letter seven?](2000/2000-03-21-seoul.md) | Verified | Extension |
 | 2000-03-21 | [Do the two London photographs show a change in the time?](2000/2000-03-21-two-clocks.md) | Partial | Extension |
+| 2000-04-04 | [Which Bible passage brings money and two swords together?](2000/2000-04-04-analogy.md) | Interpretation | No earlier match found |
+| 2000-04-08 | [Why consider April 4 and April 8 together?](2000/2000-04-08-anniversaries.md) | Verified | No earlier match found |
 | 2000-05-01 | [Where does the southern list under Calvin end?](2000/2000-05-01-calvinia.md) | Conditional | Extension |
 | 2000-05-01 | [Does May 2000 give all the preceding dates in the contemporary archive?](2000/2000-05-01-coverage.md) | Verified | Correction |
 | 2000-05-01 | [Why does de Moivre have a date one day before the printed issue?](2000/2000-05-01-de-moivre.md) | Verified | Extension |
 | 2000-05-01 | [Should the checklist include the campus listing and duplicate?](2000/2000-05-01-duplicate.md) | Verified | No earlier match found |
 | 2000-05-01 | [What is the identity below the names under Luther?](2000/2000-05-01-euler.md) | Verified | Prior answer |
+| 2000-05-01 | [What else binds the first two roster dates under Luther?](2000/2000-05-01-first-two.md) | Verified | Extension |
 | 2000-05-01 | [How do the first ten dates under Luther follow from the margins?](2000/2000-05-01-fourths.md) | Verified | Extension |
 | 2000-05-01 | [What selects the nine dates on the left?](2000/2000-05-01-left-dates.md) | Verified | Extension |
 | 2000-05-01 | [Which 2000 order of the 1990 clippings fits the announcement?](2000/2000-05-01-march.md) | Verified | Extension |
@@ -217,6 +223,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
 | 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
 | 2000-09-20 | [Where had Hance already seen the September heading?](2000/2000-09-20-first-catch.md) | Verified | Prior answer |
+| 2000-09-20 | [Which sword notice is hidden behind the empty link?](2000/2000-09-20-second-link.md) | Verified | Prior answer |
+| 2000-09-20 | [What else flips when the Greek changes to Hebrew?](2000/2000-09-20-upper-blade.md) | Verified | Extension |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
 | 2000-10-21 | [Why does a message about delayed clues cite Romans 8:29?](2000/2000-10-21-calling.md) | Interpretation | Extension |
 | 2000-10-21 | [Where does the distinction between being on and off the Bus come from?](2000/2000-10-21-whose-bus.md) | Partial | Extension |
@@ -249,6 +257,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2003-02-04 | [How much of the explanation is actually inside the tin?](2003/2003-02-04-tin.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
+| 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
 
 ## 2004
 
