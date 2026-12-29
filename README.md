@@ -16,6 +16,6 @@ An investigation of the notices published in the *Arizona Daily Wildcat* and the
 | [Why four names with five numbers?](chapters/graph.md) | Trace ten vertices and ask how many colors are needed for the lines. |
 | [Why would the same museum number change?](chapters/assay.md) | Two archived captures on the same day put a bound on the change. |
 
-The [research essays](chapters/) preserve the longer arguments across notices. [Data](evidence/), [original diagrams](figures/) and [checks](scripts/) are kept separately. The [prior work register](prior/) records public credit at the level of individual questions. The register and separate solution files are in preparation.
+The [research essays](chapters/) preserve the longer arguments across notices. [Data](evidence/), [original diagrams](figures/) and [checks](scripts/) are kept separately. The [individual solutions](solutions/) separate the answers and their checks. The [prior work register](prior/) records public credit at the level of individual questions. Both collections are growing as the investigation proceeds.
 
 The archive contains unanswered questions, disputed dates, attributed correspondence and deliberate fiction. A solution to a printed problem cannot by itself prove the size or existence of the organization it describes. No comprehensive final answer has been authenticated.

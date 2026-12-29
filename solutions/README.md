@@ -1,0 +1,65 @@
+# Individual solutions
+
+14 questions with separate records. Dates identify the source notice or mailing. Open a question for the answer, the evidence, prior credit and the limits of the result. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+
+The [prior work register](../prior/) separately covers earlier reader discoveries, including items with no further analysis here.
+
+| Credit | Records | Meaning |
+| --- | ---: | --- |
+| Prior answer | 1 | A public contributor already gave this answer. This file checks it. |
+| Extension | 6 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 0 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 7 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+
+**Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
+
+[1989](#1989) · [1999](#1999) · [2001](#2001) · [2004](#2004) · [2017](#2017) · [2023](#2023) · [2025](#2025)
+
+## 1989
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
+
+## 1999
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 1999-12-01 | [What was behind the 44-number frame?](1999/1999-12-01-border.md) | Verified | Prior answer |
+
+## 2001
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
+| 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |
+
+## 2004
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2004-12-01 | [What time does the December 2004 horoscope show?](2004/2004-12-01-hour.md) | Verified | Extension |
+| 2004-12-01 | [Where was the horoscope set?](2004/2004-12-01-location.md) | Conditional | No earlier match found |
+
+## 2017
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2017-05-01 | [Which of the two posted solutions fits both layers of the square?](2017/2017-05-01-completion.md) | Conditional | Extension |
+| 2017-05-01 | [Can the four asymmetric clues be predicted?](2017/2017-05-01-mirror.md) | Verified | No earlier match found |
+
+## 2023
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2023-06-25 | [Can we predict the colors of the three undated dots?](2023/2023-06-25-three-colors.md) | Conditional | No earlier match found |
+| 2023-06-25 | [Does the icosahedron force a unique back?](2023/2023-06-25-unseen-dots.md) | Conditional | No earlier match found |
+
+## 2025
+
+| Date | Question | Result | Credit |
+| --- | --- | --- | --- |
+| 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
+| 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
+| 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Conditional | No earlier match found |
+| 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | No earlier match found |
