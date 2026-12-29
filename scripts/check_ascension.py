@@ -5,7 +5,7 @@ from pathlib import Path
 from dateutil.easter import easter, EASTER_WESTERN
 from bs4 import BeautifulSoup
 
-events = {1989:'89-feb8', 1990:'90-mar21', 1992:'92-may1', 1995:'95-may1', 1999:'99-may1',
+events = {1989:'89-feb8', 1990:'90-mar21', 1991:'91-may1', 1992:'92-may1', 1995:'95-may1', 1999:'99-may1',
           2000:'freaks96', 2003:'03-may1', 2004:'freaks167', 2005:'05-april29',
           2008:'08-may1', 2009:'freaks213'}
 def thursday(y):
