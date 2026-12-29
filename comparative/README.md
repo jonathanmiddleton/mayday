@@ -61,3 +61,4 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Who is at the feast? | [The fifth card](cards.md) · [Judith and the queen](judith.md) · [Lowell's fisherman](lowell.md) |
 | What follows the two Milton quotations? | [Two pairs of men and one unfinished quotation](legion.md) · [The changed form of Son and three earlier dates](legion-checks.md) |
 | Can dates connect three lines of Eliot? | [The hand between two quotations](hollow.md) · [The comparison set](hollow.tsv) |
+| What survives from 2004 in 2025? | [The underline in Ω and two earlier readers](omega.md) · [Testing the quotation against 133 discussions](omega-count.md) |

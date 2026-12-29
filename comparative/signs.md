@@ -39,7 +39,7 @@ Compare the four names in numerical order at three points.
 
 The first change involves 2 and 3. Only 1 and 4 are named again on the last page. Both have changed colors. The same two alone change number if we substitute the **levels** IV, II, III, I for the numbers 1, 2, 3, 4. They are also the two color mismatches when reading the tips of the [cross on the 2004 page](blue-pair.md#can-we-put-the-names-back-on-the-graph) cited on [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG). The last sheet supplies **no observation** of the colors of Calvin or Gustavus.
 
-There is a short reason for this division if we grant three assumptions of the main investigator’s test.
+There is a short reason for this division if we grant three assumptions of the [main investigator’s test](../chapters/joins.md#put-a-finger-on-each-5).
 
 1. Represent each name by the line connecting the two copies of its number, called a spoke. Include the [missing central connection](petersen.md).
 2. Color spokes 1 through 4 by their name colors in 2025. Give each edge a color so that touching edges always differ. This is a new coloring. The illustrator’s original colors show the two circuits.
@@ -48,6 +48,8 @@ There is a short reason for this division if we grant three assumptions of the m
 Every point numbered 1 through 4 already uses red or blue for its spoke. A path staying on its pentagon cannot pass *through* that point using both colors. The two selected spokes have opposite colors, so an alternating path between them requires an even, positive number of intervening edges. Its only possible interior point on the pentagon is **5**. There must be exactly two intervening edges. Reading off the two neighbors of each 5 gives just the two pairs above. Allowing a change to the fifth spoke would pose a different question.
 
 This is a necessary condition. It does not show that all other edges can be colored, that one assignment is unique or that anyone meant us to perform the exchange. The edge coloring reference on [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) has some additional support in [the manual’s record 546](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-005.json). This is a report of a posting. I have not verified the original communication. It supplies no directions about spokes or the May 2017 signs.
+
+The [full count](../chapters/fifth.md) supplies the existence check. Eight of 120 completions give both possible exchanges separately. Getting one solution and a green line at 5 takes an additional choice to use as few black lines as possible with that palette. Try [the two switches](../explore/joins.html) on the drawing.
 
 ## How many other ways does this work?
 

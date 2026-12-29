@@ -1,0 +1,51 @@
+# Two letters kept for twenty-one years
+
+At the foot of [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG), June 2025, the first **two letters** of *unavoidable* are underlined. The quotation finishes on [125.7](http://www.maydaymystery.org/mayday/offsite/letter06242025/007.JPG). On the [page they ask us to consult](http://www.maydaymystery.org/mayday/texts/04_may1.pdf), April 30, 2004, turn to **Ω**. The underline stops at the same letter. Open the [copy archived in January 2006](https://web.archive.org/web/20060112154242id_/http://www.maydaymystery.org:80/mayday/offsite/04-may1-huge.jpg) if the small image is hard to read.
+
+The [main investigator](../chapters/graph.md#do-what-page-6-says) identified the adjacent boxes. The writers of the 2025 sheet specify **Γ₂** in their instruction. The next words come from the cell immediately above it. The [three people at right angles](triangle.md) are another check. There is an intervening witness to how a reader could put those two squares together.
+
+## Read down one square
+
+Here is a route through the [comment signed 0.9159](https://arquivo.pt/wayback/20230217020340id_/http://maydaymystery.org/mayday/texts/93-may1.html) under **1993**, near the bottom. Its heading gives **October 18, 2017**. This copy dates the words securely to **February 17, 2023** at the latest. The [present page](http://www.maydaymystery.org/mayday/texts/93-may1.html) agrees in all 16,788 bytes. The date on the heading alone would be weaker evidence.
+
+| In the comment, in order | In [71.1](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg), counting from top left with the maps | How well it works |
+|---|---|---|
+| Newton as a modern head of “compliance” | Δ₂, row 7, column 5. Fabius is given the same word in quotation marks and a US financial statute. | One unusual word and the typography agree. The subjects differ. [Eri in June 2004](http://www.maydaymystery.org/mayday/texts/04-may1.html) already quotes the word. |
+| *The unavoidable propaedeutic for The Main Event* | Ω, row 6, column 3. After 5/1/72. | All seven words in order. Capitals on the final three agree. No underline in the HTML. |
+| Part I, Simon addresses his master after a fruitless night | Γ₂, row 7, column 3. Chemnitz gets **9/20/00**, third level. | Go to [59.1](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg). The words are its leading motto, [Luke 5:5](https://biblehub.com/kjv/luke/5.htm). |
+| Part II, a reversal of *absence* and *order* | [44.1](http://www.maydaymystery.org/mayday/offsite/93-may1.gif) has an order diagram. [dave and mikey in 2001](http://www.maydaymystery.org/mayday/texts/93-may1.html) discuss partial order. | No equivalent sentence found. This reading needs no visit to 2004. |
+
+There is a catch in the best pair. **The 2000 motto is not labeled third level.** The three-star section on the right gives errors in positioning. The item numbered III on the left sends us to May 1997. Neither repeats Simon’s words. Moreover, the punctuation at *nothing* and the capital on *Thy* in the notice differ from the comment. The [transcription of the Bible passage on Hance’s own page](http://www.maydaymystery.org/mayday/texts/00-sept20.html), after the asterisks, has the comment’s punctuation and lower case. The evidence supports reference to a verse. It cannot establish that the writer copied it from the ad.
+
+## The horizontal comparison
+
+I [specified a count](omega-plan.md) after seeing that pair, then looked for similar quotations throughout the discussions. **At seven words** each, one other discussion page points to two places exactly one square apart. It uses two speakers. The point of departure is the first cell of the very same row.
+
+| Row 7 | Wording or destination | Where to check |
+|---|---|---|
+| **Α₂** · 1 | Signals at right angles. A prayer about dying before waking. | Read item 5 of [13.1](http://www.maydaymystery.org/mayday/offsite/87-april8.jpg), April 1987. **duffy**, June 2, 2003, repeats this line with a remark about the deposit box. |
+| **Β₂** · 2 | **5/1/03** | Go to [69.1](http://www.maydaymystery.org/mayday/offsite/03-may1.jpg), upper right, circled 1 and 54. One speech by Falstaff repeats the 1987 heading. **anon**, May 4, 2002, had supplied a *different* speech, which has the words about Pharaoh’s cattle at 54. |
+| **Β₂** · 2 | Also **5/1/99**, second level | Under [that 1999 page, near a terminal, January 7, 2002](https://web.archive.org/web/20020319055224id_/http://www.maydaymystery.org:80/mayday/texts/99-may1.html), look for **letter 7**. The reader quotes the beginning of Simon’s words and directs us to the map. |
+| **Γ₂** · 3 | **9/20/00** | The 2000 ad used that verse. On [map 7, July 2000](http://www.maydaymystery.org/mayday/offsite/letters072000/letter7/page.jpg) the blue slip actually says Luke **5:4–5**. |
+
+The [April 28, 2004 copy](https://web.archive.org/web/20040428090232id_/http://www.maydaymystery.org/mayday/texts/87-april8.html) has **both** duffy and anon two days before the newspaper. The [early reviewer’s dated comparison](../prior/early-notes.md#two-readers-and-the-two-remarks-by-falstaff) shows when the second speech appeared and how the two were combined. The [first speech](https://www.folger.edu/explore/shakespeares-works/henry-iv-part-1/read/3/3/) and the [second](https://www.folger.edu/explore/shakespeares-works/henry-iv-part-1/read/2/4/) occur in the reverse order in Shakespeare. The prayer, by contrast, is already printed in 1987 and reappears [under a photograph of the box](http://www.maydaymystery.org/mayday/offsite/92-may1.gif) in 1992. The writer of Α₂ did not need duffy.
+
+Thus **Α₂ to Β₂** is horizontal while **Ω to Γ₂** is vertical. The directions are indeed *orthogonal*, the word in Α₂. But the test already selected horizontal or vertical neighbors, and the last two lines of the table are a follow-up by hand. The 1999 discussion is not a seven-word double match. The two first letters of the Greek alphabet lead in one direction in the 2004 grid, and the third sits under the last letter of the alphabet. I can reproduce the correspondence without assigning a message to the angles.
+
+[The full count and the failed controls](omega-count.md) are essential. These two are the survivors at the longest comparison I tried. At the principal length of five there are several misleading hits. Other placements can do as well.
+
+## How unusual is the line?
+
+The 2004 PDF contains the writing and the short strokes separately. On the 864 × 1296 point page, count from the upper left. The line runs from **331.143 to 342.039**, at height 632.986. The *u* begins at 331.148. The *a* begins at **342.039**. The visible end of the word on this line is *unavoid-*.
+
+I looked across the page for thin horizontal strokes through the central width of a letter just below its baseline. Among continuous strings of two or more letters A–Z or a–z with at least one letter marked, **71 were marked in full and just one in part**. This is a count of alphabetic runs as extracted, not dictionary words. It omits pictures, most other alphabets, individual letters, numbers, words the PDF fails to recover, and styling that does not use such lines. Raising and lowering the cutoffs gives the same lone partial run. In the [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) scan at original size, the blue line beneath the two letters occupies columns 162–194 at rows 733 and 734. [omega.py](omega.py) prints the cutoffs, counts and coordinates.
+
+There is no need to suppose a twenty-one-year plan. **Copying the visible mark** when preparing the new sheet would explain it. A [2004 discussion heading](https://arquivo.pt/wayback/20230217020538id_/http://maydaymystery.org/mayday/texts/04-may1.html) already singles out the date and *unavoidable*. Neither discussion prints that short underline. The precise typography gives the surviving page itself an advantage over either comment as the source of the 2025 layout.
+
+## Where the return stops
+
+* The unusual noun is older. The [second letter to Hance](http://www.maydaymystery.org/mayday/texts/Hance2nd.txt) uses it when recommending comparison with a courthouse. In [48.1](http://www.maydaymystery.org/mayday/offsite/95-may1.gif), May 1995, look below the pictures near Alberich and the dividend. In [69.1](http://www.maydaymystery.org/mayday/offsite/03-may1.jpg), May 2003, top left, circled 29, **Alberich** supplies a preparation for **Ireton**, who is now named in the line immediately above the 2025 quotation. The very next expression in 2003 includes the printed command `\omega`. It gives a lower-case symbol in [a mathematical expression already identified by Rob](../prior/by-notice/069.md). Equating it with the upper-case box label in 2004 would require an extra step.
+* **May 1972 accompanies the words on both occasions**. Ω actually names May 1. On the right in [59.1](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg) the month, **5/72**, belongs to the Agenda. [sjwk’s suggestion](../prior/by-notice/059.md#q-agenda) is supported by the oath on [60.1](http://www.maydaymystery.org/mayday/offsite/00-oct10.jpg). [Bob’s Julian date conversion](../prior/by-notice/060.md#q-oath-day) supplies May 1 UT, while the separately printed elapsed interval goes back to April 30 by ordinary subtraction. [The two claims](../chapters/dallas.md) should be kept distinct.
+* [125.9](http://www.maydaymystery.org/mayday/offsite/letter06242025/009.JPG) brings back **5/1/72** and introduces *partial* before the noun, beside 1931. The change matters. One can have to prepare without knowing the whole outcome. The [old panel brought forward on sheet 2](signs.md#image-and-placement-checks) puts May 1972 directly over a pyramid, above the line about the past as prologue. It leaves the relation between **1931**, **1972** and **2025** open.
+
+On my [first explanation](first-reading.md), the point of such preparation is learning how to recognize a gathering across time. On the [competing story reading](results.md), it really is preparation for a later event. Both account for the return. The passages substantiate a reading practice much more securely than either account of its ultimate purpose.

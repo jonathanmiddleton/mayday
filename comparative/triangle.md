@@ -8,6 +8,8 @@ The TF Castro manual’s [record 239](https://mayday-manual.tfcastro.chatgpt.sit
 
 ## Check the words first
 
+For a way of checking the exact pair of boxes with a comment posted before the new packet, see [the two letters of *unavoidable*](omega.md).
+
 The issue is Friday, April 30, 2004, p. 32. The heading is May Day. On [71.1](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg) count from the upper left below the heading, including the cross of maps. The three names are each unambiguous.
 
 * **7, 3.** The new sheet actually specifies Γ₂. It contains Chemnitz, a **third** level, and September 20, 2000. Directly above is Ω, with **three stars**, May 1, 1972 and the unusual wording about preparation for the Main Event that runs from [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) onto [125.7](http://www.maydaymystery.org/mayday/offsite/letter06242025/007.JPG). Following the date in Γ₂ gives [59.1](http://www.maydaymystery.org/mayday/offsite/00-sept20.jpg), with a GPS error plot in its third section and 33 MHz in its first. I have no secure referent for *Milano* or a derivation of any mode from those frequencies.
