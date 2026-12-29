@@ -11,3 +11,9 @@ UTC_timestamp,url,bytes,test,result
 20050405154624,https://web.archive.org/web/20050405154624id_/http://www.maydaymystery.org:80/mayday/texts/delivery04232004.html,4376,contains 06.24.2004 and 153 and 351 and triangular,True
 20050408202239,https://web.archive.org/web/20050408202239id_/http://www.maydaymystery.org:80/mayday/texts/freaks164.html,1360,byte for byte equal to live archive file in local cache,True
 20050408202243,https://web.archive.org/web/20050408202243id_/http://www.maydaymystery.org:80/mayday/texts/freaks165.html,1653,byte for byte equal to live archive file in local cache,True
+20040626020943,https://web.archive.org/web/20040626020943id_/http://www.maydaymystery.org:80/mayday/texts/delivery04162004.html,4898,"contains Rich and determine the date and Mike and June 19, 2006 and Beacon",True
+20050516151824,https://web.archive.org/web/20050516151824id_/http://www.maydaymystery.org:80/mayday/offsite/delivery04162004/outerenvelope1.jpg,265387,byte for byte equal to live archive file in local cache,True
+20050516153740,https://web.archive.org/web/20050516153740id_/http://www.maydaymystery.org:80/mayday/offsite/delivery04162004/page1.jpg,80988,byte for byte equal to live archive file in local cache,True
+20071031075810,https://web.archive.org/web/20071031075810id_/http://www.maydaymystery.org/mayday/offsite/delivery04232004/thing2.jpg,16143,byte for byte equal to live archive file in local cache,True
+20071031075836,https://web.archive.org/web/20071031075836id_/http://www.maydaymystery.org/mayday/offsite/delivery04232004/page.jpg,29697,byte for byte equal to live archive file in local cache,True
+20050405153635,https://web.archive.org/web/20050405153635id_/http://www.maydaymystery.org:80/mayday/texts/delivery03012005.html,4663,contains Sent from Nevada and Constellation and Juls,True

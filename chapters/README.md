@@ -47,6 +47,7 @@ The writer’s [hint about Jacob's ladder](ladder.md) and a reader's answer abou
 | [What did the reader have to enlarge?](recipes.md) | Two pictures come from the same textbook. Compare [the changing clock](sundial.md) and [the two meals](cana.md) in the same small advertisement. |
 | [Where is gamma?](gamma.md) | A missing caption distinguishes a measured angle from the direction of its arrow. Compare the [three navigation exercises](sights.md) in 1991 and 1992. |
 | [Why photograph a coin between two cartridges?](swords.md) | Two April messages have the dates of two earlier notices. Watch the swords change direction between Greek and Hebrew. |
+| [How much can you learn from a fragment?](postmark.md) | A chart gives January 30, 2004. To the Chicago postmark there are 77 days. Count the postage. |
 | [What time does the December 2004 wheel show?](wheel.md) | One whole hour in two centuries fits all ten bodies. The house divisions also suggest a city. |
 | [What survives the destruction of a square?](winter.md) | Earlier readers found the full square. Seven interior clues of a later notice let us recover the whole thing independently. |
 | [Why four names with five numbers?](graph.md) | Trace ten vertices and ask how many colors are needed for the lines. |
@@ -82,6 +83,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [If you are on the roster](call.md)
 * [Why Jacob's ladder leads to a wedding](ladder.md)
 * [What the money counted](catch.md)
+* [A date from the edge of a circle](postmark.md)
 * [Who is standing before the throne?](numbered.md)
 * [A cube of bread and a company of names](prothesis.md)
 * [The host at his own funeral](banquet.md)

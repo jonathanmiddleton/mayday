@@ -1,14 +1,14 @@
 # Individual solutions
 
-300 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+307 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 133 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 35 | An apparent solution has a specific error. The check explains what changes. |
+| Extension | 139 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 36 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
@@ -322,6 +322,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2004-04-16 | [How precisely does the chart fix a time and place?](2004/2004-04-16-chart-time.md) | Conditional | Extension |
+| 2004-04-16 | [How can two lines show the angle of the Moon when the center is missing?](2004/2004-04-16-chords.md) | Verified | Extension |
+| 2004-04-16 | [What weekly reading fits the Hebrew on the inner envelope?](2004/2004-04-16-fathers.md) | Conditional | Extension |
+| 2004-04-16 | [What date does the damaged chart represent?](2004/2004-04-16-fragment.md) | Verified | Correction |
+| 2004-04-16 | [What do the nineteen stamps have in common with the chart?](2004/2004-04-16-stamps.md) | Verified | Extension |
+| 2004-04-17 | [Which date in the correspondence has the reading about 153 fish?](2004/2004-04-17-friday.md) | Verified | Extension |
 | 2004-04-17 | [What happens when Hance turns the number around?](2004/2004-04-17-reverse.md) | Verified | Prior answer |
 | 2004-04-23 | [Why 153 dollar coins?](2004/2004-04-23-fish.md) | Verified | Prior answer |
 | 2004-04-23 | [Which old reading connects both catches, the shore and the sum to 17?](2004/2004-04-23-two-nets.md) | Interpretation | Extension |
@@ -339,6 +345,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2005-02-28 | [Which happens first, A or B?](2005/2005-02-28-simultaneous.md) | Verified | Extension |
 | 2005-02-28 | [How is the curved patch transferred to a flat page?](2005/2005-02-28-stereographic.md) | Verified | Extension |
 | 2005-02-28 | [Can the first two events on this path trade places in time?](2005/2005-02-28-worldline.md) | Verified | Extension |
+| 2005-03-01 | [Where did the stamp from the December wheel go next?](2005/2005-03-01-constellation.md) | Verified | Extension |
 | 2005-04-29 | [What is the terrifying sight in the opening Greek?](2005/2005-04-29-moses.md) | Verified | Prior answer |
 | 2005-09-06 | [Was the Augustine panel pasted into the picture?](2005/2005-09-06-contractor.md) | Partial | Prior answer |
 | 2005-09-06 | [Why do the date and the German on the gold sheet fit together?](2005/2005-09-06-departure.md) | Verified | Prior answer |

@@ -10,6 +10,8 @@ The card itself gives a sum of factorials. One, two, six, twenty-four and one hu
 
 These are the dates in the message headers. The card is dated Tuesday in Holy Week, which Anon correctly placed on April 6. The archive describes a delivery **around April 23**, not a postmark. In particular, one should not take that last date as the point at which the correspondent first knew about the money. Both messages already refer to it. The second also discusses a separate letter from Chicago.
 
+**[That letter supplies the missing date for Beacon’s question](postmark.md).** The Tuesday on the card does not have the expected reading. The Chicago postmark is Friday in Easter Week, **April 16**. The [April 9 *Criterion*, page 19](https://www.archindy.org/criterion/files/2004/pdfs/20040409.pdf#page=19) lists John 21:1–14 for that Friday. The same message supplies both the money question and this date.
+
 [Matthew on June 24, 2004](https://web.archive.org/web/20050405154624id_/http://www.maydaymystery.org:80/mayday/texts/delivery04232004.html) found the pair. A triangular number counts rows of length 1, 2, 3 and so on. If each row has one more than the last, **17** rows have 153 points. **26** rows have **351**. Read the digits in reverse.
 
 ![153 and 351 counted as triangles](../figures/fish.svg)

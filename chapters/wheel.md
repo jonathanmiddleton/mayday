@@ -43,7 +43,9 @@ The precision of the best fit is **conditional**. Moving the time by one minute 
 
 ## Why Las Vegas is credible
 
-The playing cards under the chart make a gambling city apt. Stronger corroboration comes from the archive itself. Hance records [Las Vegas postmarks in 2002](http://www.maydaymystery.org/mayday/texts/letter011502.html). A 2013 mailing actually encloses [a Strip and downtown map](http://www.maydaymystery.org/mayday/offsite/letter01182013/map001.jpg) and a [metro map](http://www.maydaymystery.org/mayday/offsite/letter01182013/map002.jpg). In [August 2020](http://www.maydaymystery.org/mayday/offsite/20-aug4.jpg), Cromwell's own paragraph specifies a different location in the same city, by [the casino bearing his name](https://www.caesars.com/cromwell).
+Look at the stamp in the middle. [Juls](http://www.maydaymystery.org/mayday/texts/04-dec1.html) identified USS *Constellation*. The [February 24, 2005 envelope](http://www.maydaymystery.org/mayday/offsite/delivery03012005/front.jpg) carries **three of those stamps**, cancelled in the very city the wheel predicts. [Beacon](https://web.archive.org/web/20050405153635id_/http://www.maydaymystery.org:80/mayday/texts/delivery03012005.html) reported Nevada and the ship before May. Read the two cancellations together for Las Vegas. [The earlier chart and its envelope](postmark.md) explain why it is worth comparing a computed date or place with a cancellation in the first place.
+
+The playing cards under the chart make a gambling city apt. Hance also records [Las Vegas postmarks in 2002](http://www.maydaymystery.org/mayday/texts/letter011502.html). A 2013 mailing actually encloses [a Strip and downtown map](http://www.maydaymystery.org/mayday/offsite/letter01182013/map001.jpg) and a [metro map](http://www.maydaymystery.org/mayday/offsite/letter01182013/map002.jpg). In [August 2020](http://www.maydaymystery.org/mayday/offsite/20-aug4.jpg), Cromwell's own paragraph specifies a different location in the same city, by [the casino bearing his name](https://www.caesars.com/cromwell).
 
 ## From the casino to the courthouse
 

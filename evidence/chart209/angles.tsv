@@ -1,0 +1,14 @@
+point	interpretation	observed_deg	modeled_deg	observed_minus_model_deg	individual_chord_estimates_deg
+N	Ascending node	0.000	0.000	+0.000	0.374
+M	Moon	8.648	8.617	+0.031	
+A	Ascendant	46.240	46.337	-0.097	
+B	Saturn	50.867	50.890	-0.023	
+T	Midheaven	317.268	316.891	+0.377	317.525, 317.083, 317.195
+V	Venus	302.343	302.635	-0.291	302.343
+E	Neptune	266.105	266.145	-0.040	266.105
+S	Sun	263.636	263.463	+0.173	263.636
+C	Mercury	242.340	242.472	-0.132	242.273, 242.406
+D	Part of Fortune	151.332	151.491	-0.159	151.332
+K	Libra point	133.718	133.382	+0.336	133.722, 133.714
+J	Jupiter	121.493	121.165	+0.328	121.493
+U	Uranus	284.875	284.896	-0.021	284.817, 284.851, 284.959

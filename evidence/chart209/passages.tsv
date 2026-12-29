@@ -1,0 +1,11 @@
+node	crossings	utc	matches	rms_deg	assignment
+true	6040	2004-01-30T15:39:46Z	7	0.1870	S=Sun C=Mercury V=Venus J=Jupiter B=Saturn U=Uranus E=Neptune
+true	6040	1819-01-05T04:24:51Z	4	0.3062	S=Mercury C=Venus E=Jupiter T=Saturn
+true	6040	2135-08-01T09:43:03Z	4	0.5915	K=Mercury B=Mars D=Uranus A=Pluto
+true	6040	1861-10-10T20:45:08Z	4	0.6652	V=Mercury T=Venus S=Mars J=Pluto
+true	6040	1906-04-05T18:37:51Z	4	0.7631	S=Mars U=Jupiter T=Neptune V=Pluto
+mean	6040	2004-01-30T14:40:43Z	7	0.4973	S=Sun C=Mercury V=Venus J=Jupiter B=Saturn U=Uranus E=Neptune
+mean	6040	2079-02-08T15:32:33Z	4	0.3536	U=Sun V=Mercury C=Jupiter S=Uranus
+mean	6040	1838-01-04T07:43:46Z	4	0.4859	E=Sun U=Mercury D=Jupiter T=Uranus
+mean	6040	1861-10-10T21:17:39Z	4	0.5922	V=Mercury T=Venus S=Mars J=Pluto
+mean	6040	2172-12-24T08:38:32Z	4	0.7128	S=Mercury C=Venus T=Uranus V=Neptune

@@ -1,4 +1,4 @@
-"""Check Boston, the path of Death, and the ladder and fishing clues against dated captures.
+"""Check Boston, the path of Death, and the ladder, fishing and chart clues against dated captures.
 The snapshots remain at the Internet Archive. Local copies use the research cache.
 """
 from pathlib import Path
@@ -16,7 +16,13 @@ captures = [
  ('20020830200505','texts/wedding_in_cana.html',[]),
  ('20050405154624','texts/delivery04232004.html',[b'06.24.2004',b'153',b'351',b'triangular']),
  ('20050408202239','texts/freaks164.html',[]),
- ('20050408202243','texts/freaks165.html',[])]
+ ('20050408202243','texts/freaks165.html',[]),
+ ('20040626020943','texts/delivery04162004.html',[b'Rich',b'determine the date',b'Mike',b'June 19, 2006',b'Beacon']),
+ ('20050516151824','offsite/delivery04162004/outerenvelope1.jpg',[]),
+ ('20050516153740','offsite/delivery04162004/page1.jpg',[]),
+ ('20071031075810','offsite/delivery04232004/thing2.jpg',[]),
+ ('20071031075836','offsite/delivery04232004/page.jpg',[]),
+ ('20050405153635','texts/delivery03012005.html',[b'Sent from Nevada',b'Constellation',b'Juls'])]
 def run():
     path=Path('.research/ext/cdx')
     path.mkdir(exist_ok=True,parents=True)
@@ -26,7 +32,7 @@ def run():
         w.writerow(['UTC_timestamp','url','bytes','test','result'])
         for t,k,checks in captures:
             loc=path/(t+'_'+k.split('/')[-1])
-            port='' if k=='texts/87-april8.html' else ':80'
+            port='' if k in ('texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg') else ':80'
             url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
             if not loc.exists():
                 r=requests.get(url,timeout=60)
