@@ -1,12 +1,12 @@
 # Individual solutions
 
-234 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+235 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 42 | A public contributor already gave this answer. This file checks it. |
+| Prior answer | 43 | A public contributor already gave this answer. This file checks it. |
 | Extension | 104 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 61 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
@@ -195,6 +195,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | No earlier match found |
 | 2000-03-19 | [Why do all four red triangles give 95 and 110?](2000/2000-03-19-red-triangles.md) | Verified | Extension |
 | 2000-03-19 | [What happens if the marks on the envelopes are read against the enclosure?](2000/2000-03-19-roster.md) | Conditional | Extension |
+| 2000-03-19 | [Which film was made in the large wheel?](2000/2000-03-19-set.md) | Verified | Prior answer |
 | 2000-03-21 | [What changes in the second photograph of the coin?](2000/2000-03-21-cartridges.md) | Verified | Extension |
 | 2000-03-21 | [What was on the back of the sixth envelope?](2000/2000-03-21-missing-mark.md) | Verified | No earlier match found |
 | 2000-03-21 | [Where had Hance just seen de Moivre?](2000/2000-03-21-moivre.md) | Verified | No earlier match found |
