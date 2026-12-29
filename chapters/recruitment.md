@@ -30,7 +30,7 @@ The [late correspondence review](../prior/mail-late-notes.md) identified the las
 
 The August 2009 answers preserve a detail easily lost if one reads the comments in separate windows. At 19:22:02 the writer urges Beacon to get on the **right** side. At 19:35:12 [the same signature on a different page](https://web.archive.org/web/20120119005132id_/http://www.maydaymystery.org/mayday/texts/freaks222.html) hopes to see Hance on the **right hand** for eternity. It also gloats at the prospect of tormenting enemies there. Any description of the work as an invitation to fellowship needs to account for that cruelty.
 
-The 13 minutes 10 seconds come from the headers. [September 18’s surviving index](https://web.archive.org/web/20090918095034id_/http://www.maydaymystery.org:80/mayday/recent.html) still ends at August 24. [A later copy](https://web.archive.org/web/20110716153351id_/http://www.maydaymystery.org/mayday/recent.html) lists all five messages in the August 29 series. Readers may have seen them some time after they were sent.
+The 13 minutes 10 seconds come from the headers. These are the last two of [five messages on five different pages](forms.md) sent in under half an hour. [The 2009 funeral](usurper.md) helps date the last response. [September 18’s surviving index](https://web.archive.org/web/20090918095034id_/http://www.maydaymystery.org:80/mayday/recent.html) still ends at August 24. [A later copy](https://web.archive.org/web/20110716153351id_/http://www.maydaymystery.org/mayday/recent.html) lists all five messages in the August 29 series. Readers may have seen them some time after they were sent.
 
 ## What sort of meeting?
 

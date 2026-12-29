@@ -75,6 +75,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [What the Grand Design asks us to do](directive.md)
 * [Instructions for a real meeting](meeting.md)
 * [How a reader's website got into the puzzle](margins.md)
+* [Which question was the writer answering?](forms.md) follows the forms on the site, including one reply that appears to arrive ten months early.
 * [Carlos’s question about *e*](euler.md)
 * [The challenge to Coughlin](hands.md)
 * [Luther's two questions](questions.md) connects the verse about faith to the two appeals for prayer.
@@ -87,6 +88,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 
 * [Did any of the readers get in?](recruitment.md) follows the offers of work, the welcome to Hance and a six-year exchange with Beacon.
 * [Whose right hand?](right.md) follows the promise of a reward for Jessica, Bob and Carlos.
+* [Who is the Second Usurper?](usurper.md) follows the argument about a black envelope through two presidential successions.
 
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 

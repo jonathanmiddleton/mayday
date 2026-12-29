@@ -1,13 +1,13 @@
 # Individual solutions
 
-344 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+347 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 51 | A public contributor already gave this answer. This file checks it. |
-| Extension | 169 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 52 | A public contributor already gave this answer. This file checks it. |
+| Extension | 171 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -301,6 +301,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
 | 2001-02-23 | [What do the three stamps on Jessica’s envelope add up to?](2001/2001-02-23-stamps.md) | Verified | No earlier match found |
 | 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |
+| 2001-05-01 | [Did a German reader misread the article before Gedanke?](2001/2001-05-01-gedanke.md) | Verified | Prior answer |
 | 2001-05-22 | [Can the reader’s arithmetic also give the elapsed times from the question?](2001/2001-05-22-two-squares.md) | Verified | Extension |
 | 2001-05-22 | [Does busulfan have a mass of 114?](2001/2001-05-22-wrong-unit.md) | Refuted | Correction |
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
@@ -361,6 +362,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2004-01-20 | [What is the mark on top of the key?](2004/2004-01-20-key-stamp.md) | Verified | Prior answer |
 | 2004-01-20 | [What is 33 days away when the question about H33 arrives?](2004/2004-01-20-two-waits.md) | Conditional | Extension |
+| 2004-01-26 | [Why would a January message point to a November delivery ten months away?](2004/2004-01-26-propeller-form.md) | Verified | Extension |
 | 2004-04-16 | [How precisely does the chart fix a time and place?](2004/2004-04-16-chart-time.md) | Conditional | Extension |
 | 2004-04-16 | [How can two lines show the angle of the Moon when the center is missing?](2004/2004-04-16-chords.md) | Verified | Extension |
 | 2004-04-16 | [What weekly reading fits the Hebrew on the inner envelope?](2004/2004-04-16-fathers.md) | Conditional | Extension |
@@ -494,6 +496,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2022-07-04 | [Whose account of the communion of saints opens the report to Sally?](2022/2022-07-04-shockley.md) | Verified | Extension |
+| 2022-12-03 | [Who is the Second Usurper in the blue packet?](2022/2022-12-03-successor.md) | Interpretation | Extension |
 
 ## 2023
 

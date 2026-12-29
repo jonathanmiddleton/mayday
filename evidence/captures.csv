@@ -159,3 +159,14 @@ UTC_timestamp,url,bytes,test,result
 20040502091159,https://web.archive.org/web/20040502091159id_/http://www.maydaymystery.org:80/mayday/texts/delivery02162004.html,4929,"contains new clue deilvery02162004.html and name=""url"" value=""deilvery02162004.html""",True
 20140724050133,https://web.archive.org/web/20140724050133id_/http://www.maydaymystery.org:80/mayday/texts/14-june25.html,966,contains submitclue.php?page=14-jun25.html,True
 19991002155854,https://web.archive.org/web/19991002155854id_/http://www.azstarnet.com:80/%7Ebhance/mayday/texts/index.html,2826,"contains 89-mar8.html and RECLASSIFIED, corrected date as of 2/4/99",True
+20150503214950,https://web.archive.org/web/20150503214950id_/http://www.maydaymystery.org:80/mayday/texts/freaks234.html,751,byte for byte equal to live archive file in local cache,True
+20150218230336,https://web.archive.org/web/20150218230336id_/http://www.maydaymystery.org:80/mayday/recent.html,83102,contains 11.21.2013 and texts/freaks234.html,True
+20240316030232,https://web.archive.org/web/20240316030232id_/http://maydaymystery.org/mayday/offsite/letter12032022/022.JPG,65341,byte for byte equal to live archive file in local cache,True
+20040124035624,https://web.archive.org/web/20040124035624id_/http://www.maydaymystery.org:80/mayday/texts/freaks154.html,4749,byte for byte equal to live archive file in local cache,True
+20040810060749,https://web.archive.org/web/20040810060749id_/http://www.maydaymystery.org:80/mayday/offsite/delivery11182003/black_envelope.jpg,44081,byte for byte equal to live archive file in local cache,True
+20090729093209,https://web.archive.org/web/20090729093209id_/http://www.maydaymystery.org:80/mayday/texts/09-may1.html,1987,contains submitclue.php?page=09-may1.html,True
+19991023133738,https://web.archive.org/web/19991023133738id_/http://www.azstarnet.com:80/~bhance/mayday/texts/89-mar8.html,1927,contains XX-mar8.gif and Repubgirl and Barcelona,True
+20050307004248,https://web.archive.org/web/20050307004248id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html,76086,"contains Burrito and Das Gedanke wird nicht genug and Das Gedanke wird nicht bewu and name=""url"" value=""01-may1.html""",True
+20050307084447,https://web.archive.org/web/20050307084447id_/http://www.maydaymystery.org:80/mayday/texts/00-dec6.html,31330,contains present State House and old State House,True
+20101118235744,https://web.archive.org/web/20101118235744id_/http://maydaymystery.org:80/mayday/texts/85-may1.html,22272,contains Woodstock and Harvard is immediately and Mountain and in Sudan,True
+20120118155901,https://web.archive.org/web/20120118155901id_/http://www.maydaymystery.org/mayday/texts/freaks217.html,2020,byte for byte equal to live archive file in local cache,True

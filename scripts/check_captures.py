@@ -168,6 +168,17 @@ participation = [
  ('20040502091159', 'texts/delivery02162004.html', [b'new clue deilvery02162004.html', b'name="url" value="deilvery02162004.html"'], 'www.maydaymystery.org:80'),
  ('20140724050133', 'texts/14-june25.html', [b'submitclue.php?page=14-jun25.html'], 'www.maydaymystery.org:80'),
  ('19991002155854', 'texts/index.html', [b'89-mar8.html', b'RECLASSIFIED, corrected date as of 2/4/99'], 'www.azstarnet.com:80/%7Ebhance'),
+ ('20150503214950', 'texts/freaks234.html', [], 'www.maydaymystery.org:80'),
+ ('20150218230336', 'recent.html', [b'11.21.2013', b'texts/freaks234.html'], 'www.maydaymystery.org:80'),
+ ('20240316030232', 'offsite/letter12032022/022.JPG', [], 'maydaymystery.org'),
+ ('20040124035624', 'texts/freaks154.html', [], 'www.maydaymystery.org:80'),
+ ('20040810060749', 'offsite/delivery11182003/black_envelope.jpg', [], 'www.maydaymystery.org:80'),
+ ('20090729093209', 'texts/09-may1.html', [b'submitclue.php?page=09-may1.html'], 'www.maydaymystery.org:80'),
+ ('19991023133738', 'texts/89-mar8.html', [b'XX-mar8.gif', b'Repubgirl', b'Barcelona'], 'www.azstarnet.com:80/~bhance'),
+ ('20050307004248', 'texts/01-may1.html', [b'Burrito', b'Das Gedanke wird nicht genug', b'Das Gedanke wird nicht bewu', b'name="url" value="01-may1.html"'], 'www.maydaymystery.org:80'),
+ ('20050307084447', 'texts/00-dec6.html', [b'present State House', b'old State House'], 'www.maydaymystery.org:80'),
+ ('20101118235744', 'texts/85-may1.html', [b'Woodstock', b'Harvard is immediately', b'Mountain', b'in Sudan'], 'maydaymystery.org:80'),
+ ('20120118155901', 'texts/freaks217.html', [], 'www.maydaymystery.org'),
 ]
 def run():
     path=Path('.research/ext/cdx')

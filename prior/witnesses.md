@@ -16,6 +16,10 @@ Try [the letter to Repubgirl](http://www.maydaymystery.org/mayday/texts/friend12
 | What did they ask Jessica to do? | [W136](http://www.maydaymystery.org/mayday/texts/repub021401.html) and [W146](http://www.maydaymystery.org/mayday/texts/freaks128.html) | [The workbooks](../chapters/workbooks.md) |
 | What was sent from Chicago? | [W208](http://www.maydaymystery.org/mayday/texts/freaks165.html), [W209](http://www.maydaymystery.org/mayday/texts/delivery04162004.html) and [W210](http://www.maydaymystery.org/mayday/texts/delivery04232004.html) | [The envelope and the coins](../chapters/postmark.md) |
 
+## Which page did a message come through?
+
+[Look up the original page labels](../evidence/replies.tsv), including misspellings, in 212 of the 427 files. [Compare the replies within each day](../evidence/reply-days.tsv) or [read the examples](../chapters/forms.md). A page named in a form can identify a clue and still tell us very little about who wrote the reply.
+
 ## How to read the dates
 
 The [news index](http://www.maydaymystery.org/mayday/recent.html) links directly to 393 of these files. Its calendar labels and the dates inside the files are different observations. We retain them separately, including mistakes.
