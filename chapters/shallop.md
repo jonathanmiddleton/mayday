@@ -8,6 +8,8 @@ The [gold-colored sheet in the 2005 mailing](https://web.archive.org/web/2007102
 
 The [Plimoth Patuxet Museums](https://plimoth.org/for-students/homework-help/mayflower-and-mayflower-compact) confirm the final departure from Plymouth, England after the *Speedwell* had to be left behind. Read [Bradford, p. 34](https://www.gutenberg.org/cache/epub/24950/pg24950-images.html#Page_34) on the great difficulties attending honorable actions, then [p. 90](https://www.gutenberg.org/cache/epub/24950/pg24950-images.html#Page_90) on the sailing in one ship. The date and maxim can be understood together. Whether the [other picture in that mailing](https://web.archive.org/web/20071029062105id_/http://www.maydaymystery.org/mayday/offsite/deliverysept62005/page3.jpg) even shows the same ship remains open. A return to this story is visually verifiable in [May 2024](absent.md), with William Halsall's *Mayflower in Plymouth Harbor*.
 
+[The manual](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-1) identifies the quoted ocean passage. [Its third section](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-3) gives the succession of Carver and Bradford, and identifies the seal and Virgil. There is a closer match to the **day** when the first two men go to sea in a smaller vessel.
+
 ## The smaller boat
 
 [Bradford, p. 101](https://www.gutenberg.org/cache/epub/24950/pg24950-images.html#Page_101) dates the next scouting trip to **December 6, 1620**. The party set off in the shallop, a small boat, to explore Cape Cod Bay. For the names, another text helps.

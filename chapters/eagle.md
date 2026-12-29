@@ -8,6 +8,12 @@ The [last packet in the archive](http://www.maydaymystery.org/mayday/texts/26-de
 
 *The drawings are schematic. The red diamond marks the last of twelve entries in reading order. No bird is shown directly on these pages.*
 
+## What earlier readers had already joined
+
+The [manual's Winter Tour, first page](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-1), identifies the tablet and its two faces, gives the full sequence and the Eagle's reward, and notices the 9/10 discrepancy. [Its last page](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-3) connects Aquarius, meat, Carver, excisions and the dinner. It also gives a useful objection to a [way of selecting the last entry](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-resultados). The Little Orphan Children have twelve decimal places in their 1991 number. Counting from one gives Aquarius. Starting at zero and wrapping around gives Pegasus. We have no instruction settling that choice.
+
+The question below is whether the **same bird** turns up two more times, in the middle and at the end of the packet. That is an interpretation, one step beyond identifying the source or the dinner.
+
 ## One pairing we cannot have invented
 
 The [opening picture](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MDM_%20WINTER_2026.pdf#page=1) is of [British Museum tablet 33333B](tablets.md). The reproduction shows **the grid on the front**. Its twelve compartments each have a central lozenge and six triangles. In [Irving Finkel's study, printed p. 18](https://csclub.uwaterloo.ca/~pbarfuss/On_the_Rules_for_the_Royal_Game_of_Ur.pdf#page=3), the signs in the lozenges establish the order. It runs from Pegasus to Aquarius. See [the transliteration on p. 27](https://csclub.uwaterloo.ca/~pbarfuss/On_the_Rules_for_the_Royal_Game_of_Ur.pdf#page=12) for the last entry, XII, iv 3. The instruction about meat is right there in his reading of the side we see.

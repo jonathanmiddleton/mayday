@@ -2,6 +2,8 @@
 
 The last words of Ludwig Wittgenstein's *Tractatus* turn up between a [game tablet](eagle.md) and a [passage about arriving in a new world](shallop.md). The source is especially good for testing a claim that one more fact will finally disclose the point of these notices.
 
+The [manual, Winter Tour 2026, page 1](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-1), identifies the doxology and Wittgenstein, including his distinction at 4.1212. [Page 2](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-2) gives the three time passages, and the [comparative list](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-relacoes) points to the 1983 announcement. We can go further by reading the propositions in sequence and checking the actual exchanges with readers.
+
 ## The numbered propositions before the quotation
 
 The sentence signed **L.W.** on [Winter 2026, page 1](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MDM_%20WINTER_2026.pdf#page=1) is [proposition 7](https://wittgensteinintikkaat.fi/wp-content/uploads/2019/06/ludwig-wittgenstein-2.pdf#page=112). Where speech is impossible, silence is called for. Read just the previous three pages, including that one.

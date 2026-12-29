@@ -1,15 +1,15 @@
 # Individual solutions
 
-370 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+372 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 57 | A public contributor already gave this answer. This file checks it. |
-| Extension | 191 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 63 | A public contributor already gave this answer. This file checks it. |
+| Extension | 194 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 85 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 78 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -63,7 +63,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1989-02-08 | [Which marked pier is the ship’s berth?](1989/1989-02-08-pier-nine.md) | Verified | Extension |
 | 1989-03-08 | [Where does the opening Greek about faith come from?](1989/1989-03-08-faith.md) | Verified | Prior answer |
 | 1989-03-08 | [Does D2214806 match a photographed dollar?](1989/1989-03-08-short.md) | Partial | Prior answer |
-| 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
+| 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Prior answer |
 
 ## 1990
 
@@ -573,14 +573,16 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | No earlier match found |
 | 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | No earlier match found |
 | 2026-11-28 | [Does the Ridley and Latimer letter have a dated predecessor?](2026/2026-11-28-mandate.md) | Partial | Extension |
-| 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Extension |
-| 2026-12-06 | [Which prayer is broken off after “the power”?](2026/2026-12-06-doxology.md) | Verified | No earlier match found |
-| 2026-12-06 | [Is there a connection between the game, the hotel and the roast?](2026/2026-12-06-eagle.md) | Interpretation | No earlier match found |
-| 2026-12-06 | [How does the last compartment relate to a piece of the game?](2026/2026-12-06-last-legend.md) | Verified | No earlier match found |
+| 2026-12-06 | [Does the line on the face have a measured bearing of 54 degrees?](2026/2026-12-06-diagonal.md) | Verified | Prior answer |
+| 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Prior answer |
+| 2026-12-06 | [Which prayer is broken off after “the power”?](2026/2026-12-06-doxology.md) | Verified | Prior answer |
+| 2026-12-06 | [Is there a connection between the game, the hotel and the roast?](2026/2026-12-06-eagle.md) | Interpretation | Extension |
+| 2026-12-06 | [How does the last compartment relate to a piece of the game?](2026/2026-12-06-last-legend.md) | Verified | Prior answer |
 | 2026-12-06 | [What destination fits both the course and the earlier itinerary?](2026/2026-12-06-mora.md) | Conditional | No earlier match found |
-| 2026-12-06 | [Whose passage ends the first page?](2026/2026-12-06-ocean.md) | Verified | No earlier match found |
+| 2026-12-06 | [Whose passage ends the first page?](2026/2026-12-06-ocean.md) | Verified | Extension |
+| 2026-12-06 | [Does the bearing isolate a harbour if we do not pick one first?](2026/2026-12-06-ports.md) | Conditional | Extension |
 | 2026-12-06 | [Which side of the seal is pictured and what is on the other side?](2026/2026-12-06-pyramid.md) | Verified | Extension |
 | 2026-12-06 | [Can the host and cook be placed together on December 6?](2026/2026-12-06-shallop.md) | Verified | Extension |
-| 2026-12-06 | [Who is L.W. and where does the German sentence occur?](2026/2026-12-06-silence.md) | Verified | No earlier match found |
-| 2026-12-06 | [What is the second cuneiform tablet in the series?](2026/2026-12-06-tablet.md) | Verified | No earlier match found |
-| 2026-12-06 | [What site do the coordinates in Ireton’s instructions mark?](2026/2026-12-06-usno.md) | Verified | No earlier match found |
+| 2026-12-06 | [Who is L.W. and where does the German sentence occur?](2026/2026-12-06-silence.md) | Verified | Prior answer |
+| 2026-12-06 | [What is the second cuneiform tablet in the series?](2026/2026-12-06-tablet.md) | Verified | Extension |
+| 2026-12-06 | [What site do the coordinates in Ireton’s instructions mark?](2026/2026-12-06-usno.md) | Verified | Extension |

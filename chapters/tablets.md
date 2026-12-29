@@ -21,6 +21,8 @@ The arithmetic makes the revised edition compelling as bookkeeping. The artist c
 
 ## The game tablet
 
+The [*May Day Mystery* manual's Winter Tour, page 1](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-1), already identifies the object and Finkel's exact illustration and points out how the notice omits the rules. The [image check](../scripts/check_clips.py) measures where the visible window ends.
+
 On [December 6, 2026, page 1](http://www.maydaymystery.org/mayday/texts/26-dec6.html), the photograph carries the old registration mark **Rm III 6B**. Assyriologist Irving Finkel identifies that mark as **BM 33333B**. Compare the tablet's outline, damage and markings with [his account, PDF pp. 1–2 and figure 3.1](https://csclub.uwaterloo.ca/~pbarfuss/On_the_Rules_for_the_Royal_Game_of_Ur.pdf#page=2). A Babylonian scribe copied this text in the second century BCE. It preserves information about a later version of the Game of Twenty Squares, related to the Royal Game of Ur.
 
 That is an object identification. There is a further, more tentative reading. A series repeatedly asking its audience to infer rules from surviving traces has chosen a famous example of a game whose play had to be reconstructed from an incomplete record. The [letter to Hance about the Great Game](http://www.maydaymystery.org/mayday/texts/greatgame.html) also accepts a game as a metaphor and attaches serious stakes to it. Nothing here establishes that the advertisements are to be laid out on a twenty-square board.

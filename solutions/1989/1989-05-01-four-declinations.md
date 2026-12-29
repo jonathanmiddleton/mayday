@@ -1,6 +1,6 @@
 # What hour do the four angles in item 2 specify?
 
-[1989-05-01 · Entry 25](http://www.maydaymystery.org/mayday/offsite/89-may1.gif) · **Verified** · **Extension**
+[1989-05-01 · Entry 25](http://www.maydaymystery.org/mayday/offsite/89-may1.gif) · **Verified** · **Prior answer**
 
 **00:00 UT on June 25, 1989**, the beginning of the 459th anniversary of the Augsburg Confession. The four unsigned angles are the declinations of the Sun, Moon, Mercury and Venus in that order.
 
@@ -12,6 +12,6 @@ The separate Julian date in item 1 is **2447703.5**, which is 00:00 UT on June 2
 
 ## Prior work and limits
 
-[Readers](http://www.maydaymystery.org/mayday/texts/89-may1.html) had already recognized the anniversary, the Julian date issue and a possible use of celestial navigation. The [manual's wharf files, `unique.py` and `ephemeris.csv`](https://mayday-manual.tfcastro.chatgpt.site/downloads/mayday-repro-209.zip) use this midnight and these four bodies. The check here uses JPL and all 365 days. The test is over midnights in the advertised year with a fixed order, sign convention and precision.
+[Readers](http://www.maydaymystery.org/mayday/texts/89-may1.html) had already recognized the anniversary, the Julian date issue and a possible use of celestial navigation. The [manual's October record, K07-01 to K07-03](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-003.json), gives the four bodies, the time and the discrepancy with the printed Julian date. Its [follow-up](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-004.json) narrows the time within a few minutes. The JPL check here confirms the result. The test is over midnights in the advertised year with a fixed order, sign convention and precision.
 
 [Full analysis](../../chapters/sky.md) · [All 365 dates](../../evidence/sky-1989.csv) · [Two epochs](../../evidence/sky-midnights.csv) · [Recompute](../../scripts/check_sky.py) · [Solution index](../README.md)

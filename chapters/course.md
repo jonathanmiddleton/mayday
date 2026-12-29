@@ -2,6 +2,8 @@
 
 The red stroke across the familiar face in [Winter 2026, page 2](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MM12062026-002.jpg) comes with an approximate bearing and distance, northeast at 54° for 2,399 nautical miles. It does not name a departure point. The most compelling answer is **Mumbai Harbour**, with a separate clue to the **Bombay Stock Exchange**. The two claims have different precision.
 
+[The manual's second section](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-2) identifies Washington's observatory and tests an obvious possibility, departing from there. Its [results](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-resultados) compare three models. The suggestion below changes the **starting point** using a port in the preceding itinerary. No choice of route depends on solving the separate instructions to Ireton.
+
 ## Read the three installments together
 
 1. [May 2026, page 7](http://www.maydaymystery.org/mayday/offsite/mayday05012026/MDM_%205_1_26__%20Complete.pdf#page=7) sends *The City of Richmond* from Cape Town via Zanzibar to Kilindini, Mombasa. It gives a position in decimal degrees and a rendezvous in degrees, minutes and seconds. Convert both and they are just 20.5 metres apart. This double marking singles out the last stop, where the Brasher doubloon is to change hands.
@@ -24,7 +26,7 @@ These checks use [GeographicLib](https://geographiclib.sourceforge.io/html/pytho
 
 ## An exact rounding match on the east side
 
-The [Jawaharlal Nehru Port master plan, section 2.3.2.1](https://sagarmala.gov.in/sites/default/files/4.Final_Master_Plan_JNPT.pdf#page=22) lists three tidal stations. I looked these up **after** projecting the course. Here is what a traveler starting at the printed Kilindini position would need to reach each published position.
+The [Kolaba district gazetteer](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/KOLABA/comm_ports.html) puts Mora on the opposite shore of the harbour, with a pier and launches to Bombay. The [Jawaharlal Nehru Port master plan, section 2.3.2.1](https://sagarmala.gov.in/sites/default/files/4.Final_Master_Plan_JNPT.pdf#page=22) lists three tidal stations. I looked these up **after** projecting the course. Here is what a traveler starting at the printed Kilindini position would need to reach each published position.
 
 | Station | Listed position | Initial angle | Distance | Miss from projected point |
 | --- | --- | ---: | ---: | ---: |
@@ -35,6 +37,30 @@ The [Jawaharlal Nehru Port master plan, section 2.3.2.1](https://sagarmala.gov.i
 **Both ways of rounding work for Mora.** Project the ad forward and round to minutes of latitude and longitude. You get the port's published coordinates. Go the other way and round the bearing and distance from Mombasa to Mora. You get the ad's numbers. Neither the [location code for Mumbai](https://unlocode.net/INBOM) nor the [Mumbai Port Authority's own position](https://www.mumbaiport.gov.in/show_content.php?lang=1&level=1&lid=54&ls_id=1055) matches as closely on WGS84.
 
 The harbour is a substantially stronger finding than the particular station. The ad includes an approximation sign. Just half a degree on either side of 54° spans a **38.5 NM** arc at that range. A spherical Earth also shifts the endpoint about seven miles. In fact the spherical distance to Mora is 2,401.37 NM. The calculation can discriminate among specific proposed positions under stated assumptions. It cannot identify the author's mapping software or exclude a different destination nearby. See [the harbour comparison](../evidence/harbour.csv).
+
+## Which ports fit if we let the distance choose?
+
+The [Kenya Ports Authority tables for 2026, printed p. 54](https://www.kpa.co.ke/web-uploads/documents/2026%20-%20KPA%20Tide%20Tables%20and%20Port%20Information.pdf#page=56) give distances from Mombasa to **31 destinations**. The closest in distance alone is **Bombay, 2,392 NM**, followed by **Kandla, 2,411 NM**. The page offers a useful independent check of scale. It gives no exact match and does not specify the precise harbour points used.
+
+For a broader test I took every port in the [UN/LOCODE production release 2025-1](https://unlocode.unece.org/publications/) with usable coordinates. The [function field](https://unlocode.unece.org/docs/data-attributes/) must begin with 1. After dropping deletions and duplicate codes, **11,728 of 17,520** have usable coordinates. The missing entries include **INNSA**, the Jawaharlal Nehru port. Different codes can also share a point. The test covers **11,553 distinct positions**.
+
+Use the printed starting position in Kilindini. No port code in this set rounds to both numbers exactly. Keep a bearing that rounds to 54° and allow 1% error in distance. **Only four pass**, all around Mumbai. They are also the four closest to the projected point. Widening the distance tolerance to 50 NM leaves the same four.
+
+| Port in the directory | Code | Initial angle | Distance | Miss |
+| --- | --- | ---: | ---: | ---: |
+| Uran | INURA | 54.037° | 2,398.11 NM | 1.68 NM |
+| Nhave | INNHV | 53.975° | 2,401.81 NM | 2.97 NM |
+| Mumbai | INBOM | 53.837° | 2,395.06 NM | 7.42 NM |
+| Thane | INTHN | 53.645° | 2,409.64 NM | 17.35 NM |
+
+**INBOM is printed in May 2025.** This is why a ranked list of alternatives helps more than the spectacularly small miss at one tidal station. The earlier notice supplies a check on the identity of the harbour. Without an earlier clue picking out the particular station, an exact site remains doubtful. The 1% tolerance is illustrative. It was chosen after seeing the Mumbai result.
+
+### Two ways this comparison can fail
+
+1. [September 1989](http://www.maydaymystery.org/mayday/offsite/89-sept27.gif) distinguishes a great circle from a rhumb line. On the same 6,371 km sphere, a constant heading from Kilindini to Mora takes **54.942° and 2,402.06 NM**. The exchange takes **54.845° and 2,397.63 NM**. Both bearings round to 55°.
+2. Use the diagonal as a ruler. [The manual](https://mayday-manual.tfcastro.chatgpt.site/corpus#winter-pagina-2) reports about **51.17°**, not quite the printed 54°. The prior-work reviewer measured the red pixels of PDF image 28. Repeating the calculation with the **placed dimensions** of the image gives 51.155° to 51.157° as the color threshold varies. At 51.157° the endpoint is **106 NM from the exchange**. The numerical label gives a much better match.
+
+[Ranked ports for each starting point](../evidence/port-check.csv) · [Reproduce the tests](../scripts/check_ports.py) with the [2025-1 ZIP](https://opensource.unicc.org/un/unece/uncefact/vocab-locode/-/jobs/artifacts/2025-1/download?job=package-release). The `--art` option takes the [three-page original](http://www.maydaymystery.org/mayday/offsite/mayday12062026/MDM_%20WINTER_2026.pdf). No inference about navigation at sea follows from the fictional itinerary.
 
 ## The question about the compass
 
