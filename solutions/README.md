@@ -1,13 +1,13 @@
 # Individual solutions
 
-296 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+297 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 129 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 130 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 35 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -468,8 +468,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
 | 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | No earlier match found |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
+| 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | No earlier match found |
-| 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Conditional | No earlier match found |
+| 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | No earlier match found |
 | 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | No earlier match found |
 | 2025-12-07 | [What can we recover of Ireton's six Go plays?](2025/2025-12-07-ireton.md) | Partial | No earlier match found |
 

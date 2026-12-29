@@ -11,7 +11,7 @@ slate='#506672'
 colors=['#155593','#ac421d','#237757','#813682']
 fig=['<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="478" viewBox="0 0 1100 478" role="img" aria-labelledby="graphTitle graphDesc">',
      '<title id="graphTitle">How the June 2025 figure works</title>',
-     '<desc id="graphDesc">The blue cycle goes in numerical order, the red in steps of two. Four colours suffice for all edges when same numbers connect. The tiny dashed link between the two ones is an assumption.</desc>',
+     '<desc id="graphDesc">The blue cycle goes in numerical order, the red in steps of two. Four colours suffice for all edges when same numbers connect. The tiny dashed link between the two ones is the edge Dominus explains in the source text.</desc>',
      f'<rect width="1100" height="478" fill="{land}"/>']
 def label(x,y,text,size=18,colour=ink,weight=500,anchor='middle'):
     fig.append(f'<text x="{x}" y="{y}" font-family="Arial, sans-serif" font-size="{size}" fill="{colour}" font-weight="{weight}" text-anchor="{anchor}">{escape(text)}</text>')
@@ -60,7 +60,7 @@ for index,(x,pts,title,sub) in enumerate([
             dot(u,v,15,land,blue if k[0]=='B' else red,2)
             label(u,v+6,k[1],17,'white',700)
     label(x,424,sub,17,slate)
-    if index==0:label(x,451,'Gray dashes mark a possible link.',16,slate)
+    if index==0:label(x,451,'Gray dashes restore edge 15.',16,slate)
     if index==1:label(x,451,'Five matching edges in gray.',16,slate)
     if index==2:label(x,451,'The numbers on edges are colors.',16,slate)
 fig.append('</svg>')

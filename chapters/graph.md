@@ -1,6 +1,14 @@
 # Why four names go with five numbers
 
-The [June 2025 packet](http://www.maydaymystery.org/mayday/texts/25-jun24.html) has one of the best opportunities to test whether the seemingly unrelated clues actually fit each other. On [page 6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) the authors name a precise mathematical property, *edge coloring, Class 2*. On [page 8](http://www.maydaymystery.org/mayday/offsite/letter06242025/008.JPG) the red and blue numbers each run to five. A key below gives just four names. The important question is how many colors a person would need for the **lines**.
+The [June 2025 packet](http://www.maydaymystery.org/mayday/texts/25-jun24.html) gives us a way to separate a good mathematical identification from a claim about its author’s training. On [page 6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) we read *edge coloring, Class 2*. On [page 8](http://www.maydaymystery.org/mayday/offsite/letter06242025/008.JPG) the red and blue numbers each run to five. A key below gives just four names. How many colors would we need for the **lines**?
+
+## The missing line is real
+
+Our first pass identified the Petersen graph and predicted an unprinted connection between the two 1s. We calculated the alternatives below. Then a reader of this investigation asked whether the technical material might have been copied whole.
+
+The independent comparative investigator found [Mark Jason Dominus’s original diagram](https://pic.blog.plover.com/math/petersen-graph/Petersen-fourcycle-pentagons.svg). Compare the two 1s, the positions and colors of the other eight numbers and the dotted arc. At the end of [his February 7, 2018 essay](https://blog.plover.com/math/petersen-graph.html) Dominus explains that each of the two shapes in the cross stands for a **single point**. Only 14 edges are drawn. **Edge 15 joins those two points.** He asks the reader to find the hidden pentagons. Page 8 of Mayday uses the illustration behind his *Spoiler* link, the one that gives the answer.
+
+This settles the drawing. It also changes what we should credit to the advertiser. Dominus made the art, supplied the numbers and used colors to make the pentagons visible. The names, dates and levels below are additions. Dominus is illustrating **fourfold symmetry**. The problem of **edge coloring** is a different one, raised by the words on page 6. There is a simple way to connect them. [A standard reference](https://mathworld.wolfram.com/Class2Graph.html) gives the Petersen graph as its first example of Class 2. The advertiser could have made the association without ever coloring the edges.
 
 ## A pencil test
 
@@ -8,7 +16,7 @@ Follow numbers of the same color in the original drawing. Start at either 1 and 
 
 * **Blue** goes 1 → 2 → 3 → 4 → 5 → 1.
 * **Red** goes 1 → 3 → 5 → 2 → 4 → 1. Include the dotted arc between 5 and 2.
-* The other visible connections pair equal numbers of opposite colors at 2, 3, 4 and 5. The two 1s touch in a cross. For the first test give them their own short connecting edge.
+* The other visible connections pair equal numbers of opposite colors at 2, 3, 4 and 5. The two 1s touch in a cross. Pull them apart and draw in the missing edge.
 
 ![Three views of the Petersen graph showing the numbered circuits, their equivalent pentagon and star, and a valid four-color edge assignment](../figures/graph.svg)
 
@@ -16,9 +24,9 @@ The first two steps make a pentagon and a five-pointed star. Join each point of 
 
 Here is a short check. If three colors worked, any one color would have to reach each point exactly once. There are [only six ways](../evidence/graph-matchings.csv) to choose those five lines. Every choice leaves two loops of length five. You cannot go around even one of those loops alternating two colors and end correctly. The example on the right proves four suffice.
 
-## The test survives a missing line
+## What if we had read the picture differently?
 
-As originally drawn the two 1s are hard to separate. I enumerated the colorings under alternate readings of the center. Crossings without numbered dots are treated as ordinary crossings. Counts below distinguish permutations of the color names.
+Before we knew the source, I enumerated the colorings under alternate readings of the center. The first row agrees with Dominus. Crossings without numbered dots are treated as ordinary crossings. Counts below distinguish permutations of the color names.
 
 | Reading | Maximum degree | Three-color assignments | Four-color assignments | Class |
 | --- | ---: | ---: | ---: | ---: |
@@ -27,7 +35,7 @@ As originally drawn the two 1s are hard to separate. I enumerated the colorings 
 | One shared point | 4 | 0 | 10,368 | 1 |
 | Two 1s, no join and no dotted arc | 3 | 24 | 56,352 | 1 |
 
-The exact Petersen graph requires that central connection. **The four-color conclusion and Class 2 both survive its omission** as long as the two 1s remain distinct and the dotted arc counts. The graphic gives an excellent reason for a four-entry legend. There is considerable freedom in assigning the colors. The diagram alone gives no unique assignment of individual names to particular lines. See [all variants](../evidence/graph.csv) and [the check](../scripts/check_graph.py).
+The exact Petersen graph requires that central connection. **The four-color conclusion and Class 2 both survive its omission** as long as the two 1s remain distinct and the dotted arc counts. A four-entry legend fits. The four men already recur together elsewhere, and page 6 explicitly points to May 2004. Reading its instruction across to page 8 is an inference. There is considerable freedom in assigning the colors. The diagram alone gives no unique assignment of individual names to particular lines. See [all variants](../evidence/graph.csv) and [the check](../scripts/check_graph.py).
 
 What the writer actually labels is worth preserving.
 
