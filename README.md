@@ -32,6 +32,8 @@ The earlier reply expects the undertaking to outlive its correspondents. [A puzz
 
 One result shows that the exchange went both ways. Open [Hance’s index in April 2000](https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html) beside [the next May Day ad](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg). Start at link 1 and move down four at a time. Those dates run down the right edge of the ad. Start at link 48 and move up five at a time. Those dates run up the left edge. [All 18 match](chapters/margins.md), including two repetitions. **A reader’s arrangement of the archive became material for a new puzzle.**
 
+The exchange left a physical trace too. [A note Hance scribbled on his copy of a 1988 ad turned up in a 2008 newspaper.](chapters/hilt.md)
+
 This is why we keep solving individual puzzles. Each can test a claim about how the series works. In September [a correspondent asked another reader to compare the dates on the margins](chapters/dialogue.md). That reader, Carlos, translated the questions from Spanish and sent them back to Hance.
 
 [A reply in coins](chapters/receipt.md) may have taken another reader’s arithmetic seriously. Hance reported receiving **114 dollars** wrapped in an ad about signing for a coin. His next correspondent asked for a public acknowledgment. It came [240 days after the date beside the reader’s comment](chapters/intervals.md). The sum he had calculated there was 240.

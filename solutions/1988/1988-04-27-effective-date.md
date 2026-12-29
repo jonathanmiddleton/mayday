@@ -10,6 +10,6 @@ Read the fine print along the foot of [January 20](http://www.maydaymystery.org/
 
 ## Prior work and limits
 
-[Hance recognized the weekend shift](http://www.maydaymystery.org/mayday/texts/letter020800.html). [May 1996](http://www.maydaymystery.org/mayday/offsite/96-may1.gif) cites April 27 while [December 1992](http://www.maydaymystery.org/mayday/offsite/envelope/92-dec2.jpg) uses May 1. Both point into the same page. An advance schedule falls short of a complete issue scan.
+[Hance recognized the weekend shift](http://www.maydaymystery.org/mayday/texts/letter020800.html). [May 1996](http://www.maydaymystery.org/mayday/offsite/96-may1.gif) cites April 27 while [December 1992](http://www.maydaymystery.org/mayday/offsite/envelope/92-dec2.jpg) uses May 1. Both point into the same page. A [library copy of page 16](https://archive.org/download/MayDayMystery/scans/1988-04-27_page16.pdf) now confirms Wednesday in the running header. Compare the [sword in a later printing](../../chapters/hilt.md).
 
 [Full analysis](../../chapters/calendar.md) · [Chronology](../../evidence/calendar.tsv) · [Solution index](../README.md)

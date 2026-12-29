@@ -1,13 +1,13 @@
 # Individual solutions
 
-347 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+349 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 52 | A public contributor already gave this answer. This file checks it. |
-| Extension | 171 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 53 | A public contributor already gave this answer. This file checks it. |
+| Extension | 172 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -123,6 +123,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1993-05-01 | [Did the May 1993 notice run on Saturday or Monday?](1993/1993-05-01-monday.md) | Partial | Extension |
 | 1993-05-01 | [What is the other half of Chaucer’s analogy?](1993/1993-05-01-old-fields.md) | Verified | Extension |
 | 1993-05-01 | [Did the correspondent accept Jessica’s Pendulum Room theory?](1993/1993-05-01-virtual.md) | Verified | Extension |
 | 1993-12-01 | [Which Francis Bacon wrote the line on beauty?](1993/1993-12-01-bacon.md) | Verified | Correction |
@@ -136,7 +137,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
-| 1994-05-01 | [When was the Sunday May Day of 1994 advertised?](1994/1994-05-01-april-date.md) | Partial | Extension |
+| 1994-05-01 | [When was the Sunday May Day of 1994 advertised?](1994/1994-05-01-april-date.md) | Verified | Prior answer |
 
 ## 1995
 
@@ -405,6 +406,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2008-04-02 | [Did the newspaper really print Bryan Hance’s handwriting?](2008/2008-04-02-grip.md) | Verified | Extension |
 | 2008-06-25 | [Which photograph shows the bridge before the span is joined?](2008/2008-06-25-bridge.md) | Verified | Extension |
 | 2008-06-25 | [Is the missing bank seal Cleveland?](2008/2008-06-25-cleveland.md) | Interpretation | No earlier match found |
 | 2008-06-25 | [Who can be present in an apparently empty hall?](2008/2008-06-25-plenary.md) | Interpretation | Extension |

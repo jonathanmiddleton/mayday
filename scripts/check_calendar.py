@@ -57,6 +57,11 @@ def build():
             assert page['page_or_witness'].endswith('/page_'+page['digital_page']+'.jpg')
             assert page['folio'] and page['issue_url'].startswith('https://issuu.com/arizonadailywildcat/')
         pages[n].append(page)
+    bound = table('bound.tsv')
+    printed = {int(p['entry']):p for p in bound if p['printed']}
+    assert len(printed) == 13 and len(bound) == 26
+    assert {k for k,v in printed.items() if v['printed'] != v['listed_date']} == set()
+    assert all(v['printed_folio'] == v['listed_folio'] for v in printed.values())
     rows = []
     for e in table('cast.tsv'):
         k = e['entry']
@@ -78,6 +83,20 @@ def build():
         else:
             day,end,note,source = '','',e['note'],''
             level = ('supplement' if isinstance(n,str) else 'irregular channels' if 107<=n<=112 else 'archive')
+        if n in printed:
+            record = printed[n]
+            assert not day or day == record['printed']
+            day, source = record['printed'], record['scan']
+            level = 'printed header'
+            note = f"Page {record['printed_folio']}. {record['observation']}"
+            if n == 20:
+                note += ' January and April notices distinguish the May 1 effective date.'
+        elif n == 44:
+            note += ' The later scan inventory gives Monday, May 3, page 16. Its scan has no issue line.'
+        elif n == 54:
+            note += ' Library scan shows Friday, May 1, 19… on page 20 above the 1998 heading.'
+        elif n == 56:
+            note += ' A later scan inventory gives April 30, page 24 without the issue line.'
         if source.startswith(('texts/','offsite/')):
             source = base+source
         rows.append(dict(entry=k,status=e['status'],source_date=d.isoformat(),weekday=d.strftime('%a'),
@@ -115,6 +134,8 @@ def check(rows):
     p = table('issue-pages.tsv')
     hits = [int(a['entry']) for a in p if a['evidence']=='full page']
     assert len(hits)==20 and set(hits)==set(range(87,107))-{90}
+    assert len([r for r in rows if r['evidence']=='printed header']) == 13
+    print('Library scans with complete issue line', 13)
     print('Evidence on 57 dated issue rows',Counter(a['evidence'] for a in p))
 
 if __name__=='__main__':

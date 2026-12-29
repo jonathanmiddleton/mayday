@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="555" viewBox="0 0 1120 555" role="img" aria-labelledby="title desc">
+<title id="title">Five peaks inside the grip</title>
+<desc id="desc">The strongest marks in the website image line up with the later print at offsets 8, 15, 23, 30 and 38. The first printing has no corresponding pattern. All three plots use the same darkness scale.</desc>
+<rect width="1120" height="555" fill="#faf8ef"/>
+<text x="36" y="43" fill="#132e38" font-size="32" font-family="Georgia, Times New Roman, serif" text-anchor="start" font-weight="700">Five marks inside the sword grip</text>
+<text x="1085" y="40" fill="#536772" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="700">APRIL 1988   /   APRIL 2008</text>
+<text x="36" y="78" fill="#536772" font-size="18" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Mean darkness by column, below the coordinates and above the bottom rule. Same scale throughout.</text>
+<path d="M338 118 V484" stroke="#cfb992" stroke-dasharray="4 4"/>
+<text x="338" y="111" fill="#895b1a" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">8</text>
+<path d="M408 118 V484" stroke="#cfb992" stroke-dasharray="4 4"/>
+<text x="408" y="111" fill="#895b1a" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">15</text>
+<path d="M488 118 V484" stroke="#cfb992" stroke-dasharray="4 4"/>
+<text x="488" y="111" fill="#895b1a" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">23</text>
+<path d="M558 118 V484" stroke="#cfb992" stroke-dasharray="4 4"/>
+<text x="558" y="111" fill="#895b1a" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">30</text>
+<path d="M638 118 V484" stroke="#cfb992" stroke-dasharray="4 4"/>
+<text x="638" y="111" fill="#895b1a" font-size="15" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">38</text>
+<text x="36" y="177" fill="#64767c" font-size="21" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">First printing</text>
+<text x="36" y="203" fill="#536772" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">1988 newspaper</text>
+<path d="M258 217 H1048" stroke="#9eaaa8"/>
+<text x="1088" y="222" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0</text>
+<path d="M258 185 H1048" stroke="#e4e3d8"/>
+<path d="M258 153 H1048" stroke="#e4e3d8"/>
+<path d="M258 121 H1048" stroke="#e4e3d8"/>
+<text x="1088" y="126" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+<polyline fill="none" stroke="#64767c" stroke-width="2.6" points="258,208.0 268,204.5 278,198.9 288,192.9 298,192.2 308,198.2 318,204.9 328,207.0 338,205.5 348,203.4 358,199.0 368,191.8 378,190.8 388,198.9 398,207.6 408,210.1 418,207.7 428,206.5 438,208.6 448,211.1 458,211.3 468,210.7 478,210.7 488,209.8 498,208.2 508,207.0 518,207.0 528,209.1 538,212.5 548,214.6 558,215.1 568,215.2 578,215.3 588,215.4 598,215.1 608,214.8 618,214.5 628,213.5 638,210.4 648,207.3 658,207.0 668,207.8 678,206.7 688,203.8 698,202.3 708,201.9 718,201.1 728,199.5 738,197.8 748,197.8 758,200.5 768,202.5 778,203.0 788,203.3 798,202.5 808,201.8 818,203.7 828,205.6 838,206.1 848,206.8 858,206.0 868,202.3 878,198.7 888,198.9 898,201.5 908,203.2 918,203.5 928,201.4 938,197.9 948,197.1 958,200.1 968,204.2 978,206.1 988,204.9 998,202.0 1008,198.0 1018,193.9 1028,192.8 1038,194.9 1048,197.2"/>
+<text x="36" y="310" fill="#a64730" font-size="21" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Hance’s copy</text>
+<text x="36" y="336" fill="#536772" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">On the site by 2005</text>
+<path d="M258 350 H1048" stroke="#9eaaa8"/>
+<text x="1088" y="355" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0</text>
+<path d="M258 318 H1048" stroke="#e4e3d8"/>
+<path d="M258 286 H1048" stroke="#e4e3d8"/>
+<path d="M258 254 H1048" stroke="#e4e3d8"/>
+<text x="1088" y="259" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+<polyline fill="none" stroke="#a64730" stroke-width="2.6" points="258,349.8 268,349.8 278,349.8 288,349.6 298,348.4 308,343.3 318,330.4 328,317.4 338,317.0 348,320.6 358,325.9 368,333.5 378,332.7 388,325.5 398,317.3 408,315.2 418,328.5 428,342.2 438,346.8 448,347.3 458,342.9 468,333.1 478,324.1 488,319.1 498,321.4 508,332.1 518,343.4 528,347.8 538,344.6 548,335.6 558,331.1 568,338.5 578,346.2 588,349.0 598,349.7 608,349.1 618,345.4 628,338.3 638,335.9 648,342.5 658,348.3 668,349.7 678,349.9 688,349.9 698,349.8 708,349.8 718,349.8 728,349.8 738,349.8 748,349.8 758,349.8 768,349.8 778,349.8 788,349.8 798,349.7 808,349.7 818,349.7 828,349.7 838,349.7 848,349.7 858,349.7 868,349.7 878,349.7 888,349.8 898,349.8 908,349.8 918,349.9 928,349.8 938,349.8 948,349.7 958,349.6 968,349.7 978,349.7 988,349.6 998,349.5 1008,349.5 1018,349.5 1028,349.6 1038,349.6 1048,349.5"/>
+<circle cx="338" cy="317.0" r="4.2" fill="#a64730"/>
+<circle cx="408" cy="315.2" r="4.2" fill="#a64730"/>
+<circle cx="488" cy="319.1" r="4.2" fill="#a64730"/>
+<circle cx="558" cy="331.1" r="4.2" fill="#a64730"/>
+<circle cx="638" cy="335.9" r="4.2" fill="#a64730"/>
+<text x="36" y="443" fill="#18776e" font-size="21" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Reused strip</text>
+<text x="36" y="469" fill="#536772" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">2008 newspaper</text>
+<path d="M258 483 H1048" stroke="#9eaaa8"/>
+<text x="1088" y="488" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0</text>
+<path d="M258 451 H1048" stroke="#e4e3d8"/>
+<path d="M258 419 H1048" stroke="#e4e3d8"/>
+<path d="M258 387 H1048" stroke="#e4e3d8"/>
+<text x="1088" y="392" fill="#536772" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end" font-weight="400">0.3</text>
+<polyline fill="none" stroke="#18776e" stroke-width="2.6" points="258,455.7 268,453.8 278,451.2 288,447.6 298,439.9 308,424.2 318,401.7 328,382.3 338,376.6 348,386.2 358,404.0 368,418.8 378,423.6 388,419.4 398,410.9 408,408.5 418,422.0 428,444.1 438,459.6 448,462.0 458,452.5 468,437.6 478,425.8 488,420.0 498,420.6 508,430.0 518,447.1 528,461.5 538,462.1 548,450.2 558,439.5 568,440.7 578,451.3 588,461.4 598,465.6 608,465.0 618,460.0 628,451.7 638,448.4 648,456.9 658,470.1 668,477.6 678,479.0 688,477.0 698,472.6 708,468.0 718,464.9 728,463.7 738,465.6 748,470.1 758,474.7 768,478.0 778,479.9 788,480.3 798,480.0 808,480.0 818,480.0 828,479.5 838,478.9 848,478.3 858,477.4 868,475.7 878,473.2 888,470.8 898,469.4 908,470.3 918,472.7 928,475.0 938,476.6 948,477.1 958,476.6 968,475.4 978,474.1 988,473.3 998,472.5 1008,472.1 1018,472.7 1028,472.8 1038,471.5 1048,470.4"/>
+<circle cx="338" cy="376.6" r="4.2" fill="#18776e"/>
+<circle cx="408" cy="408.5" r="4.2" fill="#18776e"/>
+<circle cx="488" cy="420.0" r="4.2" fill="#18776e"/>
+<circle cx="558" cy="439.5" r="4.2" fill="#18776e"/>
+<circle cx="638" cy="448.4" r="4.2" fill="#18776e"/>
+<text x="36" y="529" fill="#536772" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="400">Column offsets start at zero at x = 117 on the website image. Higher peaks indicate more ink.</text>
+</svg>

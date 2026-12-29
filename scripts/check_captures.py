@@ -179,6 +179,9 @@ participation = [
  ('20050307084447', 'texts/00-dec6.html', [b'present State House', b'old State House'], 'www.maydaymystery.org:80'),
  ('20101118235744', 'texts/85-may1.html', [b'Woodstock', b'Harvard is immediately', b'Mountain', b'in Sudan'], 'maydaymystery.org:80'),
  ('20120118155901', 'texts/freaks217.html', [], 'www.maydaymystery.org'),
+ ('20050205121850', 'offsite/88-may1.gif', [], 'www.maydaymystery.org:80'),
+ ('20090619090254', 'texts/08-april2.html', [b'sjwk', b'They are indeed mine'], 'www.maydaymystery.org:80'),
+ ('20110716153729', 'offsite/08-april2.jpg', [], 'www.maydaymystery.org'),
 ]
 def run():
     path=Path('.research/ext/cdx')

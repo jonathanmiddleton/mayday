@@ -170,3 +170,6 @@ UTC_timestamp,url,bytes,test,result
 20050307084447,https://web.archive.org/web/20050307084447id_/http://www.maydaymystery.org:80/mayday/texts/00-dec6.html,31330,contains present State House and old State House,True
 20101118235744,https://web.archive.org/web/20101118235744id_/http://maydaymystery.org:80/mayday/texts/85-may1.html,22272,contains Woodstock and Harvard is immediately and Mountain and in Sudan,True
 20120118155901,https://web.archive.org/web/20120118155901id_/http://www.maydaymystery.org/mayday/texts/freaks217.html,2020,byte for byte equal to live archive file in local cache,True
+20050205121850,https://web.archive.org/web/20050205121850id_/http://www.maydaymystery.org:80/mayday/offsite/88-may1.gif,93287,byte for byte equal to live archive file in local cache,True
+20090619090254,https://web.archive.org/web/20090619090254id_/http://www.maydaymystery.org:80/mayday/texts/08-april2.html,8708,contains sjwk and They are indeed mine,True
+20110716153729,https://web.archive.org/web/20110716153729id_/http://www.maydaymystery.org/mayday/offsite/08-april2.jpg,379851,byte for byte equal to live archive file in local cache,True

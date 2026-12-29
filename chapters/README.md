@@ -55,7 +55,7 @@ The writer’s [hint about Jacob's ladder](ladder.md) and a reader's answer abou
 
 ## What earlier readers found
 
-The [prior work register](../prior/) credits **4,266 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,197 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. [Pick a notice by date](../prior/index.md), [open the solved items](../evidence/prior-answers.tsv) or download [the offline search](../explore/readers.html) and open it in a browser.
+The [prior work register](../prior/) credits **4,267 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,198 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. [Pick a notice by date](../prior/index.md), [open the solved items](../evidence/prior-answers.tsv) or download [the offline search](../explore/readers.html) and open it in a browser.
 
 ## What readers are asked to do
 
@@ -75,6 +75,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [What the Grand Design asks us to do](directive.md)
 * [Instructions for a real meeting](meeting.md)
 * [How a reader's website got into the puzzle](margins.md)
+* [A reader’s handwriting made it into the paper](hilt.md)
 * [Which question was the writer answering?](forms.md) follows the forms on the site, including one reply that appears to arrive ten months early.
 * [Carlos’s question about *e*](euler.md)
 * [The challenge to Coughlin](hands.md)
@@ -132,6 +133,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 ## How to read a notice
 
 * [When was May Day?](calendar.md)
+* [Which day did the newspaper print?](scans.md)
 * [How the two swords were made](early.md)
 * [What the four levels do](levels.md)
 * [The past can be drawn twice](order.md)
