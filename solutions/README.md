@@ -1,14 +1,14 @@
 # Individual solutions
 
-127 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+129 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 21 | A public contributor already gave this answer. This file checks it. |
-| Extension | 54 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 17 | An apparent solution has a specific error. The check explains what changes. |
+| Extension | 55 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 18 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 35 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
@@ -64,6 +64,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1991-01-16 | [Does the Stateside clearing line match Dallas?](1991/1991-01-16-clearing.md) | Conditional | Correction |
+| 1991-01-16 | [What preceded KfW at the Berlin address?](1991/1991-01-16-predecessor.md) | Verified | Extension |
 | 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
 | 1991-12-04 | [What does the Greek immediately below the cube leave out?](1991/1991-12-04-corner.md) | Verified | Prior answer |
 
