@@ -1,0 +1,5 @@
+piece,row0,column0,group,all_starts_through_100000,left,right,start_from_neighbors,kind
+angle,3,2,96567,90886,13100,86314,90886,circled
+arch,4,8,38543,92481,00721,72346,92481,circled
+arch,7,3,17463,55302 66487 92696 98123,80779,60924,92696,circled
+arch,12,2,53827,59436 93091,94434,70608,93091,cut away

@@ -1,19 +1,19 @@
 # Individual solutions
 
-52 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+60 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 7 | A public contributor already gave this answer. This file checks it. |
-| Extension | 22 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 8 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 15 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 9 | A public contributor already gave this answer. This file checks it. |
+| Extension | 26 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 9 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 16 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2011](#2011) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -124,6 +124,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2008-06-25 | [Who can be present in an apparently empty hall?](2008/2008-06-25-plenary.md) | Interpretation | Extension |
+| 2008-11-09 | [Where in π are the three circled groups?](2008/2008-11-09-pi-groups.md) | Verified | Prior answer |
+| 2008-11-09 | [Where do the two clippings belong on a page of π?](2008/2008-11-09-pi-layout.md) | Conditional | Extension |
+| 2008-11-09 | [What generates the small triangular table?](2008/2008-11-09-romberg.md) | Verified | Prior answer |
 
 ## 2009
 
@@ -132,12 +135,26 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2009-06-25 | [Which game is on the newspaper clipping?](2009/2009-06-25-game.md) | Verified | No earlier match found |
 | 2009-06-25 | [Which edition carried the Japanese clipping?](2009/2009-06-25-paper.md) | Partial | Correction |
 
+## 2010
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2010-12-09 | [Was the red enclosure delivered in December 2009?](2010/2010-12-09-date.md) | Refuted | Correction |
+| 2010-12-09 | [What fits the red wavy edge?](2010/2010-12-09-fold.md) | Verified | No earlier match found |
+
 ## 2011
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2011-05-01 | [When did the Dickinson ad headed May Day 2011 appear?](2011/2011-05-01-printed-date.md) | Verified | Correction |
 | 2011-12-07 | [Was the little face under the eye published on December 7 or 12?](2011/2011-12-07-december-edition.md) | Verified | Correction |
+
+## 2012
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2012-09-11 | [Where does Augustine actually say to hear the other side?](2012/2012-09-11-hearing.md) | Verified | Extension |
+| 2012-09-11 | [How do the three contractor photographs go together?](2012/2012-09-11-panels.md) | Verified | Extension |
 
 ## 2013
 
@@ -156,6 +173,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2016-04-30 | [Why does the series use April 30 for May Day 2016?](2016/2016-04-30-weekend.md) | Verified | Correction |
+| 2016-07-22 | [What ties the Jacobs photograph to Las Vegas?](2016/2016-07-22-justice.md) | Partial | Extension |
 
 ## 2017
 
