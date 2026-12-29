@@ -1,6 +1,6 @@
 # Individual solutions
 
-238 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+246 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
@@ -9,7 +9,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Prior answer | 43 | A public contributor already gave this answer. This file checks it. |
 | Extension | 104 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 64 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 72 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -419,6 +419,14 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2026-02-08 | [Which two characters have exactly the same 25 dates?](2026/2026-02-08-bishops.md) | Verified | Extension |
+| 2026-05-01 | [Who are the two points A and B?](2026/2026-05-01-calvin-luther.md) | Verified | No earlier match found |
+| 2026-05-01 | [Why travel with Guillaume Le Testu?](2026/2026-05-01-drake-le-testu.md) | Verified | No earlier match found |
+| 2026-05-01 | [Which ship is beneath the colored sphere?](2026/2026-05-01-golden-hind.md) | Verified | No earlier match found |
+| 2026-05-01 | [Which cave do we look out of in illustration I?](2026/2026-05-01-qumran.md) | Verified | No earlier match found |
+| 2026-05-01 | [Which triumph is illustration IV?](2026/2026-05-01-rotterdam.md) | Verified | No earlier match found |
+| 2026-05-01 | [Which formula made the rainbow sphere?](2026/2026-05-01-sphere.md) | Verified | No earlier match found |
+| 2026-05-01 | [What meets at infinity on the pictured globe?](2026/2026-05-01-two-rows.md) | Verified | No earlier match found |
+| 2026-05-01 | [How does Francis Vere fit illustration IV?](2026/2026-05-01-vere.md) | Verified | No earlier match found |
 | 2026-06-22 | [Where was the cloud over open water photographed?](2026/2026-06-22-elliott.md) | Verified | No earlier match found |
 | 2026-06-22 | [What earlier message is repeated over the water?](2026/2026-06-22-morse.md) | Verified | No earlier match found |
 | 2026-12-06 | [Which of the three related biblical passages matches the English duration?](2026/2026-12-06-division.md) | Verified | Extension |
