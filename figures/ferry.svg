@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 706" role="img" aria-labelledby="title desc">
+<title id="title">Where does the line cross California Street?</title>
+<desc id="desc">A street map on the left locates the triangle. On the right the line touches eight buildings, including the one at number 240. The point in 2002 falls on the line only when interpreted on an older datum.</desc>
+<rect width="1160" height="706" fill="#faf8f1"/>
+<g font-family="system-ui, sans-serif" fill="#153936">
+<text x="34" y="48" text-anchor="start" font-size="34" font-weight="690" fill="#153936" transform="rotate(0 34 48)">A triangle on the way to the ferry</text>
+<text x="35" y="82" text-anchor="start" font-size="19" font-weight="500" fill="#465c5c" transform="rotate(0 35 82)">July 2000  /  Letter 3     ·     San Francisco</text>
+<path d="M35.00,106.00 1124.00,106.00" stroke="#cbd2c8" stroke-width="1.6"  fill="none" opacity="1"/>
+<text x="35" y="148" text-anchor="start" font-size="24" font-weight="680" fill="#153936" transform="rotate(0 35 148)">The triangle</text>
+<text x="577" y="148" text-anchor="start" font-size="24" font-weight="680" fill="#153936" transform="rotate(0 577 148)">The crossing, enlarged</text>
+<path d="M78.51,219.21 101.67,510.31" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M121.51,219.21 144.67,510.31" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M164.52,219.21 187.67,510.31" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M207.52,219.21 230.68,490.53" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M252.18,219.21 275.34,461.95" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M296.84,219.21 319.99,433.37" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M329.09,219.21 352.25,412.72" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M360.52,219.21 383.67,392.61" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M393.60,219.21 416.75,371.44" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M423.37,219.21 446.52,352.39" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M51.22,357.31 423.37,312.66" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M49.56,388.74 388.00,348.13" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M56.18,422.65 347.65,387.67" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M52.05,456.56 307.30,425.92" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M61.97,486.33 271.87,461.14" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M58.66,519.41 232.51,498.55" stroke="#cad0c9" stroke-width="1.6"  fill="none" opacity="1"/>
+<path d="M47.91,357.31 439.91,306.87" stroke="#465c5c" stroke-width="1.7"  fill="none" opacity="1"/>
+<path d="M188.50,562.41 515.17,241.53" stroke="#98aaa8" stroke-width="3.4"  fill="none" opacity="1"/>
+<path d="M442.39,181.16 504.41,253.94 542.46,315.96" stroke="#86acb4" stroke-width="7"  fill="none" opacity="1"/>
+<path d="M95.23,452.04 149.66,504.76 524.01,218.95 Z" stroke="#b33020" stroke-width="3"  fill="#c33b2514" opacity="1"/>
+<circle cx="95.2" cy="452.0" r="4.5" stroke="#b33020" stroke-width="1.8" fill="#fbecbd"/>
+<circle cx="149.7" cy="504.8" r="4.5" stroke="#b33020" stroke-width="1.8" fill="#fbecbd"/>
+<circle cx="524.0" cy="219.0" r="4.5" stroke="#b33020" stroke-width="1.8" fill="#fbecbd"/>
+<text x="33" y="436" text-anchor="start" font-size="16" font-weight="580" fill="#153936" transform="rotate(0 33 436)">Sutter</text>
+<text x="33" y="457" text-anchor="start" font-size="16" font-weight="580" fill="#153936" transform="rotate(0 33 457)">Street</text>
+<text x="43" y="533" text-anchor="start" font-size="16" font-weight="580" fill="#153936" transform="rotate(0 43 533)">Union Square</text>
+<text x="305" y="194" text-anchor="start" font-size="16" font-weight="580" fill="#153936" transform="rotate(0 305 194)">Ferry Building</text>
+<text x="97" y="326" text-anchor="start" font-size="15" font-weight="550" fill="#465c5c" transform="rotate(-6.9 97 326)">California Street</text>
+<text x="300" y="485" text-anchor="start" font-size="15" font-weight="550" fill="#465c5c" transform="rotate(-44 300 485)">Market Street</text>
+<text x="286" y="577" text-anchor="middle" font-size="15" font-weight="480" fill="#465c5c" transform="rotate(0 286 577)">Selected streets, schematic</text>
+<path d="M339.01,282.88 408.48,282.88 408.48,344.08 339.01,344.08 Z" stroke="#14685f" stroke-width="2"  fill="none" opacity="1"/>
+<path d="M408.48,282.88 558.00,185.00" stroke="#14685f" stroke-width="1.2" stroke-dasharray="4 4" fill="none" opacity="1"/>
+<path d="M408.48,344.08 558.00,574.00" stroke="#14685f" stroke-width="1.2" stroke-dasharray="4 4" fill="none" opacity="1"/>
+<clipPath id="detail"><rect x="575" y="183" width="548" height="391"/></clipPath>
+<g clip-path="url(#detail)">
+<rect x="575" y="183" width="548" height="391" fill="#eef0e8"/>
+<path d="M1074.97,357.60 1011.13,365.01 1009.63,351.79 973.54,356.00 966.39,292.78 962.02,253.31 959.99,236.85 957.26,214.64 993.56,210.41 991.95,196.21 1055.89,188.78 1074.97,357.60 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M882.97,464.17 899.07,614.44 905.76,667.65 978.57,660.03 974.31,623.21 977.18,625.35 976.59,626.09 982.39,630.76 982.58,630.35 991.66,637.64 992.44,636.44 995.55,638.89 996.28,637.99 999.29,640.38 1000.09,639.26 1003.12,641.57 1003.90,640.59 1006.86,642.60 1007.86,641.36 1010.88,643.42 1012.11,641.94 1015.21,644.19 1016.56,642.42 1019.58,644.64 1021.24,642.58 1024.17,644.83 1026.12,642.58 1029.13,644.56 1031.25,641.89 1034.49,643.96 1036.68,641.20 1039.51,643.18 1041.80,640.59 1044.95,642.69 1047.16,639.99 1049.70,641.81 1050.67,650.63 1106.70,643.56 1082.36,623.60 1087.08,617.42 1088.87,614.92 1091.32,611.87 1090.75,611.14 1092.46,608.37 1092.00,608.02 1092.33,607.51 1094.28,604.83 1093.42,604.19 1095.66,601.36 1094.72,600.80 1095.02,600.24 1096.90,597.25 1096.07,596.37 1098.13,593.39 1096.92,592.36 1098.96,589.65 1097.49,588.61 1099.58,585.38 1098.02,583.98 1100.21,580.76 1098.11,579.36 1100.04,576.57 1097.92,574.29 1099.66,571.08 1097.34,569.18 1099.28,565.95 1096.71,564.29 1097.95,561.55 1095.33,559.83 1096.34,557.36 1094.19,555.68 1094.83,553.36 1092.31,551.42 1092.80,549.56 1090.20,547.59 1091.06,546.34 1088.41,544.10 1089.05,542.87 1086.25,540.65 1086.64,539.71 1084.14,537.12 1081.48,535.12 1081.81,534.45 1079.00,532.48 1079.27,531.78 1076.26,529.64 1076.74,528.89 1067.77,521.66 1067.24,522.35 1061.26,517.35 1060.76,517.99 1058.23,515.56 1057.02,516.06 1054.70,513.84 1053.46,514.61 1050.63,512.52 1049.62,513.38 1046.70,510.97 1045.99,512.04 1042.94,510.16 1042.18,511.12 1038.93,509.02 1037.61,510.58 1035.03,508.26 1033.50,510.11 1030.68,508.00 1028.98,509.76 1025.72,507.83 1023.74,510.04 1020.54,508.19 1018.25,511.22 1015.68,509.20 987.67,545.89 977.75,538.14 882.97,464.17 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M901.90,328.66 867.83,333.06 865.44,333.37 874.45,405.28 910.93,400.59 925.11,398.76 924.38,392.88 927.24,392.50 927.99,398.60 974.40,392.62 969.75,356.53 961.94,292.28 929.87,296.23 933.58,325.70 928.83,326.30 919.10,327.55 920.55,339.29 915.60,339.93 913.98,327.10 901.90,328.66 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M826.06,409.45 794.10,413.47 785.09,338.53 816.72,334.36 826.06,409.45 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M842.01,574.10 821.79,576.73 767.98,583.50 767.35,578.14 755.82,481.77 829.90,472.67 842.01,574.10 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M794.10,413.47 768.87,416.64 764.82,383.60 759.97,344.03 757.24,321.49 782.49,318.35 785.09,338.53 794.10,413.47 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M768.87,416.64 722.63,422.21 718.82,389.60 723.27,389.01 718.28,348.25 714.05,348.82 711.50,326.98 757.24,321.49 759.97,344.03 755.39,344.61 760.24,384.18 764.82,383.60 768.87,416.64 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M722.63,422.21 699.57,425.00 692.66,365.90 691.70,357.66 688.44,329.74 711.50,326.98 714.05,348.82 718.82,389.60 722.63,422.21 Z" stroke="#70867f" stroke-width="1.25"  fill="#b5d4cb" opacity="1"/>
+<path d="M688.44,329.74 691.70,357.66 686.92,358.23 687.88,366.47 692.66,365.90 699.57,425.00 661.54,429.51 657.58,395.44 674.36,393.44 671.56,369.31 678.38,368.50 677.21,358.60 669.66,359.39 666.76,332.31 688.44,329.74 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M657.58,395.44 661.54,429.51 618.62,434.51 610.98,365.89 653.77,361.16 656.50,385.50 652.11,386.01 653.23,396.01 657.58,395.44 Z" stroke="#70867f" stroke-width="1.25"  fill="#d6dcd4" opacity="1"/>
+<path d="M567.45,479.69 1143.85,166.36" stroke="#b33020" stroke-width="51.792351241238244"  fill="none" opacity="0.18"/>
+<path d="M567.45,479.69 1143.85,166.36" stroke="#b33020" stroke-width="1.9"  fill="none" opacity="1"/>
+<path d="M567.45,803.28 1143.85,363.22" stroke="#b33020" stroke-width="46.85543148927036"  fill="none" opacity="0.18"/>
+<path d="M567.45,803.28 1143.85,363.22" stroke="#b33020" stroke-width="1.9"  fill="none" opacity="1"/>
+<path d="M574.00,472.89 1117.65,406.73" stroke="#677c78" stroke-width="1.8"  fill="none" opacity="1"/>
+<path d="M822.90,172.90 891.67,729.65" stroke="#677c78" stroke-width="1.8"  fill="none" opacity="1"/>
+</g>
+<text x="676" y="469" text-anchor="start" font-size="15" font-weight="610" fill="#465c5c" transform="rotate(-6.9 676 469)">California St</text>
+<text x="881" y="553" text-anchor="start" font-size="14" font-weight="620" fill="#465c5c" transform="rotate(-98 881 553)">Front</text>
+<text x="603" y="332" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 603 332)">260</text>
+<text x="727" y="310" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 727 310)">220</text>
+<text x="918" y="342" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 918 342)">150</text>
+<text x="1010" y="221" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 1010 221)">100</text>
+<text x="770" y="536" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 770 536)">201</text>
+<text x="1001" y="542" text-anchor="start" font-size="14" font-weight="550" fill="#465c5c" transform="rotate(0 1001 542)">101</text>
+<circle cx="942.0" cy="378.8" r="6.3" stroke="#153936" stroke-width="1.8" fill="#fff"/>
+<path d="M942.03,378.85 939.03,296.85" stroke="#153936" stroke-width="1.5"  fill="none" opacity="1"/>
+<circle cx="939.0" cy="296.8" r="12" stroke="#153936" stroke-width="1.8" fill="#153936"/>
+<text x="939.0264963746107" y="301.8480248194188" text-anchor="middle" font-size="14" font-weight="680" fill="white" transform="rotate(0 939.0264963746107 301.8480248194188)">1</text>
+<text x="957.0264963746107" y="302.8480248194188" text-anchor="start" font-size="16" font-weight="650" fill="#153936" transform="rotate(0 957.0264963746107 302.8480248194188)">As printed</text>
+<circle cx="707.7" cy="388.5" r="6.3" stroke="#153936" stroke-width="1.8" fill="#fff"/>
+<path d="M707.71,388.54 625.71,231.54" stroke="#153936" stroke-width="1.5"  fill="none" opacity="1"/>
+<circle cx="625.7" cy="231.5" r="12" stroke="#153936" stroke-width="1.8" fill="#153936"/>
+<text x="625.7149171090663" y="236.5447124290513" text-anchor="middle" font-size="14" font-weight="680" fill="white" transform="rotate(0 625.7149171090663 236.5447124290513)">2</text>
+<text x="643.7149171090663" y="237.5447124290513" text-anchor="start" font-size="16" font-weight="650" fill="#153936" transform="rotate(0 643.7149171090663 237.5447124290513)">2002 on NAD27</text>
+<circle cx="709.3" cy="416.3" r="6.3" stroke="#153936" stroke-width="1.8" fill="#fff"/>
+<path d="M709.32,416.31 626.32,547.31" stroke="#153936" stroke-width="1.5"  fill="none" opacity="1"/>
+<circle cx="626.3" cy="547.3" r="12" stroke="#153936" stroke-width="1.8" fill="#153936"/>
+<text x="626.3194401802132" y="552.314917844953" text-anchor="middle" font-size="14" font-weight="680" fill="white" transform="rotate(0 626.3194401802132 552.314917844953)">3</text>
+<text x="644.3194401802132" y="553.314917844953" text-anchor="start" font-size="16" font-weight="650" fill="#153936" transform="rotate(0 644.3194401802132 553.314917844953)">240 California</text>
+<path d="M35.00,600.00 1124.00,600.00" stroke="#cbd2c8" stroke-width="1.6"  fill="none" opacity="1"/>
+<text x="35" y="635" text-anchor="start" font-size="19" font-weight="570" fill="#153936" transform="rotate(0 35 635)">The red band is about eight scan pixels across. It touches eight of the ten numbered buildings shown.</text>
+<text x="35" y="675" text-anchor="start" font-size="15" font-weight="450" fill="#465c5c" transform="rotate(0 35 675)">Street positions from US Census TIGER/Line. Building outlines and restaurant pin © OpenStreetMap contributors (ODbL).</text>
+</g></svg>

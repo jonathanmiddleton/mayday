@@ -1,15 +1,15 @@
 # Individual solutions
 
-250 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+260 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 43 | A public contributor already gave this answer. This file checks it. |
-| Extension | 105 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 28 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 74 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 44 | A public contributor already gave this answer. This file checks it. |
+| Extension | 110 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 30 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 76 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -52,6 +52,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1989-02-08 | [Which marked pier is the ship’s berth?](1989/1989-02-08-pier-nine.md) | Verified | Extension |
 | 1989-03-08 | [Where does the opening Greek about faith come from?](1989/1989-03-08-faith.md) | Verified | Prior answer |
 | 1989-05-01 | [What hour do the four angles in item 2 specify?](1989/1989-05-01-four-declinations.md) | Verified | Extension |
 
@@ -230,8 +231,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-07-11 | [Did the July mailings coincide with Algol’s eclipses?](2000/2000-07-11-minima.md) | Conditional | No earlier match found |
 | 2000-07-11 | [Which version of Gödel’s ontological proof was mailed?](2000/2000-07-11-necessity.md) | Verified | Extension |
 | 2000-07-11 | [Which observatory, and who was standing in front of it?](2000/2000-07-11-rooftop.md) | Verified | No earlier match found |
+| 2000-07-12 | [Which squares does Tonto's instruction enclose?](2000/2000-07-12-downtown-square.md) | Verified | No earlier match found |
+| 2000-07-12 | [How do four postal codes give four levels?](2000/2000-07-12-four-zips.md) | Verified | Extension |
+| 2000-07-14 | [Which Angel's Gate does the map identify?](2000/2000-07-14-angels-gate.md) | Verified | Extension |
 | 2000-07-14 | [Who wrote the blue paragraph on the return of light?](2000/2000-07-14-malament.md) | Verified | No earlier match found |
 | 2000-07-14 | [What do I, II, III and IV label on the billiard diagram?](2000/2000-07-14-rails.md) | Verified | No earlier match found |
+| 2000-07-14 | [Does the red triangle pick out a future dinner address?](2000/2000-07-14-red-line.md) | Partial | No earlier match found |
+| 2000-07-14 | [Which two maps go together, and which way up?](2000/2000-07-14-waterfront.md) | Verified | Extension |
 | 2000-09-02 | [Where did Euler live?](2000/2000-09-02-cities.md) | Verified | No earlier match found |
 | 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
 | 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
@@ -263,6 +269,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
 | 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
 
 ## 2003
@@ -270,6 +277,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2003-02-04 | [How much of the explanation is actually inside the tin?](2003/2003-02-04-tin.md) | Verified | Extension |
+| 2003-05-01 | [Why take a seat beyond the brass at 240 California?](2003/2003-05-01-brass-rail.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
 
@@ -368,6 +376,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2016-04-30 | [Does Augustine distinguish entering the feast from final admission?](2016/2016-04-30-compelled.md) | Verified | Extension |
+| 2016-04-30 | [Which two institutions interrupt the planned landfall?](2016/2016-04-30-san-pedro.md) | Verified | Prior answer |
 | 2016-04-30 | [Why does the series use April 30 for May Day 2016?](2016/2016-04-30-weekend.md) | Verified | Correction |
 | 2016-07-22 | [What ties the Jacobs photograph to Las Vegas?](2016/2016-07-22-justice.md) | Partial | Extension |
 
@@ -397,6 +406,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2023-05-01 | [Where is the blue face for December 2, 2022?](2023/2023-05-01-dispatch.md) | Verified | Prior answer |
+| 2023-06-25 | [Where did Jenny stop for pie?](2023/2023-06-25-geddes-pie.md) | Partial | Correction |
 | 2023-06-25 | [Can we predict the colors of the three undated dots?](2023/2023-06-25-three-colors.md) | Conditional | No earlier match found |
 | 2023-06-25 | [Does the icosahedron force a unique back?](2023/2023-06-25-unseen-dots.md) | Conditional | No earlier match found |
 | 2023-06-25 | [Was the zeta in the December 1991 illustration part of the original diagram?](2023/2023-06-25-zeta.md) | Verified | Extension |

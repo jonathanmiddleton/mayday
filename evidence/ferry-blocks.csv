@@ -1,0 +1,11 @@
+California_Street,min_px,max_px,meets_band,source
+100,-7.13,20.63,True,https://www.openstreetmap.org/way/32612487/history/9
+101,20.92,61.3,False,https://www.openstreetmap.org/way/1279505488/history/1
+150,1.82,17.99,True,https://www.openstreetmap.org/way/1279447597/history/1
+200;210,-3.06,9.44,True,https://www.openstreetmap.org/way/260286442/history/5
+201,14.01,32.68,False,https://www.openstreetmap.org/way/256067709/history/7
+212;214,-7.38,7.64,True,https://www.openstreetmap.org/way/260286447/history/6
+220;230,-9.98,6.23,True,https://www.openstreetmap.org/way/260286438/history/5
+240;242,-11.29,3.61,True,https://www.openstreetmap.org/way/260286448/history/5
+244;252;256,-12.53,2.3,True,https://www.openstreetmap.org/way/260286441/history/6
+260,-12.09,0.13,True,https://www.openstreetmap.org/way/260286437/history/6

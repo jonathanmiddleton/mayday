@@ -1,0 +1,51 @@
+site,fit,longitude,latitude,x,y,inside_triangle,top_distance_px,red_pixel
+May_2000_1,all,-122.437479,37.806406,-761.75,-301.5,False,,
+May_2000_1,except_California,-122.437479,37.806406,-765.38,-300.8,False,,
+May_2000_1,except_four_east,-122.437479,37.806406,-767.1,-301.49,False,,
+May_2000_1,except_central,-122.437479,37.806406,-762.47,-300.84,False,,
+May_2000_1,except_north,-122.437479,37.806406,-756.77,-290.9,False,,
+May_2000_2,all,-122.447203,37.799485,-1094.34,-25.94,False,,
+May_2000_2,except_California,-122.447203,37.799485,-1098.93,-25.06,False,,
+May_2000_2,except_four_east,-122.447203,37.799485,-1102.34,-26.2,False,,
+May_2000_2,except_central,-122.447203,37.799485,-1094.95,-25.23,False,,
+May_2000_2,except_north,-122.447203,37.799485,-1090.47,-16.53,False,,
+May_2000_3,all,-122.444549,37.783069,-1036.74,661.77,False,,
+May_2000_3,except_California,-122.444549,37.783069,-1040.98,662.36,False,,
+May_2000_3,except_four_east,-122.444549,37.783069,-1045.61,661.18,False,,
+May_2000_3,except_central,-122.444549,37.783069,-1036.85,662.01,False,,
+May_2000_3,except_north,-122.444549,37.783069,-1036.64,664.82,False,,
+May_2000_4,all,-122.406065,37.782481,228.84,737.33,False,281.614,False
+May_2000_4,except_California,-122.406065,37.782481,228.52,736.82,False,281.011,False
+May_2000_4,except_four_east,-122.406065,37.782481,228.0,737.19,False,281.086,False
+May_2000_4,except_central,-122.406065,37.782481,229.09,736.68,False,281.159,False
+May_2000_4,except_north,-122.406065,37.782481,227.12,734.87,False,278.636,False
+May_2000_5,all,-122.417071,37.801449,-99.04,-67.83,False,,
+May_2000_5,except_California,-122.417071,37.801449,-100.57,-67.77,False,,
+May_2000_5,except_four_east,-122.417071,37.801449,-100.53,-67.68,False,,
+May_2000_5,except_central,-122.417071,37.801449,-99.43,-67.76,False,,
+May_2000_5,except_north,-122.417071,37.801449,-96.05,-61.84,False,,
+Fourth_Mission,all,-122.404267,37.784479,291.64,656.44,False,240.539,False
+Fourth_Mission,except_California,-122.404267,37.784479,291.49,655.91,False,239.998,False
+Fourth_Mission,except_four_east,-122.404267,37.784479,291.35,656.36,False,240.333,False
+Fourth_Mission,except_central,-122.404267,37.784479,291.85,655.8,False,240.072,False
+Fourth_Mission,except_north,-122.404267,37.784479,290.29,654.47,False,238.161,False
+Front_California,all,-122.398782,37.793359,488.26,293.61,True,15.668,False
+Front_California,except_California,-122.398782,37.793359,488.63,293.04,True,15.343,False
+Front_California,except_four_east,-122.398782,37.793359,489.9,293.8,True,16.617,False
+Front_California,except_central,-122.398782,37.793359,488.27,293.06,True,15.188,False
+Front_California,except_north,-122.398782,37.793359,488.65,294.13,True,16.308,False
+May_2002_WGS84,all,-122.398402,37.7935911,501.19,284.44,True,13.786,False
+May_2002_WGS84,except_California,-122.398402,37.7935911,501.59,283.87,True,13.473,False
+May_2002_WGS84,except_four_east,-122.398402,37.7935911,502.93,284.64,True,14.791,False
+May_2002_WGS84,except_central,-122.398402,37.7935911,501.19,283.89,True,13.302,False
+May_2002_WGS84,except_north,-122.398402,37.7935911,501.61,284.99,True,14.472,False
+"May_2002_NAD27, EPSG 8593",all,-122.39948502,37.79352111,465.41,285.92,False,-1.998,True
+"May_2002_NAD27, EPSG 8593",except_California,-122.39948502,37.79352111,465.71,285.38,False,-2.338,True
+"May_2002_NAD27, EPSG 8593",except_four_east,-122.39948502,37.79352111,466.93,286.1,False,-1.117,True
+"May_2002_NAD27, EPSG 8593",except_central,-122.39948502,37.79352111,465.41,285.39,False,-2.466,True
+"May_2002_NAD27, EPSG 8593",except_north,-122.39948502,37.79352111,465.87,286.6,False,-1.189,True
+May_2003_Tadich,all,-122.399472,37.7934198,465.66,290.16,True,1.844,True
+May_2003_Tadich,except_California,-122.399472,37.7934198,465.96,289.61,True,1.503,True
+May_2003_Tadich,except_four_east,-122.399472,37.7934198,467.16,290.34,True,2.72,True
+May_2003_Tadich,except_central,-122.399472,37.7934198,465.66,289.63,True,1.375,True
+May_2003_Tadich,except_north,-122.399472,37.7934198,466.09,290.8,True,2.608,True

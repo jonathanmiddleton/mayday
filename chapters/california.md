@@ -23,6 +23,8 @@ I used the [northern California transformation EPSG 8593](https://epsg.io/8593) 
 
 The narrow conclusion is that **the next year's named restaurant is almost exactly one local datum shift away**. That is a promising coincidence. The right turn and the street tests give the unshifted point a better claim as the place to disembark. I would reject an assertion that these coordinates locate one definitive Hotel California.
 
+[The red line on a map mailed in 2000](ferry.md) crosses the same block. Its width and angle explain why it also touches several other restaurant buildings.
+
 ## Another kind of pressing
 
 At the center of the 2002 page the rings are unusually precise. With the divine name inside, read outward.
