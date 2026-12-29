@@ -8,7 +8,7 @@
 2. **July 30.** The [German passage from a *martinluther* address](http://www.maydaymystery.org/mayday/texts/freaks205.html) begins by asking where to **find** wisdom. It ends with an answer. God understands the **way**. For people, wisdom consists in fearing God and turning from evil. The address supplies no proof of authorship. The [wording is exact](pit.md) for Job 28:12–28 in Luther 1912.
 3. **December 10.** Luther now speaks in the middle of [85.1](http://www.maydaymystery.org/mayday/offsite/08-dec10.jpg). The [reader Charlie P.](http://www.maydaymystery.org/mayday/texts/08-dec10.html) identified the passage in the Galatians commentary, as well as the Job passage in July's mail. In [the corresponding paragraph](https://sermons.martinluther.us/Paul%27s%20epistle%20to%20the%20Galatians%20%5B3%5D.pdf#page=63), **1 Corinthians 2:7** is given explicitly for the words about hidden wisdom. The very next sentence says faith precedes the work, as the [main investigator points out](../chapters/walls.md). The ad says *Law-mongers* where this English version has *lawyers*, among other differences. It does not print the verse number.
 
-Read *find* and *do* with the [older Latin promise in the same mailing as the color sheet](http://www.maydaymystery.org/mayday/texts/delivery05162008.html). This is a [separate comparison of mottos](motto-plan.md). I wanted a check independent of the freedom to translate the verbs.
+Read *find* and *do* with the [older Latin promise in the same mailing as the color sheet](http://www.maydaymystery.org/mayday/texts/delivery05162008.html). This is a [separate comparison of mottos](mottos.md). I wanted a check independent of the freedom to translate the verbs.
 
 ## A short Greek route to the packet of December 2024
 
