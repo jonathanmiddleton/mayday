@@ -74,6 +74,8 @@ The instruction names Jenny Geddes, Ireton and Chemnitz, and specifies the squar
 
 Thus the old page joins the two seemingly disconnected subjects on the new one, a shipment of wine and a return from burial. I would treat this as strong evidence for deliberate cross-reference. It still leaves the references to class 1 and a meeting at local noon unresolved.
 
+The quotation from Ω gives us a question about the graph itself. Why would a packet that takes so much trouble over a mathematical exercise describe the work on either side of it as [preliminary training](prelude.md)?
+
 ## A hinge, a field and a horse
 
 The phrase on page 6, *The Hinge of Fate*, is the title of [volume IV of Churchill's war history](https://www.hachette.com.au/winston-s-churchill/the-second-world-war-the-hinge-of-fate-volume-iv). The ad then denies fate and retains the hinge. A theological reading is unusually apt in 2025. In the conclusion of [*The Bondage of the Will*](https://ccel.org/ccel/luther/bondage/bondage.xiv.ii.html), Luther thanks Erasmus for going straight to the hinge of the whole dispute, the capacity of the will in salvation. The book was published in [December 1525](https://www.ccel.org/ccel/s/schaff/hcc7/cache/hcc7.pdf#page=340). The five-hundredth anniversary and the repeated attacks on Pelagianism support the connection. They cannot prove it.

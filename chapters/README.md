@@ -67,6 +67,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [What does Euclid leave out?](fourth.md) gives a worked example of the objection in the 1992 source.
 * [The woman who understands](woman.md) follows a different reading of the same three numbers back to the worksheet.
 * [What Socrates asks next](dialogue.md)
+* [What is the graph preparing us for?](prelude.md) compares the exercise in June with the advice given to Hance.
 * [The question about a virtual meeting](room.md)
 * [Four lines in a margin](hebrews.md) uses a reference book named in an ad to find four of Jessica’s passages in succession.
 * [A reward that asks a question](reward.md) compares two gifts of gold with what was sent alongside them.
@@ -90,6 +91,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [The two Sundays and the key](advisory.md) matches two warnings with two readings about the blind receiving sight.
 * [What the writer meant by a vision](vision.md)
 * [The missing word on the back of the door](mirror.md)
+* [What the glare lets us see](glare.md) returns to a reader’s question about a photograph.
 
 ## Who gets in and who comes back
 
@@ -98,6 +100,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [Who is the Second Usurper?](usurper.md) follows the argument about a black envelope through two presidential successions.
 
 * [How many people wrote the announcements?](voices.md) weighs interviews, an early pattern and the file history.
+* [Who says “he said”?](epic.md) separates the voices in a sentence of five words.
 * [Two elections](elect.md) follows the voices through the 2008 correspondence.
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 

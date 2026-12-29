@@ -1,13 +1,13 @@
 # Individual solutions
 
-387 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+390 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 72 | A public contributor already gave this answer. This file checks it. |
-| Extension | 214 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 217 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 38 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 63 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -547,6 +547,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2024-05-01 | [Which painting supplies the ship?](2024/2024-05-01-halsall.md) | Verified | No earlier match found |
+| 2024-12-07 | [Did a reader suggest looking at the reflection before the 2024 picture appeared?](2024/2024-12-07-glare.md) | Verified | Extension |
 
 ## 2025
 
@@ -554,7 +555,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | Extension |
 | 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
-| 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | Extension |
+| 2025-05-01 | [Which of the five words belongs to the narrator?](2025/2025-05-01-epic.md) | Verified | Extension |
+| 2025-05-01 | [Whose reply is printed under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | Extension |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |
 | 2025-06-24 | [Why might a horse and the denial of a third possibility appear on adjacent lines?](2025/2025-06-24-choice.md) | Interpretation | Extension |
 | 2025-06-24 | [Does Gödel’s 1931 result refute the law named beside him?](2025/2025-06-24-excluded.md) | Refuted | Prior answer |
@@ -567,6 +569,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | Extension |
 | 2025-06-24 | [Where do the two English headings appear together?](2025/2025-06-24-past.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | Extension |
+| 2025-06-24 | [What date goes with all three hints about preliminary work?](2025/2025-06-24-prelude.md) | Verified | Extension |
 | 2025-06-24 | [What do the Aramaic and Greek passages say?](2025/2025-06-24-wine.md) | Verified | Prior answer |
 | 2025-12-07 | [What can we recover of Ireton's six Go plays?](2025/2025-12-07-ireton.md) | Partial | No earlier match found |
 
