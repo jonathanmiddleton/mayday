@@ -1,19 +1,19 @@
 # Individual solutions
 
-115 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+127 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 20 | A public contributor already gave this answer. This file checks it. |
-| Extension | 46 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 16 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 33 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 21 | A public contributor already gave this answer. This file checks it. |
+| Extension | 54 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 17 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 35 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -29,6 +29,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 1983-11-22 | [What is the doctrinal passage named in VIII?](1983/1983-11-22-doctrine.md) | Verified | Prior answer |
 | 1983-11-22 | [Why does the schedule have more than one biblical answer?](1983/1983-11-22-schedule.md) | Verified | Prior answer |
+
+## 1987
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1987-09-14 | [Did the reply about the vowel precede the reader’s question?](1987/1987-09-14-reply-date.md) | Partial | Correction |
+| 1987-09-14 | [Why are there three dots under the first letter?](1987/1987-09-14-three-dots.md) | Partial | Extension |
 
 ## 1988
 
@@ -58,6 +65,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
+| 1991-12-04 | [What does the Greek immediately below the cube leave out?](1991/1991-12-04-corner.md) | Verified | Prior answer |
 
 ## 1992
 
@@ -102,12 +110,18 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
 | 1999-12-01 | [What does θ have in common with χ and ע?](1999/1999-12-01-article.md) | Verified | Extension |
 | 1999-12-01 | [What 1996 work by Shimomura contains the Swiss address?](1999/1999-12-01-berne.md) | Verified | Extension |
 | 1999-12-01 | [What was behind the 44-number frame?](1999/1999-12-01-border.md) | Verified | Prior answer |
+| 1999-12-01 | [Who is being offered beauty without end?](1999/1999-12-01-bride.md) | Verified | Extension |
+| 1999-12-01 | [Does the wheel actually contain all 231 straight lines?](1999/1999-12-01-chords.md) | Verified | Extension |
+| 1999-12-01 | [Which illustration shares the wheel’s small drawing errors?](1999/1999-12-01-illustration.md) | Verified | Extension |
+| 1999-12-01 | [What makes stones a fitting first subject for a wheel of letters?](1999/1999-12-01-letters-as-stones.md) | Interpretation | Extension |
 | 1999-12-01 | [How many points force a triple with an integer average?](1999/1999-12-01-nineteen.md) | Verified | Prior answer |
 | 1999-12-01 | [Do the cited tables give the sixteen-point example directly?](1999/1999-12-01-sixteen.md) | Refuted | No earlier match found |
 | 1999-12-01 | [Are the six families in the linked article exhaustive?](1999/1999-12-01-thirteen.md) | Verified | Correction |
+| 1999-12-01 | [What are the two versions of R next to Winter Tour?](1999/1999-12-01-two-body.md) | Verified | No earlier match found |
 | 1999-12-01 | [Which question does the signature on the polar graph paper answer?](1999/1999-12-01-who-can-stand.md) | Interpretation | Extension |
 
 ## 2000
@@ -116,6 +130,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2000-01-10 | [Which heading answers the challenge about the origin of chirality?](2000/2000-01-10-hand.md) | Verified | No earlier match found |
 | 2000-01-10 | [What did the writer sign in Afrikaans?](2000/2000-01-10-multitude.md) | Verified | No earlier match found |
+| 2000-01-12 | [What divisions are on the polar paper?](2000/2000-01-12-paper.md) | Verified | No earlier match found |
+| 2000-01-15 | [How do two coin slips and the 22-letter wheel fit in one sentence?](2000/2000-01-15-nothing.md) | Interpretation | Extension |
+| 2000-01-23 | [Where could the reader put the fulcrum?](2000/2000-01-23-lever.md) | Partial | Extension |
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
