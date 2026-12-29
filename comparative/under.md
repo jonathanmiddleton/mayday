@@ -33,6 +33,12 @@ I checked whole words in two Greek editions. In each, only the first pair of ver
 
 A reader did not need an electronic search. In a copy of the *Treasury of Scripture Knowledge* in circulation before 2002, [13:8 and 13:18, left column](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=787) point to 17:8 and 17:9 respectively. **Both point back** in [the first two verse entries after 17:7](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=789). The note on the beast at 17:8 explicitly identifies Roman pontiffs. At 13:17, the entry for *name* includes 17:5. That reading was readily available to someone familiar with Protestant commentaries. There is no need to infer use of this particular volume.
 
+## A check eighteen years later
+
+Read the left margin of [108.1](http://www.maydaymystery.org/mayday/offsite/20-jun23.jpg), from the foot upwards. It begins **“This calls for a mind with wisdom.”** The next name is **Luther**. [Leonie R and New Guy, November 26, 2020](http://www.maydaymystery.org/mayday/texts/20-jun23.html) both supplied [Revelation 17:9](https://biblehub.com/revelation/17-9.htm). New Guy explicitly noted the name beside it and the seven kings in the continuation. The wording is a useful discriminator. [13:18](https://biblehub.com/revelation/13-18.htm) in the same translation begins with a call for wisdom, leaving out the phrase *a mind with*.
+
+I found this comparison while checking the positions of the four names, **after** recording the match between the two Greek passages. I had read the 2020 page previously. Here we have the very line partly covered in 2002, translated back into English and attached to the name displayed above it in 2002. This makes a reading of those words more credible, even though the 2020 page has no explicit instruction to return to 2002. And the 2010 message does not mention wisdom.
+
 ## How often does the correspondence say this?
 
 I checked the 419 HTML and plain text files among the [first 427 registered sources](../prior/witnesses.tsv). The literal phrase *Book of Life* occurs in just two files. Both have a message signed U Bud. Only one also contains 666. These counts include reader contributions and site text and omit words preserved only in pictures or attachments.
