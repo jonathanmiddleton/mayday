@@ -1,0 +1,10 @@
+# Source scans and private caches are local research aids.
+.research/
+.venv/
+tmp/
+__pycache__/
+*.py[co]
+.DS_Store
+*.log
+.pytest_cache/
+.env
