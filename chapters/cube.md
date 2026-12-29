@@ -6,6 +6,8 @@ The [May 1995 ad](http://www.maydaymystery.org/mayday/offsite/95-may1.gif) asks 
 
 This reading has a substantial history. On the [1995 discussion page](http://www.maydaymystery.org/mayday/texts/95-may1.html), Bob noticed the match with the adjacent drawings. Duncan McKenzie recognized the unfinished claim about carrying the Ark as a line from [*Raiders of the Lost Ark*](https://www.scripts.com/script.php?id=raiders_of_the_lost_ark_659&p=4). Chris Ashton pointed out the devastating counterexample in [1 Samuel 4](https://biblehub.com/study/1_samuel/4.htm). Israel takes the Ark into battle, loses and has the Ark captured. On the [1999 page](http://www.maydaymystery.org/mayday/texts/99-may1.html), leaking pen asked about the opposite faces on dice.
 
+One more physical comparison has become possible. [The stamped portion of communion bread is itself a cube](prothesis.md). Its four parts also give a useful test of the stars. Only one of the four numbers follows the order one might expect from the ritual.
+
 ## Why this container?
 
 1. A room built to contain **the Ark** is specified in [1 Kings 6:19–20](https://www.biblehub.com/study/1_kings/6.htm). It is twenty cubits long, twenty wide and twenty high, lined with gold. [1 Kings 8:6](https://www.biblehub.com/1_kings/8-6.htm) identifies the room as the Holy of Holies.

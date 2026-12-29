@@ -22,6 +22,10 @@ The strongest answer I have found turns on the difference between **an assignmen
 
 The writer’s [hint about Jacob's ladder](chapters/ladder.md) and a reader's answer about a wedding lead to the **153 dollar coins** Hance received in 2004. [The two catches](chapters/catch.md) supply an old way to distinguish people brought into the net from people ultimately kept. The same account tests how much of that explanation survives Calvin’s objections.
 
+## The invitation at the edge of the page
+
+The writer tells Hance to look at the right of May 1998 and [find the door](chapters/threshold.md). The most direct answer is a blind prophet greeting a stranger. A [comparison of the Hebrew](chapters/visitors.md) connects two earlier notices. Underneath the English quotations [the same passage changes language and position](chapters/romans.md). And [the bread seal](chapters/prothesis.md) gives a concrete example of how a fellowship of the living and dead can be represented on a table.
+
 ## Try the three pages from December 2026
 
 * [The tablet and the menu](chapters/eagle.md) tests a connection between a Babylonian game, an unseen eagle and the name of the host at dinner.

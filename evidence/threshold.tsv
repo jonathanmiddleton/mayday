@@ -1,0 +1,29 @@
+edition	verses	test	matches	references_if_under_50
+eng-kjv	36822	door(s)	267	…
+eng-kjv	36822	door(s) + come in	6	EXO 12:23, 1KI 14:6, 2KI 4:4, PSA 24:7, PSA 24:9, REV 3:20
+eng-kjv	36822	door(s) + hear	10	GEN 18:10, NUM 11:10, 1SA 2:22, 1KI 14:6, NEH 6:1, PRO 8:34, EZE 33:30, SUS 1:26, REV 3:20, REV 4:1
+eng-kjv	36822	door(s) + hear + come in	2	1KI 14:6, REV 3:20
+eng-kjv	36822	opening + sound or hearing + motion	6	1KI 14:6, JER 7:2, JER 17:20, JER 17:27, JER 22:2, REV 3:20
+eng-kjv	36822	door(s) + hear + come in within 1 either way	2	1KI 14:6, REV 3:20
+eng-kjv	36822	door(s) + hear + come in within 4 either way	4	1KI 14:6, 2KI 4:33, REV 3:20, REV 4:1
+eng-asv	31102	door(s)	228	…
+eng-asv	31102	door(s) + come in	5	EXO 12:23, 1KI 14:6, PSA 24:7, PSA 24:9, REV 3:20
+eng-asv	31102	door(s) + hear	8	GEN 18:10, NUM 11:10, 1SA 2:22, 1KI 14:6, PRO 8:34, EZE 33:30, REV 3:20, REV 4:1
+eng-asv	31102	door(s) + hear + come in	2	1KI 14:6, REV 3:20
+eng-asv	31102	opening + sound or hearing + motion	6	1KI 14:6, JER 7:2, JER 17:20, JER 17:27, JER 22:2, REV 3:20
+eng-asv	31102	door(s) + hear + come in within 1 either way	2	1KI 14:6, REV 3:20
+eng-asv	31102	door(s) + hear + come in within 4 either way	4	1KI 14:6, 2KI 4:33, REV 3:20, REV 4:1
+engDRA	35811	door(s)	231	…
+engDRA	35811	door(s) + come in	3	1KI 14:6, 2KI 6:32, REV 3:20
+engDRA	35811	door(s) + hear	13	GEN 18:10, NUM 11:10, 1SA 2:22, 1KI 14:6, NEH 6:1, PRO 8:34, ISA 21:10, EZE 33:30, DAN 13:26, SIR 28:28, MAR 2:2, REV 3:20, REV 4:1
+engDRA	35811	door(s) + hear + come in	2	1KI 14:6, REV 3:20
+engDRA	35811	opening + sound or hearing + motion	7	GEN 23:10, 1KI 14:6, 2KI 6:32, JER 7:2, JER 17:20, JER 22:2, REV 3:20
+engDRA	35811	door(s) + hear + come in within 1 either way	2	1KI 14:6, REV 3:20
+engDRA	35811	door(s) + hear + come in within 4 either way	4	1KI 14:6, 2KI 6:32, REV 3:20, REV 4:1
+engwebp	31103	door(s)	228	…
+engwebp	31103	door(s) + come in	5	EXO 12:23, 1KI 14:6, PSA 24:7, PSA 24:9, REV 3:20
+engwebp	31103	door(s) + hear	8	GEN 18:10, NUM 11:10, 1SA 2:22, 1KI 14:6, PRO 8:34, EZE 33:30, REV 3:20, REV 4:1
+engwebp	31103	door(s) + hear + come in	2	1KI 14:6, REV 3:20
+engwebp	31103	opening + sound or hearing + motion	7	GEN 23:10, 1KI 14:6, JER 7:2, JER 17:20, JER 17:27, JER 22:2, REV 3:20
+engwebp	31103	door(s) + hear + come in within 1 either way	2	1KI 14:6, REV 3:20
+engwebp	31103	door(s) + hear + come in within 4 either way	4	1KI 14:6, 2KI 4:33, REV 3:20, REV 4:1

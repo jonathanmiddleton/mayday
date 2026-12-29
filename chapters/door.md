@@ -2,7 +2,9 @@
 
 A message signed [The Orphanage](http://www.maydaymystery.org/mayday/texts/hance2.html) tells Hance, “The day you can see the door, you will be welcomed inside.” It gives a reference above the salutation. Take that reference seriously and a fairly precise answer emerges.
 
-## First follow the edge
+The shortest answer I now see is **the blind prophet who hears a disguised visitor at the door and bids her come in**. The first numbered biblical quotation above Hamlet on the requested edge comes from his speech. See [the invitation and its two independent points of entry](threshold.md) and [the two wives](visitors.md). The longer route below was found first. It leads to a second invitation with an unusually close parallel to the first.
+
+## From the clock to the door
 
 1. The [preceding message](http://www.maydaymystery.org/mayday/texts/hance.html) explains what the writer means by *littoral*. Start at the edges and work inward. It says someone might see an empty hall on June 25 while the entire assembly was in session.
 2. The invitation points to the eastern edge of [May 1998](http://www.maydaymystery.org/mayday/offsite/98-may1.gif). Beneath Cromwell, at the upper right, is the Colorado number of [NIST's WWV time service](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/telephone-time-day-service). The same four-corner design puts the frequency defining the second under Luther. Move inward and the Greek in the center concerns redeeming the time.

@@ -1,15 +1,15 @@
 # Individual solutions
 
-268 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+278 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 48 | A public contributor already gave this answer. This file checks it. |
-| Extension | 113 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 30 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 77 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 120 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 31 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 79 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -110,6 +110,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1992-05-01 | [What observation gave the table ending in 27°46.3′?](1992/1992-05-01-star.md) | Verified | No earlier match found |
 | 1992-09-02 | [What data belong in the four columns at the left?](1992/1992-09-02-bicubic.md) | Verified | Extension |
 | 1992-09-02 | [Which end of the building does the red door point toward?](1992/1992-09-02-east.md) | Verified | Extension |
+| 1992-09-02 | [Which two verses combine a door, hearing and the words “come in”?](1992/1992-09-02-hearing.md) | Verified | No earlier match found |
 | 1992-09-02 | [Who asks how to feed all those people?](1992/1992-09-02-panibus.md) | Verified | Correction |
 | 1992-09-02 | [What number does the right diagram actually deliver?](1992/1992-09-02-rejection.md) | Verified | Extension |
 | 1992-09-02 | [Which date is actually printed on the September 1992 paper?](1992/1992-09-02-september-day.md) | Verified | Correction |
@@ -138,9 +139,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1996-05-01 | [What connects the Latin and Tibetan on the right of the cross?](1996/1996-05-01-both-called.md) | Interpretation | Extension |
+| 1996-05-01 | [What connects the two Bible pages across the center?](1996/1996-05-01-diagonal.md) | Verified | No earlier match found |
 | 1996-05-01 | [What is at 1046 G Avenue, ZIP 85607?](1996/1996-05-01-douglas.md) | Verified | Prior answer |
 | 1996-05-01 | [What is the fourth level’s final quotation?](1996/1996-05-01-fourth.md) | Verified | Prior answer |
 | 1996-05-01 | [Why is one South African mark round and the other rectangular?](1996/1996-05-01-frank.md) | Partial | No earlier match found |
+| 1996-05-01 | [Is the background above Cromwell a Greek Bible?](1996/1996-05-01-slavonic.md) | Verified | Correction |
+| 1996-05-01 | [Which text is behind the lower right of the cross?](1996/1996-05-01-tibetan.md) | Verified | Extension |
 | 1996-12-04 | [Where does the German physics citation lead in the next issue?](1996/1996-12-04-next-volume.md) | Verified | Extension |
 
 ## 1997
@@ -152,12 +157,15 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1997-05-01 | [Which page is cut up behind the light cone?](1997/1997-05-01-greiner.md) | Verified | Extension |
 | 1997-05-01 | [Where are the four columns of the 1997 matrix?](1997/1997-05-01-spinors.md) | Verified | No earlier match found |
 | 1997-05-01 | [What did the four-star formula illustrate one issue earlier?](1997/1997-05-01-time-reversal.md) | Verified | Extension |
+| 1997-12-03 | [What nearly identical words begin two scenes just before the verses cited in 1997?](1997/1997-12-03-prophets.md) | Verified | Extension |
 
 ## 1998
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1998-05-01 | [What is printed beneath the quotations on the right?](1998/1998-05-01-burmese.md) | Verified | Extension |
 | 1998-05-01 | [Has the Greek in the center actually been used on a timepiece?](1998/1998-05-01-dial-inscription.md) | Verified | Prior answer |
+| 1998-05-01 | [Where does the visitor at the door get invited in?](1998/1998-05-01-greeting.md) | Interpretation | Extension |
 | 1998-12-02 | [How can 54 stones on the 1998 board represent 50 moves?](1998/1998-12-02-go.md) | Verified | Extension |
 
 ## 1999
@@ -172,8 +180,10 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1999-04-16 | [What does the word across the ticket mean?](1999/1999-04-16-proeftyd.md) | Verified | Prior answer |
 | 1999-04-16 | [How close are the two numbers on the tickets?](1999/1999-04-16-two-tickets.md) | Verified | Prior answer |
 | 1999-04-16 | [What did the original chart show under the added label?](1999/1999-04-16-under-label.md) | Verified | No earlier match found |
+| 1999-04-29 | [Does the division of the stamped loaf predict the numbered arms of the cross?](1999/1999-04-29-pieces.md) | Refuted | Extension |
 | 1999-04-29 | [What are the two Julian dates for the elevator and the trial period?](1999/1999-04-29-probation-dates.md) | Verified | Prior answer |
 | 1999-04-29 | [Was the 1999 May Day announcement actually printed on Saturday?](1999/1999-04-29-report.md) | Verified | Prior answer |
+| 1999-04-29 | [Where does the other wife hear the news of a child?](1999/1999-04-29-sarah.md) | Verified | Extension |
 | 1999-05-18 | [What can the man in Görlitz contribute to the question about Cana?](1999/1999-05-18-boehme.md) | Interpretation | Extension |
 | 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
 | 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
