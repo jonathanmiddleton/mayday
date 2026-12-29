@@ -16,6 +16,8 @@ There is a surprisingly precise external check. The Federal Reserve's [March 21,
 
 *Fiducia cordis* is trust of the heart. In [Luther's treatment of faith](https://backend.theologie.uni-heidelberg.de/de/dokumente/stoellger-pub-iii/download#page=22), it is trust in God through Christ. The financial analogy becomes especially persuasive with [Philemon behind the Federal Room notice](https://haab-digital.klassik-stiftung.de/viewer/image/4135911218/907/LOG_0132/). In a series preoccupied with obligations, it matters who stands surety for whom.
 
+The same play on trust occurs much earlier. An [unfinished sentence beside a deposit notice](deposit.md) in 1990 contains the word *depositum* if we follow it to its source. The instructions to bondholders two years later repeat the same fragment.
+
 ## An audit of the fictional accounts
 
 | Claim in the notices | Independent check | What we can conclude |

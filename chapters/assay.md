@@ -4,7 +4,7 @@ Read the [December 2024 packet](http://www.maydaymystery.org/mayday/texts/24-dec
 
 ## A date the museum can check
 
-[May 2020](http://www.maydaymystery.org/mayday/offsite/20-may1.JPG) announces that J.H. has begun the successor to the *Throne of the Third Heaven*. [McGravin identified the allusion](http://www.maydaymystery.org/mayday/texts/20-may1.html). [December 2021](http://www.maydaymystery.org/mayday/offsite/21-dec21_001.JPG) names J. Hampton and a range ending in **116**. [December 2024](http://www.maydaymystery.org/mayday/offsite/delivery12072024/mm001.JPG) calls him Brother James Hampton and gives the same number ending in **134**. Why the change?
+[May 2020](http://www.maydaymystery.org/mayday/offsite/20-may1.JPG) announces that J.H. has begun the successor to the *Throne of the Third Heaven*. [Hyacinth](https://www.maydaymystery.com/index.php?title=5/1/20) and [McGravin identified the allusion](http://www.maydaymystery.org/mayday/texts/20-may1.html). [December 2021](http://www.maydaymystery.org/mayday/offsite/21-dec21_001.JPG) names J. Hampton and a range ending in **116**. [December 2024](http://www.maydaymystery.org/mayday/offsite/delivery12072024/mm001.JPG) calls him Brother James Hampton and gives the same number ending in **134**. Why the change?
 
 I compared archived copies of the Smithsonian American Art Museum's catalogue. We can account for the change to within **13 hours and 4 minutes**.
 

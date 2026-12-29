@@ -30,7 +30,7 @@ The 2012 notice even names the practice of looking for a **fuller sense**. See *
 
 ## The other Augustine
 
-The 1996 box also supplies an older date, **April 27, 1988, no. 3**. Look at the [whole earlier page](http://www.maydaymystery.org/mayday/offsite/88-may1.gif). Each quadrant has a third item. One of these is about old photographs in which **the dead appear alive**. None gives the 1996 sentence verbatim. But rotate the left margin until the Latin reads horizontally.
+The 1996 box also supplies an older date, **April 27, 1988, no. 3**. Look at the [whole earlier page](http://www.maydaymystery.org/mayday/offsite/88-may1.gif). Each quadrant has a third item. One of these is about old photographs in which **the dead appear alive**. The [1990 reference from item 10](deposit.md) matches that particular no. 3 down to the verse beneath it. None gives the 1996 sentence verbatim. Rotate the left margin until the Latin reads horizontally.
 
 The point there is that those led by love may be better, yet those corrected by fear are more numerous. The wording, including *si* and *ducit*, agrees with [*Black's Law Dictionary*, first edition, p. 1095](https://satcomm911.com/PDFS/Law%20Dictionarys/Unzipped%20dictionaries/Blacks%201st/Black%27s%20Law%201st%20Edition%20-%20Sec.%20S.pdf#page=40). That entry refers to Coke on Littleton. The same maxim, with *sicut*, *dirigit* and *ita*, is in **Augustine's [Letter 185, §21](https://www.augustinus.it/latino/lettere/lettera_189_testo.htm)**. Opposite the maxim the ad puts Jehu's command in [2 Kings 10:25](https://biblehub.com/2_kings/10-25.htm), part of the killing of the worshippers of Baal. That pairing is a reason to take the harsher sense seriously.
 

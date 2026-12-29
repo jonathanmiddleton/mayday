@@ -12,4 +12,6 @@ A [March 16, 1999 message signed A friend](http://www.maydaymystery.org/mayday/t
 
 [Carl-Fredrik S. reached this answer in the notice discussion](http://www.maydaymystery.org/mayday/texts/93-dec1.html) on December 2, 2009. The 1999 message shows a much earlier attribution, with the usual uncertainty about who sent it.
 
+[Jessica’s workbook](http://www.maydaymystery.org/mayday/texts/Jessica_MayDay.xls) already lists the 1493–1552 reformer. See row 328 of the first sheet and row 52 of the second.
+
 [Full analysis](../../chapters/king.md) · [Solution index](../README.md)
