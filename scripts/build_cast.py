@@ -100,7 +100,7 @@ def counts(rows):
     return sorted(freq,key=lambda x:(-x['notices'],x['name'].casefold()))
 def save(name,rows):
     with (folder/name).open('w',newline='',encoding='utf-8') as f:
-        w=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter='\t' if name.endswith('.tsv') else ',')
+        w=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter='\t' if name.endswith('.tsv') else ',',lineterminator='\n')
         w.writeheader()
         w.writerows({k:' | '.join(v) if isinstance(v,list) else v for k,v in d.items()} for d in rows)
 if __name__=='__main__':

@@ -1,13 +1,13 @@
 # Individual solutions
 
-68 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+76 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 11 | A public contributor already gave this answer. This file checks it. |
-| Extension | 30 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 14 | A public contributor already gave this answer. This file checks it. |
+| Extension | 35 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 11 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 16 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -111,7 +111,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2005-02-28 | [Why does the path of our observations slope into the past?](2005/2005-02-28-observations.md) | Verified | Prior answer |
+| 2005-02-28 | [Which sign of velocity reproduces the two-event drawing?](2005/2005-02-28-sign.md) | Verified | Extension |
+| 2005-02-28 | [Which happens first, A or B?](2005/2005-02-28-simultaneous.md) | Verified | Extension |
+| 2005-02-28 | [How is the curved patch transferred to a flat page?](2005/2005-02-28-stereographic.md) | Verified | Extension |
+| 2005-02-28 | [Can the first two events on this path trade places in time?](2005/2005-02-28-worldline.md) | Verified | Extension |
 | 2005-04-29 | [What is the terrifying sight in the opening Greek?](2005/2005-04-29-moses.md) | Verified | Prior answer |
+| 2005-09-06 | [Was the Augustine panel pasted into the picture?](2005/2005-09-06-contractor.md) | Partial | Prior answer |
 
 ## 2006
 
@@ -128,6 +134,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2008-11-09 | [Where in π are the three circled groups?](2008/2008-11-09-pi-groups.md) | Verified | Prior answer |
 | 2008-11-09 | [Where do the two clippings belong on a page of π?](2008/2008-11-09-pi-layout.md) | Conditional | Extension |
 | 2008-11-09 | [What generates the small triangular table?](2008/2008-11-09-romberg.md) | Verified | Prior answer |
+| 2008-12-10 | [Does the reference to April 7, 2005 require a missing ad?](2008/2008-12-10-april.md) | Partial | Extension |
 
 ## 2009
 
@@ -208,6 +215,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2023-05-01 | [Where is the blue face for December 2, 2022?](2023/2023-05-01-dispatch.md) | Verified | Prior answer |
 | 2023-06-25 | [Can we predict the colors of the three undated dots?](2023/2023-06-25-three-colors.md) | Conditional | No earlier match found |
 | 2023-06-25 | [Does the icosahedron force a unique back?](2023/2023-06-25-unseen-dots.md) | Conditional | No earlier match found |
 
