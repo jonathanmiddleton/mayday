@@ -7,3 +7,13 @@ This is a follow-up test, not a fresh prediction about the archive. The [Februar
 3. **Matthew 15:22–23** has the woman calling on the Son of David and receiving no answer at first. This is another candidate suggested by the assignment to women and the [October 2000 message](http://www.maydaymystery.org/mayday/texts/freaks107.html) about Matthew 9:27. Test the direct cross-references both ways and compare the other Gospel occurrences. Do not assume the two readings have to be reconciled.
 
 A good reading would explain why a mathematical example should be used as an address, what it adds to what was said anyway and why ordering the reader’s list as requested matters. The numerical illustration actually printed by De Morgan and the inference one might draw from it have to be distinguished.
+
+## Follow-up after noticing the address of the proposition
+
+Before running the English and Greek counts I noticed that **V.18** could equally well be read as **5:18**, and thought of the parallel construction in Romans. I then checked both cross-reference files and the printed margins. Across all books, Romans to 1 Corinthians is the only 5:18 pointing to any 15:22 or 15:23 in either dataset. This was unexpected, but the proposed addresses came from the very lines under investigation. The databases share much material.
+
+New checks before doing the counts
+
+* Count *as … all … even so … all*, then loosen to *as … all … so … all*, with other words allowed in the gaps and no other words within *even so*. Check the corresponding Greek comparison with **ὡς**, **ὥσπερ** or **καθώς**, **πάντας** or **πάντες**, **οὕτω(ς) καί**, **πάντας** or **πάντες**. Relax the comparison further to both occurrences of *all* in the same verse.
+* Count possible pairs with chapter 5 verse 18 as source and chapter 15 verses 22 or 23 as destination, then relax the numbers. Keep all books in play. Check both single targets and expanded intervals. For each of the possible chapter 15 starting points, count the number of preceding-book links to verse 22 as a check against overvaluing adjacency.
+* Count all the Gospel uses of a plea for mercy plus Son of David. Distinguish a question from the response and compare the immediately following verses at 15:22 in all four books.
