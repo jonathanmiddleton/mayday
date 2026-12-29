@@ -1,14 +1,14 @@
 # Individual solutions
 
-60 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+68 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 9 | A public contributor already gave this answer. This file checks it. |
-| Extension | 26 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 9 | An apparent solution has a specific error. The check explains what changes. |
+| Prior answer | 11 | A public contributor already gave this answer. This file checks it. |
+| Extension | 30 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 11 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 16 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
@@ -118,6 +118,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
+| 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
 
 ## 2008
 
@@ -139,6 +140,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2010-12-01 | [What was being filmed, and who is wearing sunglasses?](2010/2010-12-01-kimono.md) | Verified | Prior answer |
+| 2010-12-01 | [Whose arm extends into the photograph from the right?](2010/2010-12-01-leavitt.md) | Verified | Correction |
+| 2010-12-01 | [What is the four-word request at the end of the ad?](2010/2010-12-01-letter.md) | Verified | Prior answer |
+| 2010-12-01 | [Where does Stephen Dedalus test the limits of a flat picture?](2010/2010-12-01-sight.md) | Verified | Extension |
+| 2010-12-01 | [Which way does the photograph look?](2010/2010-12-01-weller.md) | Verified | Correction |
+| 2010-12-08 | [Why is December 8 a fitting date for this signature?](2010/2010-12-08-baxter.md) | Verified | Extension |
+| 2010-12-08 | [In which direction does the request for prayers run?](2010/2010-12-08-groves.md) | Verified | Extension |
 | 2010-12-09 | [Was the red enclosure delivered in December 2009?](2010/2010-12-09-date.md) | Refuted | Correction |
 | 2010-12-09 | [What fits the red wavy edge?](2010/2010-12-09-fold.md) | Verified | No earlier match found |
 
