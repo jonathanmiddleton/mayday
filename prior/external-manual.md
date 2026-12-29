@@ -2,7 +2,7 @@
 
 [Additional questions](external-manual.tsv) · [Further credits for existing questions](manual-credits.tsv) · [Other catalogues](external-long.md) · [Public discussions](external-social.md)
 
-This check covers publication records **1–74**. The [May Day Mystery manual](https://mayday-manual.tfcastro.chatgpt.site/) is particularly useful where a brief identification on a reader’s page became a much more specific claim. Three examples are the timing of the four angles in 1989, the origin of the Greek quotation in 1993 and the book behind multiple physics cells in 2004. The two tables keep extra references to the same answer out of the question count. Several new questions have conditional answers. Showing that a proposed rule fails, or that a calculation works under stated assumptions, can settle that test while leaving the intended use open.
+The systematic check covers publication records **1–74**. Later spot checks on [the August 1969 references in record 115](../chapters/dallas.md#the-festival-and-the-limits-of-the-evidence) add earlier credits to existing questions. The [May Day Mystery manual](https://mayday-manual.tfcastro.chatgpt.site/) is particularly useful where a brief identification on a reader’s page became a much more specific claim. Three examples are the timing of the four angles in 1989, the origin of the Greek quotation in 1993 and the book behind multiple physics cells in 2004. The two tables keep extra references to the same answer out of the question count. Several new questions have conditional answers. Showing that a proposed rule fails, or that a calculation works under stated assumptions, can settle that test while leaving the intended use open.
 
 ## Finding the evidence
 

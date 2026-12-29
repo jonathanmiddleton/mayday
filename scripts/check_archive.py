@@ -13,7 +13,7 @@ rows=[
  ('rtd',27192,27213,'1972, index','Hungerford, Robt. T|451'),
  ('smucc',90,90,'Perkins 1969–70, calendar','August 29-Friday: Beginning of Orientation'),
  ('smucc',179,179,'Perkins 1971–72, calendar','May 5, Friday: Classes end|May 21, Sunday: Baccalaureate|Commencement'),
- ('stud',3119,3119,'The Daily Campus, Aug. 28, 1969','Dallas International Motor Speedway|Aug. 30-31, Sept. 1')]
+ ('stud',3119,3119,'The Daily Campus, Aug. 28, 1969','Dallas International Motor Speedway|Aug. 30-31, Sept. 1|Interstate 35 E|$6 per day advance|Law and theology students have already completed all steps in their registration')]
 def compact(x):return re.sub('[^a-z0-9]','',x.lower())
 def run():
     out=Path('evidence')
