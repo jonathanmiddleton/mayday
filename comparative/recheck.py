@@ -1,7 +1,7 @@
 """Post-test checks. Run next to score.py with Python 3.10+."""
 from collections import Counter
 from fractions import Fraction
-from itertools import combinations
+from itertools import combinations, permutations
 from statistics import mean
 
 from score import (BLOCKS, CODES, EXPOSED, FRAME, HERE, block, load, occasion,
@@ -68,6 +68,47 @@ def comparisons(sample, dates, m, drop, against):
     return out, same, tuple(mean(col) for col in zip(*bounds))
 
 
+def year_controls(sample, dates, m, drop):
+    """Keep the eligible outcomes and their assigned prior-year sources.
+
+    Both sides of the comparison use every source in a year equally often.
+    The permutations only rank assignments, without a sampling model.
+    """
+    by_year = {}
+    for p in sample:
+        if isinstance(p.scores(m, drop), str):
+            continue
+        year = dates[p.target].year
+        if dates[p.annual].year == year - 1:
+            by_year.setdefault(year, []).append(p)
+    groups, all_pairs, totals = [], [], [Fraction(0)]
+    for year, subset in by_year.items():
+        if len(subset) < 2:
+            continue
+        sources = [p.annual for p in subset]
+        if len(set(sources)) != len(sources):
+            raise ValueError(f"Two targets use the same source for {year}")
+        grid, comparisons = [], []
+        for row, p in enumerate(subset):
+            scores = [similar(m[p.target] - drop, m[j] - drop) for j in sources]
+            if None in scores:
+                raise ValueError(f"Empty union in the {year} comparison")
+            grid.append(scores)
+            comparisons.append((scores[row], mean(scores[:row] + scores[row+1:])))
+            print(f"  {year} {p.target} <- {sources}", *(str(x) for x in scores))
+        print(f"  same vs others {year}        {summary(comparisons)}")
+        groups.append(year)
+        all_pairs.extend(comparisons)
+        choices = [sum(row[j] for row, j in zip(grid, order))
+                   for order in permutations(range(len(sources)))]
+        totals = [prev + new for prev in totals for new in choices]
+    if all_pairs:
+        aligned = sum(x for x, _ in all_pairs)
+        print(f"  years {groups} {summary(all_pairs)}")
+        print(f"  {len(totals)} assignments, {sum(t > aligned for t in totals)} higher,"
+              f" {totals.count(aligned)} equal including alignment")
+
+
 def run():
     dates, registered = load(HERE / "observations.tsv", HERE.parent / "evidence" / "sources.tsv")
     m = revised(registered)
@@ -80,6 +121,8 @@ def run():
         print("occasion vs comparator           n   >  <  =      mean A   mean B    A minus B")
         for group in ("all", *BLOCKS):
             sample = [p for p in cases if group == "all" or block(dates[p.target]) == group]
+            if group in BLOCKS:
+                year_controls(sample, dates, m, drop)
             for against in (1, 2, 3, "last ten", "all earlier", "same occasion"):
                 result, same, bounds = comparisons(sample, dates, m, drop, against)
                 label = f"lag {against}" if isinstance(against, int) else against
