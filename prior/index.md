@@ -1,8 +1,8 @@
 # Prior answers by publication
 
-**4,266 solved items** across 133 publication records. Choose a date to see each question, answer, credit and check. The dates below identify the notices. The linked pages also give the reported dates of the answers. Repeated clues can have the same source. A solved component can leave the rest of an advertisement open.
+**4,267 solved items** across 133 publication records. Choose a date to see each question, answer, credit and check. The dates below identify the notices. The linked pages also give the reported dates of the answers. Repeated clues can have the same source. A solved component can leave the rest of an advertisement open.
 
-[Scope and definitions](README.md) · [All solved items](../evidence/prior-answers.tsv) · [Offline search](../explore/readers.html) · [Calendar](../chapters/calendar.md)
+[Letters and other sources](mail.md) · [Scope and definitions](README.md) · [Solved items](../evidence/prior-answers.tsv) · [Offline search](../explore/readers.html) · [Calendar](../chapters/calendar.md)
 
 | Source date | Entry | Kind | Solved | Partial | Proposed | Refuted |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
@@ -51,7 +51,7 @@
 | [1993-03-10](by-notice/043.md) | 43 | Main notice | 14 | 2 | 2 | 1 |
 | [1993-05-01](by-notice/044.md) | 44 | Main notice | 23 | 0 | 3 | 3 |
 | [1993-12-01](by-notice/045.md) | 45 | Main notice | 42 | 3 | 6 | 4 |
-| [1994-05-01](by-notice/046.md) | 46 | Main notice | 32 | 4 | 3 | 6 |
+| [1994-05-01](by-notice/046.md) | 46 | Main notice | 33 | 3 | 3 | 6 |
 | [1994-12-07](by-notice/047.md) | 47 | Main notice | 21 | 3 | 4 | 3 |
 | [1995-05-01](by-notice/048.md) | 48 | Main notice | 42 | 4 | 8 | 4 |
 | [1995-12-06](by-notice/049.md) | 49 | Main notice | 17 | 3 | 1 | 1 |
@@ -139,4 +139,4 @@
 | [2026-05-01](by-notice/127.md) | 127 | Main notice | 17 | 2 | 0 | 0 |
 | [2026-06-22](by-notice/128.md) | 128 | Main notice | 16 | 1 | 0 | 1 |
 | [2026-12-06](by-notice/129.md) | 129 | Main notice | 11 | 2 | 0 | 0 |
-| **Total** | | | **4,266** | **485** | **566** | **553** |
+| **Total** | | | **4,267** | **484** | **566** | **553** |

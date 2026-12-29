@@ -48,10 +48,16 @@ input[type=search]{padding-right:6px}
 #sortlabel{display:flex;align-items:center;gap:8px;max-width:100%;letter-spacing:normal;text-transform:none;font-weight:500;font-size:14px}
 #actions{display:flex;gap:19px;flex-wrap:wrap;align-items:center}
 article{display:grid;grid-template-columns:145px 1fr minmax(185px,20%);gap:26px;border-bottom:1px solid var(--rule);padding:20px 0 21px}
-.stamp,.source{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.stamp,.source{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
 .stamp .date{font-size:16px;font-weight:670;letter-spacing:.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
 .archive,.posted{color:var(--muted);font-size:13px}
 .tag{line-height:1.45;border-radius:4px;padding:3px 7px;font-size:11px;margin-top:6px}
+.none{color:#475152;background:#e1e7e3}
+.witness{font-size:13px;overflow-wrap:anywhere;color:var(--muted)}
+#reading{border-left:3px solid var(--gold);padding:0 15px;margin:18px 0 2px;font-size:15px}
+#reading p{margin:4px 0}
+#reading strong{font:600 19px/1.3 var(--serif)}
+#reading .caption{font-size:13px}
 .solved{color:#005658;background:#d9efe5}.partial{color:var(--gold);background:#f8eac6}
 .proposed{color:var(--purple);background:#ece6f9}.refuted{color:var(--orange);background:#f9e4d8}
 h2{font:600 21px/1.28 var(--serif);margin:0 0 6px;color:#173b40}
@@ -119,7 +125,7 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <div class="intro">
 <div><h1>What readers found</h1>
 <p>Search earlier answers to individual clues. Follow a recurring question, check a source, or see how a reading changed.</p></div>
-<aside>The <strong>source date</strong> belongs to the notice. The date under a <strong>contributor</strong> belongs to the answer. Some answers recur in later notices.</aside>
+<aside>A <strong>source date</strong> labels the notice or file. The <strong>credit date</strong> belongs to the earlier answer. Select a W number for the correspondence and its dates.</aside>
 </div>
 <noscript>Open prior/index.md in the repository for the full list without JavaScript.</noscript>
 <form id="find" role="search">
@@ -129,14 +135,16 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <div><label for="q">Search all fields</label>
 <input autocomplete="off" type="search" placeholder="Clue, person, place or phrase" id="q"></div>
 <div><label for="kind">Source group</label><select id="kind">
-<option value="">All records</option><option value="main">Main notices</option>
+<option value="">All records</option>
+<option value="print">All publications</option><option value="mail">Mail and other sources</option>
+<option value="main">Main notices</option>
 <option value="supplement">Supplements</option><option value="disputed">Disputed</option><option value="duplicate">Second copy</option></select></div>
 <div><label for="entry">Source date or entry</label><select id="entry"></select></div>
 <div><label for="who">Contributor</label><input type="search" autocomplete="off" id="who" placeholder="Any name"></div>
 </div>
 <p class="caption" id="help">Use quotes for a phrase. Try
 <button type="button" data-example="K90370625A">K90370625A</button>,
-<button type="button" data-example="&quot;May 1989&quot;">“May 1989”</button> or
+<button type="button" data-example="W019">W019</button> or
 <button type="button" data-example="Romans">Romans</button>.</p>
 </div>
 <div id="states" aria-label="Filter by assessment"></div>
@@ -146,10 +154,11 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <div id="actions">
 <label for="sort" id="sortlabel">Sort <select id="sort">
 <option value="">Source date ↑</option><option value="late">Source date ↓</option>
-<option value="contrib">Credit date ↑</option><option value="name">Contributor A–Z</option></select></label>
+<option value="entry">Entry number ↑</option><option value="contrib">Credit date ↑</option><option value="name">Contributor A–Z</option></select></label>
 <button id="download" class="action" type="button">Save results ↓</button>
 </div>
 </div>
+<div id="reading" hidden></div>
 <div id="list"></div>
 <div id="empty" hidden><h2>No questions match these filters</h2><p>Try a shorter phrase or search all assessments.</p><button class="reset">Clear filters</button></div>
 <nav class="pager" aria-label="Result pages"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></nav>
@@ -159,8 +168,10 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <dt>Partial</dt><dd>A reader established part of the answer. A material question remains.</dd>
 <dt>Proposed</dt><dd>A lead remains unverified.</dd>
 <dt>Refuted</dt><dd>A check contradicts a suggested reading. Read the explanation for what failed.</dd>
+<dt>No claim</dt><dd>A file was checked and no separate earlier solution was located.</dd>
 </dl>
 <p>The credits identify documented public contributions. A credit date can be incomplete or reflect the date on the archive. Undated or missing work makes absolute priority uncertain. A later notice can reuse a clue that readers had answered years before.</p>
+<p>Publication dates follow the archive. A W file gets a sort date only if its available index labels and mail headers yield just one day. Choose its number to see both fields and the present researchers’ reading note. A blank may mean several dates. Sorting places these files last. Some labels are mistaken.</p>
 <p>Sorting by credit date puts year-only or month-only dates at the beginning of their period. Ambiguous, qualified and undated records follow the dated answers. The exported file is tab-separated UTF-8. It includes every match across all result pages.</p>
 <p>All searches run locally. Only opening a source link requests a web page. The underlying records and detailed checks are in the <a href="https://github.com/jonathanmiddleton/mayday/tree/main/prior" target="_blank" rel="noopener noreferrer">research repository</a>.</p></details></footer>
 </main>
@@ -169,8 +180,8 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 'use strict';
 const $=id=>document.getElementById(id);
 const {meta,order,rows}=JSON.parse($('register').textContent);
-const kinds={main:'Main',supplement:'Supplement',duplicate:'Second copy',disputed:'Disputed'};
-const states={solved:'Solved',partial:'Partial',proposed:'Proposed',refuted:'Refuted','':'All'};
+const kinds={main:'Main',supplement:'Supplement',duplicate:'Second copy',disputed:'Disputed',mail:'File'};
+const states={solved:'Solved',partial:'Partial',proposed:'Proposed',refuted:'Refuted',none:'No claim','':'All'};
 const size=25, fmt=n=>n.toLocaleString('en-US');
 function el(tag,txt,cls){
   const node=document.createElement(tag);
@@ -191,7 +202,16 @@ function web(label,url,cls){
 }
 function addText(node,s){
   for(const part of s.split(/(https?:\/\/[^\s]+)/)){
-    if(!/^https?:\/\//.test(part)){node.append(part);continue}
+    if(!/^https?:\/\//.test(part)){
+      for(const token of part.split(/(\bW\d{3}\b)/)){
+        if(meta[token]?.kind==='mail'){
+          const target=el('a',token);target.href='#entry='+token+'&status=all';
+          target.title='All answers and the reading note for '+token;
+          node.append(target);
+        }else node.append(token);
+      }
+      continue;
+    }
     let u=part.replace(/[,;.]+$/,'');
     if(u.endsWith(')') && u.split(')').length>u.split('(').length) u=u.slice(0,-1);
     try{node.append(web(new URL(u).hostname.replace(/^www\./,''),u),part.slice(u.length))}
@@ -199,14 +219,20 @@ function addText(node,s){
   }
 }
 const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’‘]/g,"'").replace(/ß/g,'ss');
-const keys=rows.map(r=>norm([meta[r[0]].date,...r].join(' ')));
+const keys=rows.map(r=>{
+  const m=meta[r[0]];
+  return norm([m.date,m.label,m.index,m.headers,...r].join(' '));
+});
+const kindMatches=(filter,m)=>!filter || (filter==='print' ? m.kind!=='mail' : m.kind===filter);
+const byDay=[...order].sort((a,b)=>(meta[a].date||'9999').localeCompare(meta[b].date||'9999'));
 const names=rows.map(r=>norm(r[5]));
 const dates=rows.map(r=>/^\d{4}(-\d{2}){0,2}$/.test(r[6])?r[6]:'9999');
 const num=i=>meta[rows[i][0]].date;
 const cmp=(a,b)=>a<b?-1:a>b?1:0;
 const compare={
-  '':(i,j)=>cmp(num(i),num(j))||i-j,
+  '':(i,j)=>cmp(num(i)||'9999',num(j)||'9999')||i-j,
   late:(i,j)=>cmp(num(j),num(i))||i-j,
+  entry:(i,j)=>i-j,
   contrib:(i,j)=>cmp(dates[i],dates[j])||i-j,
   name:(i,j)=>cmp(names[i],names[j])||i-j
 };
@@ -217,17 +243,17 @@ function options(selection){
   const k=$('kind').value;
   $('entry').replaceChildren(new Option('All source dates',''));
   const groups=new Map();
-  for(const id of order){
+  for(const id of byDay){
     const m=meta[id];
-    if(k && m.kind!==k) continue;
-    const year=m.date.slice(0,4);
+    if(!kindMatches(k,m)) continue;
+    const year=m.date.slice(0,4)||'unresolved';
     if(!groups.has(year)){
-      const g=el('optgroup');g.label=year;
-      g.append(new Option('All of '+year,'y'+year));
+      const g=el('optgroup');g.label=year==='unresolved'?'Missing or multiple dates':year;
+      g.append(new Option(year==='unresolved'?'All without a single date':'All of '+year,'y'+year));
       $('entry').append(g);groups.set(year,g);
     }
-    const extra=m.kind==='main'?'':' · '+kinds[m.kind];
-    groups.get(year).append(new Option(m.date+' · '+id+extra,id));
+    const extra=m.kind==='main'?'':' · '+(m.label||kinds[m.kind]);
+    groups.get(year).append(new Option((m.date?m.date+' · ':'')+id+extra,id));
   }
   $('entry').value=selection;
   if($('entry').selectedIndex<0) $('entry').selectedIndex=0;
@@ -237,24 +263,28 @@ function showRow(i){
   const m=meta[k], card=el('article');
   card.id='r-'+k+'-'+item;
   const stamp=el('div',undefined,'stamp');
-  const jump=btn(m.date,'jump date',()=>{
+  const jump=btn(m.kind==='mail'?k:m.date,'jump date',()=>{
     $('entry').value=k;
     page=0;search();goTop();
   });
-  jump.title='Keep this source date and entry';
-  stamp.append(jump,el('span',kinds[m.kind]+' · '+k,'archive'),el('span',states[status],'tag '+status));
+  jump.title='Keep this record and its dates';
+  if(m.kind==='mail'){
+    stamp.append(jump,el('span',m.date||(m.index||m.headers?'Multiple or uncertain dates':'No date indexed'),'archive'),
+                 el('span',m.label,'witness'));
+  }else stamp.append(jump,el('span',kinds[m.kind]+' · '+k,'archive'));
+  stamp.append(el('span',states[status],'tag '+status));
   const main=el('div'),p=el('p',undefined,'result');
   addText(p,result);main.append(el('h2',clue),p);
   if(note){const n=el('p',undefined,'note');addText(n,note);main.append(n)}
   const src=el('div',undefined,'source');
   src.append(web(credit,url,'credit'),el('span',when==='undated'?'Credit undated':'Credit · '+when,'posted'));
   const links=el('div',undefined,'links');
-  links.append(web('Notice',m.page));
+  links.append(web(m.kind==='mail'?'File':'Notice',m.page));
   if(/^https?:\/\/\S+$/.test(check)) links.append(web('Check',check));
   else{
     const c=el('p',undefined,'check');c.append(el('strong','Check '));addText(c,check);main.append(c);
   }
-  links.append(web('Record ↗','https://github.com/jonathanmiddleton/mayday/blob/main/prior/by-notice/'+m.file+'#q-'+item));
+  links.append(web('Record ↗','https://github.com/jonathanmiddleton/mayday/blob/main/prior/'+(m.kind==='mail'?'by-witness/':'by-notice/')+m.file+'#q-'+item));
   src.append(links);
   card.append(stamp,main,src);
   return card;
@@ -275,6 +305,16 @@ function render(){
   $('stats').textContent=n?label+' · '+fmt(ids.size)+(ids.size===1?' record':' records'):'0 matches';
   $('download').disabled=!n;
   $('empty').hidden=!!n;
+  const id=$('entry').value, source=meta[id];
+  const note=$('reading');
+  note.hidden=source?.kind!=='mail';
+  note.replaceChildren();
+  if(!note.hidden){
+    const context=el('p');addText(context,source.context);
+    note.append(el('strong','Reading note · '+id),context,
+      el('p','Index labels '+(source.index||'—')+' · Mail headers '+(source.headers||'—'),'caption'),
+      web('Open archive file',source.page));
+  }
   $('list').replaceChildren(...found.slice(a,b).map(showRow));
   $('page').textContent=(page+1)+' / '+total;
   $('page').parentNode.hidden=total<2;
@@ -284,12 +324,12 @@ function search(){
   clearTimeout(activeTimer);
   const words=Array.from(norm($('q').value).matchAll(/"([^"]+)"|([^\s"]+)/g),m=>m[1]||m[2]);
   const author=norm($('who').value.trim()), kind=$('kind').value, entry=$('entry').value;
-  const counts={solved:0,partial:0,proposed:0,refuted:0,'':0};
+  const counts={solved:0,partial:0,proposed:0,refuted:0,none:0,'':0};
   found=[];
   for(let i=0;i<rows.length;i++){
     const k=rows[i][0], st=rows[i][4];
-    if(kind && meta[k].kind!==kind) continue;
-    if(entry && entry!==k && entry!=='y'+meta[k].date.slice(0,4)) continue;
+    if(!kindMatches(kind,meta[k])) continue;
+    if(entry && entry!==k && entry!=='y'+(meta[k].date.slice(0,4)||'unresolved')) continue;
     if(author && !names[i].includes(author)) continue;
     if(!words.every(word=>keys[i].includes(word))) continue;
     counts[st]++;counts['']++;
@@ -323,7 +363,8 @@ for(const [key,value] of Object.entries(states)){
   $('states').append(b);stateButtons[key]=b;
 }
 $('states').append(btn('Reset','action',reset));
-$('range').textContent='1981–2026 · '+fmt(order.length)+' publication records · '+fmt(rows.length)+' questions';
+const witnessCount=order.filter(id=>meta[id].kind==='mail').length;
+$('range').textContent=fmt(order.length-witnessCount)+' publications · '+fmt(witnessCount)+' other files · '+fmt(rows.length)+' entries';
 $('find').onsubmit=e=>{e.preventDefault();page=0;search()};
 for(const n of ['q','who']){
   $(n).oninput=()=>{clearTimeout(activeTimer);page=0;activeTimer=setTimeout(search,85)};
@@ -332,7 +373,13 @@ for(const n of ['kind','entry','sort']){
   $(n).onchange=()=>{if(n==='kind')options($('entry').value);page=0;search()};
 }
 for(const b of document.querySelectorAll('[data-example]')){
-  b.onclick=()=>{reset();$('q').value=b.dataset.example;state='';search()};
+  b.onclick=()=>{
+    reset();
+    const value=b.dataset.example;
+    if(meta[value]?.kind==='mail') $('entry').value=value;
+    else $('q').value=value;
+    state='';search();
+  };
 }
 document.querySelector('.reset').onclick=()=>{reset();$('q').focus()};
 $('prev').onclick=()=>{page--;render();goTop()};
@@ -345,7 +392,7 @@ $('download').onclick=()=>{
   const a=el('a');a.href=URL.createObjectURL(file);a.download='mayday-'+(state||'all')+'.tsv';
   a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
-window.addEventListener('hashchange',load);
+window.addEventListener('hashchange',()=>{load();goTop()});
 load();
 </script>
 </body>

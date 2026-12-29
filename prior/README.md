@@ -1,22 +1,37 @@
 # What was already known
 
-**4,266 prior answers** to questions across all 133 indexed publication records, with 485 partial answers, 566 proposals and 553 refuted readings separately recorded. These numbers describe 5,870 question records from 325 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
+The [publication index](index.md) and [correspondence index](mail.md) together contain **7,067 supported earlier answers** across 560 public records. There are 9,907 entries when partial results, proposals, refutations and eight files with no claim are included. The credits cite 634 distinct public URLs. Repetitions are counted where they occur. One question can be answered again in a different source.
+
+## Announcements
+
+**4,267 prior answers** to questions across all 133 indexed publication records, with 484 partial answers, 566 proposals and 553 refuted readings separately recorded. These numbers describe 5,870 question records from 325 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
 
 | Publication set | Records | Solved | Partial | Proposed | Refuted |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Main notices | 127 | 4,197 | 474 | 561 | 551 |
+| Main notices | 127 | 4,198 | 473 | 561 | 551 |
 | Disputed February 1988 clipping | 1 | 1 | 0 | 1 | 1 |
 | Second copy of December 5, 1990 | 1 | 7 | 1 | 1 | 1 |
 | Supplements S1–S4 | 4 | 61 | 10 | 3 | 0 |
 
-Every main notice has at least one previously identified component. Some later notices repeat known material without receiving comments of their own. These are counts of **answers as they apply to individual notices**. Neither the set of unique discoveries nor the number of complete advertisements solved can be inferred from this total. The [calendar](../chapters/calendar.md) explains the dates and the two nonstandard records. Correspondence is being reviewed separately and is excluded from this table.
+Every main notice has at least one previously identified component. Some later notices repeat known material without receiving comments of their own. These are counts of **answers as they apply to individual notices**. Neither the set of unique discoveries nor the number of complete advertisements solved can be inferred from this total. The [calendar](../chapters/calendar.md) explains the dates and the two nonstandard records. The correspondence has its own table below.
 
-For material beyond the publication index, see [the 427 correspondence and supporting sources](witnesses.md) and [the register of copies](witnesses.tsv). A W number identifies one of those files. These sources are outside the publication totals above.
+## Letters, deliveries and records of the investigation
+
+**2,800 prior answers** on 395 of the [427 correspondence and supporting files](witnesses.md). A W number identifies a public file. The [register of copies](witnesses.tsv) keeps the site’s dates separate from those in the messages. The files include enclosures, replies, readers’ notes and independent articles. Some files repeat one another or contain comments on an ad. The registration of a fact in both places does not establish two independent discoveries.
+
+| Correspondence review | Files | Solved | Partial | Proposed | Refuted | No claim | Checks |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [Early](mail-early.tsv) | 176 | 1,020 | 164 | 99 | 93 | 7 | [Notes](mail-early-notes.md) |
+| [Middle](mail-middle.tsv) | 158 | 1,424 | 199 | 344 | 185 | 1 | [Notes](mail-middle-notes.md) |
+| [Late](mail-late.tsv) | 93 | 356 | 50 | 56 | 39 | 0 | [Notes](mail-late-notes.md) |
+
+Try [the early letter about the Game](by-witness/W019.md), [the reader who made the lists](by-witness/W122.md) and [the response to the biblical worksheet](by-witness/W146.md). Compare [the invitations and the offers that readers actually received](../chapters/recruitment.md).
 
 ## Find a question
 
 * [Choose a notice](index.md) to see the answers, earlier suggestions and checks for that date. Each question has its own section.
-* [Get the solved items as a TSV](../evidence/prior-answers.tsv) to work with the 4,266 supported answers alone.
+* [Choose a letter or delivery](mail.md). Dates at the top belong to the file. The date beside a reader's name belongs to the reported answer.
+* Download just the supported earlier answers as a TSV for [publications](../evidence/prior-answers.tsv) or [correspondence](../evidence/prior-mail.tsv). Uncertain source dates are blank in the second file.
 * Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. Select **Save results** to export just the matching rows. Select a reader’s name for the public record or **Check** for the evidence.
 
 ## Reading one row
@@ -31,11 +46,11 @@ entry	item	clue	result	standing	credit	when	source	check	note
 
 | Field | Meaning |
 | --- | --- |
-| entry | ID of the notice, from [the cast index](../evidence/cast.tsv). S1–S4 are supplements. Additional witness collections are labelled separately. |
-| item | Stable short identifier within the notice, using lowercase English words separated by hyphens. |
+| entry | ID of the notice in [the cast index](../evidence/cast.tsv), a supplement S1–S4, or a file W001–W427 in the [source register](witnesses.tsv). |
+| item | Stable short identifier within the record, using lowercase English words separated by hyphens. |
 | clue | A short description of the question and where to find it. |
 | result | What the prior reader or publication actually found, paraphrased. |
-| standing | **solved** for a checkable local answer with a convincing match, **partial** for a real identification that leaves a material part of that question open, **proposed** for a consequential but unverified lead, **refuted** for a prior apparent answer that fails a concrete check, **none** if no qualifying result was located for the notice. |
+| standing | **solved** for a checkable local answer with a convincing match, **partial** for a real identification that leaves a material part of that question open, **proposed** for a consequential but unverified lead, **refuted** for a prior apparent answer that fails a concrete check, **none** if no qualifying result was located for the file. |
 | credit | Public display name or publication, never contact information. This credits an attested contributor. Several people can have reached the same answer. |
 | when | Date of the contribution as recorded, ISO where unambiguous, otherwise the available precision or 'undated'. A later comment about an earlier ad keeps its own date. |
 | source | Public URL where the prior claim was found. A comment on a different page can solve an earlier question. |
@@ -44,7 +59,7 @@ entry	item	clue	result	standing	credit	when	source	check	note
 
 A reader may mention a name, transcribe a line, propose a resemblance, or document a genuine solution. The first two alone do not count as a solve. Each credit refers to publicly available material located during this investigation. Private exchanges, conversations in closed groups, lost pages and unindexed material can contain earlier work. Absence from this register cannot establish priority. The original site sometimes combines notices, letters and comments or gives inconsistent dates. Where necessary the publication index preserves these distinctions.
 
-The scope is public interpretation of the printed puzzles, including their mathematical, historical, visual, linguistic, geographical and literary questions. This register does not publish personal contact details, secret messages, methods of attacking cryptographic protections, private source files or scans of copyrighted works.
+The scope is public interpretation of the notices, letters, deliveries and related sources, including their mathematical, historical, visual, linguistic, geographical and literary questions. This register does not publish personal contact details, secret messages, methods of attacking cryptographic protections, private source files or scans of copyrighted works.
 
 ## Review by period
 
@@ -56,10 +71,10 @@ The scope is public interpretation of the printed puzzles, including their mathe
 
 The first 42 records have 1,110 solved items, 108 partial answers, 157 proposals and 166 rejected readings. The 153 distinct source URLs often contain comments by many different readers. Counts refer to questions within records, so a repeated clue may count more than once. This includes the disputed 1988 entry and separate discussion of a second copy of a 1990 notice.
 
-The 28 middle records have 1,407 solved items, 148 partial answers, 180 proposals and 207 rejected readings. The 113 cited URLs include sources shared with the other two periods. Across all three periods, 665 of the solved entries are marked undated. A date on a newly identified match in the accompanying notes does not move a discovery into the earlier register.
+The 28 middle records have 1,408 solved items, 147 partial answers, 180 proposals and 207 rejected readings. The 113 cited URLs include sources shared with the other two periods. Across all three periods, 664 of the solved entries are marked undated. A date on a newly identified match in the accompanying notes does not move a discovery into the earlier register.
 
 The 63 late records have 1,749 solved items, 229 partial answers, 229 proposals and 180 rejected readings. Readers commented on 55 of these on their own pages. Two more received substantive responses elsewhere. Six supply only previously identified material that recurs. The [scope note](late-notes.md#how-to-read-this-register) explains the coverage.
 
-[Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to the publication index. Run `python3 scripts/check_prior.py --all-print prior/early.tsv prior/middle.tsv prior/late.tsv` from the repository root to check all three. A structural check cannot establish that a claim is true.
+[Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to both indexes. Run `python3 scripts/check_prior.py --all-print --all-mail` from the repository root to check all six registers. A structural check cannot establish that a claim is true.
 
-Run `python3 scripts/index_prior.py` after changing a print register. It regenerates the per-notice pages, solved export and search from the three reviewed TSVs and the publication index. Add `--check` to compare the published files with a fresh build. The [browser check](../scripts/check_readers.py) uses Playwright with Chromium and verifies the export against the TSV.
+Run `python3 scripts/index_prior.py` after changing a register or the participation notes. It regenerates the individual pages, both indexes, the two solved exports and the offline search. Add `--check` to compare the published files with a fresh build. The [browser check](../scripts/check_readers.py) uses Playwright with Chromium and compares the two sets of exported answers with the TSVs and tests the links between questions.

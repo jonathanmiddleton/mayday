@@ -40,7 +40,7 @@ The ads and gifts can each be understood without the others. I found ten announc
 
 [February 25, 2002 · W155](https://web.archive.org/web/20020705043128id_/http://www.maydaymystery.org:80/mayday/texts/freaks134.html) distinguishes three things unusually clearly. Hance's efforts have been useful. A small, funny, edible present is to come by mail. Fuller payment might come when dates no longer matter. [Hance records a box of candy in March](http://www.maydaymystery.org/mayday/texts/march2002stuff.html).
 
-Then the letter extends the promise beyond Hance to **Bob, Jessica, Carlos and anyone else who helps**. It gives an actual reference, [Matthew 10:42](https://biblehub.com/matthew/10-42.htm). Even a cup of cold water given to a disciple will have its reward.
+Then the letter extends the promise beyond Hance to **Bob, Jessica, Carlos and anyone else who helps**. It gives an actual reference, [Matthew 10:42](https://biblehub.com/matthew/10-42.htm). Even a cup of cold water given to a disciple will have its reward. A [cross-reference beside that verse](right.md) takes us straight to the question of who will be on the right.
 
 That keeps me from reading the whole exchange as a denunciation of rewards. A gift can thank readers and encourage them to continue. The harder question put to them is **what they are continuing for**.
 

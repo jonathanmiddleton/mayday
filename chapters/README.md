@@ -85,6 +85,9 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 
 ## Who gets in and who comes back
 
+* [Did any of the readers get in?](recruitment.md) follows the offers of work, the welcome to Hance and a six-year exchange with Beacon.
+* [Whose right hand?](right.md) follows the promise of a reward for Jessica, Bob and Carlos.
+
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 
 * [How can the hall be empty when everyone is present?](assembly.md)

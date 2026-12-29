@@ -2,6 +2,16 @@
 
 **A reader gave the better technical answer.** The clearest example so far is tucked into the same exchange that explains the [virtual meeting](room.md) and the [blind horse](horse.md). The mistake is in a letter. It should stay there when we assess how much science the advertiser knew.
 
+## What did Heather actually ask?
+
+Put three comments dated May 13, 2001 together. They occur under **three different ads**.
+
+1. On [May 1994](https://web.archive.org/web/20010718102915id_/http://www.maydaymystery.org:80/mayday/texts/94-may1.html), Heather suspects that the makers are throwing in technical material **“to take up space and confuse people.”** She observes that it keeps coming back. Her own explanation of the strange mesons gets two things wrong. A [conventional kaon](https://atlas.cern/Glossary/Kaon) comprises a quark and an antiquark, and strangeness is distinct from spin. The [earlier answers and corrections](../prior/by-notice/046.md#q-mesons) include both checks. The [middle review](../prior/middle-notes.md) traces the panel to the heading over the kaons in the Particle Data Group’s tables.
+2. On [April 2001](https://web.archive.org/web/20010709192752id_/http://www.maydaymystery.org:80/mayday/texts/01-apr4.html) she gives the two quantities below.
+3. On [May 2001](https://web.archive.org/web/20010707152418id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html) she posts a reference about computing digits of π and says she doubts the material is anything more than filler.
+
+[The May 22 reply](https://web.archive.org/web/20020703191907id_/http://www.maydaymystery.org:80/mayday/texts/freaks125.html) bears the **May** page label but takes up her **April** chemical. It addresses her by name, says this is no club for clever people and says the difficulty serves a temporary purpose. At present they can't let just anyone understand. Later, yes. That is close to an answer to her **1994** objection too. The reply never mentions that page, so we cannot know which of her comments the writer had in front of them. The surviving July captures establish the age of the three comments. They don't independently confirm the order of events within May.
+
 ## Two numbers belonging to one name
 
 | Date as given | What can be checked |
@@ -31,5 +41,13 @@ There is evidence for taking that possibility seriously. Look at what the **firs
 All three cases point in different directions. A writer might select quotations by subject, transplant whole diagrams and make an ordinary mistake about a number. They might also offer a false identification as a test. The first message invokes the Fall of Adam and urges readers to keep checking. An explanation that turns every mistake into evidence of intention would make the theory immune to counterexamples.
 
 I would count **one erroneous statement, one real cross-reference, and no demonstrated command of the paper's methods**. That is stronger evidence about the kind of work the reader is expected to do than about the education of the person who set it.
+
+## A discrepancy on the printed page
+
+On [May 1, 2004](https://web.archive.org/web/20060112154242id_/http://www.maydaymystery.org:80/mayday/offsite/04-may1-huge.jpg), find the square **M** in the leftmost column. It cites the *European Journal of Finance* **5:73–94 (1994)**. [Beacon](https://web.archive.org/web/20040603170027id_/http://www.maydaymystery.org:80/mayday/texts/04-may1.html), dated May 4, found the [actual paper by Owain ap Gwilym and Mike Buckle](https://doi.org/10.1080/135184799337190). Volume and pages are exact. The year is **1999**. The [issue list](https://ideas.repec.org/s/taf/eurjfi9.html) begins with volume 1 in 1995.
+
+On May 5 [U bud answers through the form for this ad](https://web.archive.org/web/20040705080857id_/http://www.maydaymystery.org:80/mayday/texts/freaks166.html). After answering sjwk’s question, immediately above Beacon’s comment in the surviving discussion, the correspondent adds that the numbers are correct for the announcement and need not correspond exactly to the journals. The [correspondence review](../prior/by-witness/W211.md#q-volume) and [publication review](../prior/by-notice/071.md#q-financial-options) identify this concrete example.
+
+This narrows the question. There is evidence that at least one correspondent **accepted a discrepancy**. The message does not name the journal, give an independent use for 1994 or predict the problem before someone noticed it. A conventional typo followed by an excuse fits too. And finding a paper on forecasting volatility says little about someone's ability to do the forecasting.
 
 [The writer's education](profile.md) · [What we know about the parcel](horse.md) · [Check the captures](../evidence/captures.csv)

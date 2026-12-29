@@ -1,7 +1,7 @@
 """Check individual rows in the public answer register. No network access required.
 
 With no files named, examine the three print registers and any mail registers
-present. Use --all-print to require coverage of the full publication index.
+present. Use --all-print or --all-mail to require every entry in the named index.
 """
 from argparse import ArgumentParser
 from collections import Counter
@@ -60,7 +60,7 @@ def problems(row, allowed):
             yield 'check ISO date'
 
 
-def validate(paths, all_print=False):
+def validate(paths, all_print=False, all_mail=False):
     index = print_index()
     ranges = dict(early=set(map(str, range(1, 43))), middle=set(map(str, range(43, 71))))
     ranges['late'] = index.keys() - ranges['early'] - ranges['middle']
@@ -98,6 +98,11 @@ def validate(paths, all_print=False):
         missing = [k for k in index if not any(r['entry'] == k for r in rows)]
         if missing:
             failures.append('missing notices ' + ', '.join(missing))
+    if all_mail:
+        expected = {r['entry'] for r in read_tsv(ROOT / 'prior/witnesses.tsv')}
+        missing = sorted(expected - {r['entry'] for r in rows})
+        if missing:
+            failures.append('missing witnesses ' + ', '.join(missing))
     if failures:
         raise ValueError('\n'.join(failures))
     return rows
@@ -107,12 +112,13 @@ if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('paths', nargs='*', type=Path)
     parser.add_argument('--all-print', action='store_true')
+    parser.add_argument('--all-mail', action='store_true')
     args = parser.parse_args()
     files = args.paths or [
         p for group in ('', 'mail-') for part in PRINT
         if (p := ROOT / 'prior' / (group + part + '.tsv')).is_file()
     ]
     try:
-        validate(files, all_print=args.all_print)
+        validate(files, all_print=args.all_print, all_mail=args.all_mail)
     except ValueError as e:
         raise SystemExit(str(e))

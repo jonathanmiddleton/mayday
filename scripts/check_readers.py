@@ -1,6 +1,7 @@
 """Exercise the offline viewer in Chromium. Requires Playwright and its chromium browser."""
 from pathlib import Path
 import csv
+import html as escaping
 import json
 import os
 from playwright.sync_api import sync_playwright
@@ -8,16 +9,18 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / 'explore/readers.html').as_uri()
 TSV = ROOT / 'evidence/prior-answers.tsv'
+MAIL = ROOT / 'evidence/prior-mail.tsv'
 
 
 def check_targets():
     html = (ROOT / 'explore/readers.html').read_text(encoding='utf8')
     register = json.loads(html.split('id="register">')[1].split('</script>')[0])
-    pages = {k: (ROOT / 'prior/by-notice' / m['file']).read_text(encoding='utf8')
+    pages = {k: (ROOT / 'prior' / ('by-witness' if m['kind']=='mail' else 'by-notice')
+                 / m['file']).read_text(encoding='utf8')
              for k, m in register['meta'].items()}
     for k, tag, _, _, _, _, when, source, _, _ in register['rows']:
         block = pages[k].split('<a id="q-' + tag + '"></a>')[1].split('<a id=')[0]
-        assert source in block and when in block, (k, tag)
+        assert source in block and escaping.escape(when, quote=False) in block, (k, tag)
     assert sum(s.count('<a id="q-') for s in pages.values()) == len(register['rows'])
     print(f"{len(register['rows'])} questions linked to the right public credits on {len(pages)} pages.")
 
@@ -30,13 +33,53 @@ def test(browser, capture=False):
     p.set_default_timeout(6000)
     p.goto(HTML)
     count = len(TSV.read_text(encoding='utf8').splitlines()) - 1
-    assert f'{count:,}' in p.inner_text('#stats')
+    letters = len(MAIL.read_text(encoding='utf8').splitlines()) - 1
+    assert f'{count+letters:,}' in p.inner_text('#stats')
     assert p.locator('article').count() == 25
     if capture:
         p.screenshot(path=ROOT / 'tmp/readers-desktop.png')
     with p.expect_download() as received:
         p.click('#download')
-    assert received.value.path().read_bytes() == TSV.read_bytes()
+    combined = received.value.path().read_text(encoding='utf8').splitlines()
+    expected = TSV.read_text(encoding='utf8').splitlines() + MAIL.read_text(encoding='utf8').splitlines()[1:]
+    assert combined[0] == expected[0]
+    assert combined[1:] == sorted(expected[1:], key=lambda s: s.split('\t')[0] or '9999')
+    for kind, path in [('print',TSV),('mail',MAIL)]:
+        p.select_option('#kind',kind)
+        with p.expect_download() as received:
+            p.click('#download')
+        assert received.value.path().read_bytes() == path.read_bytes()
+    p.select_option('#entry','W159')
+    assert '05.14.02' in p.inner_text('#reading') and 'May 14' in p.inner_text('#reading')
+    assert p.locator('article').first.locator('.links a').last.get_attribute('href').split('#')[0].endswith('/by-witness/W159.md')
+    p.select_option('#entry','W198')
+    assert '1.16(17?).04' in p.inner_text('#reading')
+    p.select_option('#entry','yunresolved')
+    p.click('#states button:has-text("All")')
+    with p.expect_download() as received:
+        p.click('#download')
+    with received.value.path().open(encoding='utf8') as h:
+        unresolved = list(csv.DictReader(h, delimiter='\t', quoting=csv.QUOTE_NONE))
+    assert all(not r['source_date'] for r in unresolved)
+    assert {'W019', 'W075', 'W198', 'W334'} <= {r['entry'] for r in unresolved}
+    p.click('[data-example=W019]')
+    assert p.input_value('#entry') == 'W019' and p.locator('#reading').is_visible()
+    p.reload()
+    assert 'W019' in p.inner_text('#reading')
+    if capture:
+        p.screenshot(path=ROOT / 'tmp/readers-letter.png')
+    p.click('#reading a:has-text("W122")')
+    p.wait_for_selector('#r-W122-task')
+    assert p.input_value('#entry') == 'W122'
+    assert p.input_value('#kind') == ''
+    p.go_back()
+    p.wait_for_selector('#r-W019-period')
+    assert p.input_value('#entry') == 'W019'
+    p.click('#states button:has-text("Reset")')
+    p.click('#states button:has-text("No claim")')
+    assert p.locator('#r-W002-inventory').count()==1
+    assert p.locator('article .tag:not(.none)').count() == 0
+    p.click('#states button:has-text("Reset")')
     p.select_option('#kind', 'main')
     assert '127 records' in p.inner_text('#stats')
     p.click('#next')
@@ -74,7 +117,7 @@ def test(browser, capture=False):
     p.wait_for_selector('#empty')
     assert p.is_disabled('#download')
     p.click('#empty .reset')
-    assert f'{count:,}' in p.inner_text('#stats')
+    assert f'{count+letters:,}' in p.inner_text('#stats')
     p.select_option('#entry', 'y1990')
     p.click('#states button:has-text("All")')
     with p.expect_download() as received:
@@ -84,7 +127,7 @@ def test(browser, capture=False):
     assert len(subset) > 25 and all(r['source_date'].startswith('1990') for r in subset)
     assert {'32', '33'} <= {r['entry'] for r in subset}
     assert not network and not errors, (network, errors)
-    print(f'{count} solved rows. Export matched exactly. Filters, navigation, links, reload and offline operation passed.')
+    print(f'{count} publication and {letters} mail answers. Export matched exactly. Filters, navigation, links, reload and offline operation passed.')
     p.close()
 
 

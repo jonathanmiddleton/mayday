@@ -38,7 +38,7 @@ This is why we keep solving individual puzzles. Each can test a claim about how 
 
 ## What remains open
 
-* **Recruitment.** [Readers met](chapters/meeting.md) and worked together. In [a 2003 interview](http://www.maydaymystery.org/mayday/offsite/article05142003/005.jpg), Robert Hungerford, the lawyer who placed the ads, said they attracted new members. We have yet to verify a reader’s admission to the organization described in the story. The [guest lists](comparative/guest-list.md) even include invitations meant as traps.
+* **Recruitment.** [Readers met](chapters/meeting.md) and worked together. In [a 2003 interview](http://www.maydaymystery.org/mayday/offsite/article05142003/005.jpg), Robert Hungerford, the lawyer who placed the ads, said they attracted new members. [A correspondent called Hance practically one of their own](chapters/recruitment.md). We have yet to verify a reader’s admission to the organization described in the story. The [guest lists](comparative/guest-list.md) even include invitations meant as traps.
 * **Purpose.** A collaborative serial fiction could produce much of the same evidence. An [independent comparison](comparative/report.md) reserved 41 notices for testing. The calendar helped predict which words would return. But in the nine newest notices, [neither theory met its own test](comparative/results.md). None explicitly paired a death or reunion with a continuing role. Only two advanced the previous mission, even on a generous reading. The religious reading fits the later series better than it explains the first ad. Hungerford himself [described the aim](https://www.deseret.com/magazine/2022/11/10/23404444/may-day-mystery-true-crime-arizona-campus-paper/) as “total social/theological transformation.” The [political program](chapters/politics.md) deserves attention too.
 * **An ending.** We have found no reproducible final step across the whole collection. A set of instructions leading independent readers to the same verifiable ending would change that judgment.
 
@@ -51,5 +51,5 @@ This is why we keep solving individual puzzles. Each can test a claim about how 
 | Find an announcement | [Browse by date](prior/index.md) · [37 of 127 carry a May 1 date](chapters/calendar.md) · [Trace references back to it](comparative/directory.md) |
 | Find a letter or check a date | [Guide to the correspondence](prior/witnesses.md) · [427 source files](prior/witnesses.tsv) |
 | Check one puzzle | [Separate solutions](solutions/README.md) · [Table of answers](evidence/solutions.tsv) |
-| See who got there earlier | [Prior research](prior/README.md) · [4,266 credited answers to individual questions](evidence/prior-answers.tsv), including repeated clues |
+| See who got there earlier | [Prior research](prior/README.md) · [4,267 earlier answers in the publications](evidence/prior-answers.tsv) and [2,800 in the correspondence and related files](prior/mail.md), counting repeated clues · [Offline search](explore/readers.html) |
 | Reproduce a result | [Data](evidence/) · [Diagrams](figures/) · [Scripts](scripts/) |

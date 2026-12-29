@@ -80,5 +80,7 @@ if __name__ == '__main__':
     targets = [Path(p).resolve() for p in args.paths] if args.paths else [
         ROOT / 'README.md', *sorted((ROOT / 'chapters').glob('*.md')),
         *sorted((ROOT / 'solutions').rglob('*.md')),
-        *sorted((ROOT / 'prior').glob('*.md')), *sorted((ROOT / 'comparative').glob('*.md'))]
+        *sorted((ROOT / 'prior').rglob('*.md')),
+        *sorted((ROOT / 'evidence').glob('*.md')),
+        *sorted((ROOT / 'comparative').glob('*.md'))]
     raise SystemExit(int(bool(check(targets, args.cache))))

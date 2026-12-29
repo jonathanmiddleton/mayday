@@ -73,7 +73,7 @@ W071	prompt	Supply a forwarding address. The correspondent allows Hance to descr
 W072	reward	The correspondent offers to reimburse Hance for renewing a postal box if he posts the amount.
 W073	prompt	Trace the places in an atlas.
 W074	prompt	Check the box on two occasions.
-W075	prompt	Acknowledge receipt of expected mail.
+W075	prompt	Acknowledge receipt of expected mail. The header says “23 Mar 100”. The surrounding correspondence places this in March 2000.
 W076	incidental	The associations of White Rabbit.
 W077	prompt	Trace the map and consider all the pieces connected.
 W078	prompt	Make a reader's German letter easier to find. Compare W070.

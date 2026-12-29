@@ -23,7 +23,7 @@ UTC_timestamp,url,bytes,test,result
 20040307103905,https://web.archive.org/web/20040307103905id_/http://www.maydaymystery.org:80/mayday/texts/freaks159.html,1823,byte for byte equal to live archive file in local cache,True
 20040529230450,https://web.archive.org/web/20040529230450id_/http://www.maydaymystery.org:80/mayday/texts/freaks161.html,2002,byte for byte equal to live archive file in local cache,True
 20040428071521,https://web.archive.org/web/20040428071521id_/http://www.maydaymystery.org:80/mayday/texts/00-oct10.html,6802,"contains NAME=""subject"" VALUE=""new clue"" and name=""url"" value=""00-oct10.html""",True
-20040502084353,https://web.archive.org/web/20040502084353id_/http://www.maydaymystery.org:80/mayday/texts/delivery01162004.html,4533,contains around Jan 16th or Jan 17th and stamp on key is 'H33' and freaks159.html,True
+20040502084353,https://web.archive.org/web/20040502084353id_/http://www.maydaymystery.org:80/mayday/texts/delivery01162004.html,4533,"contains around Jan 16th or Jan 17th and stamp on key is 'H33' and freaks159.html and new clue delivery11162004.html and name=""url"" value=""delivery11162004.html""",True
 20050504173056,https://web.archive.org/web/20050504173056id_/http://www.maydaymystery.org:80/mayday/offsite/delivery01162004/page1.jpg,172918,byte for byte equal to live archive file in local cache,True
 20050504173852,https://web.archive.org/web/20050504173852id_/http://www.maydaymystery.org:80/mayday/offsite/delivery01162004/page2.jpg,70106,byte for byte equal to live archive file in local cache,True
 20071020191422,https://web.archive.org/web/20071020191422id_/http://www.maydaymystery.org/mayday/offsite/90-oct24.gif,56158,byte for byte equal to live archive file in local cache,True
@@ -135,9 +135,27 @@ UTC_timestamp,url,bytes,test,result
 20051031213755,https://web.archive.org/web/20051031213755id_/http://www.maydaymystery.org:80/mayday/texts/delivery02282005.html,4138,contains Beacon and 03.11.2005,True
 20090918092229,https://web.archive.org/web/20090918092229id_/http://www.maydaymystery.org:80/mayday/texts/delivery05192009.html,2278,contains Beacon and 06.02.09 and Koeberg,True
 20120119024946,https://web.archive.org/web/20120119024946id_/http://www.maydaymystery.org/mayday/texts/carlos_letters_07052011.html,2364,byte for byte equal to live archive file in local cache,True
-20140830025127,https://web.archive.org/web/20140830025127id_/http://www.maydaymystery.org/mayday/texts/13-jun19.html,21530,contains Sarah T. and 51.352N 0.445W,True
+20140830025127,https://web.archive.org/web/20140830025127id_/http://www.maydaymystery.org/mayday/texts/13-jun19.html,21530,contains Sarah T. and 51.352N 0.445W and submitclue.php?page=13-june19.html,True
 20120118130348,https://web.archive.org/web/20120118130348id_/http://www.maydaymystery.org/mayday/texts/freaks221.html,1676,byte for byte equal to live archive file in local cache,True
 20071031140937,https://web.archive.org/web/20071031140937id_/http://www.maydaymystery.org/mayday/offsite/article05142003/005.jpg,370895,byte for byte equal to live archive file in local cache,True
 20071031141057,https://web.archive.org/web/20071031141057id_/http://www.maydaymystery.org/mayday/offsite/article05142003/004.jpg,273357,byte for byte equal to live archive file in local cache,True
 20071031141002,https://web.archive.org/web/20071031141002id_/http://www.maydaymystery.org/mayday/offsite/article05142003/003.jpg,221891,byte for byte equal to live archive file in local cache,True
 20051111205431,https://web.archive.org/web/20051111205431id_/http://www.maydaymystery.org:80/mayday/offsite/delivery08_02_2003/tapemp3.mp3,636714,byte for byte equal to live archive file in local cache,True
+20040603170027,https://web.archive.org/web/20040603170027id_/http://www.maydaymystery.org:80/mayday/texts/04-may1.html,30197,contains Is that meant to be us? and 05.04.2004 and from 1999 and NOT 1994,True
+20050405152900,https://web.archive.org/web/20050405152900id_/http://www.maydaymystery.org:80/mayday/texts/delivery02282005.html,4138,contains Beacon and 03.11.2005 and the gold rush,True
+20090918095034,https://web.archive.org/web/20090918095034id_/http://www.maydaymystery.org:80/mayday/recent.html,70848,contains 08.24.2009 and delivery08232009.html and freaks217.html and delivery06232009.html and delivery05202009.html and delivery05192009.html and 09-may1.html,True
+20110716153351,https://web.archive.org/web/20110716153351id_/http://www.maydaymystery.org/mayday/recent.html,76512,contains 08.29.2009 and freaks218.html and freaks219.html and freaks220.html and freaks221.html and freaks222.html,True
+20090919061856,https://web.archive.org/web/20090919061856id_/http://www.maydaymystery.org:80/mayday/texts/delivery05202009.html,2238,contains sjwk and 08.24.09 and Sabra_liqueur,True
+20120118145533,https://web.archive.org/web/20120118145533id_/http://www.maydaymystery.org/mayday/texts/freaks218.html,1764,byte for byte equal to live archive file in local cache,True
+20120119004833,https://web.archive.org/web/20120119004833id_/http://www.maydaymystery.org/mayday/texts/freaks219.html,1800,byte for byte equal to live archive file in local cache,True
+20101117162609,https://web.archive.org/web/20101117162609id_/http://www.maydaymystery.org:80/mayday/texts/freaks220.html,1462,byte for byte equal to live archive file in local cache,True
+20120119005132,https://web.archive.org/web/20120119005132id_/http://www.maydaymystery.org/mayday/texts/freaks222.html,2432,byte for byte equal to live archive file in local cache,True
+20101117162529,https://web.archive.org/web/20101117162529id_/http://www.maydaymystery.org:80/mayday/texts/10-april30.html,8088,contains 05.04.2010 and knowledgable but unworthy and Beacon and submitclue.php?page=10-apr30.html,True
+20010718102915,https://web.archive.org/web/20010718102915id_/http://www.maydaymystery.org:80/mayday/texts/94-may1.html,7731,contains heather and 05.13.01 and to take up space and confuse people,True
+20010517165614,https://web.archive.org/web/20010517165614id_/http://www.maydaymystery.org:80/mayday/texts/freaks110.html,1926,byte for byte equal to live archive file in local cache,True
+20040705080857,https://web.archive.org/web/20040705080857id_/http://www.maydaymystery.org:80/mayday/texts/freaks166.html,2149,byte for byte equal to live archive file in local cache,True
+20150910160557,https://web.archive.org/web/20150910160557id_/http://www.maydaymystery.org/mayday/texts/freaks02072014.html,1144,byte for byte equal to live archive file in local cache,True
+20010108010400,https://web.archive.org/web/20010108010400id_/http://azstarnet.com:80/~bhance/mayday/texts/lettertomartin.html,5887,byte for byte equal to live archive file in local cache,True
+20040502091159,https://web.archive.org/web/20040502091159id_/http://www.maydaymystery.org:80/mayday/texts/delivery02162004.html,4929,"contains new clue deilvery02162004.html and name=""url"" value=""deilvery02162004.html""",True
+20140724050133,https://web.archive.org/web/20140724050133id_/http://www.maydaymystery.org:80/mayday/texts/14-june25.html,966,contains submitclue.php?page=14-jun25.html,True
+19991002155854,https://web.archive.org/web/19991002155854id_/http://www.azstarnet.com:80/%7Ebhance/mayday/texts/index.html,2826,"contains 89-mar8.html and RECLASSIFIED, corrected date as of 2/4/99",True
