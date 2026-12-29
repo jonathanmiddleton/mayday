@@ -1,0 +1,18 @@
+# When does a pair of references recur?
+
+**These are known examples.** I am choosing the comparison because I have seen them. The two editions below are related. None of this can change the [original predictions](results.md).
+
+* [Jessica's gloss on Peter at the gate](http://www.maydaymystery.org/mayday/texts/letter020800.html) supplies Acts 12:10. In [the printed Treasury, NT p. 92, right](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=696), 12:9 points to John 2:5, as in [the comparison with Luke 5:5](whence.md). Verses 10 and 11 point respectively to Revelation 3:7 and Psalm 34:7, a key and an angel. At verse 7 the latter already appears.
+* [The notice with Angel's Gate](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg) gives 2 Kings 6:16. At **17** [the same two references](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=270) occur in that order, on one line. See [the earlier check on going one verse farther](servant.md).
+* I have checked those two destinations across both [digital editions](treasury-methods.md) with ranges expanded. Only 2 Kings 6:17 points to both in one verse. Acts 12:10–11 is the only additional pair of consecutive verses in a chapter that gives both. I have seen the links between the 63 worksheet locations themselves, including the **only two** touching blue locations, and the full entries for several of the verses involved. One of the two is a range whose actual printed extent is ambiguous. I have not compared this pattern across all the pairs below.
+
+## Let the destinations vary
+
+Take all the [worksheet locations](../evidence/gestalt-list.tsv) in pairs **from different books**, testing both orientations. Replace a request to look beyond a chapter by an empty list. Check each source against every other source even if one of those lists is empty.
+
+1. After the first location A, look at its **next** verse. Can it supply two different verse numbers X, Y that you would get from the second location B itself and the **next** verse after B respectively? X and Y may be any destinations in **different books**. Count oriented pairs with at least one such result. Also count how often X is itself on the list and how often **either** destination is on it. Show the exact destinations in the cases with X on the list. Compare using one book for both destinations too, keeping distinct verse locations.
+2. How much freedom is there? Repeat with **no move** and with a move **back one** on A. Try all three choices using B and its **preceding** verse for X and Y instead. Report a combined count across the six tests. In the primary comparison also ask how many cases survive requiring all **four** books to differ.
+3. For the original destinations alone, report **where** they recur in one verse and in adjacent pairs. As a check on the prelude at Acts 12:9, count chapter-internal runs of three references sending in turn to John 2:5, Revelation 3:7 and Psalm 34:7. Count every pair of the three at the same spacing too. This is a description of a combination I have found. I expect very few such runs, possibly just one.
+4. Use [CrossWire and OpenBible](treasury-methods.md) separately for each step, with all references expanded, then with **only single references**. Check the passages used in the argument in the historical scan, distinguishing the text on the page from electronic extensions. Report failures in the comparison.
+
+There is no reason to assume a reader would always look forward, use the same edition, start in a given place or select a particular cross-reference among many. The test concerns the specificity of a **reading**, given those choices.
