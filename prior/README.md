@@ -30,7 +30,10 @@ The scope is public interpretation of the printed puzzles, including their mathe
 | Publication records | Individual findings | Sources, corrections and tests |
 | --- | --- | --- |
 | 1–42, 1981 to 1992 | [Early register](early.tsv) | [Early notes](early-notes.md) · [nuclear diagram](cno.py) · [Iceland map](iceland.py) |
+| 71–129 and S1–S4, 2004 to 2026 | [Late register](late.tsv) | [Late notes](late-notes.md) |
 
 The first 42 records have 1,110 solved items, 108 partial answers, 157 proposals and 166 rejected readings. The 151 distinct source URLs often contain comments by many different readers. Counts refer to questions within records, so a repeated clue may count more than once. This includes the disputed 1988 entry and separate discussion of a second copy of a 1990 notice.
+
+The 63 late records have 1,749 solved items, 229 partial answers, 229 proposals and 180 rejected readings. Readers commented on 55 of these on their own pages. Two more received substantive responses elsewhere. Six supply only previously identified material that recurs. The [scope note](late-notes.md#how-to-read-this-register) explains the coverage.
 
 [Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to the publication index. Run `python3 scripts/check_prior.py prior/early.tsv` from the repository root to inspect the first register. A structural check cannot establish that a claim is true.
