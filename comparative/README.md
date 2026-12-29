@@ -21,7 +21,7 @@ For coordination, use paths inside `comparative/` and keep changes in this activ
 
 ## Findings and reading guide
 
-[**Read the conclusion and the strongest objections**](report.md) · [See the original predictions](first-reading.md) · [Find later references to an earlier notice](directory.md)
+[**Read the conclusion**](conclusion.md) · [Longer argument and objections](report.md) · [See the original predictions](first-reading.md) · [Find later references to an earlier notice](directory.md)
 
 A number before the dot is the entry in the source index. The number after it is the sheet in that entry. Follow a numbered link to inspect the actual image or PDF. **S** marks a supplement. The numbering was supplied by the investigators.
 
