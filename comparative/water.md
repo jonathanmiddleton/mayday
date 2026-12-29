@@ -2,7 +2,7 @@
 
 In January 2001 Peter asks permission. In May 2024 he steps out of the boat. **Only the words shared by the two quotations are underlined in the later one.** That is the best evidence I have found for reading these particular notices together. It is stronger than the recurrence of boats or theologians.
 
-This is a comparison made after the [held-out test](results.md), with the identifications by [Carlos Gonzalia](http://www.maydaymystery.org/mayday/texts/01-jan17.html) and the main investigator’s [reading of the red arrow](../chapters/absent.md). It changes my view of how much a later picture can do. It leaves both failed predictions in place.
+This is a comparison made after the [held-out test](results.md), with the identifications by [Carlos Gonzalia](http://www.maydaymystery.org/mayday/texts/01-jan17.html), [the public manual’s assignment of the 2024 Greek to verse 29, worksheet 2, N122](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx), and the main investigator’s [reading of the red arrow](../chapters/absent.md). It changes my view of how much a later picture can do. It leaves both failed predictions in place.
 
 | Where | What the ad selects | What it leaves out |
 |---|---|---|

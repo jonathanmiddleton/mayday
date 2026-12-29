@@ -2,6 +2,8 @@
 
 There are **two** New Testament verses that use the Greek noun for a looking-glass. One is printed around a photograph in December 2024. The other describes exactly the problem with memory raised two pages earlier. That is where I think the reader is being asked to look.
 
+The [second worksheet of the public manual, N124](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx), identifies James, Carroll and 1 Corinthians. These are all visible on the sheets. The question here is whether a particular **unprinted** paragraph from James brings the other two together.
+
 ## Read down the fifth page
 
 * Top of [123.5](http://www.maydaymystery.org/mayday/offsite/delivery12072024/mm005.JPG). The six Greek words are from [James 1:17](https://biblehub.com/text/james/1-17.htm). The source continues where the slip stops. The Father of lights does not change or cast a shifting shadow.

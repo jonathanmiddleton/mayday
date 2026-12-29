@@ -4,6 +4,8 @@ Open [120.3](http://www.maydaymystery.org/mayday/offsite/mayday12022023/003.jpg)
 
 **It is a book we have already been asked to read.** In [101.1](http://www.maydaymystery.org/mayday/offsite/16-dec7.jpg), December 2016, two lines about fishing and shallow water are attributed to R. Lowell. [locke found *The Drunken Fisherman* the next day](http://www.maydaymystery.org/mayday/texts/16-dec7.html). The poem appears in Robert Lowell’s [*Lord Weary’s Castle*, 1946](https://www.biggerbooks.com/selected-poems-expanded-edition-including/bk/9780374530068). There are several versions. [The publication history](https://newcriterion.com/article/lowell-uncollected/) takes it from *Fishermen* through *Land of Unlikeness* to the book named in 2023. The [late notices reviewer](../prior/README.md) and I independently recognized the connection to the book. Here is a closer test.
 
+[The public manual, worksheet 2](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx), identifies the poem in N102 and the collection and painting in N121. The comparison below asks whether the **rest** of that poem helps explain the pictures beside the name of the book.
+
 ## Read just outside the quotation
 
 | Where in [the poem](https://poets.org/poem/drunken-fisherman/print) | What is visible later | What differs |

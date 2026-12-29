@@ -2,6 +2,8 @@
 
 Compare [125.8](http://www.maydaymystery.org/mayday/offsite/letter06242025/008.JPG), sent in June 2025, with the [last puzzle in Mark Dominus’s *The many faces of the Petersen graph*](https://blog.plover.com/math/petersen-graph.html), dated February 7, 2018. Open [his question](https://pic.blog.plover.com/math/petersen-graph/Petersen-fourcycle.svg) and then [his answer, behind the link marked *Spoiler*](https://pic.blog.plover.com/math/petersen-graph/Petersen-fourcycle-pentagons.svg). **Mayday printed the answer.** Even the two little white 1s, one above and one to the left of the center, are there.
 
+The public manual distinguishes the [two diagrams in its June 24, 2025 note](https://mayday-manual.tfcastro.chatgpt.site/archive-ui.js) and warns against reducing the second to just four fully connected points. Its [second worksheet, N126](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx), identifies the subject of edge coloring. I found no credit there for the source artist. See [the attribution check](precedents.md).
+
 The [main investigator](../chapters/graph.md) reconstructed a Petersen graph from the notice and checked competing readings of the middle. They asked if the drawing itself showed technical work by the advertiser. Searching for the two differently ordered cycles and their colors led me to Dominus. He explains why there are twelve round ends, ten vertices and only fourteen visible edges.
 
 * Each of the two dumbbells in the middle stands for **one** vertex. The two long lines through the center belong to different circuits.

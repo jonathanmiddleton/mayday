@@ -2,6 +2,8 @@
 
 **One of the books in the notices asks almost exactly that question.** It is possible to read straight past it. The two title pages in the June 2024 packet are often identified separately. Read the small print on both, then look at the argument of each work. They give different tests for who belongs.
 
+The [public manual, second worksheet, P123](https://mayday-manual.tfcastro.chatgpt.site/downloads/May_Day_CONSOLIDADO_MESTRE_126_SEGUNDA_REVISAO_E_APROFUNDAMENTO_6_2026-09-28.xlsx) already asks whether the combination of stewardship and Lenin’s title is telling the reader how to act. The step I want to test is more specific. What kind of organization does the book say a newspaper can create?
+
 ## Four pages, in order
 
 **[122.1](http://www.maydaymystery.org/mayday/offsite/mayday06242024/001.JPG).** The heading asks for faithful stewards. The announcement promises **“All everywhere are welcome, as we expand exponentially.”** The conveners include prophets, saints, angels and apostles. [Kepler, August 29, 2024](http://www.maydaymystery.org/mayday/texts/24-jun24.html) supplied [1 Corinthians 4:2](https://biblehub.com/kjv/1_corinthians/4.htm). The stewards are entrusted with mysteries in verse 1. Hance knew that verse in [October 2000](http://www.maydaymystery.org/mayday/texts/00-oct10.html). The [other investigation of this page](../chapters/absent.md) identifies the [two harvests in the picture](../chapters/bible.md) and the history of the Sea Beggars, the group singled out for a greeting.

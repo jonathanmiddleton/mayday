@@ -31,7 +31,7 @@ A number before the dot is the entry in the source index. The number after it is
 |---|---|
 | Before the reserved notices | [Sampling rule](sample.md) · [130 initial sheets](initial.md) · [Two competing explanations](first-reading.md) · [Record at the time](https://github.com/jonathanmiddleton/mayday/tree/4cf79f4219613094141eeda6ed4d0389a3f76957/comparative) |
 | After the reserved notices, before prior theories | [Results](results.md) · [86 reserved sheets](held-out.md) · [All 41 decisions](comparisons.md) · [Original marks](observations.tsv) · [Scoring code](score.py) · [Record at the time](https://github.com/jonathanmiddleton/mayday/tree/f3a3be5d79a48e5ade45736b76858e66dbc51d74/comparative) |
-| After comparison | [Corrections and stronger controls](audit.md) · [Why both predictions of purpose missed](calibration.md) · [All 127 judgments](continuity.md) · [Other published readings and their tests](other-readings.md) · [Handoff](coordination.md) |
+| After comparison | [Corrections and stronger controls](audit.md) · [Why both predictions of purpose missed](calibration.md) · [All 127 judgments](continuity.md) · [Other published readings and their tests](other-readings.md) · [What the public manual already had](precedents.md) · [Handoff](coordination.md) |
 
 From the repository root run `python3 -B comparative/score.py` and `python3 -B comparative/recheck.py` with Python 3.10 or later. Both read the original marks. The latter applies corrections in memory. The photographs stay at their sources.
 
