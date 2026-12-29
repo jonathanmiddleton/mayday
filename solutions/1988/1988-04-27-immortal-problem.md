@@ -14,6 +14,6 @@ The [tree](../../evidence/mate.txt) covers all 34 legal opening replies and all 
 
 ## Prior work and limits
 
-[Bob found the first move and tiresias identified the composition](http://www.maydaymystery.org/mayday/texts/88-may1.html). The chess problem is well known. The separate contribution here is a machine-checkable proof covering all replies and a test of the competing short line. The proof establishes an upper bound without claiming uniqueness of the first move.
+[Bob found the first move and tiresias identified the composition](http://www.maydaymystery.org/mayday/texts/88-may1.html). The [manual's chess-adversarial panel](https://mayday-manual.tfcastro.chatgpt.site/editorial-evidence.js) also gives the nine-move bound against all 34 first replies. The separate tests here replay the 126 endings and challenge the competing short line. The proof establishes an upper bound without claiming uniqueness of the first move.
 
 [Full analysis](../../chapters/games.md) · [Verifier](../../scripts/check_chess.py) · [Solution index](../README.md)

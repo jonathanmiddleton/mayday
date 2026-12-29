@@ -37,6 +37,30 @@ def refresh():
             w.writerow((1998,'JGDB 00057384 and 00348618',max(0,i-3),c[-1],x,y))
         for i,(c,x,y)in enumerate(record(r.content)[123:156],124):
             w.writerow((2009,'57th Oza P15',i,c,x,y))
+def spirals(lines):
+    # The eight possible inward spirals, including the starting point.
+    hits = []
+    for col in (0, 18):
+        for row in (0, 18):
+            for horizontal in (True, False):
+                x, y = col, row
+                dx = (1 if x == 0 else -1) if horizontal else 0
+                dy = 0 if horizontal else (1 if y == 0 else -1)
+                clockwise = horizontal == (row == col)
+                seen = set()
+                for step in range(1, 362):
+                    assert (x, y) not in seen and 0 <= x < 19 and 0 <= y < 19
+                    seen.add((x, y))
+                    if lines[y][x] != '.':
+                        last = columns[x] + str(19-y), step
+                    if not (0 <= x+dx < 19 and 0 <= y+dy < 19) or (x+dx, y+dy) in seen:
+                        dx, dy = (-dy, dx) if clockwise else (dy, -dx)
+                    x, y = x+dx, y+dy
+                print(columns[col] + str(19-row), 'horizontal' if horizontal else 'vertical', *last)
+                if last[0] == 'J10':
+                    hits.append((col, row, horizontal, last[1]))
+    assert hits == [(0, 0, True, 360), (0, 18, True, 360)]
+
 def check():
     rows=list(csv.DictReader((p/'comparison.csv').open()))
     b=boards.Board(19)
@@ -67,6 +91,7 @@ def check():
         s=''.join(r)
         print(y,s.count('X'),'black',s.count('O'),'white')
     a,b=[(p/(y+'.txt')).read_text().splitlines()for y in ['1998','2006']]
+    spirals(b)
     forms=[]
     for v in (b,list(zip(*b))):
         for h in (v,v[::-1]):

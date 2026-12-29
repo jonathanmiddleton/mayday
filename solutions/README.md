@@ -1,15 +1,15 @@
 # Individual solutions
 
-358 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+363 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 55 | A public contributor already gave this answer. This file checks it. |
-| Extension | 179 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 56 | A public contributor already gave this answer. This file checks it. |
+| Extension | 182 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 88 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -179,6 +179,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1998-05-01 | [What is printed beneath the quotations on the right?](1998/1998-05-01-burmese.md) | Verified | Extension |
 | 1998-05-01 | [Has the Greek in the center actually been used on a timepiece?](1998/1998-05-01-dial-inscription.md) | Verified | Prior answer |
 | 1998-05-01 | [Where does the visitor at the door get invited in?](1998/1998-05-01-greeting.md) | Interpretation | Extension |
+| 1998-12-02 | [Who played Black and White in the December 1998 Go diagram?](1998/1998-12-02-go-players.md) | Verified | No earlier match found |
 | 1998-12-02 | [How can 54 stones on the 1998 board represent 50 moves?](1998/1998-12-02-go.md) | Verified | Extension |
 
 ## 1999
@@ -323,6 +324,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2002-01-30 | [What game is in the photograph, and what happens next?](2002/2002-01-30-go-photo.md) | Verified | No earlier match found |
 | 2002-04-30 | [What came a couple of weeks after the April 30 message?](2002/2002-04-30-fortnight.md) | Verified | Extension |
 | 2002-05-01 | [Where does a congregation get counted in the last unit of the cargo?](2002/2002-05-01-bekah.md) | Verified | Extension |
 | 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
@@ -395,6 +397,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2005-03-01 | [Where did the stamp from the December wheel go next?](2005/2005-03-01-constellation.md) | Verified | Extension |
 | 2005-04-29 | [What is the terrifying sight in the opening Greek?](2005/2005-04-29-moses.md) | Verified | Prior answer |
 | 2005-04-29 | [Which notice returns to both dates associated with the bank bag?](2005/2005-04-29-receiver.md) | Verified | No earlier match found |
+| 2005-06-22 | [After 19.Rf6, how many replies survive past White’s seventh turn?](2005/2005-06-22-defenses.md) | Verified | Extension |
+| 2005-06-22 | [Which move ends the game in the diagram?](2005/2005-06-22-last-move.md) | Verified | Prior answer |
 | 2005-09-06 | [Was the Augustine panel pasted into the picture?](2005/2005-09-06-contractor.md) | Partial | Prior answer |
 | 2005-09-06 | [Why do the date and the German on the gold sheet fit together?](2005/2005-09-06-departure.md) | Verified | Prior answer |
 
@@ -403,6 +407,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2006-02-03 | [Is move 58 eight plays after the 1998 Go diagram?](2006/2006-02-03-go.md) | Refuted | No earlier match found |
+| 2006-02-03 | [Which two spirals finish at White 58?](2006/2006-02-03-spirals.md) | Verified | Extension |
 | 2006-03-24 | [What does the instruction to consult Luke require of Hance’s readers?](2006/2006-03-24-gather.md) | Verified | No earlier match found |
 | 2006-05-01 | [How can everlasting rest leave the dead more work to do?](2006/2006-05-01-dying.md) | Interpretation | Extension |
 | 2006-12-06 | [What else did the 2006 notice bring back from April 2005 besides an investment?](2006/2006-12-06-impunity.md) | Verified | Extension |
@@ -533,7 +538,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
-| 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | No earlier match found |
+| 2025-01-18 | [What must Alekhine play to mate in two?](2025/2025-01-18-euwe.md) | Verified | Extension |
 | 2025-05-01 | [Do both Plato quotations stand near the same pair of organs?](2025/2025-05-01-ears.md) | Verified | Extension |
 | 2025-05-01 | [Who speaks the five Greek words under the Grand Design?](2025/2025-05-01-glaucon.md) | Verified | No earlier match found |
 | 2025-06-24 | [What happens if we follow Chemnitz to the 2004 grid?](2025/2025-06-24-chemnitz.md) | Verified | Extension |

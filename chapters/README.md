@@ -166,7 +166,7 @@ The [prior work register](../prior/) credits **4,267 answers to individual quest
 * [What the tablet serves for supper](eagle.md)
 * [The Wednesday when the pope spoke about atheists](francis.md)
 * [The coin between two swords](swords.md)
-* [Two chess sacrifices and four Go boards](games.md)
+* [Three chess diagrams and five Go boards](games.md)
 * [More than the priests were owed](weight.md)
 * [What the money is doing](money.md)
 * [Who monitors the derivatives?](mandate.md) follows two references before considering an undated letter.

@@ -1,4 +1,5 @@
 """Verify the proof tree for Bayer's problem in April 1988 with python-chess.
+Also compare Euwe's three settings and replay the 1964 correspondence score.
 The tree provides one winning choice on White's turn and includes every legal
 choice on Black's turn. The extra --short test exhausts a proposed shortcut.
 """
@@ -47,15 +48,16 @@ def reachable(b,n):
         b.pop()
         if not won:return False
     return True
-def euwe():
-    b=chess.Board('2kr4/K1pp4/8/8/8/8/7Q/3R4 w - - 0 1')
+def euwe(position='2kr4/K1pp4/8/8/8/8/7Q/3R4', key='Qd6', defences=7, total=None):
+    b=chess.Board(position+' w - - 0 1')
+    assert b.is_valid()
     def mates():
         return [b.san(m) for m in b.legal_moves if b.gives_check(m) and b.san(m).endswith('#')]
     assert not mates()
     assert len(list(b.legal_moves))==35
     solved={}
     for m in b.legal_moves:
-        key=b.san(m)
+        choice=b.san(m)
         b.push(m)
         replies={}
         for n in b.legal_moves:
@@ -63,12 +65,45 @@ def euwe():
             b.push(n)
             replies[r]=mates()
             b.pop()
-        if replies and all(replies.values()):solved[key]=replies
+        if replies and all(replies.values()):solved[choice]=replies
         b.pop()
-    assert list(solved)==['Qd6'] and len(solved['Qd6'])==7
-    print('Euwe. Only key among 35',solved)
+    assert list(solved)==[key] and len(solved[key])==defences
+    if total is not None:
+        assert sum(map(len,solved[key].values())) == total
+    print(position,'Only key among 35',solved)
+def freitag():
+    # Audio Chess, episode 20. Compare the play record with the 2005 diagram.
+    b = chess.Board()
+    for san in ('d4 e6 e4 d5 Be3 dxe4 f3 exf3 Nxf3 Nf6 Bc4 Bd6 Nc3 Nbd7 Qd2 Nb6 '
+                'Bd3 Bd7 O-O h6 Ne5 Qe7 Ne4 Bxe5 dxe5 Nxe4 Bxe4 Nc4 Qc3 Nxe3 '
+                'Qxe3 c6 Rf3 O-O Raf1 Kh8').split():
+        b.push_san(san)
+    assert b.fen() == "r4r1k/pp1bqpp1/2p1p2p/4P3/4B3/4QR2/PPP3PP/5RK1 w - - 4 19"
+    assert b.legal_moves.count() == 47
+    b.push_san('Rf6')
+    assert not b.is_check() and b.legal_moves.count() == 28
+    immediate, within_two = set(), set()
+    for n in list(b.legal_moves):
+        label = b.san(n)
+        b.push(n)
+        if reachable(b, 1):
+            immediate.add(label)
+        if reachable(b, 3):
+            within_two.add(label)
+        b.pop()
+    assert not immediate and within_two == {'gxf6', 'Rg8'}
+    print('After 19.Rf6 only gxf6 and Rg8 permit forced mate by 21.')
+    for line in ['gxf6 Qxh6+ Kg8 Qh7#', 'Rg8 Rxh6+ gxh6 Qxh6#']:
+        c = b.copy()
+        for san in line.split():
+            c.push_san(san)
+        assert c.is_checkmate()
+
 if __name__=='__main__':
-    euwe()
+    freitag()
+    euwe(total=9)
+    euwe('2kr4/K1pp4/1p6/8/8/8/7Q/3R4', defences=8)
+    euwe('2kr4/K1pp4/8/8/8/7Q/8/3R4', key='Rd6')
     tree={}
     lines=Path('evidence/mate.txt').read_text().splitlines()
     for seq in lines:

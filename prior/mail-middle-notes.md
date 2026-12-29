@@ -881,14 +881,14 @@ Use [the transcription](../evidence/go/2006.txt), omitting I when naming columns
 | --- | --- | --- | ---: |
 | A19 | right | **J10** | 360 |
 | A19 | down | K11 | 360 |
-| T19 | left | J9 | 359 |
+| T19 | left | J9 | 357 |
 | T19 | down | K11 | 360 |
 | A1 | right | **J10** | 360 |
 | A1 | up | K11 | 356 |
 | T1 | left | K11 | 358 |
 | T1 | up | J9 | 359 |
 
-There are just two matches among the eight starts. The pattern follows from the center neighborhood. It cannot by itself distinguish a deliberate direction from the last move of an ordinary game. The **identity** of this particular game remains open.
+The [eight-way check](../scripts/check_go.py) corrects the T19 leftward count. In that direction the last five intersections are J9, K9, L9, L10 and K10. Only the first of those is occupied. There are just two matches among the eight starts. The pattern follows from the center neighborhood. It cannot by itself distinguish a deliberate direction from the last move of an ordinary game. The **identity** of this particular game remains open.
 
 ## W250 · Which Massachusetts eight-dollar bill?
 

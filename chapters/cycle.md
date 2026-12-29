@@ -33,7 +33,7 @@ A dark pixel here has grayscale below 120. At least two such pixels identify the
 
 ## A tour with a digit missing
 
-The instruction in 1999 is even better evidence that the mathematical vocabulary belongs here. **.714827007…** is the number that introduces **5/1/94**. The [archived MathSoft table of December 5, 1998](https://web.archive.org/web/19981205102154id_/http://www.mathsoft.com/asolve/constant/table.html) that supplies [the other four numbers](cube.md) has a conjecture for the traveling salesman constant. Under ordinary rounding they disagree. Delete the fourth decimal digit instead.
+The instruction in 1999 is even better evidence that the mathematical vocabulary belongs here. **.714827007…** is the number that introduces **5/1/94**. The [archived MathSoft table of December 5, 1998](https://web.archive.org/web/19981205102154id_/http://www.mathsoft.com/asolve/constant/table.html) that supplies [the other four numbers](cube.md) has a conjecture for the traveling salesman constant. Under ordinary rounding they disagree. Delete the fourth decimal digit instead. Read this number in the [newspaper scan](https://archive.org/download/MayDayMystery/scans/1999-04-30_page24.pdf). Both [2017](https://www.maydaymystery.com/index.php?title=Summer_Tour&oldid=662) and [the subsequent wiki edit](https://www.maydaymystery.com/index.php?title=Summer_Tour&oldid=722) give a **1** in place of the visible **2**. Our early reviewer caught the difference.
 
 | Source | First digits |
 | --- | --- |
