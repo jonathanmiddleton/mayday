@@ -25,6 +25,8 @@ These are public yearbook and school bulletin entries, indexed independently of 
 
 The match of surname, initial, Arizona origin, subject, campus and years strongly suggests the same Robert T. Hungerford associated with the ads. The library records do not spell out Truman, certify a degree, establish attendance at a meeting or identify fellow founders. They are more informative than the observation that many world events happened on August 30. In this reading, the two dates bracket the period from a theology student's orientation weekend to his senior year's last week of classes.
 
+A [Drew catalog record for a 1983 doctorate](kilgore.md) allows a separate check, including an unexpected connection with the bank printed on a gift in 2002.
+
 ## What happened that Saturday?
 
 Two pages in a separate Christmas mailing matter. [Page 6](http://www.maydaymystery.org/mayday/offsite/letter12032022/006.JPG) shows a car, calls up an August 1969 road trip and directs readers to [page 7 of May 2022](http://www.maydaymystery.org/mayday/offsite/22-may1/22-may1_007.jpg). [Page 18](http://www.maydaymystery.org/mayday/offsite/letter12032022/018.JPG) ties that trip to Sally. The three dates on the May page are a sequence.

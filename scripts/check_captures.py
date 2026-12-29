@@ -100,6 +100,57 @@ captures = [
  ('20071031075810','offsite/delivery04232004/thing2.jpg',[]),
  ('20071031075836','offsite/delivery04232004/page.jpg',[]),
  ('20050405153635','texts/delivery03012005.html',[b'Sent from Nevada',b'Constellation',b'Juls'])]
+# Dates and wording for the participation study. Archive host spellings
+# (including :80) are taken directly from the capture records.
+participation = [
+ ('20020709054705', 'offsite/cashbag051402/cashbag.jpg', [], 'maydaymystery.org:80'),
+ ('20071031141041', 'offsite/article05142003/006.jpg', [], 'www.maydaymystery.org'),
+ ('20071031141025', 'offsite/article05142003/002.jpg', [], 'www.maydaymystery.org'),
+ ('20001021105227', 'texts/feb1tokoen.html', [], 'azstarnet.com:80/~bhance'),
+ ('20001118032000', 'texts/carlos081300.html', [], 'azstarnet.com:80/~bhance'),
+ ('20020706102442', 'texts/freaks135.html', [], 'www.maydaymystery.org:80'),
+ ('20040811110751', 'texts/freaks169.html', [], 'www.maydaymystery.org:80'),
+ ('20041028083554', 'texts/freaks166.html', [], 'www.maydaymystery.org:80'),
+ ('20050408202311', 'texts/freaks175.html', [], 'www.maydaymystery.org:80'),
+ ('20051031210308', 'texts/freaks178.html', [], 'www.maydaymystery.org:80'),
+ ('20071024204606', 'texts/freaks187.html', [], 'www.maydaymystery.org'),
+ ('20071026212007', 'texts/freaks189.html', [], 'www.maydaymystery.org'),
+ ('20071025131742', 'texts/freaks193.html', [], 'www.maydaymystery.org'),
+ ('20071025211419', 'texts/freaks195.html', [], 'www.maydaymystery.org'),
+ ('20071026052543', 'texts/freaks196.html', [], 'www.maydaymystery.org'),
+ ('20080723212807', 'texts/freaks199.html', [], 'www.maydaymystery.org'),
+ ('20080904225406', 'texts/freaks204.html', [], 'www.maydaymystery.org:80'),
+ ('20081014032355', 'texts/freaks206.html', [], 'www.maydaymystery.org:80'),
+ ('20090614065458', 'texts/freaks211.html', [], 'www.maydaymystery.org:80'),
+ ('20090819074714', 'texts/freaks212.html', [], 'www.maydaymystery.org:80'),
+ ('20120118135036', 'texts/freaks230.html', [], 'www.maydaymystery.org'),
+ ('20131016055323', 'texts/email10162012.html', [], 'www.maydaymystery.org'),
+ ('20180611043501', 'texts/freaks03152016.html', [], 'www.maydaymystery.org:80'),
+ ('20120118154820', 'texts/freaks212.html', [], 'www.maydaymystery.org'),
+ ('20001020095649', 'meeting.html', [b'18 Jan 2000', b'David had another good idea', b'HanceHowtodothemeeting.wpd', b'meeting went pretty good'], 'azstarnet.com:80/~bhance'),
+ ('20001205002100', 'texts/HanceSchroedingerhadaCat.htm', [], 'www.azstarnet.com:80/~bhance'),
+ ('19991111070516', 'history.html', [], 'www.azstarnet.com:80/~bhance'),
+ ('20001020104209', 'promos.html', [], 'azstarnet.com:80/~bhance'),
+ ('20001022135716', 'texts/freaks97.html', [], 'azstarnet.com:80/~bhance'),
+ ('20001022164313', 'texts/freaks99.html', [], 'azstarnet.com:80/~bhance'),
+ ('20001031012401', 'texts/freaks100.html', [], 'www.azstarnet.com:80/~bhance'),
+ ('20001023175538', 'texts/friend26.html', [], 'azstarnet.com:80/~bhance'),
+ ('20001011163426', 'texts/hance2.html', [b'5/1/98', b'welcomed inside.'], 'www.azstarnet.com:80/~bhance'),
+ ('20020313103413', 'texts/94-dec7.html', [b'Johnny', b'01.11.02', b'the limit of human'], 'www.maydaymystery.org:80'),
+ ('20020304191532', 'texts/89-sept27.html', [b'Johnny', b'01.11.02', b'#668'], 'www.maydaymystery.org:80'),
+ ('20030118145032', 'texts/email11212002.html', [b'classwork', b'groups', b'our BDH'], 'www.maydaymystery.org:80'),
+ ('20041027201454', 'texts/delivery10012004.html', [b'knit', b'spiral pattern'], 'www.maydaymystery.org:80'),
+ ('20051031213852', 'texts/delivery03242005.html', [b'Beacon', b'05.26.2005'], 'www.maydaymystery.org:80'),
+ ('20051031213755', 'texts/delivery02282005.html', [b'Beacon', b'03.11.2005'], 'www.maydaymystery.org:80'),
+ ('20090918092229', 'texts/delivery05192009.html', [b'Beacon', b'06.02.09', b'Koeberg'], 'www.maydaymystery.org:80'),
+ ('20120119024946', 'texts/carlos_letters_07052011.html', [], 'www.maydaymystery.org'),
+ ('20140830025127', 'texts/13-jun19.html', [b'Sarah T.', b'51.352N 0.445W'], 'www.maydaymystery.org'),
+ ('20120118130348', 'texts/freaks221.html', [], 'www.maydaymystery.org'),
+ ('20071031140937', 'offsite/article05142003/005.jpg', [], 'www.maydaymystery.org'),
+ ('20071031141057', 'offsite/article05142003/004.jpg', [], 'www.maydaymystery.org'),
+ ('20071031141002', 'offsite/article05142003/003.jpg', [], 'www.maydaymystery.org'),
+ ('20051111205431', 'offsite/delivery08_02_2003/tapemp3.mp3', [], 'www.maydaymystery.org:80'),
+]
 def run():
     path=Path('.research/ext/cdx')
     path.mkdir(exist_ok=True,parents=True)
@@ -107,7 +158,7 @@ def run():
     with Path('evidence/captures.csv').open('w',newline='') as f:
         w=csv.writer(f,lineterminator='\n')
         w.writerow(['UTC_timestamp','url','bytes','test','result'])
-        for t,k,checks in captures:
+        for t,k,checks,*host in captures + participation:
             loc=path/(t+'_'+k.split('/')[-1])
             port='' if k in ('texts/87-sept14.html','offsite/90-oct24.gif','offsite/00-oct10.jpg','texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg','offsite/letters072000/letter7/stamps.jpg') else ':80'
             url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
@@ -116,6 +167,8 @@ def run():
                 url=url.replace('www.maydaymystery.org','maydaymystery.org')
             if t=='20000307125811':
                 url=f'https://web.archive.org/web/{t}id_/http://azstarnet.com:80/~bhance/mayday/{k}'
+            if host:
+                url=f'https://web.archive.org/web/{t}id_/http://{host[0]}/mayday/{k}'
             if not loc.exists():
                 r=requests.get(url,timeout=60)
                 r.raise_for_status()

@@ -88,6 +88,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 
 * [How can the hall be empty when everyone is present?](assembly.md)
+* [The bank on the bag and a school of theology](kilgore.md)
 * [The person the writer wants back](sally.md)
 * [Who comes back](cast.md)
 * [Why the dead can attend](sermon.md)

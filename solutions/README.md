@@ -1,15 +1,15 @@
 # Individual solutions
 
-341 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+344 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 51 | A public contributor already gave this answer. This file checks it. |
-| Extension | 167 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 169 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 86 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 87 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -182,6 +182,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-02-01 | [Which part of the message to Koen occurs only in English?](1999/1999-02-01-dutch.md) | Verified | Extension |
 | 1999-02-04 | [When did the first Orphanage message reach Repubgirl?](1999/1999-02-04-repubgirl.md) | Verified | Correction |
 | 1999-04-16 | [Which airmail label covers part of the chart?](1999/1999-04-16-airmail-label.md) | Partial | Extension |
 | 1999-04-16 | [Which exact chart was copied into the envelope?](1999/1999-04-16-alaska.md) | Verified | Extension |
@@ -325,6 +326,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2002-05-01 | [Could the year, seal and promise come from a single issued banknote?](2002/2002-05-01-one-note.md) | Refuted | Extension |
 | 2002-05-01 | [What comes just after the sentence about blood on the central ring?](2002/2002-05-01-redemption.md) | Verified | Extension |
 | 2002-05-01 | [Why are Romans 3:28 and two appeals for prayer on the same page?](2002/2002-05-01-two-questions.md) | Interpretation | Extension |
+| 2002-05-14 | [Why does the bank have two names on the same bag?](2002/2002-05-14-bankname.md) | Verified | Extension |
 | 2002-05-14 | [Why nineteen coins of one design and ninety-five of another?](2002/2002-05-14-coins.md) | Conditional | Extension |
 | 2002-05-14 | [Why Hebrew in a bank bag?](2002/2002-05-14-receipt.md) | Verified | Extension |
 | 2002-05-18 | [How many days separate Bobby’s arithmetic and the request for a receipt?](2002/2002-05-18-clink.md) | Verified | Extension |
@@ -345,6 +347,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2003-05-01 | [Why take a seat beyond the brass at 240 California?](2003/2003-05-01-brass-rail.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
+| 2003-05-14 | [What graduate project matches the report's description?](2003/2003-05-14-drew.md) | Partial | No earlier match found |
 | 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Extension |
 | 2003-11-18 | [Where do the words on the horse and the February gift meet?](2003/2003-11-18-two-references.md) | Verified | Extension |
 | 2003-11-18 | [Does the sentence before Perseverance uniquely identify the wedding feast?](2003/2003-11-18-wages.md) | Conditional | Extension |

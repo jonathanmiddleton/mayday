@@ -30,6 +30,8 @@ The argument is recognizable at the start of [Formula VIII, §§1–4](https://b
 
 ## What kind of education?
 
+**One concrete lead bears on teaching.** The [2003 report](http://www.maydaymystery.org/mayday/offsite/article05142003/003.jpg) attributes a philosophy degree and a Drew doctorate to the lawyer who placed the ads. [Drew lists a 1983 Doctor of Ministry project](https://drew.locate.ebsco.com/instances/accf02c2-a4d8-4382-962b-221e38b574da) on **training people for confirmation** by a Robert T. Hungerford. The church is just outside the town printed on [the 2002 bank bag](kilgore.md). The catalog match is likely. It leaves open what the method involved and whether its author wrote these notices.
+
 A [reader in September 2000](http://www.maydaymystery.org/mayday/texts/email092100.html) already proposed a classical education. The strongest evidence for that view is the **choice of passages**. The two [quotations from Plato](dialogue.md), nearly three decades apart, are both close to arguments about the relation of sight to hearing. A [Greek grammatical variant](../comparative/mercy.md) in two other notices becomes the subject of a letter naming particular Gospel manuscripts. Someone knew where to look, and how to make an attentive reader look again.
 
 This would fit training in classics, theology or the humanities, including sustained private study. It would be hard to infer how much Greek the writer could compose or speak. [Koen's observations about the Dutch sent to him](http://www.maydaymystery.org/mayday/texts/feb1tokoen.html) and [the misattributed or uncertain quotations](../comparative/organizer.md) are good checks on the leap from languages displayed to languages mastered.
@@ -54,6 +56,14 @@ The method also looks quite modern. The author moves between a historical text, 
 | [December 2023](../comparative/seller.md) | The discussion of turbulent flow follows a 2007 treatment, down to the wording around the equation. Nearby an image of two tables comes from a 17th-century pocket book featured in a 2014 mathematics column. |
 | [June 2025](graph.md) | On page 6, a reference to coloring edges. On page 8, [a drawing published by Mark Jason Dominus in 2018](https://blog.plover.com/math/petersen-graph.html). The source confirms the hidden line we inferred. It also supplies all the colors and numbers in the picture. |
 | [December 2026](silence.md) | A conspicuous place for the final proposition of Wittgenstein’s *Tractatus*. The preceding propositions ask what becomes of the problem of life when all possible scientific questions have answers. |
+
+## What the correspondents ask us to do with the science
+
+* [To Koen, archived October 2000](https://web.archive.org/web/20001021105227id_/http://azstarnet.com:80/~bhance/mayday/texts/feb1tokoen.html). He is getting close on numbers. The meaning of the words needs more attention. Both versions make that distinction. Only the English tells him to attend to Greek and Hebrew. The Dutch in [the original file](http://www.maydaymystery.org/mayday/texts/Claessen.1st.message.wpd) has no equivalent of that sentence. The [first letter about Hance](http://www.maydaymystery.org/mayday/texts/hance.html) does mention both languages. Who supplied the extra sentence here is unclear.
+* [June 2006](https://web.archive.org/web/20071026212007id_/http://www.maydaymystery.org/mayday/texts/freaks189.html). Immediately after a numerical description of an explosion comes the instruction **“The foregoing is to be considered analogically.”** Then an insistence that everyone be on one side or the other and a prediction of a meeting at the Father's right hand.
+* [Ireton, 2007](https://web.archive.org/web/20071025131742id_/http://www.maydaymystery.org/mayday/texts/freaks193.html). Hance’s view of creation could involve quantum mechanics or putty. What matters to this writer is his place in the **communio electorum**, the fellowship of the elect.
+
+These statements concern the use made of technical material. A specialist and a reader with a good source could both use it this way. Nothing here licenses reading *every* technical detail figuratively.
 
 ## What would demonstrate mathematical understanding?
 

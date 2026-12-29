@@ -94,3 +94,50 @@ UTC_timestamp,url,bytes,test,result
 20071031075810,https://web.archive.org/web/20071031075810id_/http://www.maydaymystery.org/mayday/offsite/delivery04232004/thing2.jpg,16143,byte for byte equal to live archive file in local cache,True
 20071031075836,https://web.archive.org/web/20071031075836id_/http://www.maydaymystery.org/mayday/offsite/delivery04232004/page.jpg,29697,byte for byte equal to live archive file in local cache,True
 20050405153635,https://web.archive.org/web/20050405153635id_/http://www.maydaymystery.org:80/mayday/texts/delivery03012005.html,4663,contains Sent from Nevada and Constellation and Juls,True
+20020709054705,https://web.archive.org/web/20020709054705id_/http://maydaymystery.org:80/mayday/offsite/cashbag051402/cashbag.jpg,130597,byte for byte equal to live archive file in local cache,True
+20071031141041,https://web.archive.org/web/20071031141041id_/http://www.maydaymystery.org/mayday/offsite/article05142003/006.jpg,319391,byte for byte equal to live archive file in local cache,True
+20071031141025,https://web.archive.org/web/20071031141025id_/http://www.maydaymystery.org/mayday/offsite/article05142003/002.jpg,421628,byte for byte equal to live archive file in local cache,True
+20001021105227,https://web.archive.org/web/20001021105227id_/http://azstarnet.com:80/~bhance/mayday/texts/feb1tokoen.html,1247,byte for byte equal to live archive file in local cache,True
+20001118032000,https://web.archive.org/web/20001118032000id_/http://azstarnet.com:80/~bhance/mayday/texts/carlos081300.html,1312,byte for byte equal to live archive file in local cache,True
+20020706102442,https://web.archive.org/web/20020706102442id_/http://www.maydaymystery.org:80/mayday/texts/freaks135.html,2496,byte for byte equal to live archive file in local cache,True
+20040811110751,https://web.archive.org/web/20040811110751id_/http://www.maydaymystery.org:80/mayday/texts/freaks169.html,1320,byte for byte equal to live archive file in local cache,True
+20041028083554,https://web.archive.org/web/20041028083554id_/http://www.maydaymystery.org:80/mayday/texts/freaks166.html,2149,byte for byte equal to live archive file in local cache,True
+20050408202311,https://web.archive.org/web/20050408202311id_/http://www.maydaymystery.org:80/mayday/texts/freaks175.html,4107,byte for byte equal to live archive file in local cache,True
+20051031210308,https://web.archive.org/web/20051031210308id_/http://www.maydaymystery.org:80/mayday/texts/freaks178.html,1146,byte for byte equal to live archive file in local cache,True
+20071024204606,https://web.archive.org/web/20071024204606id_/http://www.maydaymystery.org/mayday/texts/freaks187.html,1755,byte for byte equal to live archive file in local cache,True
+20071026212007,https://web.archive.org/web/20071026212007id_/http://www.maydaymystery.org/mayday/texts/freaks189.html,1606,byte for byte equal to live archive file in local cache,True
+20071025131742,https://web.archive.org/web/20071025131742id_/http://www.maydaymystery.org/mayday/texts/freaks193.html,1918,byte for byte equal to live archive file in local cache,True
+20071025211419,https://web.archive.org/web/20071025211419id_/http://www.maydaymystery.org/mayday/texts/freaks195.html,1338,byte for byte equal to live archive file in local cache,True
+20071026052543,https://web.archive.org/web/20071026052543id_/http://www.maydaymystery.org/mayday/texts/freaks196.html,1212,byte for byte equal to live archive file in local cache,True
+20080723212807,https://web.archive.org/web/20080723212807id_/http://www.maydaymystery.org/mayday/texts/freaks199.html,836,byte for byte equal to live archive file in local cache,True
+20080904225406,https://web.archive.org/web/20080904225406id_/http://www.maydaymystery.org:80/mayday/texts/freaks204.html,3052,byte for byte equal to live archive file in local cache,True
+20081014032355,https://web.archive.org/web/20081014032355id_/http://www.maydaymystery.org:80/mayday/texts/freaks206.html,969,byte for byte equal to live archive file in local cache,True
+20090614065458,https://web.archive.org/web/20090614065458id_/http://www.maydaymystery.org:80/mayday/texts/freaks211.html,791,byte for byte equal to live archive file in local cache,True
+20090819074714,https://web.archive.org/web/20090819074714id_/http://www.maydaymystery.org:80/mayday/texts/freaks212.html,2577,byte for byte equal to live archive file in local cache,True
+20120118135036,https://web.archive.org/web/20120118135036id_/http://www.maydaymystery.org/mayday/texts/freaks230.html,2699,byte for byte equal to live archive file in local cache,True
+20131016055323,https://web.archive.org/web/20131016055323id_/http://www.maydaymystery.org/mayday/texts/email10162012.html,2047,byte for byte equal to live archive file in local cache,True
+20180611043501,https://web.archive.org/web/20180611043501id_/http://www.maydaymystery.org:80/mayday/texts/freaks03152016.html,691,byte for byte equal to live archive file in local cache,True
+20120118154820,https://web.archive.org/web/20120118154820id_/http://www.maydaymystery.org/mayday/texts/freaks212.html,2577,byte for byte equal to live archive file in local cache,True
+20001020095649,https://web.archive.org/web/20001020095649id_/http://azstarnet.com:80/~bhance/mayday/meeting.html,4068,contains 18 Jan 2000 and David had another good idea and HanceHowtodothemeeting.wpd and meeting went pretty good,True
+20001205002100,https://web.archive.org/web/20001205002100id_/http://www.azstarnet.com:80/~bhance/mayday/texts/HanceSchroedingerhadaCat.htm,11920,byte for byte equal to live archive file in local cache,True
+19991111070516,https://web.archive.org/web/19991111070516id_/http://www.azstarnet.com:80/~bhance/mayday/history.html,2959,byte for byte equal to live archive file in local cache,True
+20001020104209,https://web.archive.org/web/20001020104209id_/http://azstarnet.com:80/~bhance/mayday/promos.html,1521,byte for byte equal to live archive file in local cache,True
+20001022135716,https://web.archive.org/web/20001022135716id_/http://azstarnet.com:80/~bhance/mayday/texts/freaks97.html,1792,byte for byte equal to live archive file in local cache,True
+20001022164313,https://web.archive.org/web/20001022164313id_/http://azstarnet.com:80/~bhance/mayday/texts/freaks99.html,1043,byte for byte equal to live archive file in local cache,True
+20001031012401,https://web.archive.org/web/20001031012401id_/http://www.azstarnet.com:80/~bhance/mayday/texts/freaks100.html,1762,byte for byte equal to live archive file in local cache,True
+20001023175538,https://web.archive.org/web/20001023175538id_/http://azstarnet.com:80/~bhance/mayday/texts/friend26.html,5731,byte for byte equal to live archive file in local cache,True
+20001011163426,https://web.archive.org/web/20001011163426id_/http://www.azstarnet.com:80/~bhance/mayday/texts/hance2.html,692,contains 5/1/98 and welcomed inside.,True
+20020313103413,https://web.archive.org/web/20020313103413id_/http://www.maydaymystery.org:80/mayday/texts/94-dec7.html,17808,contains Johnny and 01.11.02 and the limit of human,True
+20020304191532,https://web.archive.org/web/20020304191532id_/http://www.maydaymystery.org:80/mayday/texts/89-sept27.html,5786,contains Johnny and 01.11.02 and #668,True
+20030118145032,https://web.archive.org/web/20030118145032id_/http://www.maydaymystery.org:80/mayday/texts/email11212002.html,11194,contains classwork and groups and our BDH,True
+20041027201454,https://web.archive.org/web/20041027201454id_/http://www.maydaymystery.org:80/mayday/texts/delivery10012004.html,3175,contains knit and spiral pattern,True
+20051031213852,https://web.archive.org/web/20051031213852id_/http://www.maydaymystery.org:80/mayday/texts/delivery03242005.html,6407,contains Beacon and 05.26.2005,True
+20051031213755,https://web.archive.org/web/20051031213755id_/http://www.maydaymystery.org:80/mayday/texts/delivery02282005.html,4138,contains Beacon and 03.11.2005,True
+20090918092229,https://web.archive.org/web/20090918092229id_/http://www.maydaymystery.org:80/mayday/texts/delivery05192009.html,2278,contains Beacon and 06.02.09 and Koeberg,True
+20120119024946,https://web.archive.org/web/20120119024946id_/http://www.maydaymystery.org/mayday/texts/carlos_letters_07052011.html,2364,byte for byte equal to live archive file in local cache,True
+20140830025127,https://web.archive.org/web/20140830025127id_/http://www.maydaymystery.org/mayday/texts/13-jun19.html,21530,contains Sarah T. and 51.352N 0.445W,True
+20120118130348,https://web.archive.org/web/20120118130348id_/http://www.maydaymystery.org/mayday/texts/freaks221.html,1676,byte for byte equal to live archive file in local cache,True
+20071031140937,https://web.archive.org/web/20071031140937id_/http://www.maydaymystery.org/mayday/offsite/article05142003/005.jpg,370895,byte for byte equal to live archive file in local cache,True
+20071031141057,https://web.archive.org/web/20071031141057id_/http://www.maydaymystery.org/mayday/offsite/article05142003/004.jpg,273357,byte for byte equal to live archive file in local cache,True
+20071031141002,https://web.archive.org/web/20071031141002id_/http://www.maydaymystery.org/mayday/offsite/article05142003/003.jpg,221891,byte for byte equal to live archive file in local cache,True
+20051111205431,https://web.archive.org/web/20051111205431id_/http://www.maydaymystery.org:80/mayday/offsite/delivery08_02_2003/tapemp3.mp3,636714,byte for byte equal to live archive file in local cache,True

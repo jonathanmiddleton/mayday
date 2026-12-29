@@ -47,6 +47,8 @@ Hance immediately sees **1995**. Put his first count beside the second. That's a
 
 Bobby's answer suggests a second way to produce those counts. Take **19** coins, then add **five** more groups of that size. The second lot is 95 and together they make the original 114. These two descriptions of the split depend on the same numbers. The photograph doesn't show five piles. One can get a similar result with 15 or 168 among totals through 1,000 if the reduced denominator must exceed one. This rule was chosen after seeing the result.
 
+Look also at [the two bank names on the bag](kilgore.md). The FDIC recorded the change from one to the other on May 1, 1973.
+
 ## Read the wrapper
 
 The strongest reason to keep Bobby in the story is independent of how to group the dollars. The date of the old announcement Hance identifies as the wrapping is **September 20, 2000**.

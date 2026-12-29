@@ -51,6 +51,12 @@ def compare(label, name, other, note):
     a, b, run = m.find_longest_match()
     letters = SequenceMatcher(None, c1, c2, autojunk=False)
     aligned = sum(t.size for t in letters.get_matching_blocks())
+    if label == 'W006':
+        assert run == len(x)
+        english, dutch = raw.split("Originally came in Dutch:")
+        assert 'greek and hebrew' in ' '.join(words(english))
+        assert all(w not in words(dutch) for w in ('greek', 'hebrew', 'grieks', 'hebreeuws'))
+        assert 'getale' in x and 'betekenis' in x
     if label == 'W394':
         assert x[a:a+5] == ['send', 'a', 'picture', 'of', 'the']
         assert run == 31
