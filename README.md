@@ -43,6 +43,7 @@ This is why we keep solving individual puzzles. Each can test a claim about how 
 | Follow an argument | [Reading guide](chapters/README.md) · [Independent study](comparative/README.md) |
 | Assess the writer’s education and religious outlook | [What sort of reader wrote this?](chapters/profile.md) · [Evidence for mathematical understanding](chapters/profile.md#what-would-demonstrate-mathematical-understanding) |
 | Find an announcement | [Browse by date](prior/index.md) · [37 of 127 carry a May 1 date](chapters/calendar.md) · [Trace references back to it](comparative/directory.md) |
+| Find a letter or check a date | [Guide to the correspondence](prior/witnesses.md) · [427 source files](prior/witnesses.tsv) |
 | Check one puzzle | [Separate solutions](solutions/README.md) · [Table of answers](evidence/solutions.tsv) |
 | See who got there earlier | [Prior research](prior/README.md) · [4,266 credited answers to individual questions](evidence/prior-answers.tsv), including repeated clues |
 | Reproduce a result | [Data](evidence/) · [Diagrams](figures/) · [Scripts](scripts/) |

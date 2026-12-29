@@ -69,7 +69,7 @@ def validate(paths, all_print=False):
     rows = []
     for path in paths:
         if path.stem.startswith('mail-'):
-            allowed = {f'W{i:03d}' for i in range(1, 1000)}
+            allowed = {r['entry'] for r in read_tsv(ROOT / 'prior/witnesses.tsv')}
         else:
             allowed = ranges.get(path.stem, index.keys())
         counts, sources, entries = Counter(), set(), set()

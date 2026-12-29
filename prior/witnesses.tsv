@@ -1,0 +1,428 @@
+entry	label	index_labels	header_dates	source	bytes	sha256
+W001	people			http://www.maydaymystery.org/mayday/texts/people.html	96299	6135f62a63413ef186df67e64509a40d4204210150249113f177570cfc4e00e1
+W002	pblonde		1998-10-31	http://www.maydaymystery.org/mayday/texts/pblonde.txt	760	ac4611efd3829ab266663c201340bf8168c38bb86c982dd34561caffd32212a1
+W003	hance			http://www.maydaymystery.org/mayday/texts/hance.html	3615	4709e3a5c2758b5b58aa026c4ceb74d07a96aa797216747252644964957b49c2
+W004	hance2			http://www.maydaymystery.org/mayday/texts/hance2.html	678	ae05b3e1b336796cee1117e16305d5a5f8ed3c781f9673e9d768b41aad94a46d
+W005	feb1torepub		1999-02-01	http://www.maydaymystery.org/mayday/texts/feb1torepub.html	2268	8312167b057805a36c5018efa567489e93ace339e937880770834b77107d175d
+W006	feb1tokoen			http://www.maydaymystery.org/mayday/texts/feb1tokoen.html	1247	828a8620ff624296ac61ee29e4bf646a9122448a4aaa5e3479170eb559dc27d2
+W007	Hance2nd			http://www.maydaymystery.org/mayday/texts/Hance2nd.txt	3014	cb1fb1a37c0c79d0ebe047ead778d42ca48c6d2367dca2f8bd08cbb16654b076
+W008	friend1b			http://www.maydaymystery.org/mayday/texts/friend1b.html	4660	7fa5b7e4a1e8f97540a579c857487d2fbdc2331a41a76ebc65f90844f23e9810
+W009	friend1		1999-02-12	http://www.maydaymystery.org/mayday/texts/friend1.html	3421	83314d8c023e81de0d3b57f8a1605af074b6d3d1ea41d134098c35b9404d7ae2
+W010	friend65		1999-02-22	http://www.maydaymystery.org/mayday/texts/friend65.html	922	db5e0f7d9cb53e10af8f8467cec7f99455480e423c96cacac65e77e1b0df1124
+W011	friend2b			http://www.maydaymystery.org/mayday/texts/friend2b.html	3228	2bb023e2c2ed8cba6e4e58f89b2d90b96c2b430e4631433ea1c6ff86273f669f
+W012	friend2		1999-02-23	http://www.maydaymystery.org/mayday/texts/friend2.html	2023	f9e91848f6bab28b8512fe1747c339db174b7117fe35439d198b02ff6a2117b2
+W013	friend3b			http://www.maydaymystery.org/mayday/texts/friend3b.html	2003	2fa510a73a06727d55cf20420f402a68f7d19e5d184fe1c85f0a903f07becd19
+W014	friend3		1999-02-26	http://www.maydaymystery.org/mayday/texts/friend3.html	1193	fb6e48097be189d6034fc7c5461571eb06ac453eeb48bb120f28520e2290b0db
+W015	friend9		1999-03-05	http://www.maydaymystery.org/mayday/texts/friend9.html	1122	bab6e74a17ccc4f8a05f8fc96e9aac9adbff3b64a15f7bd661e1e61a750dbfe0
+W016	friend10		1999-03-05	http://www.maydaymystery.org/mayday/texts/friend10.html	834	f07d70c34a4a1e69f0a818646188a12b2b48f2a3201551eb86568e44d3f8bfdf
+W017	friend11		1999-03-05	http://www.maydaymystery.org/mayday/texts/friend11.html	727	f7547aeb5b41cf3c2ee1036135d5b9b79b5f11c57cd4efb552e9450f0fe5f864
+W018	greatgame			http://www.maydaymystery.org/mayday/texts/greatgame.html	2635	3f8d3760defaa75f16a76e28eb031beeac96b82aa1b83c42142c3f3bbf9a50e9
+W019	friend12			http://www.maydaymystery.org/mayday/texts/friend12.html	1574	8b864f3a88b50957090287b72ff069572ac0b82f7230941bda4e199e01ae8eb1
+W020	friend13r		1999-03-16	http://www.maydaymystery.org/mayday/texts/friend13r.txt	653	6420cc264304eff386f0e46008416dd68ff06af2c4f7531a305291346404a087
+W021	friend15		1999-03-23	http://www.maydaymystery.org/mayday/texts/friend15.txt	1237	7a56fa84cf9d0b6b5fe4648d7d8844141a886fac84be91409a80b0490695a742
+W022	friend16		1999-03-28	http://www.maydaymystery.org/mayday/texts/friend16.txt	466	515638b14c7f1541337a2e0933f737bcccdceba469ea122d1a92e8daaf2e51bb
+W023	friend17		1999-03-28	http://www.maydaymystery.org/mayday/texts/friend17.txt	993	6d7a0eb82686953182f24445611f1f0cf479a6c75e5bde79654638ec37e73985
+W024	mayday330			http://www.maydaymystery.org/mayday/texts/mayday330.html	1159	ab9d782558dd169694b02c9853e553c14fbb644938e68ac52dc062cd7d4c1996
+W025	friend19		1999-04-16	http://www.maydaymystery.org/mayday/texts/friend19.html	2270	091b459426369853f36250c4a9ab04c5f5a2aca28f230e7bd23948c78fa8b610
+W026	friend20		1999-04-16	http://www.maydaymystery.org/mayday/texts/friend20.html	1782	261e3dca6661dde2cb663caffb08d773542e889633fb8b4dbaa57b85ed3b54b8
+W027	friend21		1999-04-16	http://www.maydaymystery.org/mayday/texts/friend21.html	746	e070ee107e98e5b0585f23cc16271c0fe83c74106750116d144b04b7b1686b42
+W028	letter			http://www.maydaymystery.org/mayday/texts/letter.html	6239	f2f49cd7c041ea365d1a2e7599488e55c8055bbe72b30647678c9457c35e98bd
+W029	friend22		1999-04-17	http://www.maydaymystery.org/mayday/texts/friend22.html	1622	06d022b4375d2edc034e44f244d6581555dc55a2269a5c60ff393221c2727292
+W030	friend23		1999-05-18	http://www.maydaymystery.org/mayday/texts/friend23.html	1028	3ad588e0683f02a6403ded317b484a4274f54eeb100cad64eb01b120f59e6478
+W031	friend24		1999-05-21	http://www.maydaymystery.org/mayday/texts/friend24.html	1117	799129127063e8fe857b10f1c9ca5684f090cf51e7dcc3cab660d459c6589197
+W032	friend25		1999-06-01	http://www.maydaymystery.org/mayday/texts/friend25.html	1306	718ca56f41548da5c5ca005e3c13ecdf18dccd2ce87ae276964959afa04a426e
+W033	friend26		1999-06-11 1999-06-11	http://www.maydaymystery.org/mayday/texts/friend26.html	5731	80e7ac2b03108581dfb361375dcb227fda0c780b828aec29226fe63da39e88a4
+W034	friend27		1999-06-11	http://www.maydaymystery.org/mayday/texts/friend27.html	771	77db605691bae8b4dd76cd06c5cb94ca3926fe71835bf06636b7c1bbbfcf8f4e
+W035	friend28		1999-06-13	http://www.maydaymystery.org/mayday/texts/friend28.html	2851	55ac3c71aa230c0480800b27c3390113981aec6de8c339e2bbbd7466d242df2d
+W036	friend29		1999-06-17	http://www.maydaymystery.org/mayday/texts/friend29.html	1995	cf0d0c62f1642127657ec3137ea843b41adff1a6be3df929a272fd16479506b3
+W037	friend30		1999-06-20 1999-06-20	http://www.maydaymystery.org/mayday/texts/friend30.html	3541	79ffc54d3576ab3ba1827393f33c5d3b8c278785f85936d38aa0aea7548eb97b
+W038	friend31		1999-07-01	http://www.maydaymystery.org/mayday/texts/friend31.html	1318	431d69212b3b3b396620e4113904c395d1e95d100a0797c66d115119b90497da
+W039	friend32		1999-06-22	http://www.maydaymystery.org/mayday/texts/friend32.html	522	9f7dec1f1b339121975195026ffd9919fcf54815ac91b6bd9468794a4c246681
+W040	friend325		1999-07-23	http://www.maydaymystery.org/mayday/texts/friend325.html	2526	80d0b60327ff5564fb2c7c8f89a9cc1d870f6c2eb2ed0c69c6eca992c9f68d51
+W041	friend33		1999-07-24	http://www.maydaymystery.org/mayday/texts/friend33.html	3069	ea6fd8abbb44826509322bde15cd16e1046fe209ab88ce3e021a41d478ff3e7b
+W042	letter2			http://www.maydaymystery.org/mayday/texts/letter2.html	1888	6351ea864aac7e75fc48ac0a289c4165dc4cc7e5b81fd466423b78cf00f1d4fd
+W043	friend34		1999-08-01	http://www.maydaymystery.org/mayday/texts/friend34.html	583	5add336255515603edf0a4a8659d611f5ea6bf74f2fe93ecd302e428a71be0ee
+W044	friend35		1999-08-01	http://www.maydaymystery.org/mayday/texts/friend35.html	692	159a3f4918e9ef1c82f8d82465183072ce88190ffae1ce665364ecda3bef4ae3
+W045	friend36		1999-08-01	http://www.maydaymystery.org/mayday/texts/friend36.html	1203	a807ab08196f654e46db6ac92ed3cd319a9f30ed72d2f846f62169af2e7f4424
+W046	friend37		1999-08-10	http://www.maydaymystery.org/mayday/texts/friend37.html	2326	920be617b806496dbad7f2dabc80af49988a8a6f5a9c993b538000a555fa4131
+W047	friend38		1999-08-10	http://www.maydaymystery.org/mayday/texts/friend38.html	942	99ee1e69765fc14f785a94b640aee135ecd95d345c9871fa5f7e3d8a56887ee2
+W048	friend39			http://www.maydaymystery.org/mayday/texts/friend39.html	4715	72979e3686452e91b537b8b79b983becccdcaffedf912dd4a29b88516f3bd8a2
+W049	friend40		1999-08-23	http://www.maydaymystery.org/mayday/texts/friend40.html	940	86356e1d4ef0ab121ed3785564225dc162e6fa86176d8c8b126977996d7bb839
+W050	friend41			http://www.maydaymystery.org/mayday/texts/friend41.html	654	884bd99f423d7d3cb9a8779a823245f4214c2fc667344b062e81a84f1bac21ea
+W051	lettercoin		1999-09-29 1999-10-01 1999-11-28	http://www.maydaymystery.org/mayday/texts/lettercoin.html	4525	f191046c47b33cf9535b97cfc77bdd6ea30270bf6992408f9293caf94c0525cf
+W052	hallmark			http://www.maydaymystery.org/mayday/texts/hallmark.html	1301	7bc53b669c7dfae1cca63336483dbc854de66316f423cc80e864ca8900159bb0
+W053	letter1200			http://www.maydaymystery.org/mayday/texts/letter1200.html	1164	f6be40240d446138368cfaa07855296af96e76011d803820278585e6949a7e4a
+W054	letter1500			http://www.maydaymystery.org/mayday/texts/letter1500.html	1802	8d73d4fc6114cec4f9801994373d3a7f16f3df61ea19a1aeb7d1c0951f195cb8
+W055	kim12600			http://www.maydaymystery.org/mayday/texts/kim12600.html	2203	a4e3258468542f8b3347a50179886181433089267f842b146edc27a154d5ef34
+W056	freaks60		2000-01-26	http://www.maydaymystery.org/mayday/texts/freaks60.html	587	3ec1e9ae51aa129b76c6a8a725a505f76ee99d72efc7beb87e873e967598ecfa
+W057	freaks61		2000-01-26	http://www.maydaymystery.org/mayday/texts/freaks61.html	1264	e1dd9c3518d198b410920ef1d4684cad74b6762ee80098a1fa60be8baf1f287c
+W058	freaks62		2000-01-28	http://www.maydaymystery.org/mayday/texts/freaks62.html	1089	fbdb77b0d2ea2291167215d1c1597e471753ac423790ba506ab6c1dacbc06176
+W059	freaks63		2000-01-28	http://www.maydaymystery.org/mayday/texts/freaks63.html	1067	9d47083d82dd3ccc541f84fdcbc73743fb3ecd9fb8027a09b8da42a988d93ea3
+W060	letter020800			http://www.maydaymystery.org/mayday/texts/letter020800.html	3747	4e491593d460abad51d7a1ee133357b2693e69ce206f49bf3d3a511eac8cacc1
+W061	box022300			http://www.maydaymystery.org/mayday/texts/box022300.html	17904	741516984e843ed8a459fec89764c62f78fb58bc73300514595b7ff62858f765
+W062	letter022900			http://www.maydaymystery.org/mayday/texts/letter022900.html	1252	c2a61b45bf25b16c94160c51c3832e8246c10339f5db52a34e8c7c5e7c7383bd
+W063	freaks73		2000-03-01	http://www.maydaymystery.org/mayday/texts/freaks73.html	568	a61407317079185d9a19ab536aab75af89af62b8c207efbf0f8c79697047c3c0
+W064	freaks74		2000-03-01	http://www.maydaymystery.org/mayday/texts/freaks74.html	535	7b0ccb97abb4c9cedf3e9f2567e73aaebe10448edebfcd45f7517301f885a558
+W065	freaks75		2000-03-03	http://www.maydaymystery.org/mayday/texts/freaks75.html	1113	57842874a8f7c242a58f236331e01a1ef3dc09795e15fcaeef3d2336412a3693
+W066	freaks76		2000-03-08	http://www.maydaymystery.org/mayday/texts/freaks76.html	657	a9881dfd4de9f85862b5e2b7cd8a2a40ab040366eb93a1ef21a419878aecf3a9
+W067	freaks77		2000-03-08	http://www.maydaymystery.org/mayday/texts/freaks77.html	555	9f09f02ecd3f20ed639c94320b486652b49e584b7ade70568f2a0f70c185199c
+W068	freaks78		2000-03-08	http://www.maydaymystery.org/mayday/texts/freaks78.html	525	54ce209f48e29a10a288ddb4c6575aca581ec03f75d2c479452fefa6a90108f5
+W069	freaks79		2000-03-10	http://www.maydaymystery.org/mayday/texts/freaks79.html	970	5db719c61f1cb538216ff888391042e8ec72f8348a9b818a53546ac99c1d1ded
+W070	freaks80		2000-03-10	http://www.maydaymystery.org/mayday/texts/freaks80.html	1300	6f1e6a97f81a9b6611cf6f3ed84ff40418f661fd1f8ea59751e39a667c2ad9c4
+W071	freaks81		2000-03-13	http://www.maydaymystery.org/mayday/texts/freaks81.html	2469	7ab43ba7829c592776ef013067d64e4529f9a021f4dda95289aa027918720d80
+W072	freaks82		2000-03-15	http://www.maydaymystery.org/mayday/texts/freaks82.html	1245	b566f07c19594835028a32c979e480725c52d5726e1cd1f257eaeeb5c2b0c662
+W073	freaks83		2000-03-19	http://www.maydaymystery.org/mayday/texts/freaks83.html	579	9c1a7f49d4074f8a39b64dd9eeac2c6cb109dbc8aeb7afebbdf1ef9028a4de6e
+W074	freaks84		2000-03-19	http://www.maydaymystery.org/mayday/texts/freaks84.html	583	3f4cf9daa2e65e2a0674dad033ea48382f0b6a9048e90d16767bcbec30efe209
+W075	freaks85		0100-03-23	http://www.maydaymystery.org/mayday/texts/freaks85.html	994	b4e5bad7764052bab311d7b9d324d23297e3d3d3dca8321f05e291b10675980a
+W076	freaks86		2000-03-23	http://www.maydaymystery.org/mayday/texts/freaks86.html	697	e99cc07b91f45c41b37b9b3217bfd4273aa09382e05c28ca7273a0632947bb83
+W077	freaks87		2000-03-23	http://www.maydaymystery.org/mayday/texts/freaks87.html	611	3588cfdcae927b0047e7049181a34d5a7b7e300a543a16b4859e215f4ca0b713
+W078	freaks88		2000-03-23	http://www.maydaymystery.org/mayday/texts/freaks88.html	563	e334da71f31c72fd97fceb0a12a12d314c72746dc38ed607a93b20d44c120b67
+W079	lettertomartin		1999-09-20 1999-09-20	http://www.maydaymystery.org/mayday/texts/lettertomartin.html	5887	ec1511cefe668dfd4f0ac27c26ed012235c093c9e912e9ce0f5521dcd6c70d6e
+W080	letters031900			http://www.maydaymystery.org/mayday/texts/letters031900.html	12105	c11afa0142483f40190b39d7ad072bfe1ef1cd14147bdb415b05999ba0598f3b
+W081	letters032100			http://www.maydaymystery.org/mayday/texts/letters032100.html	8298	12c3cb00a00f31b1fe0c98bf0f922da03f69c3223ede1b0fd0e3b6f652207f4a
+W082	freaks90		2000-04-04	http://www.maydaymystery.org/mayday/texts/freaks90.html	1287	81cc04b4c7d2d8a50725e99a4245ef6363dddd3dcd3bfbb69cded764f3a34e3f
+W083	freaks91		2000-04-08	http://www.maydaymystery.org/mayday/texts/freaks91.html	886	6a4fafdc21cdf72ddfe0193f3d0a6d667c1ecf91155ef0c9cdaa97608c71ab8d
+W084	freaks92		2000-04-09	http://www.maydaymystery.org/mayday/texts/freaks92.html	741	18f8972ff9e9c5e5ac003abe96498f975095c02c8d86c21e27c1fae5efbafa4c
+W085	freaks93		2000-04-25	http://www.maydaymystery.org/mayday/texts/freaks93.html	813	3564bc62ce4acf61710b00d02fbf2e080b659db399254b2726a9407f811a7c50
+W086	update042800			http://www.maydaymystery.org/mayday/texts/update042800.html	1959	45285c7484927203d3e1c6b13b48974e59ea2a771acba9ed2eb65874f92b716e
+W087	freaks94		2000-04-29	http://www.maydaymystery.org/mayday/texts/freaks94.html	2089	0551ed056b85ca26da46c0db10a7371cc1aea4c790801848dbd7ccebbcd33d44
+W088	freaks95		2000-04-29	http://www.maydaymystery.org/mayday/texts/freaks95.html	867	5f778f1b53ddca4479a66e1cee0a7bd77b1b9144f63005fe00b1ae15ec60e39a
+W089	freaks96		2000-06-02	http://www.maydaymystery.org/mayday/texts/freaks96.html	935	f48264ea29837fef6383c461820e584bf15fe2546d6958fd495daef1e733d727
+W090	letter060400			http://www.maydaymystery.org/mayday/texts/letter060400.html	2443	c0c4f328423ef33d97f946a3b0e2635c4d489d05d9c4d6c6494ab712138a5252
+W091	freaks97		2000-06-06	http://www.maydaymystery.org/mayday/texts/freaks97.html	1792	c9303ce1df49c483fce876b5fb9baa5f68035560ac6dd1fef24ab991c5db2c4f
+W092	freaks98		2000-06-06	http://www.maydaymystery.org/mayday/texts/freaks98.html	1535	90c5fc0daac7f42ec8f2d33f3ba6d5f2fb49422a7e9095dafb2188a5a9263121
+W093	freaks99		2000-06-10	http://www.maydaymystery.org/mayday/texts/freaks99.html	1043	df37c28b8c04122e5c871af0be132522f1445953d030d1fa339bee46a1782aca
+W094	letter061200			http://www.maydaymystery.org/mayday/texts/letter061200.html	1424	3f82e188e8ffa584a4a7f0a6b4e72441887f1b5015e367f85cdf6140e07fd4c1
+W095	freaks100		2000-06-14	http://www.maydaymystery.org/mayday/texts/freaks100.html	1762	ab8ee608843ec4f8b4063739cfa68faddbf22c9f8f16ea1577f1fe3cf01ed01c
+W096	freaks101		2000-06-15	http://www.maydaymystery.org/mayday/texts/freaks101.html	1497	f288881a54315d5696c136ddd1f0a7ec04b0f8a05286215a32602ff2373e082d
+W097	letter061500			http://www.maydaymystery.org/mayday/texts/letter061500.html	1220	f7b37b171efa91ea64d1f148ca045cc461872bcd9d62009538fbbb92f2e85347
+W098	magnolia062100			http://www.maydaymystery.org/mayday/texts/magnolia062100.html	2120	23bbbc23d2d52b0b4c8bf86eb83ecde75c7499ff188d82125e4e55b078a6275e
+W099	freaks102		2000-07-18	http://www.maydaymystery.org/mayday/texts/freaks102.html	805	1b859529ece28e0cf834938907c2cdd59db777b1b37852000f12a390f12dd5c5
+W100	freaks103		2000-07-25	http://www.maydaymystery.org/mayday/texts/freaks103.html	587	8c34d7c6375a252ece281fbc1e7ca7ec0e238161af094fde1d1c0d40629c5e51
+W101	freaks104		2000-07-29	http://www.maydaymystery.org/mayday/texts/freaks104.html	1276	8eccd96b3e2fa2acc3ac9d1ba90ed93e2371e7e650ebc79f59e6f25cba1418eb
+W102	letters072000			http://www.maydaymystery.org/mayday/texts/letters072000.html	3875	746280be183339cec4ef5904320eb674aa44a85ad61989eb013c8b6e92c59a11
+W103	freaks105		2000-08-01	http://www.maydaymystery.org/mayday/texts/freaks105.html	1355	43f9ab970f88ecbca0db3cc6d57ca68f464d340132a686169ccb8d8242a7c270
+W104	carlos081300			http://www.maydaymystery.org/mayday/texts/carlos081300.html	1312	73f33ca7791c8ef1068abb9ff6e0e3a74e4c3138e64e425f63e2416d3a11fad2
+W105	robert081300			http://www.maydaymystery.org/mayday/texts/robert081300.html	1767	a481cdf6545828d249d7c35b71baf6a58b9bd35fd48e2b9d1d02af1305dafda6
+W106	system090600			http://www.maydaymystery.org/mayday/texts/system090600.html	969	5ecd40928278c0bb371b5ac7f0ac197f9284c331b34dd95b984c5755bd465de2
+W107	carlos091800			http://www.maydaymystery.org/mayday/texts/carlos091800.html	4537	a7bb22b0df8deffcf27f8c6fb2c63ccf7d871735685c339bafbc4c08f0dbfb0c
+W108	freaks106		2000-09-19	http://www.maydaymystery.org/mayday/texts/freaks106.html	583	3d4f7fb00921490025f1839ab6b1f02c3a4024775664b1ed73c5d836d6f0f92e
+W109	email092100			http://www.maydaymystery.org/mayday/texts/email092100.html	1984	858a50ddd6f65beeb3a9cc58d647f5d716de273b98ba2f24b26b404754f07293
+W110	freaks107		2000-10-09	http://www.maydaymystery.org/mayday/texts/freaks107.html	1358	0f759099fbe438862ef278f18db4c5e7ace4cf1a048fa9b04eacac3ce3892f78
+W111	freaks108		2000-10-10	http://www.maydaymystery.org/mayday/texts/freaks108.html	763	9118ea8fb50eb5e24dc34e8b82014020da6513a2383af5855543547ac14193e1
+W112	freaks109		2000-10-21	http://www.maydaymystery.org/mayday/texts/freaks109.html	1370	ef85ea9d61cacf4a2ef50cfd92b02ad789effff79156924f550ad0f01f70c01b
+W113	freaks110		2000-10-21	http://www.maydaymystery.org/mayday/texts/freaks110.html	1926	8233d43fb86c3df76dbd9138408ec218727fff422bbc81d8bb5c87c498e49f60
+W114	freaks111		2000-10-21	http://www.maydaymystery.org/mayday/texts/freaks111.html	2405	d8df22b5e06018bd942364a9f6345aee56cdc981897164e08a3891c809b07576
+W115	freaks112		2000-10-21	http://www.maydaymystery.org/mayday/texts/freaks112.html	3220	b512e1323229fe93b564ea847a4c8ca0232cd5f3ba8ea48fa6f3350fff1a358d
+W116	letters102000			http://www.maydaymystery.org/mayday/texts/letters102000.html	9285	176122dff230b57234dafd080e4a8b9c04c0c7d3271af8de270f96a2c0920878
+W117	freaks113			http://www.maydaymystery.org/mayday/texts/freaks113.html	1480	c0257506332525d94a1422625fd4b595b3dc202454d1314cb78586e2271112df
+W118	freaks114			http://www.maydaymystery.org/mayday/texts/freaks114.html	1276	574604b314e03da6d58a7a9ae4887e3c4d6bac63f3eaa33644b1ae119e5e16b5
+W119	letter111000			http://www.maydaymystery.org/mayday/texts/letter111000.html	920	0c614f86e1c4828e4f0f90e0111057f1917d1a4be9623dc10b12519f29c67377
+W120	Owsley			http://www.maydaymystery.org/mayday/texts/Owsley.txt	3657	91c969cc27a166dca4a6669b17a51223de16e4ee47d2046f2aa6920436480ec6
+W121	email112800		2000-11-28	http://www.maydaymystery.org/mayday/texts/email112800.html	1284	f3de7ab7e9270469f1c3c4fe36d5375aadcd90b9d1c649836a8e7932e03b1372
+W122	jessica_xls			http://www.maydaymystery.org/mayday/texts/jessica_xls.html	1319	3c26c89daa1fd96d9a2f4cb6cc706362568fcec908781d9f4d52f6a566f5c4e7
+W123	freaks115		2000-12-05	http://www.maydaymystery.org/mayday/texts/freaks115.html	2431	c7c8226d01a97694474f3d882e56030b48a954ddf6c362da8ec1f590dedbc940
+W124	freaks116		2000-12-14	http://www.maydaymystery.org/mayday/texts/freaks116.html	1067	6adcbb83638140f3a677f5da6e88990781feb6a6371ef711ae10752763588fb7
+W125	freaks117		2000-12-18	http://www.maydaymystery.org/mayday/texts/freaks117.html	1946	27b07801294f91a4af45229b2cf68a427c7ef34133b098c1cf9945d8d543e38c
+W126	letter121900			http://www.maydaymystery.org/mayday/texts/letter121900.html	1215	3cd640d994664e015821f2adf160b8e5093e0704074aa68773b1738d0189e917
+W127	email011001		2001-01-10	http://www.maydaymystery.org/mayday/texts/email011001.html	1717	82d7ee92badc2c4018c10393b2ba80ea0c316a25bee6362d6897ea4c314b5466
+W128	freaks118		2001-01-16	http://www.maydaymystery.org/mayday/texts/freaks118.html	2676	40bf4493a628393bb40db52c60d61f3d89c2834fd2e97cb98aa6710df191ef05
+W129	email012401		2001-01-24	http://www.maydaymystery.org/mayday/texts/email012401.html	1191	c61a36f65829b0a5ab3bf07f58c46040cbcc402d11c351c96a36bb5a58c290a8
+W130	email012301		2001-01-23	http://www.maydaymystery.org/mayday/texts/email012301.html	2246	9376c432f26af0feee3df6d0c0cab71dce2fff3a4aa87bf8fc53dbde96e3a9a8
+W131	freaks119		2001-01-31	http://www.maydaymystery.org/mayday/texts/freaks119.html	1999	87e0e7527492b2a75d9049fa1fa8a49c6ca6357f0302e1278830dfbea174e502
+W132	freaks120		2001-02-01	http://www.maydaymystery.org/mayday/texts/freaks120.html	1998	595fe5d62998648247651c4dda18e28380c72c91059f59ee69d072358447b3b1
+W133	freaks121		2001-02-05	http://www.maydaymystery.org/mayday/texts/freaks121.html	1030	6e4b64d593b844aed4a42829d32b9d61bfebdb62a92ba66f94398477b4489c0c
+W134	blynch_clues2			http://www.maydaymystery.org/mayday/texts/blynch_clues2.txt	40649	e422f9999053ef3cbb70dd5a23cb4e0a893e8256fca5ab3b7dbe4827fe875896
+W135	freaks122		2001-02-08	http://www.maydaymystery.org/mayday/texts/freaks122.html	1565	f0e43cc1fbfd5bfd96eaf54c66891181f5606bfa685f67a83a3c0e40e3f2a120
+W136	repub021401		2001-02-20 2001-02-14	http://www.maydaymystery.org/mayday/texts/repub021401.html	3711	2f91e55ab2ef4da649845955b5a89ea80d8bfa8dd31f7d653e7503fc7cdeada5
+W137	freaks123			http://www.maydaymystery.org/mayday/texts/freaks123.html	4120	e21cafee10c8c0339d891b1f741ce7ec76fd87bad1dbf6d9737488ce2e040f37
+W138	phone050101			http://www.maydaymystery.org/mayday/texts/phone050101.html	1083	c504c34c27fe02bbb988cf872bdf12a95d716e4e622e31e4e301f3e9c89bccd7
+W139	freaks124			http://www.maydaymystery.org/mayday/texts/freaks124.html	2843	346d8cd430a1e877fd9aa87218467f070ea0ae5b8ed6ac0fc805d02489cbf845
+W140	freaks125		2001-05-22	http://www.maydaymystery.org/mayday/texts/freaks125.html	3905	76c5bc428d1077bdd598efbd9781ac24cbbcbdd733a8f7e31f37217923ddcb78
+W141	luther_math		2001-06-01	http://www.maydaymystery.org/mayday/texts/luther_math.html	2614	c6335e81bb3601b7c3ada546d7107e284d55a057ca9388f98f4d8efa1eb4edc6
+W142	random_email		2001-08-05	http://www.maydaymystery.org/mayday/texts/random_email.html	2700	472f1e0a0e26aed5f1c619b6ddc9947670c40a0a825d8baf5e09a40cfc90f022
+W143	freaks126			http://www.maydaymystery.org/mayday/texts/freaks126.html	1190	b6a35861e0afcaf8674f3df35ef3384381f9ef6fe92bac7461a7e0c538d62a0f
+W144	freaks127			http://www.maydaymystery.org/mayday/texts/freaks127.html	1440	855dd2c3c78d682a17d4e8f70539533e417a1e2c3fc594281509a0d214d68b1c
+W145	scripture			http://www.maydaymystery.org/mayday/texts/scripture.html	400	6e3a6a26f010a92b897a7c3135760cc5997f1f853617c0a4f576f3fdf8d4fa38
+W146	freaks128		2001-10-31	http://www.maydaymystery.org/mayday/texts/freaks128.html	3490	8062f15b7e2595c9ba62868c214b02ee5448e2c7d0c3d151c37a0f7852094b06
+W147	freaks129		2001-11-21	http://www.maydaymystery.org/mayday/texts/freaks129.html	1932	9dddd0af99e15055c7720ca3a8e8e4e142f0cd75a5a41240309c52f9dcc52ee7
+W148	freaks130		2001-12-04	http://www.maydaymystery.org/mayday/texts/freaks130.html	1523	108a7a3b4fc04eaa016227a0dde849fec0b3227b84d48ddb5b7554816d153c2d
+W149	dreams120501			http://www.maydaymystery.org/mayday/texts/dreams120501.html	15546	8d623f00e558ab8f31186883daf8b0057c3df5185306455d98b472a66f13c942
+W150	freaks131		2001-12-20	http://www.maydaymystery.org/mayday/texts/freaks131.html	2475	cd95e70180de8d8a87860e8072f7f562dd91378efda881edab9921dc74c41246
+W151	freaks132		2001-12-31	http://www.maydaymystery.org/mayday/texts/freaks132.html	2399	15233eb4191713b59a88b2cb6ab9b3700176baa05e0ee56da5d5a26cf44135a9
+W152	letter011502			http://www.maydaymystery.org/mayday/texts/letter011502.html	12640	f048a96de341e6191c41ca17f5156c445fecadac6037105e7df2946640ace3ff
+W153	letter013002	01.30.02		http://www.maydaymystery.org/mayday/texts/letter013002.html	11124	730f43a0d812ee85be9fa529a4d41d7ab40ea98a73c1d1f1fa2e27d787ad810a
+W154	freaks133	02.14.02	2002-02-14	http://www.maydaymystery.org/mayday/texts/freaks133.html	1973	807bbdfb7f65c26a5fe0dc8832fafaf9d0ee76c16e057f0b3050469cb82a48c4
+W155	freaks134	02.25.02	2002-02-25 2002-02-25	http://www.maydaymystery.org/mayday/texts/freaks134.html	4408	86d0cc88aebbcb0226431bca725c359e5e17948c57e55b13245f3b54cf50c70d
+W156	march2002stuff			http://www.maydaymystery.org/mayday/texts/march2002stuff.html	2525	ac7e939b38ab9f9ea34e5956a499e3da4917dfd57db45f1ce51c61e508201723
+W157	freaks135	03.25.02	2002-03-25	http://www.maydaymystery.org/mayday/texts/freaks135.html	2496	90730e8620c0235a10ea5a8291e9f3e400a095ee599f7aca088a1f6b19a94e8c
+W158	freaks136	04.30.02	2002-04-30	http://www.maydaymystery.org/mayday/texts/freaks136.html	1367	86796c7b61fa72dc1e0cb47acf4f440b72baa202aacb9c624c1089b644ce7368
+W159	delivery051402	05.14.02		http://www.maydaymystery.org/mayday/texts/delivery051402.html	2052	54dd69ff3166cd8a3180436ed19d949d0dbeccec5753871ce7d21094d12ec076
+W160	freaks137	05.18.02	2002-05-18	http://www.maydaymystery.org/mayday/texts/freaks137.html	1568	38f8df2e026de8bcd03e16d40b76d07e9b9e4c723ed96c133fc5bc7949b845bd
+W161	email061202	06.12.02		http://www.maydaymystery.org/mayday/texts/email061202.html	2176	73ef4251708a5dd9048a8fe86fe730a076cf7aa58de7c250841b6272bad2f16a
+W162	freaks138	06.25.02	2002-06-25	http://www.maydaymystery.org/mayday/texts/freaks138.html	1507	f4c8af833a31489518f89223b1b8089d0dd76573a1732bef2d0b2045fc1e11a8
+W163	freaks139	07.20.02	2002-07-20	http://www.maydaymystery.org/mayday/texts/freaks139.html	1212	04a24b6a5e219020f2b66cc6e7ee1282c59a2ea55d6cde6030b880726f1bcd19
+W164	bob063102	08.07.02		http://www.maydaymystery.org/mayday/texts/bob063102.html	15381	716cc5065f2edf2cd59517589366e22763358bed8dc06be8d1dda9a0c94ebdd4
+W165	freaks140	09.26.2002	2002-09-24	http://www.maydaymystery.org/mayday/texts/freaks140.html	1298	868c6dfc8ce548f15279cce69da409df9cdac0f23298fe772530fa8df8a0e687
+W166	freaks141	10.02.02	2002-10-01	http://www.maydaymystery.org/mayday/texts/freaks141.html	1112	b1f4756f0e1aa482133a6b5f511fce7dbbbf6cb0f029bdf9a05ed14c91c81a11
+W167	letters100302	10.03.2002		http://www.maydaymystery.org/mayday/texts/letters100302.html	3795	c78184f401962886b0dd480a3da28a49e454a647648508de5feb14c18f54b1cf
+W168	freaks142	10.25.2002	2002-10-25	http://www.maydaymystery.org/mayday/texts/freaks142.html	1755	94e5bf03b2d5658eb9f612c26280ecd7a5f6b8413d0f54b0512a51b72c906e8c
+W169	email11062002	11.06.2002	2002-11-06	http://www.maydaymystery.org/mayday/texts/email11062002.html	1670	b38a74a94bed5c3e800012ca34200589e4b71fe23ef611a565da6e1eb846afe6
+W170	email11212002	11.21.02	2002-11-21 2002-11-25	http://www.maydaymystery.org/mayday/texts/email11212002.html	11193	5ef3d8f410db8f11f1999c2df196045807b90c4e98384b75458ca951ca303eb0
+W171	freaks143	11.25.2002	2002-11-25	http://www.maydaymystery.org/mayday/texts/freaks143.html	1388	d292a40f761913a9157cb6fbcbf711a6ba57a236f786bd15ea6ed9d5fae1a944
+W172	freaks144	12.03.02	2002-12-03	http://www.maydaymystery.org/mayday/texts/freaks144.html	1295	a150039c423949463747f3395b99262d5498b33a78d9785f37ccaf6fd9b558cf
+W173	freaks145	12.05.02	2002-12-05	http://www.maydaymystery.org/mayday/texts/freaks145.html	1649	c8054da043537f4396fc397accc507726a2f0714f83f8e43ce2340cd5db0b424
+W174	letter12102002	12.10.2002		http://www.maydaymystery.org/mayday/texts/letter12102002.html	13413	d094f1d1956bb5f76085eecdcac3c100729884751dc99a03200948bc964b5aa0
+W175	freaks146	1.16.03	2003-01-16	http://www.maydaymystery.org/mayday/texts/freaks146.html	1331	cd3a6f232c146fd6bf2c9f08bb0b8a2eb5b6a809ba44e06c341450c30b7961dd
+W176	freaks147	1.31.2003	2003-01-31	http://www.maydaymystery.org/mayday/texts/freaks147.html	1638	0ff0ba1a0a1022b7b84531759568da92bf517a79071931a84b2855389fd1945b
+W177	delivery02042003	2.4.03		http://www.maydaymystery.org/mayday/texts/delivery02042003.html	12737	309c7bf171141644bbafa73e41af2b602de7e2551a8a68a4ba621f3422fb57b6
+W178	juls04122003	4.15.2003		http://www.maydaymystery.org/mayday/texts/juls04122003.html	1443	399867fa887bf860019a359422300cb0fa0dab20e1f1ce0c60828413b8083a91
+W179	juls042103	04.21.03		http://www.maydaymystery.org/mayday/texts/juls042103.html	4778	261c5632899a5e9fb1c3b7926e3ed65c71c4c50a8c39cd45b9a53bd80eb7dbea
+W180	freaks148	4.26.2003	2003-04-26	http://www.maydaymystery.org/mayday/texts/freaks148.html	1556	d2d1786a480f97a0c96e52a9fd62bc7563c03d1b60324f63a377881498550286
+W181	delivery04282003	04.28.03		http://www.maydaymystery.org/mayday/texts/delivery04282003.html	8176	c533a6b1a734f2a02287783112039609f5daac591baf37c529bb43a29fba9d94
+W182	letter05022003	5.2.2003		http://www.maydaymystery.org/mayday/texts/letter05022003.html	3077	c19a2d84deb823591770f93aafbf91b7f0e2df866474388a2cad09c339a184f3
+W183	freaks149	05.08.03	2003-05-07	http://www.maydaymystery.org/mayday/texts/freaks149.html	1227	4e064184151ca8c008a19eed80033c71743ad82e388a9989638d26922b05563a
+W184	article05142003	05.14.03		http://www.maydaymystery.org/mayday/texts/article05142003.html	2900	542429ed870162c9f7cefbe1d43e17e642b2c80a10b907cf646b8e3101631c6e
+W185	letter06112003	06.11.03		http://www.maydaymystery.org/mayday/texts/letter06112003.html	2731	80658c739b03d49dcfe8eb1bf241370d057590cef03aef59ec91c87fb20277e4
+W186	delivery062503	06.25.2003		http://www.maydaymystery.org/mayday/texts/delivery062503.html	14148	fb605d70f959938e9727ef637c6eaf25e1a77bacba554c32fb4e1202062eb8d6
+W187	freaks151	06.11.03		http://www.maydaymystery.org/mayday/texts/freaks151.html	2533	a458a6b6bf5a17e14dec0f4e2c34603a7058b8ed3519248377e537eca66f85dd
+W188	email080603	08.06.03	2003-08-06	http://www.maydaymystery.org/mayday/texts/email080603.html	775	74343c9f8d724a0ab8855f9fc8c6fc6b492bff61af318cb8c0b937b6d723a4d4
+W189	delivery08132003			http://www.maydaymystery.org/mayday/texts/delivery08132003.html	23014	bdd84996a006f8d3cf16acbf0270810cebed193393d1431a18c1a78490f6f35e
+W190	kairoschronos	08.04.03		http://www.maydaymystery.org/mayday/texts/kairoschronos.html	2217	182f5494315254be3df15ffac97d490f024fffbb6739e9c7ce09122446bceae2
+W191	delivery09232003	09.23.03		http://www.maydaymystery.org/mayday/texts/delivery09232003.html	3443	2e4b1e3cb2108157ff8fb51fa8ced76d4a9064f5fd670a9be4fcce2154160522
+W192	freaks152	10.10.03	2003-10-10	http://www.maydaymystery.org/mayday/texts/freaks152.html	1009	8a6202d778fff3264c28d92ef22bc9cadc66c9079d44bc07e4f463394adb16eb
+W193	freaks153	11.17.03	2003-11-18	http://www.maydaymystery.org/mayday/texts/freaks153.html	1081	13b3c3c5e231f327e98c8defafb8c4d60f1da020c1c687691ee78d074c1ed1c3
+W194	delivery11182003	11.18.03 12.15.03		http://www.maydaymystery.org/mayday/texts/delivery11182003.html	30001	17c0fb10d0206304e1f446e6ac7fb9a2b056f81474a2c8c71aea4022c4681c5d
+W195	freaks154	12.02.03	2003-12-02 2003-12-02	http://www.maydaymystery.org/mayday/texts/freaks154.html	4749	b42931ec01ec77a9e2ce09863a5838d3304ddd363da0fe90ba8622b0b8baf2e3
+W196	freaks155	12.15.03	2003-12-15	http://www.maydaymystery.org/mayday/texts/freaks155.html	1508	0a3653078e08cbdcf2e81d3f578fc64c8d72eb301dbda6f92c42fba49507c7fc
+W197	freaks156	12.23.03	2003-12-23	http://www.maydaymystery.org/mayday/texts/freaks156.html	1554	9554d59bed835c394cad53bbc00293a00202792af35be991e02587a85a257b23
+W198	delivery01162004	1.16(17?).04		http://www.maydaymystery.org/mayday/texts/delivery01162004.html	11112	b9e94d5658a35224751c782c46142c1b5cdcd3b0aad7384d4edeab826b330548
+W199	freaks157	01.20.04	2004-01-20	http://www.maydaymystery.org/mayday/texts/freaks157.html	1250	7c4ada363e1f8bd05a72d72b813af69d3668e9df1eea8e20032bed1af1b0323a
+W200	freaks158	01.20.04	2004-01-20	http://www.maydaymystery.org/mayday/texts/freaks158.html	1033	b208a532e5da8c8d66bccfc2d566095ad0be296d7ad61fb98aed3fe9638011f1
+W201	freaks159	01.20.04	2004-01-20	http://www.maydaymystery.org/mayday/texts/freaks159.html	1823	96e8319c6c347a4b754334c93d87c082131078f48c187de3a9e10ee449e9ccab
+W202	freaks160	1.26.04	2004-01-26	http://www.maydaymystery.org/mayday/texts/freaks160.html	1558	7a9f04fb6c582e6bc68c27415c5aa5d27b74d65a169f2adc43e24b45953cd7da
+W203	freaks161	2.13.04	2004-02-13	http://www.maydaymystery.org/mayday/texts/freaks161.html	2002	fc43b2fee07893a537b3d9ac5cc0997df9e2ed8934ea1b4cfa854f9e8c1331c7
+W204	delivery02162004	2.16.04		http://www.maydaymystery.org/mayday/texts/delivery02162004.html	6358	33c3a563d416ea134bfd9dfe11891c3057c20d3164fc5f520c62e5d6939f0066
+W205	freaks162	2.26.04	2004-02-26	http://www.maydaymystery.org/mayday/texts/freaks162.html	1101	bc3485fc70e33d78c7a8890847bd8307b90e2a004f4f6ec65a71c784fdf8d95e
+W206	freaks163	3.01.04	2004-03-01	http://www.maydaymystery.org/mayday/texts/freaks163.html	1049	d0eccd179dc8cb2082f797714dc276236077a2a0a990b477bf100b653eb2d6a7
+W207	freaks164	4.10.04	2004-04-10	http://www.maydaymystery.org/mayday/texts/freaks164.html	1360	3cf0cba7cb87103c55fee3fc6f2f1b48700593ccc850d552847fcbe827fc2310
+W208	freaks165	4.17.04	2004-04-17	http://www.maydaymystery.org/mayday/texts/freaks165.html	1653	e94aaa3b183761db56490084807bcb3cd82176a4169dabb9b5c006f01d352913
+W209	delivery04162004			http://www.maydaymystery.org/mayday/texts/delivery04162004.html	6438	db4cf4d4e2e6deebbb1fc7471a609fccf9adeb21ef859ae323cfc74718c41f59
+W210	delivery04232004			http://www.maydaymystery.org/mayday/texts/delivery04232004.html	5449	7f4b229bdfa93def3e93228db48eef6258b028b4181ed2d17c3d7fe3750d3032
+W211	freaks166	5.5.04	2004-05-05	http://www.maydaymystery.org/mayday/texts/freaks166.html	2149	beeec7ee28cbd2a681c8366c4354290d0ce7e36842831543e79181482c70aa25
+W212	emailbeacon05122004	5.5.04		http://www.maydaymystery.org/mayday/texts/emailbeacon05122004.html	530	3a8c563fe039b5abbfaa3b86977ede48a87dd9ba93bc2dfcf49aca340acebc0e
+W213	freaks167	5.21.04	2004-05-21	http://www.maydaymystery.org/mayday/texts/freaks167.html	1644	67ae3d86584026155f55b5bcfeabdf978e60322b483451ba7843194886c58e18
+W214	freaks168	6.11.04	2004-06-11	http://www.maydaymystery.org/mayday/texts/freaks168.html	3190	269bfa4f720505c1036725b676693ebaa7de16f45b0b5fa1e59b7674360d9699
+W215	letter06162004	6.16.04		http://www.maydaymystery.org/mayday/texts/letter06162004.html	13797	3a316c6aebb7f653643cf23693ac050e6cfb72eef13a2ba0171fab8d854bd118
+W216	freaks169	6.25.04	2004-06-25	http://www.maydaymystery.org/mayday/texts/freaks169.html	1320	69a0b7be6fb89c7feb5ad2b5c291bbf34a2d4ccfebb9a2d509b9d6edbb7030d3
+W217	freaks170	8.3.04	2004-08-03	http://www.maydaymystery.org/mayday/texts/freaks170.html	1723	645bbd9fc06d91b503206a517e5e014f89eed795b141f514edfb85c2cdedb3e9
+W218	delivery10012004	10.01.04		http://www.maydaymystery.org/mayday/texts/delivery10012004.html	28598	36af9d7187462242e0d6b6019ddaaed8d1851292f7d7deb1978f14afce159541
+W219	freaks171	10.1.04	2004-10-01	http://www.maydaymystery.org/mayday/texts/freaks171.html	1906	383c0edfd29e7334a5b752765aa8115f9a2c0a7c2fabb1d654cd4b4bd4c17ad2
+W220	emailalan10182004	10.18.04		http://www.maydaymystery.org/mayday/texts/emailalan10182004.html	1529	61813b8247e872af0a4cc7ac777dbfe0386e6ee780a39084d01e96062ff90445
+W221	102604notes	10.26.2004	2004-10-26	http://www.maydaymystery.org/mayday/texts/102604notes.html	747	0c8132e155e115899d579abf520fc1a0a50ab49f6acdd0f7356ffd8d11b06a5a
+W222	freaks172	11.1.2004	2004-11-01	http://www.maydaymystery.org/mayday/texts/freaks172.html	1798	b59fa50872e2b252647138e52274582d19ff7790e01326db26055dccd4089c23
+W223	freaks173	12.21.2004	2004-12-21	http://www.maydaymystery.org/mayday/texts/freaks173.html	2062	836e40caf85a915a9ba52e02283815e363b09932d4dbd05ab8f753b9af6306aa
+W224	delivery12222004	12.22.2004		http://www.maydaymystery.org/mayday/texts/delivery12222004.html	18652	f5d83d77b4216b8ac1143aad1ba3f867087dacae10c91f90309157588ea294d2
+W225	freaks174	12.29.2004	2004-12-29	http://www.maydaymystery.org/mayday/texts/freaks174.html	3211	ac28fb7b1e60d2de3b0de1ea480c2d7d131a8122a476d1d60a004a4dbe318599
+W226	freaks175	2.2.2005 2.8.2005	2005-02-02 2005-02-02 2005-02-02	http://www.maydaymystery.org/mayday/texts/freaks175.html	4107	2a96de45838785d162e471981555209d1cbf35d05a0aeef80b923149551a3e97
+W227	message02222005	2.28.2005		http://www.maydaymystery.org/mayday/texts/message02222005.html	139	1e92783b8fe18d191c181e8756ac0a2a5e2d8c7aa6e1463c98d93606f042eb3d
+W228	delivery02282005	2.28.2005		http://www.maydaymystery.org/mayday/texts/delivery02282005.html	3744	b62bafb176a688ea71504d34139d4082765e4944fe953ade09a0c4572186e4ce
+W229	delivery03012005	3.01.2005		http://www.maydaymystery.org/mayday/texts/delivery03012005.html	6976	5b440aef622cf218dad24fa7ad935c87dab8bdfe5b93a50e6edf1c0db606d900
+W230	delivery03242005	03.24.2005		http://www.maydaymystery.org/mayday/texts/delivery03242005.html	8724	37e8ef5f3325b71f34eebaed93c28aca36a6d9a3c0bccec7d07339ce700ade12
+W231	freaks177	4.07.2005	2005-04-07	http://www.maydaymystery.org/mayday/texts/freaks177.html	1616	5155744f249217dfc3240d49e9c6774eb010084e14221f84c4485a94af81e5a0
+W232	freaks178	04.07.2005	2005-04-07	http://www.maydaymystery.org/mayday/texts/freaks178.html	1146	55464fa5de0b34b6c297374a746f39622eb6394f2b6bd8c67e9c50950f3368d0
+W233	freaks179	04.29.2005	2005-04-29	http://www.maydaymystery.org/mayday/texts/freaks179.html	1346	d32e82058af7908c09c0554749cd4cb76a17dec84cc6d6e00a0dc275ba95e7dd
+W234	freaks180	5.14.2005	2005-05-14	http://www.maydaymystery.org/mayday/texts/freaks180.html	1576	a75eef5ed2a1662aa0860d3ccb8feb4b2eb0051e3b00388ff34f4807a1c33a2d
+W235	delivery05242005	05.24.2005		http://www.maydaymystery.org/mayday/texts/delivery05242005.html	5774	79e8a63fdb4f56ce23884d36ef1235631d4a9a23ade708fffb208fe889588eca
+W236	freaks181	6.17.2005	2005-06-17	http://www.maydaymystery.org/mayday/texts/freaks181.html	1348	c79dcf355e37f359a1a4181f89519ae53bb02c48fee797a9f957ef1464acd5ff
+W237	delivery06212005	6.21.2005		http://www.maydaymystery.org/mayday/texts/delivery06212005.html	4307	f12b31dd8029b7a16921380e88cf189a6bc6b16214bb728a377ad0ae91c9eeeb
+W238	delivery07202005	7.20.2005		http://www.maydaymystery.org/mayday/texts/delivery07202005.html	3156	efb1af5fbdb459396b123bec548ab3b3712bae63790e6b2cd9ba71ab242adaf8
+W239	delivery08012005	8.1.2005		http://www.maydaymystery.org/mayday/texts/delivery08012005.html	7321	0486c2568771086c09168ac944310c12bf03fbe8e63e1efdf4cdbb9b9b48c5ce
+W240	unknown08122005	8.12.2005	2005-08-12	http://www.maydaymystery.org/mayday/texts/unknown08122005.html	1717	320721156d52d481a4bae1c75384e8dd01aa4ac5f0942887bacf954a3385df9c
+W241	freaks182	9.20.2005	2005-09-20	http://www.maydaymystery.org/mayday/texts/freaks182.html	972	77a231c1874d8675bcf3c2ff41efcc12f871e77b709f3512cde015fcfff0f2fa
+W242	delivery09062005	9.6.2005		http://www.maydaymystery.org/mayday/texts/delivery09062005.html	8624	46892d4464018fab2b45aeb5f041c8190931cff1b976cded65a1319c42b48399
+W243	email10042005	10.4.2005	2005-10-04	http://www.maydaymystery.org/mayday/texts/email10042005.html	1015	6444ad335feaa1e5fd929f9abc09b590dbaa2a58e415c3cb83794833825784bd
+W244	freaks183	10.31.2005	2005-10-31	http://www.maydaymystery.org/mayday/texts/freaks183.html	2291	cf07e8bfdc1eb678143bbf715e0a4eb3e79d6ff792d0538fd677d9a9cb430f91
+W245	freaks184	11.10.2005	2005-11-10	http://www.maydaymystery.org/mayday/texts/freaks184.html	1834	be453fcfa10d4e7c214ec8b88dc05bad9d6d9173b8fbec9a86ac4471c042f5d9
+W246	freaks185	12.07.2005	2005-12-06	http://www.maydaymystery.org/mayday/texts/freaks185.html	1532	5e61cf72c4f50b5a4a343d1a73eb64eea14d03169758c4e6b7dfb4566230eab0
+W247	letter12102005	12.10.2005 01.27.2006		http://www.maydaymystery.org/mayday/texts/letter12102005.html	8904	93e681de437e9dd789b25df4506dec8e8c9652de71b8f90c9836f54a78ba0fb0
+W248	freaks186	01.27.2006	2006-01-27	http://www.maydaymystery.org/mayday/texts/freaks186.html	1380	f6cb0bc8a4cd37b7072cb8be78c16fea9d347690a7258d1c6822df6069de8fef
+W249	letter02032006	2.03.2006		http://www.maydaymystery.org/mayday/texts/letter02032006.html	936	ac7144720bc74e3e340589d45709bda60d1075c141a975c653c3153ed46b44e2
+W250	letter03222006	3.22.2006		http://www.maydaymystery.org/mayday/texts/letter03222006.html	6020	49181b5b08b5958f7d12b16e9ec087eebfce8deaf6a8a39daed0274a14630521
+W251	freaks187	3.24.2006	2006-03-24	http://www.maydaymystery.org/mayday/texts/freaks187.html	1755	6a5011719466ddaf7d125c0ccdb018245a9a74e8ada95593831caff45232c04b
+W252	freaks188	4.14.2006	2006-04-14	http://www.maydaymystery.org/mayday/texts/freaks188.html	2566	3fd7b9c590d8305fe5cc04d826ea148bf8a2407b86f2bbc85ce06f5f7f684781
+W253	letter05042006	5.04.2006		http://www.maydaymystery.org/mayday/texts/letter05042006.html	3982	36608ee47a66d82205803ecfcb3f36c0c5aea51ec5723db693865e37f8281c49
+W254	llama05252006	5.25.2006		http://www.maydaymystery.org/mayday/texts/llama05252006.html	287	5a51f1c9bd45408165356dc95d63c9a826dfe26d74b944aee9c8ac95b4cadd62
+W255	freaks189	6.03.2006	2006-06-03	http://www.maydaymystery.org/mayday/texts/freaks189.html	1606	5ebe97bd8f8d0eda1f13648b1b565bac2401d56938e82b0a1f7632f6045e692e
+W256	freaks190	6.18.2006	2006-06-16	http://www.maydaymystery.org/mayday/texts/freaks190.html	1809	2b86b1b5f6bcdbe7468267b9c1c36b2162112b62084b88605b72f9ec531f647a
+W257	delivery08292006	6.18.2006		http://www.maydaymystery.org/mayday/texts/delivery08292006.html	3434	5edc5beeb6761a7053ea8b988e3a26ee8a646e958d89d4c7545c9a65b362d183
+W258	laffoley	9.12.2006		http://www.maydaymystery.org/mayday/texts/laffoley.html	876	25d372ec7a25d48228e06c8689123fd4e7d80f1f84c5a61e46e9fdb280edb605
+W259	10262006augustspies	10.26.2006		http://www.maydaymystery.org/mayday/texts/10262006augustspies.html	9386	96f737bc1d136989efa54d8a05660562702e95733a2e38350da0da125fcde6f4
+W260	freaks191	12.23.2006	2006-12-23	http://www.maydaymystery.org/mayday/texts/freaks191.html	2240	0a4fc66d0ec497aa0e7ec6be38b442a776fe0f9435a3c8726cd0534940ea32c5
+W261	delivery02062007	2.06.2007		http://www.maydaymystery.org/mayday/texts/delivery02062007.html	10113	2f572dca1a7ccaa86fad181709eef438b6eb3a4366877e5ad58b18c834122df0
+W262	delivery02102007	2.10.2007		http://www.maydaymystery.org/mayday/texts/delivery02102007.html	550	ef1937c3867714cec70cdb99ca37f56ddcbee075d2ecdebe85fe7a7539710880
+W263	email021502007	2.15.2007		http://www.maydaymystery.org/mayday/texts/email021502007.html	2039	c39d75f7ab019e0b7c8948a1b39c9c6345b91e5cfc53e5fd94860d0322dcde95
+W264	freaks192	02.27.2007	2007-02-27 2007-02-27	http://www.maydaymystery.org/mayday/texts/freaks192.html	1620	dbe9b0251fe0a5d483f126c7b48f54b6764f325055feed05caa88c96bd9f7a89
+W265	letter03212007	3.21.2007		http://www.maydaymystery.org/mayday/texts/letter03212007.html	3371	bd56a45de94a207ef78971b3f5edb25b3a98ca27e2d3c0dc5087377b483ec719
+W266	freaks193	03.30.2007		http://www.maydaymystery.org/mayday/texts/freaks193.html	1918	3af026b8b8d746d9b2c88ac56c9b6ebd15a8df8fa718cc5fc44bb88b9828a7b0
+W267	letters04032007	04.03.2007		http://www.maydaymystery.org/mayday/texts/letters04032007.html	7508	530fd0b9afb61e6ddee115f0c70138e539a75381ec4b7aed07c28251f29f396e
+W268	email04062007	04.06.2007		http://www.maydaymystery.org/mayday/texts/email04062007.html	893	e8ee130c1b4205f6a9ea0834e29884db7288b32f5d258f38144e426ac212b24b
+W269	freaks194	05.01.2007	2007-05-01	http://www.maydaymystery.org/mayday/texts/freaks194.html	2337	78c40dc2624980af613d8a6879203100530793e80e7dc1e4130a70d4adce7c5b
+W270	freaks195	07.25.2007		http://www.maydaymystery.org/mayday/texts/freaks195.html	1338	0fb8e66c29a2f749e94069e29f1bad00103f55f58140fa4f106e379d04675eb1
+W271	delivery07272007	07.27.2007		http://www.maydaymystery.org/mayday/texts/delivery07272007.html	14380	1ed95c8e3f4acd1c2739a4f8d2cbb732476665b1d86d9b5e251c40cb595a7ccc
+W272	delivery08202007	08.15.2007		http://www.maydaymystery.org/mayday/texts/delivery08202007.html	2173	9701492bbb824451f0ab7af256b68a9db4f1c64cd40239991ed6c44d8f9b3a1e
+W273	delivery08152007	08.27.2007		http://www.maydaymystery.org/mayday/texts/delivery08152007.html	1411	2ef0823c7c54d8fc040c94a7c5597299e2e794e75bf996e901971e2e1fe8698a
+W274	freaks196	08.15.2007	2007-08-17	http://www.maydaymystery.org/mayday/texts/freaks196.html	1212	6db6edc85dde98bb0bd16115e977b87751b955b4afaab4b4337497c9b4a1aa03
+W275	freaks197	09.05.2007		http://www.maydaymystery.org/mayday/texts/freaks197.html	383	5d59154885113b9bef6faa5c7a06f5387d19ee8eb68c712bb0414525465e647b
+W276	freaks198	10.25.2007	2007-10-25	http://www.maydaymystery.org/mayday/texts/freaks198.html	1542	b5b625e70acb0a4d58d1b4e67182cd536a8f09f770600b7766550dfaf81031e5
+W277	delivery10152007	11.01.2007		http://www.maydaymystery.org/mayday/texts/delivery10152007.html	2375	bae6d636ce2e3be01e4116b691d8b23705426367d6d9bcd506b697d47a7c9acb
+W278	brennan11282007	11.28.2007		http://www.maydaymystery.org/mayday/texts/brennan11282007.html	17930	fd2c8998c056a635bcec2b3723a1737c25657feee8cb7f11f74efebe8dd82796
+W279	freaks199	12.06.2007	2007-12-06	http://www.maydaymystery.org/mayday/texts/freaks199.html	836	9008eae947dd04dce1bde18cb1c832fae7b77bdc1a6656817c05e544246f3e14
+W280	dan12092007	12.09.2007		http://www.maydaymystery.org/mayday/texts/dan12092007.html	980	b53158dcfbd87a3027b91d3dcda838b3f4a7bc1fb851560aea4e43b0472ef118
+W281	delivery12152007	12.15.2007		http://www.maydaymystery.org/mayday/texts/delivery12152007.html	3982	69bdda24eaee7213d6af45cf95d4d436c9d61c5069d5ff11dbcaeca4ac9de905
+W282	andy12182007	12.18.2007	2007-12-18	http://www.maydaymystery.org/mayday/texts/andy12182007.html	568	edec921b3704ccb7d2764f2de26e82df193d1e9c0edf5a536b122d0096fb994a
+W283	c12242007	12.24.2007		http://www.maydaymystery.org/mayday/texts/c12242007.html	2309	a97d187c7e0fff734cdaab9d70460bce626cbbd7d98a73b227c8f5c4c432b35f
+W284	mluther12292007	12.29.2007	2007-12-29	http://www.maydaymystery.org/mayday/texts/mluther12292007.html	2579	f7b948b0e69a6408882ffb4701b45a836bd2edd036a0c6f1756fc3c5d4cda488
+W285	freaks200	03.31.2008	2008-03-31	http://www.maydaymystery.org/mayday/texts/freaks200.html	911	ba189061d188fac7064ce03d39d102f379e311dc4f10da5caab59baa5de9b321
+W286	freaks201	04.24.2008	2008-04-20	http://www.maydaymystery.org/mayday/texts/freaks201.html	972	01e8e3cd97220a916475d537c0518aebe5b248c962c85331a53e59df955936d7
+W287	delivery05162008	05.16.2008		http://www.maydaymystery.org/mayday/texts/delivery05162008.html	8995	409cd77cbcac888172d64af73aecf00790ccdde914d58c687374cce45d3aedef
+W288	freaks202	05.14.2008	2008-05-14	http://www.maydaymystery.org/mayday/texts/freaks202.html	654	671836c6d2e580d91b3b7562a71fd148d591439eb7eb803a353ec1142db056d3
+W289	freaks203	05.22.2008	2008-05-22	http://www.maydaymystery.org/mayday/texts/freaks203.html	533	31125c20a6d6a057fe7ea6ab1ce3775d9ee73d8eec77c2ec43ba5a48b4faea50
+W290	email06222008	05.14.2008	2008-06-22	http://www.maydaymystery.org/mayday/texts/email06222008.html	12471	260e6e49a86c41746304662c52f470b08a3d28694596443583d38c5b39e1e61d
+W291	letter06252008	06.25.2008		http://www.maydaymystery.org/mayday/texts/letter06252008.html	4050	9b2ca966ed4a76d97a6f14003afd8797f05ef4f2a9b809f1264a67b3c2b77b36
+W292	freaks204	06.25.2008	2008-06-25	http://www.maydaymystery.org/mayday/texts/freaks204.html	3052	a7ffb38487eeefc12fdff42d763ef98ffce0e261da3cc2a3dea34bfe036b740d
+W293	comment06302008	06.30.2008		http://www.maydaymystery.org/mayday/texts/comment06302008.html	2722	85e3d80fd51a80aa2f0886698356ab2129013579dc99a312229965a943f34542
+W294	freaks205	07.30.2008	2008-07-30	http://www.maydaymystery.org/mayday/texts/freaks205.html	5525	198d5e88df4a81ad425c52c5f5af9ad4146cfa2f51f0a328eb61b876cb3ad0ac
+W295	freaks206	09.30.2008		http://www.maydaymystery.org/mayday/texts/freaks206.html	969	ee93347d9c560227d06cdcc9534dcb8a5b173ab009074e2400c3c3dd4f458c9e
+W296	delivery10032008	10.03.2008		http://www.maydaymystery.org/mayday/texts/delivery10032008.html	1830	ed26f20112d00130dc1643a0e0d4f6dceb18a3ea69c03e77b4c12fdda9511309
+W297	freaks10102008	10.10.2008		http://www.maydaymystery.org/mayday/texts/freaks10102008.html	638	8ef256a269e3da44c7e67f9e0cdeb875093a67639c0511d30d66a3abc97058fa
+W298	delivery10142008	10.14.2008		http://www.maydaymystery.org/mayday/texts/delivery10142008.html	4734	269e3f48298c9b0244b19d42ef96a5e47ccdedd5a01be359b78fa9e75254057e
+W299	freaks206point5	10.29.2008		http://www.maydaymystery.org/mayday/texts/freaks206point5.html	810	c4a8731cff62744137f3a54c3ff2432eb7533cc79095e51e015c5fe665dfc743
+W300	freaks207	10.31.2008		http://www.maydaymystery.org/mayday/texts/freaks207.html	1140	ba57b5a317c7bed31ccf2405c19547a92204c1e7fcdeb88b32461c0a663ca37c
+W301	letter11092008	11.09.2008		http://www.maydaymystery.org/mayday/texts/letter11092008.html	5415	56e6a81b58b582bc03614ad4518cb9e2ed282643bd8d4c4bd5c9c819ec985c07
+W302	freaksjenny11132008	11.13.2008		http://www.maydaymystery.org/mayday/texts/freaksjenny11132008.html	1597	db507b913af74434b733eec065a2cd5024c9656c9de909e12d9190620f831097
+W303	delivery11132008	11.13.2008		http://www.maydaymystery.org/mayday/texts/delivery11132008.html	3442	c6ef78a4524a8f4171e9c71cea806f28df9174d1bb00f810cf275927abce2443
+W304	freaks208	11.28.2008		http://www.maydaymystery.org/mayday/texts/freaks208.html	392	87e9239ae28c6f7f2a58b49dd05bb25d6617e60c335908063652eddb88b376d9
+W305	freaks209	12.24.2008		http://www.maydaymystery.org/mayday/texts/freaks209.html	279	a09e431c692569123994ae6e3e936d09a2385e75617ee1fce87353c3b9de20ad
+W306	letter01122009	01.12.2009		http://www.maydaymystery.org/mayday/texts/letter01122009.html	4058	21583efac2a6da2ea824aa4c8b147832d5ee1734c095aae7d5a5da5846078458
+W307	freaks210	01.23.2009		http://www.maydaymystery.org/mayday/texts/freaks210.html	735	d3384cf9a817f0ae2dda546a5af429236371b5a2ad8ca590c35437eab3a88aaa
+W308	freaks211	04.11.2009		http://www.maydaymystery.org/mayday/texts/freaks211.html	791	118b26fa1ca3947820138fae1c51baa81edd40a4248b0446bde50033444218e0
+W309	freaks212	04.23.2009	2009-04-23	http://www.maydaymystery.org/mayday/texts/freaks212.html	2577	7172ba6758e6fc6606f2905fc30efa7414d2aff097b2793859dc864839286e50
+W310	letter04222009	04.22.2009		http://www.maydaymystery.org/mayday/texts/letter04222009.html	2741	946365eec6873185a57e407f5f18ec1290f9292a12e9ac5260a896dd4d658959
+W311	delivery05192009	05.19.2009		http://www.maydaymystery.org/mayday/texts/delivery05192009.html	2616	90af35b0c9b1ce5854ffcaa9f3a0fd5399f8d778778f1f35a6870616f60a9bca
+W312	delivery05202009	05.20.2009		http://www.maydaymystery.org/mayday/texts/delivery05202009.html	4133	108be4c37095e0397b6749c5fe963b7b5f7d2104040e8d83663b60e612b9b661
+W313	freaks213	05.21.2009	2009-05-21	http://www.maydaymystery.org/mayday/texts/freaks213.html	2237	4b81541b90f9adfb9aadda8799c0d6579f0b7c0c737bfd231b16dcaffce95f5e
+W314	delivery06232009	06.23.2009		http://www.maydaymystery.org/mayday/texts/delivery06232009.html	2576	70b8fc65e4c89bb3a8850995a1e255bcfa29f9df07c982549bfa1781851cdb6f
+W315	delivery06252009	06.25.2009		http://www.maydaymystery.org/mayday/texts/delivery06252009.html	1658	61d480ebced94bf3201295d7d44d8150451f0575cfa3598f179c90c2ee4d677d
+W316	freaks214	06.25.2009	2009-06-25	http://www.maydaymystery.org/mayday/texts/freaks214.html	2000	723d60d755c561364bf96dc26f6e271071976483840fe9278f6fe82efda70eea
+W317	freaks215	07.24.2009	2009-07-24	http://www.maydaymystery.org/mayday/texts/freaks215.html	2284	0a927279ef0c5158d820f9db126d9467d90fd3b64e738671778f0f6e8d5e818b
+W318	freaks216	08.20.2009	2009-08-20	http://www.maydaymystery.org/mayday/texts/freaks216.html	1714	c770c96f11e065c800b70833016d75565311447f6f7f819e65036adaad2516d5
+W319	freaks217	08.20.2009	2009-08-20	http://www.maydaymystery.org/mayday/texts/freaks217.html	2020	9427795268d34681a6bed1e72c63b9b7f8531afc5de760edfb514197dc8a98bb
+W320	delivery08232009	08.23.2009		http://www.maydaymystery.org/mayday/texts/delivery08232009.html	4008	96e0dec9d7d8711ba21a8a15ad519a263e408bb98249e74494127de7fc1bc2a2
+W321	delivery08242009	08.24.2009		http://www.maydaymystery.org/mayday/texts/delivery08242009.html	4739	b88f664a24cf82372fdf11a0214063f37f2f7175dabc50d0907b6f425f2e5c66
+W322	freaks218	08.29.2009	2009-08-29	http://www.maydaymystery.org/mayday/texts/freaks218.html	1764	b789016a4dc60b3a5b06665dc854c1945bdf304eaf4da84e70e0ba536e783a87
+W323	freaks219	08.29.2009	2009-08-29	http://www.maydaymystery.org/mayday/texts/freaks219.html	1800	c61f647e5ea5da57d3443ae1fb56724302a64a72fe776859d93a5c0c51d10921
+W324	freaks220	08.29.2009	2009-08-29	http://www.maydaymystery.org/mayday/texts/freaks220.html	1462	ef12a9b008e35be0c174a26797ead266238c7995971caa8dea2a8a66ed69a34e
+W325	freaks221	08.29.2009	2009-08-29	http://www.maydaymystery.org/mayday/texts/freaks221.html	1676	4e0c43c9e8e229d83aa2d8e5826e8868b17e92c8545c6ccd07827c95c82e705c
+W326	freaks222	08.29.2009	2009-08-29	http://www.maydaymystery.org/mayday/texts/freaks222.html	2432	92d04393d800026e191441667f0643763e26132c6718aa26766a971b47cb61a3
+W327	delivery09022009	09.02.2009		http://www.maydaymystery.org/mayday/texts/delivery09022009.html	2543	07ed389ec8a2aa092c43e61f880e8acebeb6b94f36b513177320f5177161d70f
+W328	freaks223	09.24.2009	2009-09-24	http://www.maydaymystery.org/mayday/texts/freaks223.html	1948	a8e13dd499b7c6287dccf3729f70cff07c41f9f3eff310f98773b7ca952a79ab
+W329	delivery10012009	10.01.2009		http://www.maydaymystery.org/mayday/texts/delivery10012009.html	16177	b6f3b8c85f7c0731bf50d1c4c155186997cf0ef3d0e08eaf67778e7b5847e085
+W330	delivery10022009	10.02.2009		http://www.maydaymystery.org/mayday/texts/delivery10022009.html	1248	4b81b3e70d05b3146980dbcb10491cd4b272ae2d891efba7cb20620432d8f007
+W331	freaks224	01.08.2010	2010-01-08	http://www.maydaymystery.org/mayday/texts/freaks224.html	2463	4704c0a65bc1f2cee63b3360e4f26be0589b054cac952b1fbf02be9ede7ad5bf
+W332	freaks225	01.08.2010	2010-01-08	http://www.maydaymystery.org/mayday/texts/freaks225.html	1943	bf29f027851eaf1bf85b3e136e7d5c762bea2e9a4f3d8ec5e1d9bad8e72edbc1
+W333	freaks226	03.27.2010		http://www.maydaymystery.org/mayday/texts/freaks226.html	408	4e6615d26d463ed7ae2ec9b7ea51ee2285e4828c5cc13da5df60183c4843f4b8
+W334	freaks227	07.19.2010	2010-06-19	http://www.maydaymystery.org/mayday/texts/freaks227.html	2778	21aeb3d373f15d2e2bb1f4160622af318ed253d1149ea3058a073eb65ee62860
+W335	freaks228	07.19.2010	2010-06-25	http://www.maydaymystery.org/mayday/texts/freaks228.html	1908	cb310ca58023a441491d03193302ba04a530ae29aecf8acb2c6c41a5ff7d193a
+W336	freaks229	11.30.2010	2010-11-30	http://www.maydaymystery.org/mayday/texts/freaks229.html	2171	57fedd7fe03a88167cf2fa05aa1372a510fcbb4340a34c2b021c01caafd5320a
+W337	freaks230	12.08.2010	2010-12-08	http://www.maydaymystery.org/mayday/texts/freaks230.html	2699	ddbb26f239c0342f357e835100eead401fd073d887152bf674b8451a2ca12045
+W338	delivery12092010	12.09.2010		http://www.maydaymystery.org/mayday/texts/delivery12092010.html	1560	b7a94695db7ba7a2e6b5f2bbf9fbd0afcad784b7fd6c869030bcc19204408757
+W339	freaks231	01.06.2011	2011-01-06	http://www.maydaymystery.org/mayday/texts/freaks231.html	3507	c4271921a71d20b04e72ab7a539aca8887f0fa5359913c268a6f9c3d4a430af4
+W340	delivery02082011	02.08.2011		http://www.maydaymystery.org/mayday/texts/delivery02082011.html	2631	c0a0daf99561a40de90d1ae0aaf2e8e292ecfb49f1608c2d8f09e49c514cb8c0
+W341	delivery02152011	02.15.2011		http://www.maydaymystery.org/mayday/texts/delivery02152011.html	2204	be24a4d487cac5ac6421dba95cf5b14c2dffb8e4560c16a9b775d3199295d9f0
+W342	email03192011	03.19.2011	2011-03-19	http://www.maydaymystery.org/mayday/texts/email03192011.html	1966	f9bb0a41966ceee66ded21d9fbc36d95ab2351dd4d422db78b314daad7f37b1b
+W343	delivery03212011	03.21.2011		http://www.maydaymystery.org/mayday/texts/delivery03212011.html	1077	d8fd6d62793141c1406a85d4e7b172b8339407b919eeafe1d9b96ee676c2e6ac
+W344	delivery04012011	04.01.2011		http://www.maydaymystery.org/mayday/texts/delivery04012011.html	1329	fa0d47a03332a25da17005262dd6b14f55eb0a35f63ddcbbe9f3bd1b6eb5dd16
+W345	unrelated05132011	05.13.2011		http://www.maydaymystery.org/mayday/texts/unrelated05132011.html	1446	7b6cf256daa37f29199d78facb97d666597e3acba63d9ea9c8e6a5869353bd02
+W346	wtf06172011	06.17.2011		http://www.maydaymystery.org/mayday/texts/wtf06172011.html	257	9363d303ff560cda00917b7fe0eb4bddfa5952607a0623d40fd9e7bef1c18a70
+W347	letter06162011	06.16.2011		http://www.maydaymystery.org/mayday/texts/letter06162011.html	1508	3ae00626ecb545c539e20b661692a71b13cd2e4eb7e5c5cdde1d005243706e44
+W348	letter06202011	06.20.2011		http://www.maydaymystery.org/mayday/texts/letter06202011.html	1977	f612d45a04e3159fedc955d75e1064bb4b88f03e1aa47fe01118fab5068abaea
+W349	letter06212011	06.21.2011		http://www.maydaymystery.org/mayday/texts/letter06212011.html	1227	afafe33de0863caec6324584f66c442934f1218e494ff8022d4ccb8fe0501462
+W350	letter06222011	06.22.2011		http://www.maydaymystery.org/mayday/texts/letter06222011.html	2625	b80c1f940d722899479489581e69735090c05738451b209d9008e5f7cd07b0e1
+W351	carlos_letters_07052011	07.05.2011		http://www.maydaymystery.org/mayday/texts/carlos_letters_07052011.html	2364	7073c76cb7102f2b738b7bdb36c0daaa200532df48d87344aaf35f66963925ec
+W352	11-dec12	12.12.2011		http://www.maydaymystery.org/mayday/texts/11-dec12.html	117	3366427a15d59e59ce7cb4c3f6e69e91bb0617da1c018afc9bdff8483a96591e
+W353	delivery12192011	12.19.2011		http://www.maydaymystery.org/mayday/texts/delivery12192011.html	1660	fc27c132438edc979558af4d24ed98760e5706cda80e519a88271b6d8a8f3a38
+W354	letter04232012	04.23.2012		http://www.maydaymystery.org/mayday/texts/letter04232012.html	1881	d19601a7642b4e172c04f035c24ecd8627002f80a0e83aebafac2d98602f565a
+W355	letter04242012	04.24.2012		http://www.maydaymystery.org/mayday/texts/letter04242012.html	1224	c2d7dd587927001414b5e3e36e3b441f61ab8aa4811d2281a90955fb83c0e392
+W356	letter09112012	09.11.2012		http://www.maydaymystery.org/mayday/texts/letter09112012.html	1828	2938c5bccf63612c34cb07815bb7393f9f94262d72c47fafc5789f349398f0a0
+W357	email10162012	10.16.2012	2012-10-16	http://www.maydaymystery.org/mayday/texts/email10162012.html	2047	7001844c37cfb982fc528999c206d4990f058d99c143fffbff1409ff398027b8
+W358	letter10162012	10.16.2012		http://www.maydaymystery.org/mayday/texts/letter10162012.html	2425	413545083d8de0673619b2b355a4aad5f6011d41f3e0af94893ec14c6c3aa34d
+W359	email12022012	12.02.2012	2012-12-02	http://www.maydaymystery.org/mayday/texts/email12022012.html	2707	7a576370190d748b8b6fd7a949352130ad043e352b844c80336a8c694fa6d56c
+W360	email01172013	01.17.2013		http://www.maydaymystery.org/mayday/texts/email01172013.html	324	050d393ad672daacb0e19c7c7ab0d6a948c5a7968e745ae291a6c7608da720cf
+W361	letter01182013	01.18.2013		http://www.maydaymystery.org/mayday/texts/letter01182013.html	1327	c2613c90e457cdfe9921173486c0888ed7ed7b3468c51f966ec0723a59c753e7
+W362	email01262013	01.26.2013		http://www.maydaymystery.org/mayday/texts/email01262013.html	573	4f991b0acf0f9c86dc47d2f49bea7f11ff3333c3689ea923b2a7605e3080acd0
+W363	email04302013	04.30.2013		http://www.maydaymystery.org/mayday/texts/email04302013.html	477	82fcd416c0df9b364bce54477e54a2cfe45f582d09c76c42f824206fad555847
+W364	email05072013	05.07.2013		http://www.maydaymystery.org/mayday/texts/email05072013.html	217	290dff9bfe122f39b855dd5ecec248b76edc9f098e9cca0e977c435c2b369f6a
+W365	email06182013	06.18.2013		http://www.maydaymystery.org/mayday/texts/email06182013.html	711	7673d842e4050e8b2c4d77307d7d196a020afa8543e096ebec014d8fc93a7e54
+W366	freaks232	09.09.2013		http://www.maydaymystery.org/mayday/texts/freaks232.html	1080	4b76c7fbc50103f8137ff664ce14a9ef93750309f728d0d2645fabc7350dbe7f
+W367	freaks233	09.18.2013		http://www.maydaymystery.org/mayday/texts/freaks233.html	581	2fcc47a591a4b1a2f06dd73cfc0d3671cd11b3345e1bb15a6041b2c41214ac6c
+W368	letter09102013	09.30.2013		http://www.maydaymystery.org/mayday/texts/letter09102013.html	4391	e61ab48faa1325b46a679dba7829d26994651842533929d3eff57ff1b01159a2
+W369	freaks234	11.21.2013		http://www.maydaymystery.org/mayday/texts/freaks234.html	751	0cc29e9ab29fed2b2dea50a5c8d2446f85c01ddecff03ffc7f7234046a866c05
+W370	freaks02072014	02.07.2014		http://www.maydaymystery.org/mayday/texts/freaks02072014.html	1144	c00daf1b26fa5023772b26121bbb715f3e260c4b173299b275b91be2e153c6c8
+W371	freaks235	04.30.2014		http://www.maydaymystery.org/mayday/texts/freaks235.html	568	88152e6ee24c3132c5f9c0377a0f7b727e354d326421d0afc1f07e7ea101d1b8
+W372	freaks06242014	06.24.2014		http://www.maydaymystery.org/mayday/texts/freaks06242014.html	291	e207f9227eed1c428f8852bf759939baa8d757b916c1edca9e7dc5e22462826f
+W373	letters06272014	06.27.2014		http://www.maydaymystery.org/mayday/texts/letters06272014.html	4243	99d89e9aaea3fd13cb00411098f5f09b15d7186821b8ff06613b24399417b991
+W374	freaks09102014	09.10.2014		http://www.maydaymystery.org/mayday/texts/freaks09102014.html	937	5b4baf9119814752ae1a50dd20d7c073dbd65a89d65696738ea24f032be334f2
+W375	freaks09172014	09.17.2014		http://www.maydaymystery.org/mayday/texts/freaks09172014.html	464	d830c16cdd5cf67936bad1525e49a9ef717988692ad0118d50e89db85318fca8
+W376	freaks11132014	11.13.2014		http://www.maydaymystery.org/mayday/texts/freaks11132014.html	598	8b4dd980a953f73bf6411d6680c3ac8d295eb194480874a7f65bddd642c4342c
+W377	freaks02112015	02.11.2015		http://www.maydaymystery.org/mayday/texts/freaks02112015.html	719	a2eb92fa4d7315ca2d9ebb817a71932c245063b80ed5afa51ff1db0adb1b71d3
+W378	freaks04302015	11.13.2014		http://www.maydaymystery.org/mayday/texts/freaks04302015.html	658	89730bb23e00aaab364dea3c0a8a3c5247d57a648e2bbe08881bb2233637d51c
+W379	freaks05012015	02.11.2015		http://www.maydaymystery.org/mayday/texts/freaks05012015.html	411	2da53e858462fa3352d2f1ba9b1cdfba8572e86da2904ed84dd1071cc3aef4b6
+W380	freaks11192015	11.19.2015		http://www.maydaymystery.org/mayday/texts/freaks11192015.html	819	623d7ea249d8de5a1f71a9175b9ac4543e6027266e9f6536b13d43f6932edecd
+W381	freaks03152016	03.15.2016		http://www.maydaymystery.org/mayday/texts/freaks03152016.html	691	d8d2a6b749d2aaf946ecdc9fb3b25174b422c834a0ee952f14778a1d9416425b
+W382	freaks06222016	06.22.2016		http://www.maydaymystery.org/mayday/texts/freaks06222016.html	532	8e0be7f193b1def026fc5e3aebf720fa8a051aa205671338c3d2c5aa2cdcdf4e
+W383	letter07222016	07.22.2016		http://www.maydaymystery.org/mayday/texts/letter07222016.html	4371	3cb458869b16ca69f184ea5695cff2fbc561a4840add1ab5615937f628493c4b
+W384	letter09212016	09.28.2016		http://www.maydaymystery.org/mayday/texts/letter09212016.html	2329	b839302149e9ef26c457970b1173bedea7ab646d7e4c05471b88d717725334b9
+W385	freaks01272018	05.01.2017		http://www.maydaymystery.org/mayday/texts/freaks01272018.html	1321	216ea784b653b7478f23de53f766a5437b9be64cf959edbd8c1a6b391819360f
+W386	07052022Dmitry	07.05.2022		http://www.maydaymystery.org/mayday/texts/07052022Dmitry.html	4106	fc393c2b162ca5cba5673aacd23e9b6dd74b326e6be27ac25970e84d413ed44d
+W387	00-dec6georgian		2000-12-13	http://www.maydaymystery.org/mayday/texts/00-dec6georgian.txt	748	6da4a65fcde363452c405d6d9922c3a62633b26e527069b51a00056036733d6f
+W388	letter299			http://www.maydaymystery.org/mayday/texts/letter299.html	1434	3addf4b9000106a2911f8e2f80c755ea04c6778f9d979ff16c7d33e176fdbe02
+W389	letter399			http://www.maydaymystery.org/mayday/texts/letter399.html	3197	289f48d4d2f43b370b9653afa547c053ca96d93e92bd64325bd73bfd959311c5
+W390	pcard			http://www.maydaymystery.org/mayday/texts/pcard.html	1027	1c588ac2c97e28ac109149acc9cabf909e7baffd1ea20bc709db07e46332f957
+W391	wedding_in_cana			http://www.maydaymystery.org/mayday/texts/wedding_in_cana.html	4366	f17b9866bb5d3677816d7349187427da9694989152216457a1b77f366153b6a3
+W392	HanceSchroedingerhadaCat			http://www.maydaymystery.org/mayday/texts/HanceSchroedingerhadaCat.htm	11920	9fd98848a4ee0747e4e7c008b599b51a59a4aeb6a82a84c202c567486d355601
+W393	meeting		2000-01-18	http://www.maydaymystery.org/mayday/meeting.html	4060	0abcc2689d157d0c85671aed38284bfbf7cdaf13fe85a0fe53419aea2cb7cb2d
+W394	HanceHowtodothemeeting			http://www.maydaymystery.org/mayday/texts/HanceHowtodothemeeting.wpd	7037	b15ad9836f63db3bbfae5bcf9feff6a0f9168837d9acd6206f3da2357d412df6
+W395	presidio			http://www.maydaymystery.org/mayday/texts/presidio	14981	a3095b561337ba53e55849acfce57969f4a17ade7cf55844138fbc16bd426d08
+W396	julsemail05162003	05.16.03		http://www.maydaymystery.org/mayday/offsite/julsemail05162003.html	1320	971b905c456af65ee73933bc6a7d6f34f65e690c34c79a66bd1e24564f7b7af1
+W397	mystery			http://www.maydaymystery.org/mayday/mystery.html	4510	e8e53159a7a5b79ef1f4af3d5b17268f9e60f55ce1a823df8b8afa83ca74d4c0
+W398	promos			http://www.maydaymystery.org/mayday/promos.html	1521	531f119c2d4370633b3833038fd7790f3fa570737aab4691dd5ee1db06661245
+W399	freaks64		2000-01-30	http://www.maydaymystery.org/mayday/texts/freaks64.html	1699	66be5ad14513c257666f917362a99fb2335521e4929d428262a2dced346bce87
+W400	freaks65		2000-01-30	http://www.maydaymystery.org/mayday/texts/freaks65.html	832	08ed52f4fd86b70f7b6a4867f53da0b5f4a7ecc0837c9835318b5dea5ab78a72
+W401	freaks66		2000-01-31	http://www.maydaymystery.org/mayday/texts/freaks66.html	1189	83d68a744def21ff17d4e2486ec58c668aa12beca5f3e3c20b9228ece465b5a7
+W402	freaks67		2000-02-01	http://www.maydaymystery.org/mayday/texts/freaks67.html	644	8c577b472e425fd3eecb2fc2ecef82f44faae2b30a38fa0a78b487fd1b4306ab
+W403	freaks68		2000-02-06	http://www.maydaymystery.org/mayday/texts/freaks68.html	716	3bba106c84fe1cae946a156077a35682cdce021e5e615d87b6c934e410674e03
+W404	freaks69		2000-02-06	http://www.maydaymystery.org/mayday/texts/freaks69.html	859	a1b6c18c83e627b9e6c555c85fefa1a7cd7d3a8ae40a0af4f49a6dbe3da58b83
+W405	freaks70		2000-02-06	http://www.maydaymystery.org/mayday/texts/freaks70.html	867	e91e32348197239f0f8cb70753b21c464e89c9f568d27fc5804b3a102797a8d9
+W406	freaks71		2000-02-13 2000-02-15	http://www.maydaymystery.org/mayday/texts/freaks71.html	1468	bfcd5331c0cf9d7b4699c40241e5b928bf37e0d3047ccebd03d4da59c3a69d6e
+W407	freaks72		2000-02-16	http://www.maydaymystery.org/mayday/texts/freaks72.html	1196	64bb84fe35e0fbde79334aede34bedd5561cacb53a0864d6e54ab05f86607d2a
+W408	freaks89		2000-03-24	http://www.maydaymystery.org/mayday/texts/freaks89.html	951	0b686834c751edf4e0baa60fa7f2ca351fc226c01a6efa973277227a5f73c111
+W409	freaks176		2005-02-08	http://www.maydaymystery.org/mayday/texts/freaks176.html	1660	9245754bcab7fa6c2d2a580f860235bdd693457f6fef501a9cfae563e5d80a12
+W410	history			http://www.maydaymystery.org/mayday/history.html	2959	7d695852c5a3fb1a882b8f49c83f35afe9cd0cb4249acdcb915db20b62e516ed
+W411	update			http://www.maydaymystery.org/mayday/update.html	7528	779477dab8473bc5c21df9fc2bf2b3596ed49a78fcfe257fd86c3989487764f3
+W412	maps			http://www.maydaymystery.org/mayday/texts/maps.html	4583	e4318666fd6200279f953c9e2a85d9ce9b06c89e14616bbc0ef0481ded16b035
+W413	site			http://www.maydaymystery.org/mayday/site.html	1267	dcdc098f94187036d0177f39d03b0ee9ccf38e519825e727020c60b2af1e1a57
+W414	webmaster			http://www.maydaymystery.org/mayday/webmaster.html	1107	1dbe46389b19f3f919dddb2ee6bafc051ce5953e95556ac917b81b8a066d9084
+W415	lexicon-index			http://www.maydaymystery.org/mayday/lexicon/index.html	12842	6c8b28e42952e2c94bfacf6cd9a76428ab6daec82f0aaba60ad99b922faf2ce5
+W416	letter299-2			http://www.maydaymystery.org/mayday/texts/letter299-2.html	201	ae402674be5a8cb6918e0d5f56c86e947c305915990900052aa99ba616f0e541
+W417	letter050101			http://www.maydaymystery.org/mayday/texts/letter050101.html	3215	9bf3a494fba174fc369891ea666195508e58a4e23ab6bd0e9b7fb683bf71e175
+W418	delivery06152006			http://www.maydaymystery.org/mayday/texts/delivery06152006.html	13108	ba10fe0b087c0dc8e9c06f8a2b4408ed3cfc8ebb2f8160daa8c7004d58b75ff7
+W419	deliveryjessica08152006			http://www.maydaymystery.org/mayday/texts/deliveryjessica08152006.html	5231	a9c8fc8f2671482c415a506a6500d4961d3f00d92488d5d749415fa0e4119385
+W420	030700letter1			http://www.maydaymystery.org/mayday/offsite/letter030700/030700letter1.jpg	166276	da74ff540bc6618dde73e82520e0691b939b81b24581b0b3950ff924ffda5c41
+W421	030700letter2			http://www.maydaymystery.org/mayday/offsite/letter030700/030700letter2.jpg	43199	b6c58e0207b5f02819cae70b11aa1b71e7b77a5aaef630dfe4e9888380156629
+W422	MDM_message_11202022	11.20.2022		http://www.maydaymystery.org/mayday/offsite/letter11202022/MDM_message_11202022.JPG	85354	cad85be3ccf2330995b32a81b69f67937e8f21d961180d468ccef23163633350
+W423	mayday_random_submission_05302019	05.30.2019		http://www.maydaymystery.org/mayday/offsite/mayday_random_submission_05302019.JPG	104242	bee64f671cb783fce636b3808f54d903218e638931a6076dab55a8cb451f2bf3
+W424	smiley_in_dublin_07152007	07.15.2007		http://www.maydaymystery.org/mayday/offsite/smiley_in_dublin_07152007.jpg	181831	38810ed3af6266ae5b4d1c4a82cdf26bd3c2e88a81d25684f0b2032a3e7082e4
+W425	read			http://www.maydaymystery.org/mayday/offsite/deliveryjessica08152006/contents/100/read.txt	281	9976a5a2a3e6ac888589e7f2b5f65479e937d8f7e95bfd3d99359334ac1c90f7
+W426	01_may1_O			http://www.maydaymystery.org/mayday/texts/01_may1_O.TXT	8532	10068a7af3334c99913f32476fb68a3a170c89be1e2b08269c0fbc5f3021d257
+W427	030700envelope			http://www.maydaymystery.org/mayday/offsite/letter030700/030700envelope.jpg	125066	8935cf8d10c455bec0485030af22902466b407e6fe53ea09ba1e21c2dde33c18

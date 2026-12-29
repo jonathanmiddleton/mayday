@@ -11,6 +11,8 @@
 
 Every main notice has at least one previously identified component. Some later notices repeat known material without receiving comments of their own. These are counts of **answers as they apply to individual notices**. Neither the set of unique discoveries nor the number of complete advertisements solved can be inferred from this total. The [calendar](../chapters/calendar.md) explains the dates and the two nonstandard records. Correspondence is being reviewed separately and is excluded from this table.
 
+For material beyond the publication index, see [the 427 correspondence and supporting sources](witnesses.md) and [the register of copies](witnesses.tsv). A W number identifies one of those files. These sources are outside the publication totals above.
+
 ## Find a question
 
 * [Choose a notice](index.md) to see the answers, earlier suggestions and checks for that date. Each question has its own section.
