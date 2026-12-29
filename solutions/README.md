@@ -1,15 +1,15 @@
 # Individual solutions
 
-246 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+250 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 43 | A public contributor already gave this answer. This file checks it. |
-| Extension | 104 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 72 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 105 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 28 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 74 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -92,6 +92,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1992-01-22 | [What are the two points marked on the January 1992 quotation?](1992/1992-01-22-same-line.md) | Verified | Correction |
 | 1992-05-01 | [What does the last sentence tell the bondholders to consult?](1992/1992-05-01-bond.md) | Verified | Extension |
 | 1992-05-01 | [From which direction does the diagram measure azimuth?](1992/1992-05-01-horizon.md) | Verified | No earlier match found |
 | 1992-05-01 | [Could that star sight come from any northern label on the page?](1992/1992-05-01-latitude.md) | Refuted | No earlier match found |
@@ -227,7 +228,10 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-06-16 | [What holiday heads the letter about Box 668?](2000/2000-06-16-pentecost.md) | Verified | Prior answer |
 | 2000-07-11 | [Which star is shown in the three graphs?](2000/2000-07-11-algol.md) | Verified | No earlier match found |
 | 2000-07-11 | [Did the July mailings coincide with Algol’s eclipses?](2000/2000-07-11-minima.md) | Conditional | No earlier match found |
+| 2000-07-11 | [Which version of Gödel’s ontological proof was mailed?](2000/2000-07-11-necessity.md) | Verified | Extension |
 | 2000-07-11 | [Which observatory, and who was standing in front of it?](2000/2000-07-11-rooftop.md) | Verified | No earlier match found |
+| 2000-07-14 | [Who wrote the blue paragraph on the return of light?](2000/2000-07-14-malament.md) | Verified | No earlier match found |
+| 2000-07-14 | [What do I, II, III and IV label on the billiard diagram?](2000/2000-07-14-rails.md) | Verified | No earlier match found |
 | 2000-09-02 | [Where did Euler live?](2000/2000-09-02-cities.md) | Verified | No earlier match found |
 | 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
 | 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
