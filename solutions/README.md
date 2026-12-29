@@ -1,13 +1,13 @@
 # Individual solutions
 
-297 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+300 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 130 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 133 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 35 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -293,6 +293,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
 | 2001-10-19 | [Why is Matthew numbered 59 in Jessica’s list?](2001/2001-10-19-book-order.md) | Verified | Extension |
 | 2001-10-19 | [How soon after the request was the Bible workbook created?](2001/2001-10-19-start-date.md) | Verified | No earlier match found |
+| 2001-10-31 | [What do Jessica’s two rows from Mark teach together?](2001/2001-10-31-baskets.md) | Interpretation | Extension |
 | 2001-10-31 | [Does the writer expect reason to solve the puzzle?](2001/2001-10-31-grace.md) | Verified | Prior answer |
 | 2001-10-31 | [Where does the new hint lead in Jessica’s Bible list?](2001/2001-10-31-parable.md) | Interpretation | Extension |
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
@@ -305,6 +306,8 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
 | 2002-10-03 | [Which photograph returned beside a hidden door in October 2002?](2002/2002-10-03-allen-keys.md) | Verified | Correction |
 | 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
+| 2002-12-04 | [Which later notice actually gives the verse about failing to understand the loaves?](2002/2002-12-04-gennesaret.md) | Verified | Extension |
+| 2002-12-04 | [Where did Jessica find Mark’s parable beside Dickinson’s poem?](2002/2002-12-04-hecht.md) | Verified | Extension |
 
 ## 2003
 

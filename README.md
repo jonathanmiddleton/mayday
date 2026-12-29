@@ -20,6 +20,8 @@ That explains the scene. To infer what the writers wanted from real readers, we 
 2. Another reader, Jessica, [did both sorts](chapters/workbooks.md). After a [second request](http://www.maydaymystery.org/mayday/texts/repub021401.html) she arranged 63 biblical references in the order of the books of the Bible.
 3. [The reply](http://www.maydaymystery.org/mayday/texts/freaks128.html) praises her work and points to two passages absent from her list. Both concern people who have eyes and ears yet fail to see or hear. The writer says reason can explain the puzzle. Only grace can bring the reader home.
 
+Try [the only two rows from Mark](chapters/gestalt.md). Read on in those chapters. The disciples recall both numbers Jesus asks for, twelve baskets and seven. He still asks why they don’t understand.
+
 The same letter expects the undertaking to outlive its correspondents. [A puzzle can have an answer even if the larger work has no last page.](chapters/game.md)
 
 ## What the puzzles establish

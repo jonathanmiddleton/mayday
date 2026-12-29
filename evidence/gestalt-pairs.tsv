@@ -1,0 +1,10 @@
+source	matched_verse	original_target	votes	sample
+Ps.76.10	Acts.12.10	Acts.12.3-Acts.12.19	3	list
+Jer.5.21	Matt.13.13	Matt.13.13-Matt.13.15	9	hint
+Dan.7.25	Rev.12.14	Rev.12.14	23	list
+Dan.12.7	Rev.12.14	Rev.12.14	11	list
+Matt.7.8	John.3.10	John.3.8-John.3.10	3	list
+Matt.13.13	Jer.5.21	Jer.5.21	13	hint
+Acts.12.10	Rev.3.7	Rev.3.7	2	list
+Rev.12.14	Dan.12.7	Dan.12.7	10	list
+Rev.12.14	Dan.7.25	Dan.7.25	9	list

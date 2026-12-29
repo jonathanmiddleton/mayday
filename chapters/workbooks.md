@@ -44,6 +44,8 @@ The reply separates three things that a search for a final solution might confla
 
 There is also a later check outside the archive. The reply recommends using a *Gestalt*, in a remark about women which the February note had already anticipated. In [a 2022 interview](https://www.deseret.com/magazine/2022/11/10/23404444/may-day-mystery-true-crime-arizona-campus-paper/) Hungerford says the reporter would have to experience the *Gestalt* personally and describes the aim as “total social/theological transformation”. Shared terminology and a consistent aim are relevant. They don't establish who composed either message or whether the experience occurred.
 
+There is [a second test in the only two rows from Mark](gestalt.md). The two chapters are recalled together in a single scene. The disciples can give the right counts and still come up short.
+
 ## An alternative exercise in the very same instruction
 
 The February letter also gives a mathematical route. It points to Heath's commentary on Euclid V.18. In [volume II, pp. 169–171](https://www.wilbourhall.org/pdfs/heath/2_euclid_heath_2nd_ed.pdf#page=175) read the three successive moves.

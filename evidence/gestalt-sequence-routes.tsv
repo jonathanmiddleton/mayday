@@ -1,0 +1,58 @@
+length	chapters	start	source_position	in_order	targets_on_sheet	first	second	third
+3	Gen.41 Exod.7 Exod.8	Exod.7.11	2	1	0	Gen.41.38-Gen.41.39 Gen.41.8	Exod.8.18-Exod.8.19	
+3	Gen.41 Exod.7 Exod.8	Exod.8.18	3	1	0	Gen.41.8	Exod.7.5	
+3	Matt.7 Matt.9 Matt.12	Matt.9.3	2	1	0	Matt.7.29	Matt.12.25	
+4	Matt.9 Matt.12 Matt.14 Mark.6	Matt.9.34	1	0	0	Matt.12.23-Matt.12.24	Mark.6.56 Mark.6.6	Matt.14.14
+3	Matt.14 Mark.6 Mark.8	Matt.14.1	1	1	1	Mark.6.14-Mark.6.29	Mark.8.28	
+3	Matt.12 Matt.14 Mark.6	Matt.14.13	2	1	0	Matt.12.15	Mark.6.34	
+3	Matt.14 Mark.6 Mark.8	Matt.14.13	1	1	0	Mark.6.30-Mark.6.44	Mark.8.1-Mark.8.2	
+4	Matt.9 Matt.12 Matt.14 Mark.6	Matt.14.13	3	0	0	Matt.12.15	Matt.9.36	Mark.6.35-Mark.6.36
+4	Matt.12 Matt.14 Mark.6 Mark.8	Matt.14.13	2	1	0	Matt.12.15	Mark.6.34	Mark.8.3
+4	Matt.12 Matt.14 Mark.6 Mark.8	Matt.14.13	2	0	0	Matt.12.15	Mark.8.1-Mark.8.2	Mark.6.35-Mark.6.36
+3	Matt.14 Mark.6 Mark.8	Matt.14.14	1	1	0	Mark.6.34	Mark.8.3	
+3	Matt.14 Mark.6 Mark.8	Matt.14.19	1	1	0	Mark.6.39 Mark.6.41	Mark.8.16-Mark.8.21 Mark.8.8-Mark.8.9	
+3	Matt.14 Mark.6 Mark.8	Mark.6.14	2	1	0	Matt.14.1-Matt.14.12	Mark.8.28	
+3	Matt.14 Mark.6 Mark.8	Mark.6.31	2	1	1	Matt.14.13	Mark.8.2-Mark.8.9	
+3	Matt.14 Mark.6 Mark.8	Mark.6.37	2	1	0	Matt.14.16	Mark.8.5	
+3	Matt.14 Mark.6 Mark.8	Mark.6.41	2	1	0	Matt.14.19	Mark.8.8-Mark.8.9	
+3	Matt.14 Mark.6 Mark.8	Mark.6.42	2	1	0	Matt.14.20-Matt.14.21	Mark.8.19-Mark.8.20	
+3	Matt.14 Mark.6 Mark.8	Mark.6.51	2	1	1	Matt.14.28-Matt.14.32	Mark.8.17-Mark.8.21	
+4	Matt.14 Mark.6 Mark.8 Luke.5	Mark.6.51	2	1	1	Matt.14.28-Matt.14.32	Mark.8.17-Mark.8.21	Luke.5.1
+3	Mark.6 Mark.8 Luke.5	Mark.6.52	1	1	0	Mark.8.17-Mark.8.21	Luke.5.1	
+3	Matt.14 Mark.6 Mark.8	Mark.8.5	3	1	0	Matt.14.15-Matt.14.17	Mark.6.39-Mark.6.44	
+3	Luke.7 Luke.8 Luke.10	Luke.7.12	1	1	0	Luke.8.42 Luke.8.52	Luke.10.1	
+3	Luke.5 Luke.7 Luke.8	Luke.7.49	2	1	0	Luke.5.20-Luke.5.21	Luke.8.18 Luke.8.42 Luke.8.48	
+3	Luke.5 Luke.7 Luke.8	Luke.8.41	3	1	0	Luke.5.8	Luke.7.12	
+3	Luke.8 Luke.10 Luke.12	Luke.10.39	2	1	0	Luke.8.35	Luke.12.29	
+3	Luke.8 Luke.10 Luke.12	Luke.10.41	2	1	0	Luke.8.14	Luke.12.20 Luke.12.33	
+3	Luke.8 Luke.10 Luke.12	Luke.12.28	3	1	0	Luke.8.25	Luke.10.7-Luke.10.8	
+3	Luke.20 John.3 Acts.2	Luke.20.13	1	1	0	John.3.16-John.3.17 John.3.35-John.3.36	Acts.2.23	
+3	Luke.20 John.3 Acts.2	Acts.2.35	3	1	0	Luke.20.16-Luke.20.18	John.3.35-John.3.36	
+4	Rom.3 Rom.8 Rom.11 1Cor.1	Rom.3.21	1	0	0	1Cor.1.30	Rom.8.1	Rom.11.32
+3	Rom.3 Rom.8 Rom.11	Rom.3.22	1	1	0	Rom.8.1	Rom.11.32	
+4	Rom.3 Rom.8 Rom.11 1Cor.1	Rom.3.22	1	1	0	Rom.8.1	Rom.11.32	1Cor.1.30
+3	Rom.3 Rom.8 Rom.11	Rom.3.26	1	1	0	Rom.8.33	Rom.11.6	
+4	Rom.3 Rom.8 Rom.11 1Cor.1	Rom.3.27	1	0	0	1Cor.1.29-1Cor.1.31	Rom.8.3	Rom.11.12-Rom.11.13
+3	Rom.3 Rom.8 Rom.11	Rom.3.28	1	1	0	Rom.8.3	Rom.11.12-Rom.11.13	
+4	Rom.3 Rom.8 Rom.11 1Cor.1	Rom.8.28	2	0	0	1Cor.1.9	Rom.11.2	Rom.3.22-Rom.3.26
+3	Rom.8 Rom.11 1Cor.1	Rom.8.29	1	1	0	Rom.11.2	1Cor.1.2 1Cor.1.9	
+3	Rom.3 Rom.8 Rom.11	Rom.11.1	3	1	1	Rom.3.4	Rom.8.29-Rom.8.30	
+3	Rom.3 Rom.8 Rom.11	Rom.11.6	3	1	1	Rom.3.27-Rom.3.28	Rom.8.28-Rom.8.30	
+3	Rom.3 Rom.8 Rom.11	Rom.11.20	3	1	0	Rom.3.3	Rom.8.32	
+3	Rom.11 1Cor.1 1Cor.4	1Cor.1.9	2	1	0	Rom.11.17	1Cor.4.16	
+3	Rom.8 Rom.11 1Cor.1	1Cor.1.24	3	1	1	Rom.8.28-Rom.8.30	Rom.11.33-Rom.11.36	
+3	1Cor.1 1Cor.4 2Cor.2	1Cor.4.20	2	1	0	1Cor.1.24	2Cor.2.1 2Cor.2.3	
+4	Eph.1 Col.4 2Tim.1 Heb.3	2Tim.1.12	3	0	0	Eph.1.12-Eph.1.13	Heb.3.6	Col.4.11
+3	Heb.3 Heb.9 Heb.11	Heb.9.8	2	1	0	Heb.3.7	Heb.11.19 Heb.11.39-Heb.11.40	
+3	Rev.3 Rev.4 Rev.6	Rev.4.5	2	1	0	Rev.3.1	Rev.5.14-Rev.6.1	
+3	Rev.3 Rev.4 Rev.6	Rev.6.2	3	1	0	Rev.3.21	Rev.4.7	
+4	Rev.3 Rev.4 Rev.6 Rev.12	Rev.6.2	3	1	0	Rev.3.21	Rev.4.7	Rev.12.3
+4	Rev.4 Rev.6 Rev.12 Rev.17	Rev.6.2	2	0	0	Rev.17.14	Rev.4.7	Rev.12.3
+3	Rev.4 Rev.6 Rev.12	Rev.6.3	2	1	0	Rev.4.7	Rev.12.3	
+3	Rev.4 Rev.6 Rev.12	Rev.6.7	2	1	0	Rev.4.7	Rev.12.4	
+3	Rev.6 Rev.12 Rev.17	Rev.17.17	3	1	0	Rev.6.11	Rev.12.4	
+3	Rev.12 Rev.17 Rev.20	Rev.20.2	3	1	0	Rev.12.13 Rev.12.15 Rev.12.17 Rev.12.9	Rev.17.2 Rev.17.8	
+4	Rev.6 Rev.12 Rev.17 Rev.20	Rev.20.2	4	0	0	Rev.12.13 Rev.12.15 Rev.12.17 Rev.12.9	Rev.17.2 Rev.17.8	Rev.6.9
+3	Rev.12 Rev.17 Rev.20	Rev.20.3	3	1	0	Rev.12.9	Rev.17.8	
+3	Rev.12 Rev.17 Rev.20	Rev.20.11	3	1	0	Rev.12.8	Rev.17.8	
+4	Rev.6 Rev.12 Rev.17 Rev.20	Rev.20.11	4	0	0	Rev.12.8	Rev.17.8	Rev.6.8

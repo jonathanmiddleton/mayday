@@ -60,6 +60,7 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 
 * [When is the Game over?](game.md)
 * [The reader who did both assignments](workbooks.md)
+* [What do two right answers leave out?](gestalt.md) follows two rows of the spreadsheet through an old reference book.
 * [What Socrates asks next](dialogue.md)
 * [What the Grand Design asks us to do](directive.md)
 * [Instructions for a real meeting](meeting.md)

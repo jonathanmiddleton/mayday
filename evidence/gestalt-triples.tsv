@@ -1,0 +1,494 @@
+targets	a	b	mutual	sum	shared	same_sum_targets	subsets
+ranges	1Chr.2.1	Matt.1.2	0	3	50	Exod.1.2	OT-NT
+ranges	1Chr.23.4	2Chr.19.8	1	27	3	Deut.17.10	
+ranges	1Cor.1.1	1Tim.1.1	1	2	3	Rom.1.1 2Cor.1.1 Gal.1.1	
+ranges	1Cor.1.1	2Cor.1.1	1	2	7	Rom.1.1 Gal.1.1 Eph.1.1 Col.1.1 1Tim.1.1 2Tim.1.1	
+ranges	1Cor.1.1	2Tim.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+ranges	1Cor.1.1	Col.1.1	1	2	3	Rom.1.1 2Cor.1.1 Eph.1.1	
+ranges	1Cor.1.1	Eph.1.1	1	2	3	Rom.1.1 2Cor.1.1 Gal.1.1	
+ranges	1Cor.1.1	Gal.1.1	1	2	8	Rom.1.1 2Cor.1.1 2Tim.1.1	
+ranges	1Cor.1.1	Phil.1.1	0	2	4	Rom.1.1 2Cor.1.1 Eph.1.1 Col.1.1	
+ranges	1Cor.1.21	Eph.4.18	0	22	3	Rom.1.21	
+ranges	1Cor.14.3	1Thess.5.12	0	17	1	Titus.2.15	
+ranges	1Cor.14.3	1Tim.4.13	1	17	3	Titus.2.15	
+ranges	1Cor.14.3	Titus.2.15	0	17	2	1Tim.4.13	
+ranges	1Cor.3.3	1Pet.4.2	0	6	7	Titus.3.3	
+ranges	1Cor.3.3	Titus.3.3	0	6	4	1Pet.4.2	
+ranges	1Cor.4.16	Heb.13.7	1	20	3	Phil.3.17	
+ranges	1Cor.4.16	Phil.3.17	1	20	4	Heb.13.7	
+ranges	1Cor.4.2	1Thess.2.4	0	6	3	2Cor.4.2	
+ranges	1Cor.5.11	1Tim.6.10	0	16	2	Rev.2.14	
+ranges	1Kgs.13.8	2Kgs.5.16	1	21	2	2Cor.11.10	
+ranges	1Kgs.17.1	Zech.4.14	0	18	2	Deut.10.8	
+ranges	1Kgs.17.21	Mark.9.29	0	38	3	2Kgs.4.34	OT-NT
+ranges	1Kgs.19.11	Matt.28.2	0	30	1	Rev.11.19	OT-NT
+ranges	1Kgs.5.5	Amos.1.9	0	10	1	2Chr.2.8	
+ranges	1Pet.1.2	2Pet.1.2	1	3	4	Jude.1.2	
+ranges	1Pet.1.2	Jude.1.2	1	3	2	2Pet.1.2	
+ranges	1Sam.12.7	Acts.17.2	0	19	1	Isa.1.18	OT-NT
+ranges	1Tim.1.1	2Pet.1.1	0	2	4	Rom.1.1	
+ranges	1Tim.4.10	2Tim.3.11	0	14	12	1Cor.4.10 2Cor.4.10	
+ranges	1Tim.4.12	1Pet.1.15	0	16	5	Jas.3.13	
+ranges	1Tim.5.1	1Pet.5.1	1	6	6	Titus.1.5	
+ranges	1Tim.6.5	2Tim.3.8	1	11	6	2Thess.2.9	
+ranges	2Chr.17.6	Acts.13.10	1	23	1	Hos.14.9	OT-NT
+ranges	2Chr.36.5	Neh.9.32	0	41	2	Jer.22.19	
+ranges	2Cor.1.1	1Thess.1.1	1	2	7	Phil.1.1 Col.1.1 2Thess.1.1	
+ranges	2Cor.1.1	1Tim.1.1	1	2	3	Rom.1.1 1Cor.1.1 Gal.1.1	
+ranges	2Cor.1.1	2Thess.1.1	0	2	4	1Thess.1.1	
+ranges	2Cor.1.1	2Tim.1.1	1	2	2	Rom.1.1 1Cor.1.1	
+ranges	2Cor.1.1	Col.1.1	1	2	6	Rom.1.1 1Cor.1.1 Eph.1.1 Phil.1.1 1Thess.1.1 2Thess.1.1	
+ranges	2Cor.1.1	Eph.1.1	1	2	5	Rom.1.1 1Cor.1.1 Gal.1.1	
+ranges	2Cor.1.1	Gal.1.1	1	2	5	Rom.1.1 1Cor.1.1 2Tim.1.1	
+ranges	2Cor.1.1	Phil.1.1	1	2	12	Rom.1.1 1Cor.1.1 Eph.1.1 Col.1.1 1Thess.1.1 2Thess.1.1 Titus.1.1	
+ranges	2Cor.1.1	Phlm.1.1	0	2	2	Col.1.1 2Thess.1.1	
+ranges	2Cor.1.1	Titus.1.1	1	2	2	Rom.1.1 Phil.1.1	
+ranges	2Cor.1.19	Rev.2.18	0	20	11	Matt.3.17	
+ranges	2Cor.1.20	Gal.3.18	0	21	6	Heb.6.15	
+ranges	2Cor.1.3	1Pet.1.3	1	4	6	Eph.1.3	
+ranges	2Cor.1.3	Eph.1.3	1	4	9	1Pet.1.3	
+ranges	2Cor.6.8	1Tim.4.10	1	14	6	1Cor.4.10	
+ranges	2Kgs.17.13	Luke.20.10	0	30	14	Jer.25.5 Jer.26.4	OT-NT
+ranges	2Kgs.4.31	Matt.17.18	0	35	6	Mark.9.26	OT-NT
+ranges	2Kgs.4.34	Mark.9.29	0	38	1	1Kgs.17.21	OT-NT
+ranges	2Kgs.4.7	1Thess.2.9	0	11	3	2Thess.3.8	OT-NT
+ranges	2Kgs.4.7	2Thess.3.8	0	11	1	1Thess.2.9	OT-NT
+ranges	2Kgs.5.27	Prov.10.22	0	32	1	Josh.7.25	
+ranges	2Pet.1.1	Jude.1.1	0	2	2	Rom.1.1	
+ranges	2Pet.1.2	Jude.1.2	1	3	3	1Pet.1.2	
+ranges	2Sam.16.12	Prov.26.2	0	28	1	Deut.23.5	
+ranges	2Sam.4.11	1John.3.12	0	15	1	Gen.4.11	OT-NT
+ranges	2Thess.1.7	1Pet.1.7	0	8	1	Rev.1.7	
+ranges	2Thess.2.3	1Tim.4.1	1	5	9	2Tim.3.2	
+ranges	2Thess.2.9	1Tim.6.5	0	11	1	2Tim.3.8	
+ranges	2Tim.3.8	Titus.1.10	0	11	18	1Tim.6.5	
+ranges	Acts.6.4	Col.1.9	0	10	14	Rom.1.9 Phil.1.9	
+ranges	Acts.6.4	Phil.1.9	0	10	1	Col.1.9	
+ranges	Acts.6.4	Rom.1.9	0	10	19	Phil.1.9 Col.1.9	
+ranges	Amos.1.1	Mic.1.1	1	2	2	Isa.1.1 Hos.1.1	
+ranges	Amos.1.9	Zech.2.8	0	10	6	Joel.3.7	
+ranges	Amos.2.10	Heb.3.9	0	12	3	Deut.8.4	OT-NT
+ranges	Amos.4.7	Zech.10.1	0	11	5	Isa.5.6	
+ranges	Col.1.1	1Thess.1.1	1	2	3	2Cor.1.1 Phil.1.1 2Thess.1.1	
+ranges	Col.1.1	2Thess.1.1	0	2	1	1Thess.1.1	
+ranges	Col.1.1	Phlm.1.1	1	2	3	2Cor.1.1 2Thess.1.1	
+ranges	Col.1.18	1Tim.3.16	0	19	2	Rev.1.18	
+ranges	Col.1.2	1Pet.1.2	0	3	3	2Pet.1.2 Jude.1.2	
+ranges	Col.1.2	2Pet.1.2	0	3	4	1Pet.1.2 Jude.1.2	
+ranges	Col.1.2	Jude.1.2	0	3	4	1Pet.1.2 2Pet.1.2	
+ranges	Col.1.23	Heb.6.18	0	24	4	2Cor.5.19	
+ranges	Deut.14.4	Col.2.16	0	18	44	Lev.11.7	OT-NT
+ranges	Deut.19.15	Matt.18.16	1	34	7	1Kgs.21.13	OT-NT
+ranges	Deut.19.6	2Sam.14.11	0	25	1	Josh.20.5	
+ranges	Deut.25.1	2Sam.23.3	0	26	10	2Chr.19.7	
+ranges	Deut.28.1	2Kgs.21.8	0	29	13	Lev.26.3	
+ranges	Deut.28.15	Luke.21.22	0	43	20	Lev.26.17	OT-NT
+ranges	Deut.30.7	Jer.25.12	0	37	1	Isa.14.23	
+ranges	Deut.8.2	1Pet.5.5	0	10	1	Jas.4.6	OT-NT
+ranges	Deut.8.2	Jas.4.6	0	10	6	1Pet.5.5	OT-NT
+ranges	Eccl.7.16	1Cor.3.20	0	23	1	Job.11.12	OT-NT
+ranges	Eph.1.1	Col.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges	Eph.1.1	Phil.1.1	0	2	7	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges	Eph.1.3	1Pet.1.3	1	4	3	2Cor.1.3	
+ranges	Exod.13.12	Luke.2.23	1	25	2	Num.8.17	OT-NT
+ranges	Exod.13.12	Num.8.17	1	25	2	Luke.2.23	
+ranges	Exod.17.2	Isa.7.12	0	19	4	1Cor.10.9	
+ranges	Exod.17.2	Mark.8.11	0	19	7	Matt.16.3 1Cor.10.9	OT-NT
+ranges	Exod.20.4	Jer.10.14	0	24	18	Rom.1.23	
+ranges	Ezek.1.10	Rev.4.7	1	11	10	Dan.7.4	OT-NT
+ranges	Ezek.13.3	Hos.9.7	1	16	2	Lam.2.14	
+ranges	Ezek.23.36	Acts.7.52	0	59	10	Luke.11.48	OT-NT
+ranges	Ezek.23.36	Luke.11.48	0	59	3	Acts.7.52	OT-NT
+ranges	Ezek.32.4	Rev.19.17	0	36	6	Isa.34.2	OT-NT
+ranges	Gal.1.1	1Tim.1.1	0	2	9	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges	Gal.1.1	2Tim.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges	Gal.1.1	Eph.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges	Gal.5.15	Jas.3.17	0	20	5	Isa.11.9	
+ranges	Gen.1.1	1John.1.1	0	2	12	John.1.1	OT-NT
+ranges	Gen.1.1	John.1.1	1	2	16	1John.1.1	OT-NT
+ranges	Gen.17.7	1Sam.12.12	0	24	2	Exod.19.5	
+ranges	Gen.32.20	Isa.36.16	0	52	1	1Sam.25.27	
+ranges	Gen.6.3	John.3.6	0	9	15	Rom.8.1	OT-NT
+ranges	Gen.8.21	Job.15.14	0	29	6	Prov.20.9	
+ranges	Gen.8.21	Prov.20.9	0	29	4	Job.15.14	
+ranges	Hab.1.1	Mal.1.1	0	2	1	Nah.1.1	
+ranges	Hos.1.1	Amos.1.1	1	2	35	Isa.1.1 Mic.1.1	
+ranges	Hos.1.1	Mic.1.1	1	2	2	Isa.1.1 Amos.1.1	
+ranges	Hos.7.15	Rev.3.19	0	22	3	Job.5.17	OT-NT
+ranges	Hos.8.1	Amos.3.6	0	9	4	Jer.4.5	
+ranges	Hos.9.2	Amos.4.7	0	11	4	Joel.1.10	
+ranges	Isa.1.1	Amos.1.1	1	2	26	Hos.1.1 Mic.1.1	
+ranges	Isa.1.1	Hos.1.1	1	2	85	Amos.1.1 Mic.1.1	
+ranges	Isa.1.1	Jer.1.1	0	2	1	Amos.1.1	
+ranges	Isa.1.1	Mic.1.1	1	2	11	Hos.1.1 Amos.1.1	
+ranges	Isa.1.18	Acts.17.2	1	19	1	1Sam.12.7	OT-NT
+ranges	Isa.12.6	Zech.9.9	0	18	4	Zeph.3.15	
+ranges	Isa.13.4	Zech.14.3	0	17	1	Joel.3.14	
+ranges	Isa.20.2	Hos.12.10	0	22	14	Jer.13.9	
+ranges	Isa.25.6	Matt.22.9	0	31	6	Mark.16.15	OT-NT
+ranges	Isa.3.10	Rom.2.11	0	13	2	Gal.6.7	OT-NT
+ranges	Isa.34.2	Ezek.32.4	0	36	2	Rev.19.17	
+ranges	Isa.43.25	Jer.32.36	0	68	2	Ezek.36.32	
+ranges	Isa.49.22	Luke.24.47	0	71	5	Ps.67.4	OT-NT
+ranges	Isa.5.6	Zech.10.1	0	11	4	Amos.4.7	
+ranges	Isa.58.1	Ezek.23.36	0	59	7	Acts.7.52	
+ranges	Isa.8.9	Zech.14.3	0	17	8	Joel.3.14	
+ranges	Jas.1.1	1Pet.1.1	1	2	8	2Pet.1.1	
+ranges	Jas.1.1	2Pet.1.1	0	2	4	Rom.1.1 Titus.1.1 1Pet.1.1	
+ranges	Jas.1.1	Jude.1.1	1	2	6	Rom.1.1 2Pet.1.1	
+ranges	Jas.3.13	1Pet.1.15	0	16	3	1Tim.4.12	
+ranges	Jer.1.1	Amos.1.1	1	2	1	Isa.1.1	
+ranges	Jer.12.4	Joel.1.15	0	16	11	Ezek.7.9	
+ranges	Jer.2.8	Hos.4.6	1	10	8	Mal.2.8	
+ranges	Jer.25.5	Luke.20.10	0	30	3	2Kgs.17.13	OT-NT
+ranges	Jer.33.26	Ezek.37.22	0	59	1	Gen.49.10	
+ranges	Jer.4.5	Hos.8.1	1	9	5	Amos.3.6	
+ranges	Jer.5.21	Matt.13.13	1	26	4	Mark.8.18	OT-NT kjv_both kjv_both_OT-NT asv_both asv_both_OT-NT
+ranges	Jer.5.7	Gal.4.8	0	12	1	1Cor.8.4	OT-NT
+ranges	Jer.7.4	Matt.3.8	0	11	1	Luke.3.8	OT-NT
+ranges	Job.11.12	Eccl.7.16	0	23	7	1Cor.3.20	
+ranges	Job.21.10	Ps.17.14	0	31	3	Luke.12.19	
+ranges	Job.5.17	Hos.7.15	0	22	4	Rev.3.19	
+ranges	Job.5.17	Rev.3.19	1	22	11	Heb.12.10	OT-NT
+ranges	John.1.9	1John.2.8	1	10	4	1Thess.5.5	
+ranges	John.16.10	2Cor.5.21	0	26	17	Rom.3.23	
+ranges	John.8.12	2Pet.1.19	0	20	6	Matt.4.16	
+ranges	Josh.1.1	Jas.1.1	0	2	2	Rom.1.1 Titus.1.1	OT-NT
+ranges	Josh.1.1	Rom.1.1	0	2	2	Titus.1.1 Jas.1.1	OT-NT
+ranges	Josh.1.1	Titus.1.1	0	2	1	Rom.1.1	OT-NT
+ranges	Josh.15.10	2Kgs.14.11	0	25	8	1Sam.6.19	
+ranges	Josh.22.5	Heb.12.15	0	27	3	Prov.4.23	OT-NT
+ranges	Josh.22.5	Prov.4.23	0	27	2	Heb.12.15	
+ranges	Lam.2.14	Hos.9.7	0	16	8	Ezek.13.3	
+ranges	Lam.2.15	Zeph.2.15	1	17	6	1Kgs.9.8	
+ranges	Lev.10.1	Luke.1.10	0	11	1	Rev.8.3	OT-NT
+ranges	Lev.10.1	Rev.8.3	0	11	17	Luke.1.10	OT-NT
+ranges	Lev.16.21	Acts.19.18	0	37	3	Ps.32.5	OT-NT
+ranges	Lev.2.11	1Cor.5.8	0	13	5	Luke.12.1	OT-NT
+ranges	Lev.2.11	Luke.12.1	0	13	6	1Cor.5.8	OT-NT
+ranges	Lev.26.3	2Kgs.21.8	0	29	20	Deut.28.1	
+ranges	Luke.11.48	Acts.7.52	1	59	6	Matt.21.38	
+ranges	Luke.11.9	Heb.4.16	0	20	9	2Cor.12.8	
+ranges	Luke.11.9	Jas.5.15	0	20	4	1John.5.15	
+ranges	Luke.16.9	1Tim.6.19	1	25	8	Matt.6.19	
+ranges	Luke.18.12	1Cor.1.29	0	30	2	Rom.3.27	
+ranges	Luke.18.12	Rom.3.27	1	30	2	1Cor.1.29	
+ranges	Luke.18.31	Acts.26.23	0	49	45	Ps.22.27	
+ranges	Luke.2.14	Eph.2.14	1	16	8	Isa.9.7	
+ranges	Luke.8.13	1John.2.19	1	21	8	Mark.4.17 2Tim.2.19	
+ranges	Luke.8.13	2Tim.2.19	0	21	1	1John.2.19	
+ranges	Luke.8.13	John.15.6	0	21	3	1John.2.19	
+ranges	Mal.1.11	Acts.11.1	0	12	14	Zeph.3.9	OT-NT
+ranges	Mal.3.1	Matt.3.1	0	4	30	Mark.1.3	OT-NT
+ranges	Mark.1.4	Luke.3.2	1	5	3	Matt.3.2	
+ranges	Mark.1.6	John.1.6	0	7	1	Matt.3.4	
+ranges	Mark.3.34	John.20.17	0	37	7	Rom.8.29	
+ranges	Mark.3.34	Rom.8.29	0	37	5	John.20.17	
+ranges	Mark.4.17	John.15.6	0	21	1	1John.2.19	
+ranges	Mark.4.17	Luke.8.13	0	21	8	John.15.6 1John.2.19	
+ranges	Mark.8.11	1Cor.10.9	0	19	3	Exod.17.2	
+ranges	Matt.1.5	Luke.2.4	0	6	2	Ruth.2.4	
+ranges	Matt.13.13	Mark.8.18	0	26	7	Jer.5.21	kjv_both asv_both
+ranges	Matt.19.22	Luke.18.23	1	41	6	Judg.18.23	
+ranges	Matt.23.3	John.7.19	0	26	6	Rom.2.24	
+ranges	Matt.24.6	Luke.21.9	1	30	11	Ps.27.3	
+ranges	Matt.26.24	Luke.24.26	0	50	68	Ps.22.28	
+ranges	Matt.27.38	Luke.23.42	0	65	1	Isa.53.12	
+ranges	Matt.3.16	1Tim.3.16	0	19	3	Col.1.18	
+ranges	Matt.3.2	Luke.3.2	0	5	1	Mark.1.4	
+ranges	Matt.3.4	John.1.6	0	7	3	Mark.1.6	
+ranges	Matt.3.6	Mark.1.8	0	9	7	Titus.3.6	
+ranges	Matt.3.8	Luke.3.8	0	11	12	Jer.7.4	
+ranges	Matt.9.18	Luke.13.14	0	27	2	Mark.5.22	
+ranges	Matt.9.18	Mark.5.22	1	27	20	Luke.13.14	
+ranges	Mic.4.11	Zech.12.3	0	15	8	Joel.3.12	
+ranges	Mic.6.8	Titus.2.12	0	14	10	Jas.4.10	OT-NT
+ranges	Neh.12.1	Matt.1.12	1	13	8	Hag.1.12	OT-NT
+ranges	Num.8.17	Luke.2.23	1	25	5	Exod.13.12	OT-NT
+ranges	Phil.1.1	1Thess.1.1	1	2	11	2Cor.1.1 Col.1.1 2Thess.1.1 Jude.1.1	
+ranges	Phil.1.1	2Pet.1.1	0	2	3	Rom.1.1 Titus.1.1	
+ranges	Phil.1.1	2Thess.1.1	0	2	2	1Thess.1.1	
+ranges	Phil.1.1	Col.1.1	1	2	6	Rom.1.1 1Cor.1.1 2Cor.1.1 Eph.1.1 1Thess.1.1 2Thess.1.1	
+ranges	Phil.1.1	Jas.1.1	1	2	5	Rom.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+ranges	Phil.1.1	Jude.1.1	0	2	5	Rom.1.1 Jas.1.1 2Pet.1.1	
+ranges	Phil.1.1	Titus.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+ranges	Phil.1.3	1Thess.1.3	0	4	3	2Thess.1.3 2Tim.1.3	
+ranges	Phil.1.3	2Thess.1.3	0	4	5	1Thess.1.3	
+ranges	Phil.1.3	2Tim.1.3	0	4	5	1Thess.1.3	
+ranges	Phil.1.3	Col.1.3	1	4	6	2Tim.1.3	
+ranges	Phil.1.6	Titus.3.4	0	7	7	Eph.2.5	
+ranges	Phil.3.17	Heb.13.7	1	20	6	1Cor.4.16	
+ranges	Prov.11.10	Isa.14.7	0	21	6	Rev.19.2	
+ranges	Prov.8.13	2Tim.2.19	0	21	2	Rom.12.9	OT-NT
+ranges	Ps.23.1	Rev.7.17	1	24	5	John.10.14	OT-NT
+ranges	Rom.1.1	1Cor.1.1	1	2	11	2Cor.1.1 Gal.1.1 Eph.1.1 Col.1.1 1Tim.1.1	
+ranges	Rom.1.1	1Tim.1.1	1	2	12	1Cor.1.1 2Cor.1.1 Gal.1.1 2Pet.1.1	
+ranges	Rom.1.1	2Cor.1.1	1	2	7	1Cor.1.1 Gal.1.1 Eph.1.1 Phil.1.1 Col.1.1 1Tim.1.1 Titus.1.1	
+ranges	Rom.1.1	2Pet.1.1	1	2	6	Titus.1.1	
+ranges	Rom.1.1	2Tim.1.1	0	2	3	1Cor.1.1 2Cor.1.1	
+ranges	Rom.1.1	Col.1.1	1	2	4	1Cor.1.1 2Cor.1.1 Eph.1.1 Phil.1.1	
+ranges	Rom.1.1	Eph.1.1	1	2	3	1Cor.1.1 2Cor.1.1 Gal.1.1	
+ranges	Rom.1.1	Gal.1.1	1	2	14	1Cor.1.1 2Cor.1.1	
+ranges	Rom.1.1	Jas.1.1	1	2	5	Phil.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+ranges	Rom.1.1	Jude.1.1	1	2	6	Jas.1.1 2Pet.1.1	
+ranges	Rom.1.1	Phil.1.1	1	2	12	1Cor.1.1 2Cor.1.1 Eph.1.1 Col.1.1 Titus.1.1 Jas.1.1 2Pet.1.1 Jude.1.1 Rev.1.1	
+ranges	Rom.1.1	Titus.1.1	1	2	4	2Cor.1.1 Phil.1.1	
+ranges	Rom.1.16	1Cor.15.2	1	17	1	2Cor.2.15	
+ranges	Rom.1.9	Col.1.9	1	10	19	Phil.1.9	
+ranges	Rom.1.9	Phil.1.9	0	10	1	Col.1.9	
+ranges	Rom.12.12	Eph.6.18	1	24	24	Luke.18.6	
+ranges	Rom.12.6	Jas.1.17	0	18	10	1Cor.12.6	
+ranges	Rom.14.19	1Cor.10.23	0	33	4	Eph.4.29	
+ranges	Rom.15.1	1John.2.14	0	16	2	Eph.6.10	
+ranges	Rom.2.4	Eph.2.4	1	6	7	Jonah.4.2	
+ranges	Rom.4.6	2Tim.1.9	0	10	3	Eph.2.8	
+ranges	Rom.7.5	Phil.3.9	0	12	4	Jas.2.10	
+ranges	Titus.1.1	2Pet.1.1	0	2	1	Rom.1.1	
+ranges	Titus.1.1	Jas.1.1	0	2	2	Rom.1.1 Phil.1.1	
+ranges	Titus.2.12	1Pet.2.12	0	14	5	2Pet.3.11	
+ranges	Titus.2.12	2Pet.3.11	0	14	4	1Pet.2.12	
+ranges	Zech.6.13	2Thess.3.16	0	19	9	Eph.2.17	OT-NT
+ranges5	1Cor.1.1	1Tim.1.1	0	2	1	2Cor.1.1	
+ranges5	1Cor.1.1	2Cor.1.1	0	2	1	Eph.1.1	
+ranges5	1Cor.1.1	Col.1.1	0	2	3	Rom.1.1 2Cor.1.1 Eph.1.1	
+ranges5	1Cor.1.1	Eph.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+ranges5	1Cor.1.1	Gal.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+ranges5	1Cor.1.1	Phil.1.1	0	2	3	Rom.1.1 2Cor.1.1 Eph.1.1	
+ranges5	1Cor.3.3	1Pet.4.2	0	6	4	Titus.3.3	
+ranges5	1Cor.3.3	Titus.3.3	0	6	2	1Pet.4.2	
+ranges5	1Cor.4.16	Heb.13.7	1	20	2	Phil.3.17	
+ranges5	1Cor.4.16	Phil.3.17	1	20	3	Heb.13.7	
+ranges5	1Cor.4.2	1Thess.2.4	0	6	1	2Cor.4.2	
+ranges5	1Pet.1.2	2Pet.1.2	1	3	3	Jude.1.2	
+ranges5	1Pet.1.2	Jude.1.2	1	3	2	2Pet.1.2	
+ranges5	1Tim.4.12	1Pet.1.15	0	16	5	Jas.3.13	
+ranges5	2Cor.1.1	Col.1.1	0	2	2	Eph.1.1 Phil.1.1	
+ranges5	2Cor.1.1	Gal.1.1	0	2	1	2Tim.1.1	
+ranges5	2Cor.1.1	Phil.1.1	1	2	1	Eph.1.1	
+ranges5	2Cor.1.1	Titus.1.1	0	2	1	Phil.1.1	
+ranges5	2Cor.1.3	1Pet.1.3	1	4	5	Eph.1.3	
+ranges5	2Cor.1.3	Eph.1.3	1	4	8	1Pet.1.3	
+ranges5	2Pet.1.1	Jude.1.1	0	2	1	Rom.1.1	
+ranges5	2Pet.1.2	Jude.1.2	1	3	2	1Pet.1.2	
+ranges5	2Sam.16.12	Prov.26.2	0	28	1	Deut.23.5	
+ranges5	2Thess.2.3	1Tim.4.1	1	5	8	2Tim.3.2	
+ranges5	Col.1.1	1Thess.1.1	0	2	1	2Thess.1.1	
+ranges5	Col.1.18	1Tim.3.16	0	19	1	Rev.1.18	
+ranges5	Col.1.2	1Pet.1.2	0	3	3	2Pet.1.2 Jude.1.2	
+ranges5	Col.1.2	2Pet.1.2	0	3	3	1Pet.1.2 Jude.1.2	
+ranges5	Col.1.2	Jude.1.2	0	3	4	1Pet.1.2 2Pet.1.2	
+ranges5	Deut.8.2	1Pet.5.5	0	10	1	Jas.4.6	OT-NT
+ranges5	Deut.8.2	Jas.4.6	0	10	2	1Pet.5.5	OT-NT
+ranges5	Eccl.7.16	1Cor.3.20	0	23	1	Job.11.12	OT-NT
+ranges5	Eph.1.1	Col.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges5	Eph.1.1	Phil.1.1	0	2	6	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges5	Eph.1.3	1Pet.1.3	1	4	3	2Cor.1.3	
+ranges5	Exod.20.4	Jer.10.14	0	24	18	Rom.1.23	
+ranges5	Gal.1.1	1Tim.1.1	0	2	4	1Cor.1.1 2Cor.1.1	
+ranges5	Gal.1.1	2Tim.1.1	0	2	1	2Cor.1.1	
+ranges5	Gal.1.1	Eph.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+ranges5	Gen.1.1	1John.1.1	0	2	12	John.1.1	OT-NT
+ranges5	Gen.1.1	John.1.1	1	2	16	1John.1.1	OT-NT
+ranges5	Hos.1.1	Mic.1.1	1	2	1	Isa.1.1	
+ranges5	Isa.3.10	Rom.2.11	0	13	2	Gal.6.7	OT-NT
+ranges5	Jas.1.1	2Pet.1.1	0	2	3	Rom.1.1 1Pet.1.1	
+ranges5	Jas.1.1	Jude.1.1	1	2	2	Rom.1.1 2Pet.1.1	
+ranges5	Jas.3.13	1Pet.1.15	0	16	3	1Tim.4.12	
+ranges5	Jer.5.7	Gal.4.8	0	12	1	1Cor.8.4	OT-NT
+ranges5	Job.5.17	Rev.3.19	1	22	11	Heb.12.10	OT-NT
+ranges5	John.1.9	1John.2.8	1	10	4	1Thess.5.5	
+ranges5	John.8.12	2Pet.1.19	0	20	6	Matt.4.16	
+ranges5	Luke.11.9	Heb.4.16	0	20	9	2Cor.12.8	
+ranges5	Luke.11.9	Jas.5.15	0	20	4	1John.5.15	
+ranges5	Luke.2.14	Eph.2.14	1	16	6	Isa.9.7	
+ranges5	Mark.1.6	John.1.6	0	7	1	Matt.3.4	
+ranges5	Matt.3.4	John.1.6	0	7	1	Mark.1.6	
+ranges5	Mic.6.8	Titus.2.12	0	14	10	Jas.4.10	OT-NT
+ranges5	Phil.1.1	1Thess.1.1	0	2	2	2Thess.1.1	
+ranges5	Phil.1.1	2Pet.1.1	0	2	1	Rom.1.1	
+ranges5	Phil.1.1	Col.1.1	1	2	6	Rom.1.1 1Cor.1.1 2Cor.1.1 Eph.1.1 1Thess.1.1 2Thess.1.1	
+ranges5	Phil.1.1	Jas.1.1	1	2	4	Rom.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+ranges5	Phil.1.1	Jude.1.1	0	2	3	Rom.1.1 Jas.1.1 2Pet.1.1	
+ranges5	Phil.1.1	Titus.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+ranges5	Phil.1.3	Col.1.3	1	4	5	2Tim.1.3	
+ranges5	Phil.1.6	Titus.3.4	0	7	7	Eph.2.5	
+ranges5	Phil.3.17	Heb.13.7	1	20	2	1Cor.4.16	
+ranges5	Prov.8.13	2Tim.2.19	0	21	2	Rom.12.9	OT-NT
+ranges5	Ps.23.1	Rev.7.17	1	24	3	John.10.14	OT-NT
+ranges5	Rom.1.1	1Cor.1.1	1	2	1	2Cor.1.1	
+ranges5	Rom.1.1	1Tim.1.1	0	2	4	1Cor.1.1 2Cor.1.1 Gal.1.1	
+ranges5	Rom.1.1	Col.1.1	1	2	2	1Cor.1.1 2Cor.1.1	
+ranges5	Rom.1.1	Eph.1.1	0	2	3	1Cor.1.1 2Cor.1.1 Gal.1.1	
+ranges5	Rom.1.1	Gal.1.1	1	2	3	1Cor.1.1 2Cor.1.1	
+ranges5	Rom.1.1	Jas.1.1	1	2	3	Titus.1.1 2Pet.1.1 Jude.1.1	
+ranges5	Rom.1.1	Jude.1.1	1	2	2	Jas.1.1 2Pet.1.1	
+ranges5	Rom.1.1	Phil.1.1	0	2	7	1Cor.1.1 2Cor.1.1 Col.1.1 Titus.1.1 Jas.1.1 2Pet.1.1 Jude.1.1	
+ranges5	Rom.1.1	Titus.1.1	1	2	1	2Cor.1.1	
+ranges5	Rom.12.12	Eph.6.18	1	24	24	Luke.18.6	
+ranges5	Rom.12.6	Jas.1.17	0	18	10	1Cor.12.6	
+ranges5	Rom.14.19	1Cor.10.23	0	33	2	Eph.4.29	
+ranges5	Rom.15.1	1John.2.14	0	16	2	Eph.6.10	
+ranges5	Rom.4.6	2Tim.1.9	0	10	2	Eph.2.8	
+ranges5	Titus.1.1	Jas.1.1	0	2	2	Rom.1.1 Phil.1.1	
+ranges5	Titus.2.12	1Pet.2.12	0	14	5	2Pet.3.11	
+ranges5	Titus.2.12	2Pet.3.11	0	14	3	1Pet.2.12	
+single	1Cor.1.1	1Tim.1.1	1	2	3	Rom.1.1 2Cor.1.1 Gal.1.1	
+single	1Cor.1.1	2Cor.1.1	0	2	4	Gal.1.1 Eph.1.1 1Tim.1.1 2Tim.1.1	
+single	1Cor.1.1	2Tim.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+single	1Cor.1.1	Col.1.1	1	2	3	Rom.1.1 2Cor.1.1 Eph.1.1	
+single	1Cor.1.1	Eph.1.1	0	2	3	Rom.1.1 2Cor.1.1 Gal.1.1	
+single	1Cor.1.1	Gal.1.1	1	2	4	Rom.1.1 2Cor.1.1 2Tim.1.1	
+single	1Cor.14.3	1Tim.4.13	1	17	3	Titus.2.15	
+single	1Cor.4.16	Heb.13.7	1	20	3	Phil.3.17	
+single	1Cor.4.16	Phil.3.17	1	20	4	Heb.13.7	
+single	1Kgs.17.1	Zech.4.14	0	18	2	Deut.10.8	
+single	1Kgs.19.11	Matt.28.2	0	30	1	Rev.11.19	OT-NT
+single	1Pet.1.2	2Pet.1.2	1	3	4	Jude.1.2	
+single	1Pet.1.2	Jude.1.2	1	3	2	2Pet.1.2	
+single	1Sam.12.7	Acts.17.2	0	19	1	Isa.1.18	OT-NT
+single	1Tim.1.1	2Pet.1.1	0	2	4	Rom.1.1	
+single	1Tim.4.12	1Pet.1.15	0	16	1	Jas.3.13	
+single	2Chr.17.6	Acts.13.10	1	23	1	Hos.14.9	OT-NT
+single	2Cor.1.1	1Thess.1.1	1	2	3	Phil.1.1 2Thess.1.1	
+single	2Cor.1.1	1Tim.1.1	1	2	1	Gal.1.1	
+single	2Cor.1.1	Col.1.1	0	2	4	Eph.1.1 Phil.1.1 1Thess.1.1 2Thess.1.1	
+single	2Cor.1.1	Eph.1.1	1	2	1	Gal.1.1	
+single	2Cor.1.1	Gal.1.1	1	2	1	2Tim.1.1	
+single	2Cor.1.1	Phil.1.1	1	2	6	Eph.1.1 1Thess.1.1 2Thess.1.1 Titus.1.1	
+single	2Cor.1.1	Phlm.1.1	0	2	1	2Thess.1.1	
+single	2Cor.1.1	Titus.1.1	1	2	1	Phil.1.1	
+single	2Cor.1.19	Rev.2.18	0	20	8	Matt.3.17	
+single	2Cor.1.3	1Pet.1.3	1	4	4	Eph.1.3	
+single	2Cor.1.3	Eph.1.3	1	4	7	1Pet.1.3	
+single	2Pet.1.1	Jude.1.1	0	2	2	Rom.1.1	
+single	2Pet.1.2	Jude.1.2	1	3	2	1Pet.1.2	
+single	Amos.1.1	Mic.1.1	1	2	2	Isa.1.1 Hos.1.1	
+single	Amos.4.7	Zech.10.1	0	11	2	Isa.5.6	
+single	Col.1.1	1Thess.1.1	1	2	3	2Cor.1.1 Phil.1.1 2Thess.1.1	
+single	Col.1.1	Phlm.1.1	1	2	3	2Cor.1.1 2Thess.1.1	
+single	Col.1.2	1Pet.1.2	0	3	3	2Pet.1.2 Jude.1.2	
+single	Col.1.2	2Pet.1.2	0	3	4	1Pet.1.2 Jude.1.2	
+single	Col.1.2	Jude.1.2	0	3	3	1Pet.1.2 2Pet.1.2	
+single	Deut.19.15	Matt.18.16	1	34	6	1Kgs.21.13	OT-NT
+single	Eph.1.1	Col.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single	Eph.1.1	Phil.1.1	0	2	3	Rom.1.1 2Cor.1.1	
+single	Eph.1.3	1Pet.1.3	1	4	2	2Cor.1.3	
+single	Exod.13.12	Num.8.17	0	25	2	Luke.2.23	
+single	Exod.17.2	Isa.7.12	0	19	4	1Cor.10.9	
+single	Exod.17.2	Mark.8.11	0	19	4	1Cor.10.9	OT-NT
+single	Ezek.1.10	Rev.4.7	1	11	4	Dan.7.4	OT-NT
+single	Ezek.13.3	Hos.9.7	1	16	1	Lam.2.14	
+single	Gal.1.1	1Tim.1.1	0	2	5	Rom.1.1 1Cor.1.1 2Cor.1.1	
+single	Gal.1.1	2Tim.1.1	0	2	3	Rom.1.1 1Cor.1.1 2Cor.1.1	
+single	Gal.1.1	Eph.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single	Hab.1.1	Mal.1.1	0	2	1	Nah.1.1	
+single	Hos.1.1	Amos.1.1	1	2	2	Isa.1.1 Mic.1.1	
+single	Hos.1.1	Mic.1.1	1	2	2	Isa.1.1 Amos.1.1	
+single	Hos.7.15	Rev.3.19	0	22	1	Job.5.17	OT-NT
+single	Hos.8.1	Amos.3.6	0	9	3	Jer.4.5	
+single	Isa.1.1	Amos.1.1	1	2	2	Hos.1.1 Mic.1.1	
+single	Isa.1.1	Hos.1.1	1	2	3	Amos.1.1 Mic.1.1	
+single	Isa.1.1	Jer.1.1	0	2	1	Amos.1.1	
+single	Isa.1.1	Mic.1.1	1	2	2	Hos.1.1 Amos.1.1	
+single	Isa.1.18	Acts.17.2	1	19	1	1Sam.12.7	OT-NT
+single	Isa.5.6	Zech.10.1	0	11	3	Amos.4.7	
+single	Jas.1.1	1Pet.1.1	1	2	7	2Pet.1.1	
+single	Jas.1.1	2Pet.1.1	0	2	4	Rom.1.1 Titus.1.1 1Pet.1.1	
+single	Jas.1.1	Jude.1.1	1	2	6	Rom.1.1 2Pet.1.1	
+single	Jas.3.13	1Pet.1.15	0	16	3	1Tim.4.12	
+single	Jer.1.1	Amos.1.1	1	2	1	Isa.1.1	
+single	Jer.33.26	Ezek.37.22	0	59	1	Gen.49.10	
+single	Jer.4.5	Hos.8.1	1	9	1	Amos.3.6	
+single	Jer.5.7	Gal.4.8	0	12	1	1Cor.8.4	OT-NT
+single	Job.5.17	Hos.7.15	0	22	2	Rev.3.19	
+single	Josh.1.1	Jas.1.1	0	2	2	Rom.1.1 Titus.1.1	OT-NT
+single	Josh.1.1	Rom.1.1	0	2	2	Titus.1.1 Jas.1.1	OT-NT
+single	Josh.1.1	Titus.1.1	0	2	1	Rom.1.1	OT-NT
+single	Josh.22.5	Heb.12.15	0	27	2	Prov.4.23	OT-NT
+single	Josh.22.5	Prov.4.23	0	27	2	Heb.12.15	
+single	Lev.16.21	Acts.19.18	0	37	3	Ps.32.5	OT-NT
+single	Luke.18.12	1Cor.1.29	0	30	2	Rom.3.27	
+single	Luke.8.13	John.15.6	0	21	2	1John.2.19	
+single	Mal.1.11	Acts.11.1	0	12	2	Zeph.3.9	OT-NT
+single	Mark.3.34	John.20.17	0	37	2	Rom.8.29	
+single	Mark.3.34	Rom.8.29	0	37	1	John.20.17	
+single	Mark.8.11	1Cor.10.9	0	19	3	Exod.17.2	
+single	Neh.12.1	Matt.1.12	0	13	5	Hag.1.12	OT-NT
+single	Phil.1.1	1Thess.1.1	1	2	6	2Cor.1.1 2Thess.1.1 Jude.1.1	
+single	Phil.1.1	2Pet.1.1	0	2	3	Rom.1.1 Titus.1.1	
+single	Phil.1.1	Col.1.1	0	2	5	Rom.1.1 2Cor.1.1 Eph.1.1 1Thess.1.1 2Thess.1.1	
+single	Phil.1.1	Jas.1.1	1	2	5	Rom.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+single	Phil.1.1	Jude.1.1	0	2	4	Rom.1.1 Jas.1.1 2Pet.1.1	
+single	Phil.1.1	Titus.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+single	Phil.3.17	Heb.13.7	1	20	4	1Cor.4.16	
+single	Prov.8.13	2Tim.2.19	0	21	2	Rom.12.9	OT-NT
+single	Ps.23.1	Rev.7.17	0	24	4	John.10.14	OT-NT
+single	Rom.1.1	1Cor.1.1	1	2	9	2Cor.1.1 Gal.1.1 Eph.1.1 Col.1.1 1Tim.1.1	
+single	Rom.1.1	1Tim.1.1	1	2	5	1Cor.1.1 2Cor.1.1 Gal.1.1 2Pet.1.1	
+single	Rom.1.1	2Cor.1.1	0	2	5	Gal.1.1 Eph.1.1 Phil.1.1 1Tim.1.1 Titus.1.1	
+single	Rom.1.1	2Pet.1.1	1	2	4	Titus.1.1	
+single	Rom.1.1	2Tim.1.1	0	2	2	1Cor.1.1 2Cor.1.1	
+single	Rom.1.1	Col.1.1	1	2	4	1Cor.1.1 2Cor.1.1 Eph.1.1 Phil.1.1	
+single	Rom.1.1	Eph.1.1	1	2	2	2Cor.1.1 Gal.1.1	
+single	Rom.1.1	Gal.1.1	1	2	2	1Cor.1.1 2Cor.1.1	
+single	Rom.1.1	Jas.1.1	1	2	5	Phil.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+single	Rom.1.1	Jude.1.1	1	2	4	Jas.1.1 2Pet.1.1	
+single	Rom.1.1	Phil.1.1	1	2	10	2Cor.1.1 Eph.1.1 Titus.1.1 Jas.1.1 2Pet.1.1 Jude.1.1 Rev.1.1	
+single	Rom.1.1	Titus.1.1	1	2	2	2Cor.1.1 Phil.1.1	
+single	Rom.15.1	1John.2.14	0	16	2	Eph.6.10	
+single	Rom.2.4	Eph.2.4	1	6	3	Jonah.4.2	
+single	Titus.1.1	2Pet.1.1	0	2	1	Rom.1.1	
+single	Titus.1.1	Jas.1.1	0	2	2	Rom.1.1 Phil.1.1	
+single5	1Cor.1.1	1Tim.1.1	0	2	1	2Cor.1.1	
+single5	1Cor.1.1	2Cor.1.1	0	2	1	Eph.1.1	
+single5	1Cor.1.1	Col.1.1	0	2	3	Rom.1.1 2Cor.1.1 Eph.1.1	
+single5	1Cor.1.1	Eph.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single5	1Cor.1.1	Gal.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single5	1Cor.4.16	Heb.13.7	1	20	2	Phil.3.17	
+single5	1Cor.4.16	Phil.3.17	1	20	3	Heb.13.7	
+single5	1Pet.1.2	2Pet.1.2	1	3	3	Jude.1.2	
+single5	1Pet.1.2	Jude.1.2	1	3	2	2Pet.1.2	
+single5	1Tim.4.12	1Pet.1.15	0	16	1	Jas.3.13	
+single5	2Cor.1.1	Col.1.1	0	2	2	Eph.1.1 Phil.1.1	
+single5	2Cor.1.1	Gal.1.1	0	2	1	2Tim.1.1	
+single5	2Cor.1.1	Phil.1.1	1	2	1	Eph.1.1	
+single5	2Cor.1.1	Titus.1.1	0	2	1	Phil.1.1	
+single5	2Cor.1.3	1Pet.1.3	1	4	4	Eph.1.3	
+single5	2Cor.1.3	Eph.1.3	1	4	6	1Pet.1.3	
+single5	2Pet.1.1	Jude.1.1	0	2	1	Rom.1.1	
+single5	2Pet.1.2	Jude.1.2	1	3	2	1Pet.1.2	
+single5	Col.1.1	1Thess.1.1	0	2	1	2Thess.1.1	
+single5	Col.1.2	1Pet.1.2	0	3	3	2Pet.1.2 Jude.1.2	
+single5	Col.1.2	2Pet.1.2	0	3	3	1Pet.1.2 Jude.1.2	
+single5	Col.1.2	Jude.1.2	0	3	3	1Pet.1.2 2Pet.1.2	
+single5	Eph.1.1	Col.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single5	Eph.1.1	Phil.1.1	0	2	3	Rom.1.1 2Cor.1.1	
+single5	Eph.1.3	1Pet.1.3	1	4	2	2Cor.1.3	
+single5	Gal.1.1	1Tim.1.1	0	2	3	1Cor.1.1 2Cor.1.1	
+single5	Gal.1.1	2Tim.1.1	0	2	1	2Cor.1.1	
+single5	Gal.1.1	Eph.1.1	0	2	2	Rom.1.1 2Cor.1.1	
+single5	Hos.1.1	Mic.1.1	1	2	1	Isa.1.1	
+single5	Jas.1.1	2Pet.1.1	0	2	3	Rom.1.1 1Pet.1.1	
+single5	Jas.1.1	Jude.1.1	1	2	2	Rom.1.1 2Pet.1.1	
+single5	Jas.3.13	1Pet.1.15	0	16	3	1Tim.4.12	
+single5	Jer.5.7	Gal.4.8	0	12	1	1Cor.8.4	OT-NT
+single5	Phil.1.1	1Thess.1.1	0	2	2	2Thess.1.1	
+single5	Phil.1.1	2Pet.1.1	0	2	1	Rom.1.1	
+single5	Phil.1.1	Col.1.1	0	2	5	Rom.1.1 2Cor.1.1 Eph.1.1 1Thess.1.1 2Thess.1.1	
+single5	Phil.1.1	Jas.1.1	1	2	4	Rom.1.1 Titus.1.1 2Pet.1.1 Jude.1.1	
+single5	Phil.1.1	Jude.1.1	0	2	3	Rom.1.1 Jas.1.1 2Pet.1.1	
+single5	Phil.1.1	Titus.1.1	1	2	2	Rom.1.1 2Cor.1.1	
+single5	Phil.3.17	Heb.13.7	1	20	2	1Cor.4.16	
+single5	Prov.8.13	2Tim.2.19	0	21	2	Rom.12.9	OT-NT
+single5	Ps.23.1	Rev.7.17	0	24	2	John.10.14	OT-NT
+single5	Rom.1.1	1Cor.1.1	1	2	1	2Cor.1.1	
+single5	Rom.1.1	1Tim.1.1	0	2	4	1Cor.1.1 2Cor.1.1 Gal.1.1	
+single5	Rom.1.1	Col.1.1	1	2	2	1Cor.1.1 2Cor.1.1	
+single5	Rom.1.1	Eph.1.1	0	2	2	2Cor.1.1 Gal.1.1	
+single5	Rom.1.1	Gal.1.1	1	2	2	1Cor.1.1 2Cor.1.1	
+single5	Rom.1.1	Jas.1.1	1	2	3	Titus.1.1 2Pet.1.1 Jude.1.1	
+single5	Rom.1.1	Jude.1.1	1	2	2	Jas.1.1 2Pet.1.1	
+single5	Rom.1.1	Phil.1.1	0	2	5	2Cor.1.1 Titus.1.1 Jas.1.1 2Pet.1.1 Jude.1.1	
+single5	Rom.1.1	Titus.1.1	1	2	1	2Cor.1.1	
+single5	Rom.15.1	1John.2.14	0	16	2	Eph.6.10	
+single5	Titus.1.1	Jas.1.1	0	2	2	Rom.1.1 Phil.1.1	
