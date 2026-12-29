@@ -1,0 +1,97 @@
+"""Exercise the offline viewer in Chromium. Requires Playwright and its chromium browser."""
+from pathlib import Path
+import csv
+import json
+import os
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+HTML = (ROOT / 'explore/readers.html').as_uri()
+TSV = ROOT / 'evidence/prior-answers.tsv'
+
+
+def check_targets():
+    html = (ROOT / 'explore/readers.html').read_text(encoding='utf8')
+    register = json.loads(html.split('id="register">')[1].split('</script>')[0])
+    pages = {k: (ROOT / 'prior/by-notice' / m['file']).read_text(encoding='utf8')
+             for k, m in register['meta'].items()}
+    for k, tag, _, _, _, _, when, source, _, _ in register['rows']:
+        block = pages[k].split('<a id="q-' + tag + '"></a>')[1].split('<a id=')[0]
+        assert source in block and when in block, (k, tag)
+    assert sum(s.count('<a id="q-') for s in pages.values()) == len(register['rows'])
+    print(f"{len(register['rows'])} questions linked to the right public credits on {len(pages)} pages.")
+
+
+def test(browser, capture=False):
+    errors, network = [], []
+    p = browser.new_page(viewport={'width': 1200, 'height': 880}, accept_downloads=True)
+    p.on('pageerror', lambda exc: errors.append(str(exc)))
+    p.on('request', lambda req: network.append(req.url) if req.url.startswith('http') else None)
+    p.set_default_timeout(6000)
+    p.goto(HTML)
+    count = len(TSV.read_text(encoding='utf8').splitlines()) - 1
+    assert f'{count:,}' in p.inner_text('#stats')
+    assert p.locator('article').count() == 25
+    if capture:
+        p.screenshot(path=ROOT / 'tmp/readers-desktop.png')
+    with p.expect_download() as received:
+        p.click('#download')
+    assert received.value.path().read_bytes() == TSV.read_bytes()
+    p.select_option('#kind', 'main')
+    assert '127 records' in p.inner_text('#stats')
+    p.click('#next')
+    assert p.inner_text('#stats').startswith('26')
+    p.click('#prev')
+    assert p.locator('#entry option[value="33"]').count() == 0
+    p.select_option('#kind', '')
+    for k in ['32', '33']:
+        p.select_option('#entry', k)
+        assert p.locator('article').count() > 0
+        assert all(row.startswith('r-' + k + '-') for row in p.locator('article').evaluate_all('a=>a.map(x=>x.id)'))
+    p.click('[data-example=K90370625A]')
+    p.fill('#who', 'SJWK')
+    p.press('#who', 'Enter')
+    p.wait_for_function('location.hash.includes("who=SJWK")')
+    p.wait_for_selector('#r-14-dollar')
+    assert '2003-09-09' in p.inner_text('#r-14-dollar')
+    link = p.locator('#r-14-dollar .links a').last.get_attribute('href')
+    assert link.endswith('/014.md#q-dollar') and 'id="q-dollar"' in (ROOT / 'prior/by-notice/014.md').read_text(encoding='utf8')
+    p.reload()
+    assert p.input_value('#who') == 'SJWK' and p.input_value('#q') == 'K90370625A'
+    p.set_viewport_size({'width': 390, 'height': 864})
+    if capture:
+        p.screenshot(path=ROOT / 'tmp/readers-phone.png')
+    for width in (320, 390, 610, 768, 902, 1240):
+        p.set_viewport_size({'width': width, 'height': 925})
+        assert p.evaluate('document.documentElement.scrollWidth') <= width, width
+    p.click('[data-example=Romans]')
+    assert p.locator('article').count() > 0
+    p.select_option('#sort', 'contrib')
+    p.click('button:has-text("Proposed")')
+    assert p.locator('article').count() > 0
+    assert p.locator('article .tag:not(.proposed)').count() == 0
+    p.fill('#q', 'absent_matching_result')
+    p.wait_for_selector('#empty')
+    assert p.is_disabled('#download')
+    p.click('#empty .reset')
+    assert f'{count:,}' in p.inner_text('#stats')
+    p.select_option('#entry', 'y1990')
+    p.click('#states button:has-text("All")')
+    with p.expect_download() as received:
+        p.click('#download')
+    with received.value.path().open(encoding='utf8') as f:
+        subset = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+    assert len(subset) > 25 and all(r['source_date'].startswith('1990') for r in subset)
+    assert {'32', '33'} <= {r['entry'] for r in subset}
+    assert not network and not errors, (network, errors)
+    print(f'{count} solved rows. Export matched exactly. Filters, navigation, links, reload and offline operation passed.')
+    p.close()
+
+
+if __name__ == '__main__':
+    import sys
+    check_targets()
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'))
+        test(browser, '--capture' in sys.argv)
+        browser.close()

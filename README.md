@@ -10,7 +10,7 @@ Read the [question sent to Carlos](chapters/euler.md) about the two margins. Pos
 
 ## What had readers already solved?
 
-The [prior work register](prior/) credits **4,266 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,197 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. The first check on a new interpretation should be the earlier readers’ evidence.
+The [prior work register](prior/) credits **4,266 answers to individual questions** across 133 publication records, including repeated clues. Of those, 4,197 apply to the 127 main notices. All 127 contain at least one previously identified component. These counts distinguish a translation, a source or a measurement from a complete solution to an advertisement. [Pick a notice by date](prior/index.md), [open the solved items](evidence/prior-answers.tsv) or download [the offline search](explore/readers.html) and open it in a browser.
 
 ## Start with the author's challenge
 

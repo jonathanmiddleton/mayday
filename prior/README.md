@@ -11,6 +11,12 @@
 
 Every main notice has at least one previously identified component. Some later notices repeat known material without receiving comments of their own. These are counts of **answers as they apply to individual notices**. Neither the set of unique discoveries nor the number of complete advertisements solved can be inferred from this total. The [calendar](../chapters/calendar.md) explains the dates and the two nonstandard records. Correspondence is being reviewed separately and is excluded from this table.
 
+## Find a question
+
+* [Choose a notice](index.md) to see the answers, earlier suggestions and checks for that date. Each question has its own section.
+* [Get the solved items as a TSV](../evidence/prior-answers.tsv) to work with the 4,266 supported answers alone.
+* Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. Select **Save results** to export just the matching rows. Select a reader’s name for the public record or **Check** for the evidence.
+
 ## Reading one row
 
 Each row records one independently checkable item of earlier public work. The unit is a question that could receive a different answer from the question on the next row. A translation, an attribution, a source identification, a proof and a proposed interpretation can have different histories, even on the same printed page. A complete solution to one such question need have no bearing on the authorship of the whole series.
@@ -53,3 +59,5 @@ The 28 middle records have 1,407 solved items, 148 partial answers, 180 proposal
 The 63 late records have 1,749 solved items, 229 partial answers, 229 proposals and 180 rejected readings. Readers commented on 55 of these on their own pages. Two more received substantive responses elsewhere. Six supply only previously identified material that recurs. The [scope note](late-notes.md#how-to-read-this-register) explains the coverage.
 
 [Earlier catalogues](catalogues.md) identify important previous attempts at an overview. The [individual solution files](../solutions/) include new checks and corrections as well as earlier answers. The [register checker](../scripts/check_prior.py) verifies the columns, item IDs and references to the publication index. Run `python3 scripts/check_prior.py --all-print prior/early.tsv prior/middle.tsv prior/late.tsv` from the repository root to check all three. A structural check cannot establish that a claim is true.
+
+Run `python3 scripts/index_prior.py` after changing a print register. It regenerates the per-notice pages, solved export and search from the three reviewed TSVs and the publication index. Add `--check` to compare the published files with a fresh build. The [browser check](../scripts/check_readers.py) uses Playwright with Chromium and verifies the export against the TSV.

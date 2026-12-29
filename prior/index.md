@@ -1,0 +1,142 @@
+# Prior answers by publication
+
+**4,266 solved items** across 133 publication records. Choose a date to see each question, answer, credit and check. The dates below identify the notices. The linked pages also give the reported dates of the answers. Repeated clues can have the same source. A solved component can leave the rest of an advertisement open.
+
+[Scope and definitions](README.md) · [All solved items](../evidence/prior-answers.tsv) · [Offline search](../explore/readers.html) · [Calendar](../chapters/calendar.md)
+
+| Source date | Entry | Kind | Solved | Partial | Proposed | Refuted |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| [1981-05-01](by-notice/001.md) | 1 | Main notice | 4 | 0 | 9 | 1 |
+| [1981-08-24](by-notice/002.md) | 2 | Main notice | 5 | 1 | 2 | 2 |
+| [1982-05-01](by-notice/003.md) | 3 | Main notice | 4 | 1 | 2 | 0 |
+| [1983-04-19](by-notice/004.md) | 4 | Main notice | 5 | 0 | 0 | 0 |
+| [1983-04-29](by-notice/005.md) | 5 | Main notice | 3 | 0 | 0 | 0 |
+| [1983-11-01](by-notice/006.md) | 6 | Main notice | 3 | 0 | 0 | 0 |
+| [1983-11-22](by-notice/007.md) | 7 | Main notice | 19 | 2 | 4 | 2 |
+| [1984-05-01](by-notice/008.md) | 8 | Main notice | 2 | 0 | 0 | 0 |
+| [1984-09-13](by-notice/009.md) | 9 | Main notice | 6 | 0 | 0 | 0 |
+| [1985-03-15](by-notice/010.md) | 10 | Main notice | 6 | 1 | 0 | 0 |
+| [1985-05-01](by-notice/011.md) | 11 | Main notice | 7 | 0 | 1 | 2 |
+| [1986-05-01](by-notice/012.md) | 12 | Main notice | 39 | 2 | 2 | 2 |
+| [1987-04-08](by-notice/013.md) | 13 | Main notice | 26 | 0 | 4 | 0 |
+| [1987-05-01](by-notice/014.md) | 14 | Main notice | 34 | 2 | 3 | 5 |
+| [1987-09-14](by-notice/015.md) | 15 | Main notice | 34 | 5 | 5 | 4 |
+| [1988-01-20](by-notice/016.md) | 16 | Main notice | 58 | 6 | 10 | 5 |
+| [1988-02-02](by-notice/017.md) | 17 | Disputed | 1 | 0 | 1 | 1 |
+| [1988-02-22](by-notice/018.md) | 18 | Main notice | 24 | 2 | 4 | 2 |
+| [1988-04-04](by-notice/019.md) | 19 | Main notice | 29 | 0 | 4 | 0 |
+| [1988-04-27](by-notice/020.md) | 20 | Main notice | 46 | 2 | 7 | 13 |
+| [1988-09-28](by-notice/021.md) | 21 | Main notice | 14 | 0 | 3 | 1 |
+| [1988-11-30](by-notice/022.md) | 22 | Main notice | 19 | 2 | 1 | 4 |
+| [1989-02-08](by-notice/023.md) | 23 | Main notice | 33 | 2 | 3 | 9 |
+| [1989-03-08](by-notice/024.md) | 24 | Main notice | 13 | 2 | 6 | 2 |
+| [1989-05-01](by-notice/025.md) | 25 | Main notice | 45 | 5 | 12 | 11 |
+| [1989-09-27](by-notice/026.md) | 26 | Main notice | 24 | 5 | 2 | 4 |
+| [1989-12-06](by-notice/027.md) | 27 | Main notice | 23 | 2 | 5 | 5 |
+| [1990-03-21](by-notice/028.md) | 28 | Main notice | 40 | 3 | 5 | 2 |
+| [1990-05-01](by-notice/029.md) | 29 | Main notice | 80 | 6 | 6 | 14 |
+| [1990-09-05](by-notice/030.md) | 30 | Main notice | 28 | 5 | 3 | 5 |
+| [1990-10-24](by-notice/031.md) | 31 | Main notice | 30 | 7 | 2 | 4 |
+| [1990-12-05](by-notice/032.md) | 32 | Main notice | 44 | 4 | 3 | 9 |
+| [1990-12-05](by-notice/033.md) | 33 | Second copy | 7 | 1 | 1 | 1 |
+| [1991-01-16](by-notice/034.md) | 34 | Main notice | 39 | 3 | 6 | 14 |
+| [1991-03-20](by-notice/035.md) | 35 | Main notice | 16 | 2 | 2 | 2 |
+| [1991-05-01](by-notice/036.md) | 36 | Main notice | 53 | 9 | 5 | 15 |
+| [1991-08-28](by-notice/037.md) | 37 | Main notice | 21 | 2 | 4 | 2 |
+| [1991-12-04](by-notice/038.md) | 38 | Main notice | 44 | 5 | 9 | 4 |
+| [1992-01-22](by-notice/039.md) | 39 | Main notice | 33 | 1 | 7 | 8 |
+| [1992-05-01](by-notice/040.md) | 40 | Main notice | 75 | 8 | 5 | 8 |
+| [1992-09-02](by-notice/041.md) | 41 | Main notice | 53 | 4 | 3 | 1 |
+| [1992-12-02](by-notice/042.md) | 42 | Main notice | 21 | 6 | 6 | 2 |
+| [1993-03-10](by-notice/043.md) | 43 | Main notice | 14 | 2 | 2 | 1 |
+| [1993-05-01](by-notice/044.md) | 44 | Main notice | 23 | 0 | 3 | 3 |
+| [1993-12-01](by-notice/045.md) | 45 | Main notice | 42 | 3 | 6 | 4 |
+| [1994-05-01](by-notice/046.md) | 46 | Main notice | 32 | 4 | 3 | 6 |
+| [1994-12-07](by-notice/047.md) | 47 | Main notice | 21 | 3 | 4 | 3 |
+| [1995-05-01](by-notice/048.md) | 48 | Main notice | 42 | 4 | 8 | 4 |
+| [1995-12-06](by-notice/049.md) | 49 | Main notice | 17 | 3 | 1 | 1 |
+| [1996-05-01](by-notice/050.md) | 50 | Main notice | 35 | 4 | 7 | 6 |
+| [1996-12-04](by-notice/051.md) | 51 | Main notice | 19 | 4 | 2 | 5 |
+| [1997-05-01](by-notice/052.md) | 52 | Main notice | 35 | 6 | 11 | 10 |
+| [1997-12-03](by-notice/053.md) | 53 | Main notice | 42 | 8 | 3 | 3 |
+| [1998-05-01](by-notice/054.md) | 54 | Main notice | 39 | 6 | 2 | 9 |
+| [1998-12-02](by-notice/055.md) | 55 | Main notice | 18 | 2 | 6 | 6 |
+| [1999-04-29](by-notice/056.md) | 56 | Main notice | 85 | 8 | 12 | 13 |
+| [1999-12-01](by-notice/057.md) | 57 | Main notice | 53 | 3 | 4 | 6 |
+| [2000-05-01](by-notice/058.md) | 58 | Main notice | 56 | 7 | 7 | 15 |
+| [2000-09-20](by-notice/059.md) | 59 | Main notice | 81 | 10 | 4 | 10 |
+| [2000-10-10](by-notice/060.md) | 60 | Main notice | 34 | 6 | 5 | 3 |
+| [2000-12-06](by-notice/061.md) | 61 | Main notice | 55 | 3 | 4 | 7 |
+| [2001-01-17](by-notice/062.md) | 62 | Main notice | 53 | 3 | 5 | 10 |
+| [2001-04-04](by-notice/063.md) | 63 | Main notice | 25 | 1 | 6 | 1 |
+| [2001-05-01](by-notice/064.md) | 64 | Main notice | 131 | 13 | 16 | 15 |
+| [2001-12-05](by-notice/065.md) | 65 | Main notice | 44 | 9 | 9 | 3 |
+| [2002-05-01](by-notice/066.md) | 66 | Main notice | 79 | 4 | 23 | 15 |
+| [2002-09-26](by-notice/067.md) | 67 | Main notice | 29 | 3 | 2 | 6 |
+| [2002-12-04](by-notice/068.md) | 68 | Main notice | 67 | 5 | 11 | 9 |
+| [2003-05-01](by-notice/069.md) | 69 | Main notice | 159 | 15 | 11 | 25 |
+| [2003-12-03](by-notice/070.md) | 70 | Main notice | 77 | 9 | 3 | 8 |
+| [2004-04-30](by-notice/071.md) | 71 | Main notice | 88 | 11 | 10 | 10 |
+| [2004-06-16](by-notice/072.md) | 72 | Main notice | 25 | 5 | 2 | 7 |
+| [2004-08-04](by-notice/073.md) | 73 | Main notice | 16 | 3 | 3 | 5 |
+| [2004-12-01](by-notice/074.md) | 74 | Main notice | 62 | 7 | 8 | 11 |
+| [2005-02-09](by-notice/075.md) | 75 | Main notice | 28 | 5 | 2 | 1 |
+| [2005-04-29](by-notice/076.md) | 76 | Main notice | 63 | 8 | 10 | 8 |
+| [2005-06-22](by-notice/077.md) | 77 | Main notice | 22 | 2 | 2 | 2 |
+| [2005-12-07](by-notice/078.md) | 78 | Main notice | 18 | 4 | 2 | 3 |
+| [2006-05-01](by-notice/079.md) | 79 | Main notice | 36 | 6 | 5 | 5 |
+| [2006-12-06](by-notice/080.md) | 80 | Main notice | 32 | 5 | 3 | 0 |
+| [2007-05-01](by-notice/081.md) | 81 | Main notice | 71 | 5 | 6 | 6 |
+| [2007-12-05](by-notice/082.md) | 82 | Main notice | 45 | 2 | 6 | 6 |
+| [2008-04-02](by-notice/083.md) | 83 | Main notice | 38 | 3 | 5 | 4 |
+| [2008-05-01](by-notice/084.md) | 84 | Main notice | 48 | 8 | 10 | 9 |
+| [2008-12-10](by-notice/085.md) | 85 | Main notice | 36 | 2 | 4 | 2 |
+| [2009-05-01](by-notice/086.md) | 86 | Main notice | 48 | 5 | 5 | 6 |
+| [2009-12-09](by-notice/087.md) | 87 | Main notice | 22 | 4 | 3 | 2 |
+| [2010-03-26](by-notice/088.md) | 88 | Main notice | 19 | 2 | 4 | 2 |
+| [2010-04-30](by-notice/089.md) | 89 | Main notice | 54 | 15 | 9 | 8 |
+| [2010-12-01](by-notice/090.md) | 90 | Main notice | 44 | 4 | 4 | 8 |
+| [2011-05-01](by-notice/091.md) | 91 | Main notice | 7 | 2 | 1 | 0 |
+| [2011-12-07](by-notice/092.md) | 92 | Main notice | 11 | 3 | 1 | 3 |
+| [2012-05-01](by-notice/093.md) | 93 | Main notice | 45 | 5 | 8 | 4 |
+| [2013-06-19](by-notice/094.md) | 94 | Main notice | 51 | 9 | 11 | 2 |
+| [2014-05-01](by-notice/095.md) | 95 | Main notice | 29 | 3 | 11 | 8 |
+| [2014-06-25](by-notice/096.md) | 96 | Main notice | 19 | 3 | 2 | 2 |
+| [2015-05-01](by-notice/097.md) | 97 | Main notice | 24 | 2 | 5 | 4 |
+| [2015-12-02](by-notice/098.md) | 98 | Main notice | 15 | 6 | 3 | 1 |
+| [2016-03-23](by-notice/099.md) | 99 | Main notice | 23 | 4 | 3 | 3 |
+| [2016-04-30](by-notice/100.md) | 100 | Main notice | 51 | 5 | 7 | 9 |
+| [2016-12-07](by-notice/101.md) | 101 | Main notice | 11 | 1 | 2 | 1 |
+| [2017-05-01](by-notice/102.md) | 102 | Main notice | 30 | 2 | 7 | 2 |
+| [2017-10-25](by-notice/103.md) | 103 | Main notice | 16 | 1 | 4 | 0 |
+| [2018-04-25](by-notice/104.md) | 104 | Main notice | 35 | 5 | 6 | 4 |
+| [2019-05-01](by-notice/105.md) | 105 | Main notice | 30 | 2 | 9 | 3 |
+| [2019-06-19](by-notice/106.md) | 106 | Main notice | 22 | 2 | 5 | 2 |
+| [2020-05-01](by-notice/107.md) | 107 | Main notice | 31 | 4 | 7 | 2 |
+| [2020-06-23](by-notice/108.md) | 108 | Main notice | 13 | 2 | 1 | 1 |
+| [2020-08-04](by-notice/109.md) | 109 | Main notice | 14 | 2 | 3 | 0 |
+| [2021-05-01](by-notice/110.md) | 110 | Main notice | 23 | 1 | 1 | 2 |
+| [2021-06-25](by-notice/111.md) | 111 | Main notice | 21 | 1 | 0 | 1 |
+| [2021-08-23](by-notice/112.md) | 112 | Main notice | 8 | 3 | 3 | 4 |
+| [2021-12-21](by-notice/113.md) | 113 | Main notice | 18 | 0 | 1 | 1 |
+| [2022-04-01](by-notice/114.md) | 114 | Main notice | 5 | 0 | 4 | 0 |
+| [2022-05-01](by-notice/115.md) | 115 | Main notice | 49 | 4 | 11 | 3 |
+| [2022-06-25](by-notice/116.md) | 116 | Main notice | 25 | 0 | 0 | 3 |
+| [2022-07-04](by-notice/117.md) | 117 | Main notice | 5 | 2 | 0 | 1 |
+| [2022-08-06](by-notice/S1.md) | S1 | Supplement | 2 | 1 | 0 | 0 |
+| [2022-12-03](by-notice/S2.md) | S2 | Supplement | 30 | 5 | 2 | 0 |
+| [2023-05-01](by-notice/118.md) | 118 | Main notice | 25 | 5 | 1 | 0 |
+| [2023-06-25](by-notice/119.md) | 119 | Main notice | 14 | 5 | 5 | 3 |
+| [2023-12-01](by-notice/120.md) | 120 | Main notice | 11 | 2 | 0 | 3 |
+| [2024-05-01](by-notice/121.md) | 121 | Main notice | 8 | 2 | 0 | 0 |
+| [2024-06-24](by-notice/122.md) | 122 | Main notice | 9 | 0 | 0 | 0 |
+| [2024-12-07](by-notice/123.md) | 123 | Main notice | 30 | 5 | 0 | 1 |
+| [2025-01-18](by-notice/S3.md) | S3 | Supplement | 11 | 2 | 0 | 0 |
+| [2025-05-01](by-notice/124.md) | 124 | Main notice | 22 | 4 | 0 | 0 |
+| [2025-06-24](by-notice/125.md) | 125 | Main notice | 22 | 2 | 0 | 0 |
+| [2025-12-07](by-notice/126.md) | 126 | Main notice | 57 | 9 | 1 | 1 |
+| [2026-02-08](by-notice/S4.md) | S4 | Supplement | 18 | 2 | 1 | 0 |
+| [2026-05-01](by-notice/127.md) | 127 | Main notice | 17 | 2 | 0 | 0 |
+| [2026-06-22](by-notice/128.md) | 128 | Main notice | 16 | 1 | 0 | 1 |
+| [2026-12-06](by-notice/129.md) | 129 | Main notice | 11 | 2 | 0 | 0 |
+| **Total** | | | **4,266** | **485** | **566** | **553** |
