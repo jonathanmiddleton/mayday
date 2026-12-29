@@ -2,6 +2,8 @@
 
 Look under **Luther** at the lower right of [58.1](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg). Every line gives a name or group, *ADW*, and a date. If this were an index of earlier appearances, one should be able to find the names there. **I found nine of the eighteen on the indicated pages.** Some are very specific. The negative cases are just as instructive.
 
+**Later result.** After this check, the main investigator found [how the April 2000 public index orders the dates](../chapters/margins.md). See also [what that explains and where it fails](index-runs.md). The name count below is unchanged.
+
 Try line 5. Turn to [41.2](http://www.maydaymystery.org/mayday/offsite/envelope/92-sep1.jpg), the ad filed under September 1, 1992. De Moivre is right there, along with a further pointer to December 4, 1991. Follow that to [38.1](http://www.maydaymystery.org/mayday/offsite/envelope/91-dec4.jpg). He heads the descending list. The return works even though the [masthead](http://www.maydaymystery.org/mayday/offsite/envelope/92-sep1-2.jpg) says September **2**.
 
 Now try line 6. The name Ireton is missing from [46.1](http://www.maydaymystery.org/mayday/offsite/94-may1.gif). At the bottom, though, the directions for getting through the hotel send the reader to the participant set of December 1, 1993. Open [45.1](http://www.maydaymystery.org/mayday/offsite/93-dec1.gif). **Ireton is second, at Beth.**
