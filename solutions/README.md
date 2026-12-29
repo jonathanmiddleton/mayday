@@ -1,13 +1,13 @@
 # Individual solutions
 
-366 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+368 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 56 | A public contributor already gave this answer. This file checks it. |
-| Extension | 185 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 187 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 88 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -417,6 +417,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2008-04-02 | [Did the newspaper really print Bryan Hance’s handwriting?](2008/2008-04-02-grip.md) | Verified | Extension |
+| 2008-06-22 | [Do two kinds of announcement take turns?](2008/2008-06-22-alternation.md) | Refuted | Extension |
 | 2008-06-25 | [Which photograph shows the bridge before the span is joined?](2008/2008-06-25-bridge.md) | Verified | Extension |
 | 2008-06-25 | [Is the missing bank seal Cleveland?](2008/2008-06-25-cleveland.md) | Interpretation | No earlier match found |
 | 2008-06-25 | [Who can be present in an apparently empty hall?](2008/2008-06-25-plenary.md) | Interpretation | Extension |
@@ -424,6 +425,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2008-11-09 | [Where in π are the three circled groups?](2008/2008-11-09-pi-groups.md) | Verified | Prior answer |
 | 2008-11-09 | [Where do the two clippings belong on a page of π?](2008/2008-11-09-pi-layout.md) | Conditional | Extension |
 | 2008-11-09 | [What generates the small triangular table?](2008/2008-11-09-romberg.md) | Verified | Prior answer |
+| 2008-11-13 | [What does the second election answer?](2008/2008-11-13-elect.md) | Interpretation | Extension |
 | 2008-12-10 | [Does the reference to April 7, 2005 require a missing ad?](2008/2008-12-10-april.md) | Partial | Extension |
 
 ## 2009

@@ -91,6 +91,8 @@ The [prior work register](../prior/) credits **4,267 answers to individual quest
 * [Whose right hand?](right.md) follows the promise of a reward for Jessica, Bob and Carlos.
 * [Who is the Second Usurper?](usurper.md) follows the argument about a black envelope through two presidential successions.
 
+* [How many people wrote the announcements?](voices.md) weighs interviews, an early pattern and the file history.
+* [Two elections](elect.md) follows the voices through the 2008 correspondence.
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 
 * [How can the hall be empty when everyone is present?](assembly.md)

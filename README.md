@@ -49,6 +49,7 @@ This is why we keep solving individual puzzles. Each can test a claim about how 
 | If you want to… | Start here |
 | --- | --- |
 | Follow an argument | [Reading guide](chapters/README.md) · [Independent study](comparative/README.md) |
+| Weigh the case for a single author | [Witnesses and file history](chapters/voices.md) · [Two elections](chapters/elect.md) |
 | Assess the writer’s education and religious outlook | [What sort of reader wrote this?](chapters/profile.md) · [Evidence for mathematical understanding](chapters/profile.md#what-would-demonstrate-mathematical-understanding) |
 | Find an announcement | [Browse by date](prior/index.md) · [37 of 127 carry a May 1 date](chapters/calendar.md) · [Trace references back to it](comparative/directory.md) |
 | Find a letter or check a date | [Guide to the correspondence](prior/witnesses.md) · [427 source files](prior/witnesses.tsv) |
