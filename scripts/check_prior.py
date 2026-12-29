@@ -64,12 +64,15 @@ def validate(paths, all_print=False, all_mail=False):
     index = print_index()
     ranges = dict(early=set(map(str, range(1, 43))), middle=set(map(str, range(43, 71))))
     ranges['late'] = index.keys() - ranges['early'] - ranges['middle']
+    mail = {r['entry'] for r in read_tsv(ROOT / 'prior/witnesses.tsv')}
     seen = set()
     failures = []
     rows = []
     for path in paths:
         if path.stem.startswith('mail-'):
-            allowed = {r['entry'] for r in read_tsv(ROOT / 'prior/witnesses.tsv')}
+            allowed = mail
+        elif path.stem.startswith('external-'):
+            allowed = mail | index.keys()
         else:
             allowed = ranges.get(path.stem, index.keys())
         counts, sources, entries = Counter(), set(), set()
@@ -99,8 +102,7 @@ def validate(paths, all_print=False, all_mail=False):
         if missing:
             failures.append('missing notices ' + ', '.join(missing))
     if all_mail:
-        expected = {r['entry'] for r in read_tsv(ROOT / 'prior/witnesses.tsv')}
-        missing = sorted(expected - {r['entry'] for r in rows})
+        missing = sorted(mail - {r['entry'] for r in rows})
         if missing:
             failures.append('missing witnesses ' + ', '.join(missing))
     if failures:
