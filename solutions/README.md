@@ -1,15 +1,15 @@
 # Individual solutions
 
-173 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+182 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 33 | A public contributor already gave this answer. This file checks it. |
-| Extension | 71 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 22 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 47 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 76 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 23 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 50 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -169,6 +169,15 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
+| 2000-05-01 | [Does May 2000 give all the preceding dates in the contemporary archive?](2000/2000-05-01-coverage.md) | Verified | Correction |
+| 2000-05-01 | [Why does de Moivre have a date one day before the printed issue?](2000/2000-05-01-de-moivre.md) | Verified | Extension |
+| 2000-05-01 | [Should the checklist include the campus listing and duplicate?](2000/2000-05-01-duplicate.md) | Verified | No earlier match found |
+| 2000-05-01 | [How do the first ten dates under Luther follow from the margins?](2000/2000-05-01-fourths.md) | Verified | Extension |
+| 2000-05-01 | [What selects the nine dates on the left?](2000/2000-05-01-left-dates.md) | Verified | Extension |
+| 2000-05-01 | [Which 2000 order of the 1990 clippings fits the announcement?](2000/2000-05-01-march.md) | Verified | Extension |
+| 2000-05-01 | [What selects the nine dates on the right of May Day 2000?](2000/2000-05-01-right-dates.md) | Verified | Extension |
+| 2000-05-01 | [Why do the same two dates appear on both edges?](2000/2000-05-01-two-crossings.md) | Verified | No earlier match found |
+| 2000-05-01 | [Does counting off every fourth link generate all 18 roster dates?](2000/2000-05-01-two-misses.md) | Refuted | No earlier match found |
 | 2000-06-10 | [Was the $50 a fee for a job Hance performed?](2000/2000-06-10-two-contacts.md) | Verified | Extension |
 | 2000-06-12 | [Why might there be fifty separate bills?](2000/2000-06-12-fiftieth.md) | Interpretation | No earlier match found |
 | 2000-06-12 | [Why end a courier delivery with a verse about gifts and calling?](2000/2000-06-12-gifts.md) | Interpretation | Extension |

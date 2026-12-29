@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 48 links · May 1, 2000</title>
+<style>
+:root{--paper:#faf8f0;--ink:#143a40;--muted:#486469;--rule:#c6d1c8;--pale:#e5ede5;--teal:#036869;--rust:#a23d21;--plum:#594377;--gold:#ddad50}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.47 system-ui,-apple-system,sans-serif}main{max-width:1100px;margin:auto;padding:24px clamp(14px,4vw,40px) 36px}
+header{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.kicker,dt,.smallcap{letter-spacing:.13em;text-transform:uppercase;font-size:.76rem;font-weight:740}
+a{color:var(--teal);text-underline-offset:.21em}a:hover{color:var(--rust)}header nav{display:flex;gap:18px;font-size:.85rem}
+h1,h2,p{margin:0}h1{font:600 clamp(31px,4.9vw,59px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:23px 0 10px}h2{font:600 clamp(23px,2.6vw,31px)/1.16 Georgia,serif;letter-spacing:-.02em}
+.lead{max-width:780px;font-size:clamp(16px,1.6vw,19px);color:var(--muted);margin-bottom:21px}
+button,select{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #235dca;outline-offset:3px}
+.switch{display:flex;gap:3px;padding:4px;border:1px solid var(--rule);border-radius:12px;max-width:max-content}
+.switch button{padding:7px 14px;font-size:.93rem;font-weight:620;border-radius:8px}
+.switch button:hover,.walk button:hover{background:var(--pale)}
+.switch [aria-pressed=true],.switch [aria-pressed=true]:hover {color:white;background:var(--ink)}
+.control{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+select{border:1px solid var(--rule);padding:10px 9px;border-radius:8px;background:#fffdf8;max-width:100%;font-size:.92rem}
+.legend{display:flex;gap:8px 17px;align-items:center;flex-wrap:wrap;font-size:.91rem;font-weight:560;margin:16px 0 10px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend b{display:inline-block;padding:1px 5px;border-radius:4px;min-width:26px;text-align:center;font-size:13px}
+.r{background:var(--teal);color:white}.l{background:var(--rust);color:white}.both{background:var(--plum);color:white}.other{background:var(--pale)}.out{background:#efefe8;color:#5b7071}.out .d{text-decoration:line-through}
+.walk{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:11px 0 0}input{accent-color:var(--ink);cursor:pointer;flex:1 1 180px;min-width:120px}
+.walk button{border-radius:8px;padding:8px 13px;border:1px solid var(--rule);font-weight:600}
+.walk button[disabled]{opacity:.48;cursor:default}.walk label{font-weight:630;font-variant-numeric:tabular-nums}
+.hidden,[hidden]{display:none!important}
+.key{display:flex;align-items:baseline;gap:12px;justify-content:space-between;flex-wrap:wrap;padding:13px 0 0}
+.key span{font-size:1rem;font-weight:650}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;font-variant-numeric:tabular-nums}
+.cell{border-radius:6px;padding:5px 10px 7px;text-align:left;position:relative;transition:box-shadow .1s}
+.cell:hover{box-shadow:inset 0 0 0 2px var(--gold)}.cell.chosen{box-shadow:0 0 0 3px var(--gold)}
+.cell .n{font-size:1.16rem;line-height:1.14;font-weight:730}.d{display:block;font-size:.87rem;letter-spacing:.005em}.tag{position:absolute;top:5px;right:9px;font-weight:720;font-size:.86rem}
+.bad{background:#8c222d;color:#fff;box-shadow:inset 0 0 0 2px #75292e}.taken{background:#d1e0da;color:#2d4d51}.take{background:var(--ink);color:white}.count{background:#c5e4dc}.expect{background:#f5dfb4;color:#6b3900;box-shadow:inset 0 0 0 2px #a86515}
+.explain{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:19px;margin:18px 0 25px;padding:18px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.explain p{margin:7px 0 0}.explain aside{color:var(--muted);padding-left:20px;border-left:1px solid var(--rule)}
+.explain strong{color:var(--ink)}
+.linkinfo{font-size:.93rem}
+#definition{color:var(--muted);font-size:.94rem;min-height:1.5em;margin-top:5px}
+#result{color:var(--teal)} #result.warn{color:var(--rust)}
+footer{font-size:.9rem;color:var(--muted);max-width:875px}footer p{margin:8px 0}details summary{cursor:pointer;color:var(--ink);font-weight:650}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;border-bottom:1px solid var(--rule);padding:5px 10px 5px 0}tr.problem{color:var(--rust);font-weight:630}
+@media(max-width:760px){main{padding-top:16px}header nav{gap:12px}h1{margin-top:17px}.control{gap:8px}.cell{padding:6px 7px}.d{font-size:.77rem}.cell .n{font-size:1rem}.tag{font-size:.78rem;right:7px}#board{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.explain{grid-template-columns:1fr;gap:15px}.explain aside{padding:0;border-left:none} .switch{width:100%;max-width:none}.switch button{flex:auto;padding:8px 6px;font-size:.9rem}.legend{gap:6px 10px;font-size:.79rem}header{gap:5px}.lead{margin-bottom:16px}.walk{gap:6px}.walk input{flex-basis:100%;order:4}.walk label{margin-right:auto}.walk button{font-size:.87rem}}
+@media(max-width:540px){#board{grid-template-columns:repeat(4,minmax(0,1fr))}.cell{padding:4px 7px}.control label,select{width:100%}#definition{font-size:.88rem}.key{gap:6px}.key span{font-size:.92rem}td,th{padding-right:4px;font-size:.78rem}.tag{top:4px}h2{font-size:23px}}
+@media print{main{padding:0}.control,.walk,header nav,footer{display:none}#board{grid-template-columns:repeat(8,minmax(0,1fr))}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:13px}h1{font-size:31px}.cell{break-inside:avoid}.lead{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="kicker">Mayday Mystery &nbsp; / &nbsp; 01 May 2000</span><nav><a href="http://www.maydaymystery.org/mayday/offsite/00-may1.jpg">See the ad</a><a id="archive" href="https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html">Open the index</a><a href="https://github.com/jonathanmiddleton/mayday/blob/main/chapters/margins.md">Full account</a></nav></header>
+<h1>The reader’s list of 48 links</h1>
+<p class="lead">Eighteen dates run down the edges of the newspaper ad. Count the links on Bryan Hance’s website in April 2000 and both columns fall into place.</p>
+<noscript>Enable JavaScript for the interactive check, or read <a href="../chapters/margins.md">the full account</a>.</noscript>
+<div class="control">
+<div class="switch" aria-label="Walkthrough" role="group"><button data-stage="both" aria-pressed="true">Margins</button><button data-stage="right" aria-pressed="false">Right</button><button data-stage="left" aria-pressed="false">Left</button><button data-stage="roster" aria-pressed="false">Roster</button></div>
+<label id="versionLabel"><select aria-label="Choose an index" id="version">
+<option value="april">April 23, 2000 · 48 links</option>
+<option value="march">March 8, 2000 · two links reversed</option>
+<option value="disputed">Omit February 2, 1988</option>
+<option value="copy">Omit the December 1990 duplicate</option>
+<option value="drop">Omit both</option>
+</select></label>
+</div>
+<div class="walk" hidden><label for="line" id="number">Line 1 of 18</label><input type="range" min="1" max="18" id="line" value="1"><button id="back">Previous</button><button id="forward">Next</button><button id="fail">First miss</button></div>
+<section aria-live="polite" aria-atomic="true"><div class="key"><h2 id="heading">Start at the two ends</h2><span id="result"></span></div><p id="definition"></p></section>
+<div class="legend" id="legend"></div>
+<div id="board" role="group" aria-label="Numbered links. Select a link to see its use."></div>
+<section class="explain"><div aria-live="polite"><div class="smallcap" id="explabel"></div><p id="description"></p></div>
+<aside class="linkinfo" aria-live="polite"><div class="smallcap">Selected link</div><p id="detail"></p></aside></section>
+<footer>
+<details><summary>All 18 dates below Luther</summary>
+<p>The count begins again at the next surviving link after each date actually chosen. Only the first ten follow the rule without an adjustment.</p>
+<table><thead><tr><th>Line</th><th>Name</th><th>Date</th><th>Link</th><th>Steps</th></tr></thead><tbody id="rows"></tbody></table>
+</details>
+<p><strong>Earlier work.</strong> Hance matched the cited pages. In December 2000 carson spotted that the dates increase down each edge. The independent comparison study supplied the date ledger and checked the names. The spacing and circular count are further findings.</p>
+<p><a href="https://web.archive.org/web/20000308021225id_/http://azstarnet.com/~bhance/mayday/texts/index.html">March 8 list</a> · <a href="https://web.archive.org/web/20000410175736id_/http://azstarnet.com/~bhance/mayday/texts/index.html">April 10 list</a> · <a href="https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html">April 23 list</a> · <a href="http://www.maydaymystery.org/mayday/texts/00-may1.html">Reader discussion</a></p>
+</footer>
+</main>
+<script>
+"use strict";
+const data={"links":[["8/24/81","81-aug24.html",""],["11/22/83","83-nov22.html",""],["3/15/85","85-mar15.html",""],["5/1/85","85-may1.html",""],["5/1/86","86-may1.html",""],["4/8/87","87-april8.html",""],["5/1/87","87-may1.html",""],["9/14/87","87-sept14.html",""],["1/20/88","88-jan20.html",""],["2/2/88","88-feb2.html",""],["2/22/88","88-feb22.html",""],["4/4/88","88-apr4.html",""],["4/27/88","88-may1.html","1988-05-01"],["9/28/88","88-sept28.html",""],["11/30/88","88-nov30.html",""],["2/8/89","89-feb8.html",""],["3/8/89","89-mar8.html",""],["5/1/89","89-may1.html",""],["9/27/89","89-sept27.html",""],["5/1/90","90-may1.html",""],["9/5/90","90-sep5.html",""],["10/24/90","90-oct24.html",""],["12/5/90","90-dec5.html",""],["12/5/90","90-dec5-2.html",""],["1/16/91","91-jan16.html",""],["3/20/91","91-mar20.html",""],["5/1/91","91-may1.html",""],["8/28/91","91-aug28.html",""],["12/4/91","91-dec4.html",""],["1/22/92","92-jan22.html",""],["5/1/92","92-may1.html",""],["9/1/92","92-sep1.html",""],["12/1/92","92-dec2.html",""],["3/10/93","93-mar10.html",""],["5/1/93","93-may1.html",""],["12/1/93","93-dec1.html",""],["5/1/94","94-may1.html",""],["12/7/94","94-dec7.html",""],["5/1/95","95-may1.html",""],["12/6/95","95-dec6.html",""],["5/1/96","96-may1.html",""],["12/4/96","96-dec4.html",""],["5/1/97","97-may1.html",""],["12/3/97","97-dec3.html",""],["5/1/98","98-may1.html",""],["12/2/98","98-dec2.html",""],["4/29/99","99-may1.html","1999-04-29"],["12/1/99","99-dec1.html",""]],"R":[1,5,9,13,17,21,25,29,33],"L":[8,13,18,23,28,33,38,43,48],"names":[[6,"Mistah Kurtz"],[12,"Matthias Flacius"],[19,"Schrödinger"],[26,"Bradwardine"],[32,"de Moivre"],[37,"Ireton"],[42,"Ridley and Latimer"],[47,"Melanchthon"],[7,"Captain Morgan"],[15,"Winthrop"],[31,"Little Orphan Children"],[39,"Chemnitz"],[45,"Morphy"],[4,"Alberich"],[20,"Asylum Choir"],[30,"Owsley"],[40,"Midget Tag Team"],[2,"Gustaf Karlsson Horn"]],"others":[[27,"left triangle"],[35,"right triangle"],[7,"upper right stamp"],[37,"left stamp"],[39,"lower right stamp"]]};
+const $=id=>document.getElementById(id), entries=data.links.map(([date,file,alt],i)=>({id:i+1,date,file,alt}));
+const {R,L,names,others}=data;
+let mode="both", selected=13, visible=[];
+const both=new Set([...R,...L]), keep=entries.filter(x=>!both.has(x.id));
+const labels=new Map([[10,'The campus group is disputed. Its link still occupied position 10.'],[13,'Hance listed both April 27 and the May Day occasion.'],[21,'This link changed places with October 24, 1990.'],[22,'In March this link came just before September 5.'],[23,'The first copy of December 5, 1990 supplies the left date.'],[24,'The second copy still counts as a separate link.'],[32,'The masthead and a March letter give September 2. Hance indexed it under the 1st.'],[33,'The file name and heading give December 2. The index calls it the 1st.'],[47,'Hance listed April 29 together with the May Day heading.']]);
+const dateOf=n=>entries[n-1].date;
+function describe(){
+ let i=visible.findIndex(x=>x.id===selected);
+ if(i<0){selected=visible[0].id;i=0;}
+ const z=visible[i], roles=[];
+ if(R.includes(z.id))roles.push('right edge, line '+(R.indexOf(z.id)+1));
+ if(L.includes(z.id))roles.push('left edge, line '+(L.indexOf(z.id)+1));
+ const found=names.findIndex(t=>t[0]===z.id);
+ if(found!==-1)roles.push('roster line '+(found+1)+' ('+names[found][1]+')');
+ for(const [n,k] of others)if(n===z.id)roles.push(k);
+ if(!roles.length)roles.push(z.id===24?'duplicate of the date on the left edge':'no date at any of the 41 placements');
+ const intro='Link '+(i+1)+' · '+z.date;
+ const body=roles.join(' · ')+'.';
+ $('detail').innerHTML='<strong>'+intro+'</strong><br>On the ad, '+body+' '+(labels.get(selected)||'')+' <a href="http://www.maydaymystery.org/mayday/texts/'+z.file+'">Read this page</a>';
+ document.querySelectorAll('.cell').forEach(cell=>{cell.classList.toggle('chosen',+cell.dataset.id===selected);cell.setAttribute('aria-pressed',+cell.dataset.id===selected?'true':'false');});
+}
+function render(){
+ const roster=mode==='roster', variant=roster?'april':$('version').value;
+ visible=entries.slice();
+ if(variant==='march')[visible[20],visible[21]]=[visible[21],visible[20]];
+ if(variant==='disputed'||variant==='drop')visible=visible.filter(x=>x.id!==10);
+ if(variant==='copy'||variant==='drop')visible=visible.filter(x=>x.id!==24);
+ const m=visible.length;
+ $('archive').href=variant==='march'?'https://web.archive.org/web/20000308021225id_/http://azstarnet.com/~bhance/mayday/texts/index.html':'https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html';
+ $('versionLabel').hidden=roster;
+ document.querySelector('.walk').hidden=!roster;
+ document.querySelectorAll('[data-stage]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.stage===mode)));
+ const info=new Map();
+ const leg=(cls,txt,meaning)=>'<span><b class="'+cls+'">'+txt+'</b>'+meaning+'</span>';
+ const set=(h,r,def,label,desc,warn)=>{ $('heading').textContent=h;$('result').textContent=r;$('result').className=warn?'warn':'';$('definition').textContent=def;$('explabel').textContent=label;$('description').textContent=desc;};
+ if(roster){
+  let rest=keep.map(x=>x.id), start=0;
+  const line=+$('line').value;
+  $('number').textContent='Line '+line+' of 18';$('back').disabled=line===1;$('forward').disabled=line===18;
+  both.forEach(n=>info.set(n,['out','×','Used on a margin']));
+  for(let j=0;j<line-1;j++){
+   const n=names[j][0],at=rest.indexOf(n);
+   rest.splice(at,1);start=at%rest.length;
+   info.set(n,['taken','✓','Earlier roster selection']);
+  }
+  const [n,name]=names[line-1], count=(rest.indexOf(n)-start+rest.length)%rest.length+1;
+  const seq=Array.from({length:count},(_,i)=>rest[(start+i)%rest.length]);
+  const pred=rest[(start+3)%rest.length], fail=pred!==n;
+  seq.forEach((x,i)=>info.set(x,[x===n?'take':x===pred?'expect':'count',i+1,'Count '+(i+1)]));
+  const verb=fail?'The fourth link would be '+pred+' ('+dateOf(pred)+'). The ad uses '+n+' instead.':line<11?'The fourth surviving link matches the printed date.':'This step matches when counted from the preceding printed choice.';
+  set(name+' · '+dateOf(n),fail?'Miss · '+count+' steps':'Match · 4 steps','Count from the next link left in the April list. The small numbers show the order for this step.','Link positions · '+seq.join(' → '),verb+(line===11?' Link 24 repeats December 5, 1990, already used on the left edge.':line===15?' This ends a run of five May Days.':line===1?' Start at 2 because 1 is already on the right edge.':''),fail);
+  $('legend').innerHTML=leg('out','×','Margin')+leg('taken','✓','Already chosen')+leg('count','1','Count order')+leg('take',count,'Printed choice')+(fail?leg('expect','4','Expected'):'');
+  selected=n;
+ }else{
+  let match=0,tries=0,miss=[];
+  const left=mode!=='right',right=mode!=='left';
+  const rightP=R.map((_,j)=>1+4*j),leftP=L.map((_,j)=>m-5*(8-j));
+  visible.forEach((x,i)=>{
+   const p=i+1,ri=right?rightP.indexOf(p):-1,li=left?leftP.indexOf(p):-1;
+   if(ri<0&&li<0)return;
+   const expected=[];if(ri>=0)expected.push(R[ri]);if(li>=0)expected.push(L[li]);
+   const hits=expected.filter(n=>dateOf(n)===x.date).length;
+   tries+=expected.length;match+=hits;
+   const fail=hits!==expected.length;
+   const tag=ri>=0&&li>=0?'LR':li>=0?'L'+(li+1):'R'+(ri+1);
+   info.set(x.id,[fail?'bad':ri>=0&&li>=0?'both':li>=0?'l':'r',fail?'!':tag,fail?'Expected '+expected.map(dateOf).join(', '):tag]);
+   if(fail)miss.push([p,x,expected.find(n=>x.date!==dateOf(n))]);
+  });
+  const intro=mode==='both'?'Start at the two ends':right?'From the top right':'From the bottom left';
+  const direction=mode==='both'?'Count by fours from the first link and by fives back from the last. Read positions across each row.':right?'Take link 1, add four each time and stop after nine dates. The ad reads from top to bottom.':'Take the final link and go back five at a time. The ad reads from bottom to top.';
+  let desc=mode==='both'?'The counts meet at 13 and 33. These are the only dates on both sides. Removing the 16 distinct picks leaves 32 links. Select Roster to try the next step.':right?'The disputed February 1988 listing and both copies of December 5, 1990 have to be counted. Try dropping one in the list selector.':'The nine positions are '+leftP.slice().reverse().join(', ')+'. L1 marks the top of the printed column. The page ends with the issue immediately before May 2000.';
+  if(miss.length){
+   const [p,x,n]=miss[0];selected=x.id;
+   desc='At position '+p+' the rule predicts '+x.date+', while the ad gives '+dateOf(n)+'. '+(variant==='march'?'In March, October 24 preceded September 5, 1990. By April 10 they were in date order.':'The altered list shifts the count. A red mark flags each position where at least one date no longer matches.');
+  } else selected=mode==='both'?13:right?1:48;
+  set(intro,match+' / '+tries+' dates match',direction,miss.length?'First disagreement':'What to notice',desc,miss.length);
+  $('legend').innerHTML=(right?leg('r','R','Right edge'):'')+(left?leg('l','L','Left edge'):'')+(left&&right?leg('both','LR','Both'):'')+(miss.length?leg('bad','!','Mismatch'):'')+'<span>Select any link for its history.</span>';
+ }
+ $('board').replaceChildren(...visible.map((x,i)=>{
+  const [cls,tag,title]=info.get(x.id)||['other','',''];
+  const cell=document.createElement('button');cell.className='cell '+cls;cell.dataset.id=x.id;
+  cell.innerHTML='<span class="n">'+(i+1)+'</span><span class="tag">'+tag+'</span><span class="d">'+x.date+'</span>';
+  cell.setAttribute('aria-label','Link '+(i+1)+', '+x.date+' '+title);cell.title=title;
+  cell.addEventListener('click',()=>{selected=x.id;describe()});return cell;
+ }));
+ describe();
+}
+let surviving=keep.map(x=>x.id),cursor=0;
+names.forEach(([n,s],j)=>{
+ const pos=surviving.indexOf(n),count=(pos-cursor+surviving.length)%surviving.length+1;
+ surviving.splice(pos,1);cursor=pos%surviving.length;
+ const tr=document.createElement('tr');tr.className=count===4?'':'problem';
+ for(const value of [j+1,s,dateOf(n),n,count]){const td=document.createElement('td');td.textContent=value;tr.append(td);}
+ $('rows').append(tr);
+});
+document.querySelectorAll('[data-stage]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.stage;render()}));
+$('version').addEventListener('change',render);$('line').oninput=render;
+$('back').onclick=()=>{$('line').stepDown();render()};$('forward').onclick=()=>{$('line').stepUp();render()};$('fail').onclick=()=>{$('line').value=11;render()};
+render();
+</script>
+</body></html>

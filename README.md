@@ -2,6 +2,10 @@
 
 An investigation of the notices published in the *Arizona Daily Wildcat* and the later packages preserved by [Bryan Hance](http://www.maydaymystery.org/mayday/). This is an independent research record. It distinguishes answers that can be checked exactly from interpretations of the work as a whole.
 
+## Try a solution in five minutes
+
+Open [May 1, 2000](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg) and [the 48 links Hance had posted in April](https://web.archive.org/web/20000423192341id_/http://azstarnet.com/~bhance/mayday/texts/index.html). The **right edge** of the ad takes links 1, 5, 9, 13 and so on. The **left edge**, from the bottom, takes 48, 43, 38, 33 and so on. This gives **18 dates out of 18**, including both repetitions. Removing those links gives the first ten dates in the roster under Luther. Follow [the full check and its two exceptions](chapters/margins.md) or open the [interactive walkthrough](explore/may-2000.html) locally. This is the strongest evidence I have found that the reader's own work became part of a later puzzle.
+
 ## Start with the author's challenge
 
 [February 2026, sheets one](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) and [two](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) ask readers to look across notices, group related elements and follow a cast through time. Try the [early sequence](chapters/early.md), the [chronological register](evidence/cast.tsv), [who comes back](chapters/cast.md) and [the page before Luther's quotation](chapters/sermon.md). The sermon offers a way to understand a cast that includes living, dead and fictional people and yet stays active together.

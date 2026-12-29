@@ -1,7 +1,7 @@
 * text=auto
 *.py text eol=lf
 *.md text eol=lf
-*.tsv text eol=lf
+*.tsv text eol=lf whitespace=-blank-at-eol
 *.psv text eol=lf
 *.csv text eol=lf
 *.svg text eol=lf
