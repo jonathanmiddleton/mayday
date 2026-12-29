@@ -1,6 +1,6 @@
 # Individual solutions
 
-235 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+238 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
@@ -9,7 +9,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Prior answer | 43 | A public contributor already gave this answer. This file checks it. |
 | Extension | 104 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 61 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 64 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -225,6 +225,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-06-12 | [What does the Swedish line under the Ark promise mean?](2000/2000-06-12-swedish.md) | Verified | Prior answer |
 | 2000-06-16 | [What does the French sentence below the opening date tell Hance to do?](2000/2000-06-16-lessons.md) | Verified | No earlier match found |
 | 2000-06-16 | [What holiday heads the letter about Box 668?](2000/2000-06-16-pentecost.md) | Verified | Prior answer |
+| 2000-07-11 | [Which star is shown in the three graphs?](2000/2000-07-11-algol.md) | Verified | No earlier match found |
+| 2000-07-11 | [Did the July mailings coincide with Algol’s eclipses?](2000/2000-07-11-minima.md) | Conditional | No earlier match found |
+| 2000-07-11 | [Which observatory, and who was standing in front of it?](2000/2000-07-11-rooftop.md) | Verified | No earlier match found |
 | 2000-09-02 | [Where did Euler live?](2000/2000-09-02-cities.md) | Verified | No earlier match found |
 | 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
 | 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
