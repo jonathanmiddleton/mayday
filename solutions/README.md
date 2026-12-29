@@ -1,15 +1,15 @@
 # Individual solutions
 
-194 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+207 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 35 | A public contributor already gave this answer. This file checks it. |
-| Extension | 81 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 25 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 53 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 36 | A public contributor already gave this answer. This file checks it. |
+| Extension | 89 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 26 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 56 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -70,6 +70,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1991-01-16 | [Does the Stateside clearing line match Dallas?](1991/1991-01-16-clearing.md) | Conditional | Correction |
+| 1991-01-16 | [What does the verb in the small circle have to do with Cana?](1991/1991-01-16-knowing.md) | Verified | Extension |
 | 1991-01-16 | [What preceded KfW at the Berlin address?](1991/1991-01-16-predecessor.md) | Verified | Extension |
 | 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
 | 1991-05-01 | [Where is the ship in the original exercise?](1991/1991-05-01-ship.md) | Verified | No earlier match found |
@@ -93,7 +94,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1992-05-01 | [From which direction does the diagram measure azimuth?](1992/1992-05-01-horizon.md) | Verified | No earlier match found |
 | 1992-05-01 | [Could that star sight come from any northern label on the page?](1992/1992-05-01-latitude.md) | Refuted | No earlier match found |
 | 1992-05-01 | [What observation gave the table ending in 27°46.3′?](1992/1992-05-01-star.md) | Verified | No earlier match found |
+| 1992-09-02 | [What data belong in the four columns at the left?](1992/1992-09-02-bicubic.md) | Verified | Extension |
+| 1992-09-02 | [Which end of the building does the red door point toward?](1992/1992-09-02-east.md) | Verified | Extension |
+| 1992-09-02 | [Who asks how to feed all those people?](1992/1992-09-02-panibus.md) | Verified | Correction |
+| 1992-09-02 | [What number does the right diagram actually deliver?](1992/1992-09-02-rejection.md) | Verified | Extension |
 | 1992-09-02 | [Which date is actually printed on the September 1992 paper?](1992/1992-09-02-september-day.md) | Verified | Correction |
+| 1992-09-02 | [What is the white square above the balcony?](1992/1992-09-02-square-dial.md) | Verified | No earlier match found |
+| 1992-09-02 | [What do the two meals have in common?](1992/1992-09-02-three-days.md) | Interpretation | Extension |
 | 1992-12-02 | [Which of three December 1992 dates is the newspaper date?](1992/1992-12-02-december-day.md) | Partial | Extension |
 
 ## 1993
@@ -127,6 +134,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1997-05-01 | [Does the matrix in the background have three negative eigenvalues?](1997/1997-05-01-eigenvalues.md) | Refuted | Correction |
+| 1997-05-01 | [Where else are the four corners numbered in this order?](1997/1997-05-01-four-corners.md) | Verified | No earlier match found |
 | 1997-05-01 | [Which page is cut up behind the light cone?](1997/1997-05-01-greiner.md) | Verified | Extension |
 | 1997-05-01 | [Where are the four columns of the 1997 matrix?](1997/1997-05-01-spinors.md) | Verified | No earlier match found |
 | 1997-05-01 | [What did the four-star formula illustrate one issue earlier?](1997/1997-05-01-time-reversal.md) | Verified | Extension |
@@ -135,6 +143,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1998-05-01 | [Has the Greek in the center actually been used on a timepiece?](1998/1998-05-01-dial-inscription.md) | Verified | Prior answer |
 | 1998-12-02 | [How can 54 stones on the 1998 board represent 50 moves?](1998/1998-12-02-go.md) | Verified | Extension |
 
 ## 1999
@@ -151,6 +160,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1999-04-16 | [What did the original chart show under the added label?](1999/1999-04-16-under-label.md) | Verified | No earlier match found |
 | 1999-04-29 | [What are the two Julian dates for the elevator and the trial period?](1999/1999-04-29-probation-dates.md) | Verified | Prior answer |
 | 1999-04-29 | [Was the 1999 May Day announcement actually printed on Saturday?](1999/1999-04-29-report.md) | Verified | Prior answer |
+| 1999-05-18 | [What can the man in Görlitz contribute to the question about Cana?](1999/1999-05-18-boehme.md) | Interpretation | Extension |
 | 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
 | 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
 | 1999-10-02 | [Did the eight missing issues named in the letter actually turn up?](1999/1999-10-02-missing-eight.md) | Verified | Extension |
@@ -179,6 +189,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
+| 2000-03-21 | [Where had Hance just seen de Moivre?](2000/2000-03-21-moivre.md) | Verified | No earlier match found |
+| 2000-03-21 | [Where is the pagoda in letter seven?](2000/2000-03-21-seoul.md) | Verified | Extension |
+| 2000-03-21 | [Do the two London photographs show a change in the time?](2000/2000-03-21-two-clocks.md) | Partial | Extension |
 | 2000-05-01 | [Where does the southern list under Calvin end?](2000/2000-05-01-calvinia.md) | Conditional | Extension |
 | 2000-05-01 | [Does May 2000 give all the preceding dates in the contemporary archive?](2000/2000-05-01-coverage.md) | Verified | Correction |
 | 2000-05-01 | [Why does de Moivre have a date one day before the printed issue?](2000/2000-05-01-de-moivre.md) | Verified | Extension |
