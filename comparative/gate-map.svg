@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" role="img" aria-labelledby="title desc">
+ <title id="title">The gate and the servant, two entries and the verses that follow them</title>
+ <desc id="desc">2 Kings 6:16 and Acts 12:10 on Jessica’s worksheet share no reference. Opposite corners of a two by two grid share 2 Chronicles 16:9 and Revelation 3:7. Both following verses name Psalm 34:7 and Hebrews 1:14 in the Treasury of Scripture Knowledge.</desc>
+ <rect width="960" height="478" fill="#faf9f5"/>
+ <g font-family="Arial, sans-serif" fill="#1a3649">
+  <text x="28" y="38" font-size="24" font-weight="bold">What the two passages have in common</text>
+  <text x="28" y="67" font-size="16">The lines join entries with a shared reference in the <tspan font-style="italic">Treasury of Scripture Knowledge</tspan>.</text>
+  <g font-weight="bold" font-size="15" letter-spacing="1.4">
+   <text x="30" y="114">ON THE WORKSHEET</text>
+   <text x="460" y="114">THE NEXT VERSE</text>
+  </g>
+  <g fill="none" stroke-width="3">
+   <path d="M231 169L460 369" stroke="#994514"/>
+   <path d="M231 369L460 169" stroke="#00796d"/>
+   <path d="M656 169H703V369H656" stroke="#405e76"/>
+  </g>
+  <g fill="#e6ecf1">
+   <rect x="28" y="133" width="212" height="80" rx="6"/>
+   <rect x="28" y="327" width="212" height="80" rx="6"/>
+   <rect x="452" y="133" width="212" height="80" rx="6"/>
+   <rect x="452" y="327" width="212" height="80" rx="6"/>
+  </g>
+  <g font-size="20" font-weight="bold">
+   <text x="42" y="165">2 Kings 6:16</text>
+   <text x="42" y="358">Acts 12:10</text>
+   <text x="468" y="165">2 Kings 6:17</text>
+   <text x="468" y="358">Acts 12:11</text>
+  </g>
+  <g font-size="16">
+   <text x="42" y="192">The servant is afraid</text>
+   <text x="42" y="385">The gate opens</text>
+   <text x="468" y="192">His eyes open</text>
+   <text x="468" y="385">Peter understands</text>
+  </g>
+  <g font-size="17" font-weight="bold">
+   <rect x="168" y="213" width="166" height="36" fill="#faf9f5"/>
+   <rect x="367" y="213" width="166" height="36" fill="#faf9f5"/>
+   <text x="172" y="236" fill="#8e4010">2 Chronicles 16:9</text>
+   <text x="388" y="236" fill="#006657">Revelation 3:7</text>
+  </g>
+  <g font-size="18" font-weight="bold">
+   <text x="724" y="228">Psalm 34:7</text>
+   <text x="724" y="296">Hebrews 1:14</text>
+  </g>
+  <g font-size="16">
+   <text x="724" y="251">An angel stands guard</text>
+   <text x="724" y="319">Spirits sent to serve</text>
+   <text x="28" y="452" fill="#4a6070">The two entries at left share no destination. Each diagonal shares one. The right column shares two.</text>
+  </g>
+ </g>
+</svg>

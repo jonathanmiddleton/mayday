@@ -114,8 +114,9 @@ def marked_ranges(source, tag, report, repair=True):
             yield a, b
 
 
-def load(path, treasury, log=False, repair=True, join=True, single=False, within=False):
-    """Return direct verse destinations as sets after dropping same-chapter links."""
+def load(path, treasury, log=False, repair=True, join=True, single=False, within=False,
+         *, same_chapter=False):
+    """Return direct verse destinations as sets. Default drops same-chapter links."""
     counts = Counter()
     destinations = {k: set() for k in KEYS}
 
@@ -138,7 +139,7 @@ def load(path, treasury, log=False, repair=True, join=True, single=False, within
                 if within:
                     return
             for i in range(INDEX[start], INDEX[end] + 1):
-                if CH[source] != CH[KEYS[i]]:
+                if same_chapter or CH[source] != CH[KEYS[i]]:
                     destinations[source].add(KEYS[i])
 
     sha = hashlib.sha256(path.read_bytes()).hexdigest()

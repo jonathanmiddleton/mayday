@@ -51,4 +51,4 @@ After praising [Jessica’s workbook](http://www.maydaymystery.org/mayday/texts/
 
 There is a competing route right on [the John page](https://archive.org/download/treasuryofscript0000rato/treasuryofscript0000rato.pdf#page=669). Under *wind*, John 3:8, the reference is **Ezekiel 37:9**, the call to the breath. At 3:10 we are sent to 37:23–24. I would not describe this as a single correct path. In a book of this kind very many connections come built in. What the notices repeatedly contribute is a choice of scenes in which the answer is already present and someone has yet to see it.
 
-[Counts, sources and exceptions](treasury-methods.md) · [Read the clipping](whence.md) · [A comparison with church readings](sundays.md)
+[The gate, the key and two more shared references](gates.md) · [Counts, sources and exceptions](treasury-methods.md) · [Read the clipping](whence.md) · [A comparison with church readings](sundays.md)

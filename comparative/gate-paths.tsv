@@ -1,0 +1,180 @@
+edition	mode	type	step	group	length	eligible	on_sheet	starts	sheet_starts	paths	includes_Acts12v10	start	route	finish
+TSK	single	counts	1	all-Rev	1	29531	54	115	0	132	0	-	-	-
+TSK	single	counts	1	all-Rev	2	29531	54	117	2	193	0	-	-	-
+TSK	single	counts	1	all-Rev	3	29531	54	201	2	528	0	-	-	-
+TSK	single	counts	1	all-Rev	4	29531	54	377	3	2073	1	-	-	-
+TSK	single	counts	1	all-Rev	1-4	29531	54	444	3	2926	1	-	-	-
+TSK	single	counts	1	true	1	29531	54	6	0	6	0	-	-	-
+TSK	single	counts	1	true	2	29531	54	1	0	1	0	-	-	-
+TSK	single	counts	1	true	3	29531	54	2	0	2	0	-	-	-
+TSK	single	counts	1	true	4	29531	54	3	1	6	1	-	-	-
+TSK	single	counts	1	true	1-4	29531	54	10	1	15	1	-	-	-
+TSK	single	counts	1	true-plus	1	29531	54	3	0	3	0	-	-	-
+TSK	single	counts	1	true-plus	2	29531	54	0	0	0	0	-	-	-
+TSK	single	counts	1	true-plus	3	29531	54	1	0	1	0	-	-	-
+TSK	single	counts	1	true-plus	4	29531	54	2	1	3	1	-	-	-
+TSK	single	counts	1	true-plus	1-4	29531	54	5	1	7	1	-	-	-
+TSK	single	counts	-1	all-Rev	1	29531	54	93	3	96	0	-	-	-
+TSK	single	counts	-1	all-Rev	2	29531	54	83	2	111	0	-	-	-
+TSK	single	counts	-1	all-Rev	3	29531	54	204	2	449	0	-	-	-
+TSK	single	counts	-1	all-Rev	4	29531	54	355	4	1761	0	-	-	-
+TSK	single	counts	-1	all-Rev	1-4	29531	54	416	4	2417	0	-	-	-
+TSK	single	counts	-1	true	1	29531	54	3	0	3	0	-	-	-
+TSK	single	counts	-1	true	2	29531	54	0	0	0	0	-	-	-
+TSK	single	counts	-1	true	3	29531	54	2	0	3	0	-	-	-
+TSK	single	counts	-1	true	4	29531	54	1	0	3	0	-	-	-
+TSK	single	counts	-1	true	1-4	29531	54	5	0	9	0	-	-	-
+TSK	single	counts	-1	true-plus	1	29531	54	1	0	1	0	-	-	-
+TSK	single	counts	-1	true-plus	2	29531	54	0	0	0	0	-	-	-
+TSK	single	counts	-1	true-plus	3	29531	54	1	0	2	0	-	-	-
+TSK	single	counts	-1	true-plus	4	29531	54	0	0	0	0	-	-	-
+TSK	single	counts	-1	true-plus	1-4	29531	54	2	0	3	0	-	-	-
+TSK	single	case	-1	true-plus	1	-	-	-	-	-	-	Ps.89.19	Rev.3.7	Ps.89.18
+TSK	single	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.14 Rev.19.11	Zech.1.8
+TSK	single	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.7 Rev.19.11	Zech.1.8
+TSK	single	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.19.11 Rev.3.14 Rev.22.6	Acts.12.11
+TSK	single	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.19.9 Rev.22.6	Acts.12.11
+TSK	single	case	1	true-plus	3	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.19.11 Rev.3.7	Isa.55.5
+TSK	single	case	1	true-plus	4	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.22.6 Rev.19.9 Rev.3.7	Isa.55.5
+TSK	single	case	1	true-plus	1	-	-	-	-	-	-	Jer.23.5	Rev.19.11	Jer.23.6
+TSK	single	case	1	true-plus	1	-	-	-	-	-	-	Luke.14.15	Rev.19.9	Luke.14.16
+TSK	single	case	1	true-plus	1	-	-	-	-	-	-	Rom.1.1	Rev.22.6	Rom.1.2
+TSK	expand	counts	1	all-Rev	1	29531	54	336	1	420	0	-	-	-
+TSK	expand	counts	1	all-Rev	2	29531	54	289	3	636	0	-	-	-
+TSK	expand	counts	1	all-Rev	3	29531	54	561	4	3202	0	-	-	-
+TSK	expand	counts	1	all-Rev	4	29531	54	908	5	22503	1	-	-	-
+TSK	expand	counts	1	all-Rev	1-4	29531	54	1026	5	26761	1	-	-	-
+TSK	expand	counts	1	true	1	29531	54	16	0	16	0	-	-	-
+TSK	expand	counts	1	true	2	29531	54	7	0	7	0	-	-	-
+TSK	expand	counts	1	true	3	29531	54	6	0	7	0	-	-	-
+TSK	expand	counts	1	true	4	29531	54	7	1	13	1	-	-	-
+TSK	expand	counts	1	true	1-4	29531	54	25	1	43	1	-	-	-
+TSK	expand	counts	1	true-plus	1	29531	54	8	0	8	0	-	-	-
+TSK	expand	counts	1	true-plus	2	29531	54	0	0	0	0	-	-	-
+TSK	expand	counts	1	true-plus	3	29531	54	1	0	1	0	-	-	-
+TSK	expand	counts	1	true-plus	4	29531	54	2	1	3	1	-	-	-
+TSK	expand	counts	1	true-plus	1-4	29531	54	10	1	12	1	-	-	-
+TSK	expand	counts	-1	all-Rev	1	29531	54	243	3	271	0	-	-	-
+TSK	expand	counts	-1	all-Rev	2	29531	54	250	4	502	0	-	-	-
+TSK	expand	counts	-1	all-Rev	3	29531	54	530	3	2999	0	-	-	-
+TSK	expand	counts	-1	all-Rev	4	29531	54	870	5	21892	0	-	-	-
+TSK	expand	counts	-1	all-Rev	1-4	29531	54	962	5	25664	0	-	-	-
+TSK	expand	counts	-1	true	1	29531	54	11	0	11	0	-	-	-
+TSK	expand	counts	-1	true	2	29531	54	6	0	8	0	-	-	-
+TSK	expand	counts	-1	true	3	29531	54	8	0	15	0	-	-	-
+TSK	expand	counts	-1	true	4	29531	54	7	0	19	0	-	-	-
+TSK	expand	counts	-1	true	1-4	29531	54	19	0	53	0	-	-	-
+TSK	expand	counts	-1	true-plus	1	29531	54	4	0	4	0	-	-	-
+TSK	expand	counts	-1	true-plus	2	29531	54	1	0	1	0	-	-	-
+TSK	expand	counts	-1	true-plus	3	29531	54	2	0	3	0	-	-	-
+TSK	expand	counts	-1	true-plus	4	29531	54	0	0	0	0	-	-	-
+TSK	expand	counts	-1	true-plus	1-4	29531	54	7	0	8	0	-	-	-
+TSK	expand	case	-1	true-plus	1	-	-	-	-	-	-	Isa.11.4	Rev.19.11	Isa.11.3
+TSK	expand	case	-1	true-plus	2	-	-	-	-	-	-	Isa.11.5	Rev.3.14 Rev.19.11	Isa.11.4
+TSK	expand	case	-1	true-plus	3	-	-	-	-	-	-	Isa.65.17	Rev.21.5 Rev.19.9 Rev.3.14	Isa.65.16
+TSK	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.45.4	Rev.19.11	Ps.45.3
+TSK	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.45.6	Rev.19.11	Ps.45.5
+TSK	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.89.19	Rev.3.7	Ps.89.18
+TSK	expand	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.14 Rev.19.11	Zech.1.8
+TSK	expand	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.7 Rev.19.11	Zech.1.8
+TSK	expand	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.19.11 Rev.3.14 Rev.22.6	Acts.12.11
+TSK	expand	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.19.9 Rev.22.6	Acts.12.11
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Isa.11.4	Rev.19.11	Isa.11.5
+TSK	expand	case	1	true-plus	3	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.19.11 Rev.3.7	Isa.55.5
+TSK	expand	case	1	true-plus	4	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.22.6 Rev.19.9 Rev.3.7	Isa.55.5
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Jer.23.5	Rev.19.11	Jer.23.6
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Luke.14.15	Rev.19.9	Luke.14.16
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Matt.22.2	Rev.19.9	Matt.22.3
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.45.4	Rev.19.11	Ps.45.5
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.45.6	Rev.19.11	Ps.45.7
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.72.2	Rev.19.11	Ps.72.3
+TSK	expand	case	1	true-plus	1	-	-	-	-	-	-	Rom.1.1	Rev.22.6	Rom.1.2
+OpenBible	single	counts	1	all-Rev	1	29531	54	22	0	23	0	-	-	-
+OpenBible	single	counts	1	all-Rev	2	29531	54	47	1	56	0	-	-	-
+OpenBible	single	counts	1	all-Rev	3	29531	54	103	2	173	1	-	-	-
+OpenBible	single	counts	1	all-Rev	4	29531	54	202	2	698	1	-	-	-
+OpenBible	single	counts	1	all-Rev	1-4	29531	54	235	2	950	1	-	-	-
+OpenBible	single	counts	1	true	1	29531	54	1	0	1	0	-	-	-
+OpenBible	single	counts	1	true	2	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	1	true	3	29531	54	2	1	2	1	-	-	-
+OpenBible	single	counts	1	true	4	29531	54	3	1	4	1	-	-	-
+OpenBible	single	counts	1	true	1-4	29531	54	4	1	7	1	-	-	-
+OpenBible	single	counts	1	true-plus	1	29531	54	1	0	1	0	-	-	-
+OpenBible	single	counts	1	true-plus	2	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	1	true-plus	3	29531	54	2	1	2	1	-	-	-
+OpenBible	single	counts	1	true-plus	4	29531	54	2	1	3	1	-	-	-
+OpenBible	single	counts	1	true-plus	1-4	29531	54	3	1	6	1	-	-	-
+OpenBible	single	counts	-1	all-Rev	1	29531	54	18	0	18	0	-	-	-
+OpenBible	single	counts	-1	all-Rev	2	29531	54	41	1	46	0	-	-	-
+OpenBible	single	counts	-1	all-Rev	3	29531	54	99	1	165	0	-	-	-
+OpenBible	single	counts	-1	all-Rev	4	29531	54	192	1	651	0	-	-	-
+OpenBible	single	counts	-1	all-Rev	1-4	29531	54	231	2	880	0	-	-	-
+OpenBible	single	counts	-1	true	1	29531	54	1	0	1	0	-	-	-
+OpenBible	single	counts	-1	true	2	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	-1	true	3	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	-1	true	4	29531	54	1	0	1	0	-	-	-
+OpenBible	single	counts	-1	true	1-4	29531	54	2	0	2	0	-	-	-
+OpenBible	single	counts	-1	true-plus	1	29531	54	1	0	1	0	-	-	-
+OpenBible	single	counts	-1	true-plus	2	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	-1	true-plus	3	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	-1	true-plus	4	29531	54	0	0	0	0	-	-	-
+OpenBible	single	counts	-1	true-plus	1-4	29531	54	1	0	1	0	-	-	-
+OpenBible	single	case	-1	true-plus	1	-	-	-	-	-	-	Ps.89.19	Rev.3.7	Ps.89.18
+OpenBible	single	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.19.11 Rev.3.14 Rev.22.6	Acts.12.11
+OpenBible	single	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.19.9 Rev.22.6	Acts.12.11
+OpenBible	single	case	1	true-plus	3	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.22.6	Acts.12.11
+OpenBible	single	case	1	true-plus	3	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.19.11 Rev.3.7	Isa.55.5
+OpenBible	single	case	1	true-plus	4	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.22.6 Rev.19.9 Rev.3.7	Isa.55.5
+OpenBible	single	case	1	true-plus	1	-	-	-	-	-	-	Rom.1.1	Rev.22.6	Rom.1.2
+OpenBible	expand	counts	1	all-Rev	1	29531	54	347	1	432	0	-	-	-
+OpenBible	expand	counts	1	all-Rev	2	29531	54	311	3	650	0	-	-	-
+OpenBible	expand	counts	1	all-Rev	3	29531	54	606	5	3244	1	-	-	-
+OpenBible	expand	counts	1	all-Rev	4	29531	54	926	5	22230	1	-	-	-
+OpenBible	expand	counts	1	all-Rev	1-4	29531	54	1045	5	26556	1	-	-	-
+OpenBible	expand	counts	1	true	1	29531	54	16	0	16	0	-	-	-
+OpenBible	expand	counts	1	true	2	29531	54	7	0	7	0	-	-	-
+OpenBible	expand	counts	1	true	3	29531	54	7	1	8	1	-	-	-
+OpenBible	expand	counts	1	true	4	29531	54	8	1	14	1	-	-	-
+OpenBible	expand	counts	1	true	1-4	29531	54	25	1	45	1	-	-	-
+OpenBible	expand	counts	1	true-plus	1	29531	54	8	0	8	0	-	-	-
+OpenBible	expand	counts	1	true-plus	2	29531	54	0	0	0	0	-	-	-
+OpenBible	expand	counts	1	true-plus	3	29531	54	2	1	2	1	-	-	-
+OpenBible	expand	counts	1	true-plus	4	29531	54	2	1	3	1	-	-	-
+OpenBible	expand	counts	1	true-plus	1-4	29531	54	10	1	13	1	-	-	-
+OpenBible	expand	counts	-1	all-Rev	1	29531	54	249	3	278	0	-	-	-
+OpenBible	expand	counts	-1	all-Rev	2	29531	54	273	4	534	0	-	-	-
+OpenBible	expand	counts	-1	all-Rev	3	29531	54	565	5	3064	0	-	-	-
+OpenBible	expand	counts	-1	all-Rev	4	29531	54	887	5	22300	0	-	-	-
+OpenBible	expand	counts	-1	all-Rev	1-4	29531	54	985	5	26176	0	-	-	-
+OpenBible	expand	counts	-1	true	1	29531	54	11	0	11	0	-	-	-
+OpenBible	expand	counts	-1	true	2	29531	54	6	0	8	0	-	-	-
+OpenBible	expand	counts	-1	true	3	29531	54	8	0	15	0	-	-	-
+OpenBible	expand	counts	-1	true	4	29531	54	9	0	21	0	-	-	-
+OpenBible	expand	counts	-1	true	1-4	29531	54	19	0	55	0	-	-	-
+OpenBible	expand	counts	-1	true-plus	1	29531	54	4	0	4	0	-	-	-
+OpenBible	expand	counts	-1	true-plus	2	29531	54	1	0	1	0	-	-	-
+OpenBible	expand	counts	-1	true-plus	3	29531	54	2	0	3	0	-	-	-
+OpenBible	expand	counts	-1	true-plus	4	29531	54	1	0	1	0	-	-	-
+OpenBible	expand	counts	-1	true-plus	1-4	29531	54	7	0	9	0	-	-	-
+OpenBible	expand	case	-1	true-plus	1	-	-	-	-	-	-	Isa.11.4	Rev.19.11	Isa.11.3
+OpenBible	expand	case	-1	true-plus	2	-	-	-	-	-	-	Isa.11.5	Rev.3.14 Rev.19.11	Isa.11.4
+OpenBible	expand	case	-1	true-plus	3	-	-	-	-	-	-	Isa.65.17	Rev.21.5 Rev.19.9 Rev.3.14	Isa.65.16
+OpenBible	expand	case	-1	true-plus	4	-	-	-	-	-	-	Isa.65.17	Rev.21.5 Rev.22.6 Rev.19.9 Rev.3.14	Isa.65.16
+OpenBible	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.45.4	Rev.19.11	Ps.45.3
+OpenBible	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.45.6	Rev.19.11	Ps.45.5
+OpenBible	expand	case	-1	true-plus	1	-	-	-	-	-	-	Ps.89.19	Rev.3.7	Ps.89.18
+OpenBible	expand	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.14 Rev.19.11	Zech.1.8
+OpenBible	expand	case	-1	true-plus	3	-	-	-	-	-	-	Zech.1.9	Rev.19.9 Rev.3.7 Rev.19.11	Zech.1.8
+OpenBible	expand	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.19.11 Rev.3.14 Rev.22.6	Acts.12.11
+OpenBible	expand	case	1	true-plus	4	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.19.9 Rev.22.6	Acts.12.11
+OpenBible	expand	case	1	true-plus	3	-	-	-	-	-	-	Acts.12.10	Rev.3.7 Rev.21.5 Rev.22.6	Acts.12.11
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Isa.11.4	Rev.19.11	Isa.11.5
+OpenBible	expand	case	1	true-plus	3	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.19.11 Rev.3.7	Isa.55.5
+OpenBible	expand	case	1	true-plus	4	-	-	-	-	-	-	Isa.55.4	Rev.3.14 Rev.22.6 Rev.19.9 Rev.3.7	Isa.55.5
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Jer.23.5	Rev.19.11	Jer.23.6
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Luke.14.15	Rev.19.9	Luke.14.16
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Matt.22.2	Rev.19.9	Matt.22.3
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.45.4	Rev.19.11	Ps.45.5
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.45.6	Rev.19.11	Ps.45.7
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Ps.72.2	Rev.19.11	Ps.72.3
+OpenBible	expand	case	1	true-plus	1	-	-	-	-	-	-	Rom.1.1	Rev.22.6	Rom.1.2

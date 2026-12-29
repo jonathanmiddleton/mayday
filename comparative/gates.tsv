@@ -1,0 +1,303 @@
+edition	mode	task	stepA	stepB	measure	count	of	A	B	X	Y
+TSK	expand	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Ps.34.7
+TSK	expand	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Heb.1.14
+TSK	expand	case	1	1	other-X	1	1	John.3.10	Rev.3.7	Rev.1.5	John.14.24
+TSK	expand	case	1	1	other-X	1	1	Acts.12.10	Heb.11.33	Dan.6.22	2Chr.16.9
+TSK	expand	case	1	1	other-X	1	1	Rom.8.29	Heb.11.6	2Pet.1.10	Rom.3.22
+TSK	expand	case	1	1	other-X	1	1	Rom.8.29	Rev.21.5	Rev.19.9	Rom.3.24
+TSK	expand	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Ps.34.7
+TSK	expand	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Heb.1.14
+TSK	expand	case	1	1	other-X	1	1	Heb.11.33	Ps.76.10	Dan.3.19	2Chr.32.22
+TSK	expand	case	1	1	other-X	1	1	Heb.11.33	Ps.76.10	Dan.3.20	2Chr.32.22
+TSK	expand	step	1	1	different-books	7	3742	-	-	-	-
+TSK	expand	step	1	1	listed-X	1	3742	-	-	-	-
+TSK	expand	step	1	1	either-listed	1	3742	-	-	-	-
+TSK	expand	step	1	1	four-books	4	3742	-	-	-	-
+TSK	expand	step	1	1	same-book	2	3742	-	-	-	-
+TSK	expand	step	1	1	allow-same-book	8	3742	-	-	-	-
+TSK	expand	step	0	1	different-books	10	3742	-	-	-	-
+TSK	expand	step	0	1	listed-X	0	3742	-	-	-	-
+TSK	expand	step	0	1	either-listed	1	3742	-	-	-	-
+TSK	expand	step	0	1	four-books	5	3742	-	-	-	-
+TSK	expand	step	0	1	same-book	2	3742	-	-	-	-
+TSK	expand	step	0	1	allow-same-book	12	3742	-	-	-	-
+TSK	expand	step	-1	1	different-books	4	3742	-	-	-	-
+TSK	expand	step	-1	1	listed-X	0	3742	-	-	-	-
+TSK	expand	step	-1	1	either-listed	0	3742	-	-	-	-
+TSK	expand	step	-1	1	four-books	1	3742	-	-	-	-
+TSK	expand	step	-1	1	same-book	6	3742	-	-	-	-
+TSK	expand	step	-1	1	allow-same-book	9	3742	-	-	-	-
+TSK	expand	case	1	-1	listed-X	1	1	Rev.17.5	Dan.12.7	Dan.7.25	Rev.6.10
+TSK	expand	step	1	-1	different-books	4	3742	-	-	-	-
+TSK	expand	step	1	-1	listed-X	1	3742	-	-	-	-
+TSK	expand	step	1	-1	either-listed	2	3742	-	-	-	-
+TSK	expand	step	1	-1	four-books	2	3742	-	-	-	-
+TSK	expand	step	1	-1	same-book	3	3742	-	-	-	-
+TSK	expand	step	1	-1	allow-same-book	6	3742	-	-	-	-
+TSK	expand	case	0	-1	listed-X	1	1	Rev.12.14	Dan.7.25	Dan.12.7	Rev.17.3
+TSK	expand	step	0	-1	different-books	8	3742	-	-	-	-
+TSK	expand	step	0	-1	listed-X	1	3742	-	-	-	-
+TSK	expand	step	0	-1	either-listed	1	3742	-	-	-	-
+TSK	expand	step	0	-1	four-books	3	3742	-	-	-	-
+TSK	expand	step	0	-1	same-book	7	3742	-	-	-	-
+TSK	expand	step	0	-1	allow-same-book	10	3742	-	-	-	-
+TSK	expand	step	-1	-1	different-books	12	3742	-	-	-	-
+TSK	expand	step	-1	-1	listed-X	0	3742	-	-	-	-
+TSK	expand	step	-1	-1	either-listed	0	3742	-	-	-	-
+TSK	expand	step	-1	-1	four-books	8	3742	-	-	-	-
+TSK	expand	step	-1	-1	same-book	9	3742	-	-	-	-
+TSK	expand	step	-1	-1	allow-same-book	17	3742	-	-	-	-
+TSK	expand	union	*	*	different-books	41	3742	-	-	-	-
+TSK	expand	union	*	*	listed-X	3	3742	-	-	-	-
+TSK	expand	union	*	*	either-listed	5	3742	-	-	-	-
+TSK	expand	union	*	*	four-books	21	3742	-	-	-	-
+TSK	expand	union	*	*	same-book	25	3742	-	-	-	-
+TSK	expand	union	*	*	allow-same-book	55	3742	-	-	-	-
+TSK	expand	runs	0	0	Rev.3.7 Ps.34.7	1	31102	-	-	-	-
+TSK	expand	run	0	0	Rev.3.7 Ps.34.7	1	1	2Kgs.6.17	2Kgs.6.17	-	-
+TSK	expand	runs	0	1	Ps.34.7 Rev.3.7	0	29913	-	-	-	-
+TSK	expand	runs	0	1	John.2.5 Rev.3.7	1	29913	-	-	-	-
+TSK	expand	run	0	1	John.2.5 Rev.3.7	1	1	Acts.12.9	Acts.12.10	-	-
+TSK	expand	runs	0	2	John.2.5 Ps.34.7	1	28724	-	-	-	-
+TSK	expand	run	0	2	John.2.5 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+TSK	expand	runs	0	1	Rev.3.7 Ps.34.7	1	29913	-	-	-	-
+TSK	expand	run	0	1	Rev.3.7 Ps.34.7	1	1	Acts.12.10	Acts.12.11	-	-
+TSK	expand	runs	0	2	John.2.5 Rev.3.7 Ps.34.7	1	28724	-	-	-	-
+TSK	expand	run	0	2	John.2.5 Rev.3.7 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+TSK	expand	runs	0	1	new adjacent either order	1	29913	-	-	-	-
+TSK	expand	run	0	1	new adjacent either order	1	1	Acts.12.10	Acts.12.11	-	-
+TSK	expand	list	-	-	links touching blue	2	12	-	-	-	-
+TSK	expand	edge	-	-	blue	1	1	Ps.76.10	Acts.12.10	-	-
+TSK	expand	edge	-	-	other	1	1	Dan.7.25	Dan.12.7	-	-
+TSK	expand	edge	-	-	other	1	1	Dan.7.25	Rev.12.14	-	-
+TSK	expand	edge	-	-	other	1	1	Dan.12.7	Dan.7.25	-	-
+TSK	expand	edge	-	-	other	1	1	Dan.12.7	Rev.12.14	-	-
+TSK	expand	edge	-	-	other	1	1	Matt.7.8	John.3.10	-	-
+TSK	expand	edge	-	-	blue	1	1	Acts.12.10	Rev.3.7	-	-
+TSK	expand	edge	-	-	other	1	1	Heb.11.6	Heb.3.12	-	-
+TSK	expand	edge	-	-	other	1	1	Rev.3.7	Rev.21.5	-	-
+TSK	expand	edge	-	-	other	1	1	Rev.4.1	Rev.3.7	-	-
+TSK	expand	edge	-	-	other	1	1	Rev.12.14	Dan.7.25	-	-
+TSK	expand	edge	-	-	other	1	1	Rev.12.14	Dan.12.7	-	-
+TSK	single	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Ps.34.7
+TSK	single	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Heb.1.14
+TSK	single	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Ps.34.7
+TSK	single	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Heb.1.14
+TSK	single	step	1	1	different-books	2	3742	-	-	-	-
+TSK	single	step	1	1	listed-X	1	3742	-	-	-	-
+TSK	single	step	1	1	either-listed	1	3742	-	-	-	-
+TSK	single	step	1	1	four-books	2	3742	-	-	-	-
+TSK	single	step	1	1	same-book	0	3742	-	-	-	-
+TSK	single	step	1	1	allow-same-book	2	3742	-	-	-	-
+TSK	single	step	0	1	different-books	3	3742	-	-	-	-
+TSK	single	step	0	1	listed-X	0	3742	-	-	-	-
+TSK	single	step	0	1	either-listed	0	3742	-	-	-	-
+TSK	single	step	0	1	four-books	2	3742	-	-	-	-
+TSK	single	step	0	1	same-book	0	3742	-	-	-	-
+TSK	single	step	0	1	allow-same-book	3	3742	-	-	-	-
+TSK	single	step	-1	1	different-books	3	3742	-	-	-	-
+TSK	single	step	-1	1	listed-X	0	3742	-	-	-	-
+TSK	single	step	-1	1	either-listed	0	3742	-	-	-	-
+TSK	single	step	-1	1	four-books	1	3742	-	-	-	-
+TSK	single	step	-1	1	same-book	0	3742	-	-	-	-
+TSK	single	step	-1	1	allow-same-book	3	3742	-	-	-	-
+TSK	single	case	1	-1	listed-X	1	1	Rev.17.5	Dan.12.7	Dan.7.25	Rev.6.10
+TSK	single	step	1	-1	different-books	3	3742	-	-	-	-
+TSK	single	step	1	-1	listed-X	1	3742	-	-	-	-
+TSK	single	step	1	-1	either-listed	1	3742	-	-	-	-
+TSK	single	step	1	-1	four-books	0	3742	-	-	-	-
+TSK	single	step	1	-1	same-book	1	3742	-	-	-	-
+TSK	single	step	1	-1	allow-same-book	3	3742	-	-	-	-
+TSK	single	case	0	-1	listed-X	1	1	Rev.12.14	Dan.7.25	Dan.12.7	Rev.17.3
+TSK	single	step	0	-1	different-books	3	3742	-	-	-	-
+TSK	single	step	0	-1	listed-X	1	3742	-	-	-	-
+TSK	single	step	0	-1	either-listed	1	3742	-	-	-	-
+TSK	single	step	0	-1	four-books	1	3742	-	-	-	-
+TSK	single	step	0	-1	same-book	2	3742	-	-	-	-
+TSK	single	step	0	-1	allow-same-book	3	3742	-	-	-	-
+TSK	single	step	-1	-1	different-books	4	3742	-	-	-	-
+TSK	single	step	-1	-1	listed-X	0	3742	-	-	-	-
+TSK	single	step	-1	-1	either-listed	0	3742	-	-	-	-
+TSK	single	step	-1	-1	four-books	2	3742	-	-	-	-
+TSK	single	step	-1	-1	same-book	2	3742	-	-	-	-
+TSK	single	step	-1	-1	allow-same-book	5	3742	-	-	-	-
+TSK	single	union	*	*	different-books	16	3742	-	-	-	-
+TSK	single	union	*	*	listed-X	3	3742	-	-	-	-
+TSK	single	union	*	*	either-listed	3	3742	-	-	-	-
+TSK	single	union	*	*	four-books	8	3742	-	-	-	-
+TSK	single	union	*	*	same-book	4	3742	-	-	-	-
+TSK	single	union	*	*	allow-same-book	17	3742	-	-	-	-
+TSK	single	runs	0	0	Rev.3.7 Ps.34.7	1	31102	-	-	-	-
+TSK	single	run	0	0	Rev.3.7 Ps.34.7	1	1	2Kgs.6.17	2Kgs.6.17	-	-
+TSK	single	runs	0	1	Ps.34.7 Rev.3.7	0	29913	-	-	-	-
+TSK	single	runs	0	1	John.2.5 Rev.3.7	1	29913	-	-	-	-
+TSK	single	run	0	1	John.2.5 Rev.3.7	1	1	Acts.12.9	Acts.12.10	-	-
+TSK	single	runs	0	2	John.2.5 Ps.34.7	1	28724	-	-	-	-
+TSK	single	run	0	2	John.2.5 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+TSK	single	runs	0	1	Rev.3.7 Ps.34.7	1	29913	-	-	-	-
+TSK	single	run	0	1	Rev.3.7 Ps.34.7	1	1	Acts.12.10	Acts.12.11	-	-
+TSK	single	runs	0	2	John.2.5 Rev.3.7 Ps.34.7	1	28724	-	-	-	-
+TSK	single	run	0	2	John.2.5 Rev.3.7 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+TSK	single	runs	0	1	new adjacent either order	1	29913	-	-	-	-
+TSK	single	run	0	1	new adjacent either order	1	1	Acts.12.10	Acts.12.11	-	-
+TSK	single	list	-	-	links touching blue	1	9	-	-	-	-
+TSK	single	edge	-	-	other	1	1	Dan.7.25	Dan.12.7	-	-
+TSK	single	edge	-	-	other	1	1	Dan.7.25	Rev.12.14	-	-
+TSK	single	edge	-	-	other	1	1	Dan.12.7	Dan.7.25	-	-
+TSK	single	edge	-	-	other	1	1	Dan.12.7	Rev.12.14	-	-
+TSK	single	edge	-	-	blue	1	1	Acts.12.10	Rev.3.7	-	-
+TSK	single	edge	-	-	other	1	1	Heb.11.6	Heb.3.12	-	-
+TSK	single	edge	-	-	other	1	1	Rev.3.7	Rev.21.5	-	-
+TSK	single	edge	-	-	other	1	1	Rev.12.14	Dan.7.25	-	-
+TSK	single	edge	-	-	other	1	1	Rev.12.14	Dan.12.7	-	-
+OpenBible	expand	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Ps.34.7
+OpenBible	expand	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Heb.1.14
+OpenBible	expand	case	1	1	other-X	1	1	John.3.10	Rev.3.7	Rev.1.5	John.14.24
+OpenBible	expand	case	1	1	other-X	1	1	Acts.12.10	Heb.11.33	Dan.6.22	2Chr.16.9
+OpenBible	expand	case	1	1	other-X	1	1	Rom.3.19	Eph.1.7	Acts.13.39	Rom.5.20
+OpenBible	expand	case	1	1	other-X	1	1	Rom.3.19	Eph.1.7	Titus.3.6	Rom.5.20
+OpenBible	expand	case	1	1	other-X	1	1	Rom.8.29	Heb.11.6	2Pet.1.10	Rom.3.22
+OpenBible	expand	case	1	1	other-X	1	1	Rom.8.29	Rev.21.5	Rev.19.9	Rom.3.24
+OpenBible	expand	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Ps.34.7
+OpenBible	expand	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Heb.1.14
+OpenBible	expand	case	1	1	other-X	1	1	Heb.11.33	Ps.76.10	Dan.3.19	2Chr.32.22
+OpenBible	expand	case	1	1	other-X	1	1	Heb.11.33	Ps.76.10	Dan.3.20	2Chr.32.22
+OpenBible	expand	step	1	1	different-books	8	3742	-	-	-	-
+OpenBible	expand	step	1	1	listed-X	1	3742	-	-	-	-
+OpenBible	expand	step	1	1	either-listed	1	3742	-	-	-	-
+OpenBible	expand	step	1	1	four-books	4	3742	-	-	-	-
+OpenBible	expand	step	1	1	same-book	2	3742	-	-	-	-
+OpenBible	expand	step	1	1	allow-same-book	9	3742	-	-	-	-
+OpenBible	expand	step	0	1	different-books	12	3742	-	-	-	-
+OpenBible	expand	step	0	1	listed-X	0	3742	-	-	-	-
+OpenBible	expand	step	0	1	either-listed	1	3742	-	-	-	-
+OpenBible	expand	step	0	1	four-books	5	3742	-	-	-	-
+OpenBible	expand	step	0	1	same-book	3	3742	-	-	-	-
+OpenBible	expand	step	0	1	allow-same-book	14	3742	-	-	-	-
+OpenBible	expand	step	-1	1	different-books	5	3742	-	-	-	-
+OpenBible	expand	step	-1	1	listed-X	0	3742	-	-	-	-
+OpenBible	expand	step	-1	1	either-listed	0	3742	-	-	-	-
+OpenBible	expand	step	-1	1	four-books	1	3742	-	-	-	-
+OpenBible	expand	step	-1	1	same-book	6	3742	-	-	-	-
+OpenBible	expand	step	-1	1	allow-same-book	9	3742	-	-	-	-
+OpenBible	expand	case	1	-1	listed-X	1	1	Rev.17.5	Dan.12.7	Dan.7.25	Rev.6.10
+OpenBible	expand	step	1	-1	different-books	4	3742	-	-	-	-
+OpenBible	expand	step	1	-1	listed-X	1	3742	-	-	-	-
+OpenBible	expand	step	1	-1	either-listed	2	3742	-	-	-	-
+OpenBible	expand	step	1	-1	four-books	2	3742	-	-	-	-
+OpenBible	expand	step	1	-1	same-book	3	3742	-	-	-	-
+OpenBible	expand	step	1	-1	allow-same-book	6	3742	-	-	-	-
+OpenBible	expand	case	0	-1	listed-X	1	1	Rev.12.14	Dan.7.25	Dan.12.7	Rev.17.3
+OpenBible	expand	step	0	-1	different-books	10	3742	-	-	-	-
+OpenBible	expand	step	0	-1	listed-X	1	3742	-	-	-	-
+OpenBible	expand	step	0	-1	either-listed	1	3742	-	-	-	-
+OpenBible	expand	step	0	-1	four-books	4	3742	-	-	-	-
+OpenBible	expand	step	0	-1	same-book	6	3742	-	-	-	-
+OpenBible	expand	step	0	-1	allow-same-book	11	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	different-books	14	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	listed-X	0	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	either-listed	0	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	four-books	7	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	same-book	11	3742	-	-	-	-
+OpenBible	expand	step	-1	-1	allow-same-book	19	3742	-	-	-	-
+OpenBible	expand	union	*	*	different-books	45	3742	-	-	-	-
+OpenBible	expand	union	*	*	listed-X	3	3742	-	-	-	-
+OpenBible	expand	union	*	*	either-listed	5	3742	-	-	-	-
+OpenBible	expand	union	*	*	four-books	21	3742	-	-	-	-
+OpenBible	expand	union	*	*	same-book	26	3742	-	-	-	-
+OpenBible	expand	union	*	*	allow-same-book	58	3742	-	-	-	-
+OpenBible	expand	runs	0	0	Rev.3.7 Ps.34.7	1	31102	-	-	-	-
+OpenBible	expand	run	0	0	Rev.3.7 Ps.34.7	1	1	2Kgs.6.17	2Kgs.6.17	-	-
+OpenBible	expand	runs	0	1	Ps.34.7 Rev.3.7	0	29913	-	-	-	-
+OpenBible	expand	runs	0	1	John.2.5 Rev.3.7	1	29913	-	-	-	-
+OpenBible	expand	run	0	1	John.2.5 Rev.3.7	1	1	Acts.12.9	Acts.12.10	-	-
+OpenBible	expand	runs	0	2	John.2.5 Ps.34.7	1	28724	-	-	-	-
+OpenBible	expand	run	0	2	John.2.5 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+OpenBible	expand	runs	0	1	Rev.3.7 Ps.34.7	1	29913	-	-	-	-
+OpenBible	expand	run	0	1	Rev.3.7 Ps.34.7	1	1	Acts.12.10	Acts.12.11	-	-
+OpenBible	expand	runs	0	2	John.2.5 Rev.3.7 Ps.34.7	1	28724	-	-	-	-
+OpenBible	expand	run	0	2	John.2.5 Rev.3.7 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+OpenBible	expand	runs	0	1	new adjacent either order	1	29913	-	-	-	-
+OpenBible	expand	run	0	1	new adjacent either order	1	1	Acts.12.10	Acts.12.11	-	-
+OpenBible	expand	list	-	-	links touching blue	2	11	-	-	-	-
+OpenBible	expand	edge	-	-	blue	1	1	Ps.76.10	Acts.12.10	-	-
+OpenBible	expand	edge	-	-	other	1	1	Dan.7.25	Dan.12.7	-	-
+OpenBible	expand	edge	-	-	other	1	1	Dan.7.25	Rev.12.14	-	-
+OpenBible	expand	edge	-	-	other	1	1	Dan.12.7	Dan.7.25	-	-
+OpenBible	expand	edge	-	-	other	1	1	Dan.12.7	Rev.12.14	-	-
+OpenBible	expand	edge	-	-	other	1	1	Matt.7.8	John.3.10	-	-
+OpenBible	expand	edge	-	-	blue	1	1	Acts.12.10	Rev.3.7	-	-
+OpenBible	expand	edge	-	-	other	1	1	Heb.11.6	Heb.3.12	-	-
+OpenBible	expand	edge	-	-	other	1	1	Rev.3.7	Rev.21.5	-	-
+OpenBible	expand	edge	-	-	other	1	1	Rev.12.14	Dan.7.25	-	-
+OpenBible	expand	edge	-	-	other	1	1	Rev.12.14	Dan.12.7	-	-
+OpenBible	single	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Ps.34.7
+OpenBible	single	case	1	1	listed-X	1	1	2Kgs.6.16	Acts.12.10	Rev.3.7	Heb.1.14
+OpenBible	single	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Ps.34.7
+OpenBible	single	case	1	1	other-X	1	1	Acts.12.10	2Kgs.6.16	2Chr.16.9	Heb.1.14
+OpenBible	single	step	1	1	different-books	2	3742	-	-	-	-
+OpenBible	single	step	1	1	listed-X	1	3742	-	-	-	-
+OpenBible	single	step	1	1	either-listed	1	3742	-	-	-	-
+OpenBible	single	step	1	1	four-books	2	3742	-	-	-	-
+OpenBible	single	step	1	1	same-book	0	3742	-	-	-	-
+OpenBible	single	step	1	1	allow-same-book	2	3742	-	-	-	-
+OpenBible	single	step	0	1	different-books	2	3742	-	-	-	-
+OpenBible	single	step	0	1	listed-X	0	3742	-	-	-	-
+OpenBible	single	step	0	1	either-listed	0	3742	-	-	-	-
+OpenBible	single	step	0	1	four-books	0	3742	-	-	-	-
+OpenBible	single	step	0	1	same-book	0	3742	-	-	-	-
+OpenBible	single	step	0	1	allow-same-book	2	3742	-	-	-	-
+OpenBible	single	step	-1	1	different-books	1	3742	-	-	-	-
+OpenBible	single	step	-1	1	listed-X	0	3742	-	-	-	-
+OpenBible	single	step	-1	1	either-listed	0	3742	-	-	-	-
+OpenBible	single	step	-1	1	four-books	0	3742	-	-	-	-
+OpenBible	single	step	-1	1	same-book	0	3742	-	-	-	-
+OpenBible	single	step	-1	1	allow-same-book	1	3742	-	-	-	-
+OpenBible	single	step	1	-1	different-books	1	3742	-	-	-	-
+OpenBible	single	step	1	-1	listed-X	0	3742	-	-	-	-
+OpenBible	single	step	1	-1	either-listed	0	3742	-	-	-	-
+OpenBible	single	step	1	-1	four-books	0	3742	-	-	-	-
+OpenBible	single	step	1	-1	same-book	0	3742	-	-	-	-
+OpenBible	single	step	1	-1	allow-same-book	1	3742	-	-	-	-
+OpenBible	single	case	0	-1	listed-X	1	1	Rev.12.14	Dan.7.25	Dan.12.7	Rev.17.3
+OpenBible	single	step	0	-1	different-books	3	3742	-	-	-	-
+OpenBible	single	step	0	-1	listed-X	1	3742	-	-	-	-
+OpenBible	single	step	0	-1	either-listed	1	3742	-	-	-	-
+OpenBible	single	step	0	-1	four-books	1	3742	-	-	-	-
+OpenBible	single	step	0	-1	same-book	1	3742	-	-	-	-
+OpenBible	single	step	0	-1	allow-same-book	3	3742	-	-	-	-
+OpenBible	single	step	-1	-1	different-books	1	3742	-	-	-	-
+OpenBible	single	step	-1	-1	listed-X	0	3742	-	-	-	-
+OpenBible	single	step	-1	-1	either-listed	0	3742	-	-	-	-
+OpenBible	single	step	-1	-1	four-books	1	3742	-	-	-	-
+OpenBible	single	step	-1	-1	same-book	0	3742	-	-	-	-
+OpenBible	single	step	-1	-1	allow-same-book	1	3742	-	-	-	-
+OpenBible	single	union	*	*	different-books	10	3742	-	-	-	-
+OpenBible	single	union	*	*	listed-X	2	3742	-	-	-	-
+OpenBible	single	union	*	*	either-listed	2	3742	-	-	-	-
+OpenBible	single	union	*	*	four-books	4	3742	-	-	-	-
+OpenBible	single	union	*	*	same-book	1	3742	-	-	-	-
+OpenBible	single	union	*	*	allow-same-book	10	3742	-	-	-	-
+OpenBible	single	runs	0	0	Rev.3.7 Ps.34.7	1	31102	-	-	-	-
+OpenBible	single	run	0	0	Rev.3.7 Ps.34.7	1	1	2Kgs.6.17	2Kgs.6.17	-	-
+OpenBible	single	runs	0	1	Ps.34.7 Rev.3.7	0	29913	-	-	-	-
+OpenBible	single	runs	0	1	John.2.5 Rev.3.7	1	29913	-	-	-	-
+OpenBible	single	run	0	1	John.2.5 Rev.3.7	1	1	Acts.12.9	Acts.12.10	-	-
+OpenBible	single	runs	0	2	John.2.5 Ps.34.7	1	28724	-	-	-	-
+OpenBible	single	run	0	2	John.2.5 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+OpenBible	single	runs	0	1	Rev.3.7 Ps.34.7	1	29913	-	-	-	-
+OpenBible	single	run	0	1	Rev.3.7 Ps.34.7	1	1	Acts.12.10	Acts.12.11	-	-
+OpenBible	single	runs	0	2	John.2.5 Rev.3.7 Ps.34.7	1	28724	-	-	-	-
+OpenBible	single	run	0	2	John.2.5 Rev.3.7 Ps.34.7	1	1	Acts.12.9	Acts.12.11	-	-
+OpenBible	single	runs	0	1	new adjacent either order	1	29913	-	-	-	-
+OpenBible	single	run	0	1	new adjacent either order	1	1	Acts.12.10	Acts.12.11	-	-
+OpenBible	single	list	-	-	links touching blue	1	9	-	-	-	-
+OpenBible	single	edge	-	-	other	1	1	Dan.7.25	Dan.12.7	-	-
+OpenBible	single	edge	-	-	other	1	1	Dan.7.25	Rev.12.14	-	-
+OpenBible	single	edge	-	-	other	1	1	Dan.12.7	Dan.7.25	-	-
+OpenBible	single	edge	-	-	other	1	1	Dan.12.7	Rev.12.14	-	-
+OpenBible	single	edge	-	-	blue	1	1	Acts.12.10	Rev.3.7	-	-
+OpenBible	single	edge	-	-	other	1	1	Heb.11.6	Heb.3.12	-	-
+OpenBible	single	edge	-	-	other	1	1	Rev.3.7	Rev.21.5	-	-
+OpenBible	single	edge	-	-	other	1	1	Rev.12.14	Dan.7.25	-	-
+OpenBible	single	edge	-	-	other	1	1	Rev.12.14	Dan.12.7	-	-
