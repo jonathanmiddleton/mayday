@@ -4,6 +4,8 @@ A [correspondent writing to Repubgirl](http://www.maydaymystery.org/mayday/texts
 
 Here is my best answer. **The Plenary imagines one assembly of believers on earth and in heaven.** Its officers include the historical dead. A person who saw only the people physically present would miss most of the meeting. The old question about an empty room, the proposed religious commonwealth and the [letter of consolation to Sally](sally.md) are three ways of asking who belongs to that company.
 
+[The original WordPerfect copy](meeting.md) confirms the wording of that question. A second route begins with [the signature on a letter sent on polar graph paper](numbered.md). It puts the speaker among the multitude in Revelation 7:9 before the same throne and Lamb from whom people are trying to hide in the December 1999 ad.
+
 ## Two pages the writers put together
 
 In [May 2021](http://www.maydaymystery.org/mayday/offsite/20-may01.JPG) read the very first Greek sentence. The Lord knows those who are his. Read down to the promise to Sally. Then turn to [sheet two](http://www.maydaymystery.org/mayday/offsite/20-may01_002.JPG), past the Latin lament that the speaker can no longer live without love, to the sentence in red below the horn. It orders a massacre on the grounds that the Lord knows his own.

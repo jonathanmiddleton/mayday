@@ -1,19 +1,19 @@
 # Individual solutions
 
-100 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+111 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 19 | A public contributor already gave this answer. This file checks it. |
-| Extension | 40 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 12 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 29 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Extension | 45 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 15 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 32 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -52,6 +52,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 1990-05-01 | [What completes the Latin immediately after the conditions on withdrawal?](1990/1990-05-01-deposit.md) | Verified | Extension |
 | 1990-05-01 | [Which of the four items numbered 3 does the left edge cite?](1990/1990-05-01-photographs.md) | Verified | Extension |
+
+## 1991
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1991-05-01 | [Where does the line at the foot of the page about different times come from?](1991/1991-05-01-kant.md) | Verified | No earlier match found |
 
 ## 1992
 
@@ -96,20 +102,35 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-12-01 | [What 1996 work by Shimomura contains the Swiss address?](1999/1999-12-01-berne.md) | Verified | Extension |
 | 1999-12-01 | [What was behind the 44-number frame?](1999/1999-12-01-border.md) | Verified | Prior answer |
+| 1999-12-01 | [Which question does the signature on the polar graph paper answer?](1999/1999-12-01-who-can-stand.md) | Interpretation | Extension |
 
 ## 2000
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2000-01-10 | [Which heading answers the challenge about the origin of chirality?](2000/2000-01-10-hand.md) | Verified | No earlier match found |
+| 2000-01-10 | [What did the writer sign in Afrikaans?](2000/2000-01-10-multitude.md) | Verified | No earlier match found |
+| 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
+| 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
+| 2000-12-06 | [Can the lower Hebrew caption be assigned to only one verse?](2000/2000-12-06-many-waters.md) | Verified | Extension |
+| 2000-12-06 | [Which verse supplies the people eating, drinking and rejoicing?](2000/2000-12-06-many.md) | Verified | Correction |
 
 ## 2001
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
 | 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |
+
+## 2002
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
 
 ## 2003
 

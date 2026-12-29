@@ -1,0 +1,11 @@
+witness	comparison	file_bytes	words	longest_exact_word_run	joined_characters	matching_characters_in_order	complete_joined_match	wordperfect	comparison_source
+W003	spacing restored	6794	56	14	2842	2842	yes	http://www.maydaymystery.org/mayday/texts/Hance.em.to.rep	http://www.maydaymystery.org/mayday/texts/hance.html
+W004	footnote moved	3521	102	95	489	477	no	http://www.maydaymystery.org/mayday/texts/Hance.Thedayyoucansee.wpd	http://www.maydaymystery.org/mayday/texts/hance2.html
+W005	to Repubgirl	4068	332	206	1635	1634	no	http://www.maydaymystery.org/mayday/texts/Repubgirl.2nd.message.wpd	http://www.maydaymystery.org/mayday/texts/feb1torepub.html
+W006	Dutch text	2328	34	34	170	170	yes	http://www.maydaymystery.org/mayday/texts/Claessen.1st.message.wpd	http://www.maydaymystery.org/mayday/texts/feb1tokoen.html
+W007	plain text	5251	432	432	2021	2021	yes	http://www.maydaymystery.org/mayday/texts/Hance2nd.wpd	http://www.maydaymystery.org/mayday/texts/Hance2nd.txt
+W018	game letter	4328	411	411	1934	1934	yes	http://www.maydaymystery.org/mayday/texts/GreatGame.wpd	http://www.maydaymystery.org/mayday/texts/greatgame.html
+W019	empty binary at review	0						http://www.maydaymystery.org/mayday/texts/friend12.wpd	http://www.maydaymystery.org/mayday/texts/friend12.html
+W048	levels and literal text	7321	677	644	3372	3371	no	http://www.maydaymystery.org/mayday/texts/Hanceashtonandpepper.wpd	http://www.maydaymystery.org/mayday/texts/friend39.html
+W079	German body	10552	483	483	2758	2758	yes	http://www.maydaymystery.org/mayday/texts/MartinLetter1Deutsch.wpd	http://www.maydaymystery.org/mayday/texts/lettertomartin.html
+W394	quotation only, reproduced by Ashton	7037	861	31	3896	544	no	http://www.maydaymystery.org/mayday/texts/HanceHowtodothemeeting.wpd	http://www.maydaymystery.org/mayday/texts/lettercoin.html
