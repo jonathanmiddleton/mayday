@@ -54,8 +54,13 @@ def build():
         start,end = map(date.fromisoformat,[page['start'],page['end_as_printed']])
         assert start <= end <= start + timedelta(days=7)
         if page['evidence']=='full page':
-            assert page['page_or_witness'].endswith('/page_'+page['digital_page']+'.jpg')
-            assert page['folio'] and page['issue_url'].startswith('https://issuu.com/arizonadailywildcat/')
+            assert page['folio']
+            if n in (71,74):
+                assert page['digital_page']=='1' and page['page_or_witness'].endswith('.pdf')
+                assert page['issue_url'].startswith('https://wc.arizona.edu/papers/')
+            else:
+                assert page['page_or_witness'].endswith('/page_'+page['digital_page']+'.jpg')
+                assert page['issue_url'].startswith('https://issuu.com/arizonadailywildcat/')
         pages[n].append(page)
     bound = table('bound.tsv')
     printed = {int(p['entry']):p for p in bound if p['printed']}
@@ -133,7 +138,8 @@ def check(rows):
         print(f'{start}–{end} outside spring window: {w}/{n} Wed, {len(keys & marked)}/{len(keys)} other days marked unscheduled')
     p = table('issue-pages.tsv')
     hits = [int(a['entry']) for a in p if a['evidence']=='full page']
-    assert len(hits)==20 and set(hits)==set(range(87,107))-{90}
+    assert len(hits)==22 and set(hits)==({71,74}|set(range(87,107)))-{90}
+    assert [a['entry'] for a in p if a['evidence']=='adjacent article']==['77']
     assert len([r for r in rows if r['evidence']=='printed header']) == 13
     print('Library scans with complete issue line', 13)
     print('Evidence on 57 dated issue rows',Counter(a['evidence'] for a in p))

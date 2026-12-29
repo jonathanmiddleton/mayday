@@ -2,10 +2,11 @@
 
 Run python scripts/check_newspaper.py [entry numbers] after saving the pictures.
 The original clippings are in .research/offsite/ at their Mayday archive paths.
-Save each page_or_witness from the "full page" rows of evidence/issue-pages.tsv
+Save the two 2004 PDFs at .research/texts/04_may1.pdf and .research/offsite/04-dec1.pdf.
+Save the other page_or_witness files from the "full page" rows of evidence/issue-pages.tsv
 as .research/ext/issues/mmmddyy.N.jpg (for example apr2911.5.jpg). N is the
 digital page. It can differ from the printed folio. This test is read-only.
-Requires numpy, opencv-python-headless and Pillow. No downloads or output images.
+Requires numpy, opencv-python-headless, Pillow and PyMuPDF for 2004. No downloads or output images.
 """
 from pathlib import Path
 from datetime import date
@@ -36,7 +37,20 @@ def locate(n,clip,page):
             points.extend(xy/scale)
             features_at_scales.extend(desc)
     a = np.float32(points)
-    b,full = features(cv.imread(str(page),cv.IMREAD_GRAYSCALE))
+    if page.suffix == '.pdf':
+        import pymupdf
+        with pymupdf.open(page) as pdf:
+            assert len(pdf) == 1
+            p = pdf[0]
+            expected = {71:('Friday, April 30, 2004','32'),74:('Wednesday, December 1, 2004','10')}
+            lines = p.get_text().splitlines()
+            assert (lines[0],lines[2]) == expected[n]
+            assert lines[1] == 'ARIZONA DAILY WILDCAT'
+            pix = p.get_pixmap(colorspace=pymupdf.csGRAY)
+            raster = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width)
+    else:
+        raster = cv.imread(str(page),cv.IMREAD_GRAYSCALE)
+    b,full = features(raster)
     cv.setRNGSeed(1)
     nn = cv.FlannBasedMatcher(dict(algorithm=1,trees=4),dict(checks=24))
     nn.add([np.float32(features_at_scales)])
@@ -46,7 +60,10 @@ def locate(n,clip,page):
     end = np.float32([b[p.queryIdx] for p in pairs])
     transform,mask = cv.estimateAffinePartial2D(start,end,ransacReprojThreshold=3)
     agree = int(mask.sum())
-    box = np.float32([[0,0],[w,h]]) @ transform[:,:2].T + transform[:,2]
+    # The spring JPEG includes the folio and both JPEGs have a white border.
+    # Map the outer rule of each ad, measured in the JPEG, to PDF points.
+    edges = {71: [[114,114],[1108,1656]], 74: [[12,11],[792,983]]}
+    box = np.float32(edges.get(n, [[0,0],[w,h]])) @ transform[:,:2].T + transform[:,2]
     return agree,np.rint(box).astype(int)
 
 def rows(name):
@@ -65,6 +82,8 @@ def run(entries):
         d = date.fromisoformat(row['start'])
         slug = f"{'jan feb mar apr may jun jul aug sep oct nov dec'.split()[d.month-1]}{d:%d%y}"
         page = Path('.research/ext/issues',slug+'.'+row['digital_page']+'.jpg')
+        if row['page_or_witness'].endswith('.pdf'):
+            page = Path('.research',unquote(row['page_or_witness'].split('/mayday/')[1]))
         clip = Path('.research',unquote(cast[str(n)].split('/mayday/')[1]))
         for path in (clip,page):
             if not path.exists():

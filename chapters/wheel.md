@@ -2,6 +2,8 @@
 
 **May 1, 2005 at noon in Las Vegas** is the best reading of the wheel published on [December 1, 2004](http://www.maydaymystery.org/mayday/offsite/04-dec1.jpg). The date and approximate hour are exceptionally well determined. The city depends on the natural convention of using a whole hour. The wheel contains enough information to test both.
 
+The [full printing, page 10](http://www.maydaymystery.org/mayday/offsite/04-dec1.pdf) has a clearer image than the archive clipping. The PDF contains a 1,840 × 1,830 pixel black and white wheel with a blank center and a separate 345 × 340 pixel stamp placed on top. All ten positions and the twelve outer divisions used below can be read there. The heading dates the newspaper. The wheel supplies a second date five months ahead.
+
 [In January 2005, Juls](http://www.maydaymystery.org/mayday/texts/04-dec1.html) proposed May Day from the approximate constellations and in February 2006 asked for a precise check. Juls had also correctly identified the two lunar nodes. The solution comes from using those two observations together. [Beacon in March 2005](http://www.maydaymystery.org/mayday/texts/delivery02282005.html) considered going on to recover Earth coordinates by reversing a projection. It turns out that the angles of the outer divisions will do.
 
 The [*May Day Mystery* manual, calculation s1-75, rows 1044–46](https://mayday-manual.tfcastro.chatgpt.site/canon-calculations.js) gives all four parts of the answer, **true node, 19:00 UTC, Koch houses and Las Vegas**. I found the same result independently. The checks below ask how many other hours fit, whether a separate lunar calculation agrees, and how much freedom a small error in time leaves on the map. The panel's own publication date is unclear.
