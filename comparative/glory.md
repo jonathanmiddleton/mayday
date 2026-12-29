@@ -3,12 +3,49 @@
 The small box on the lower right of [50.1](http://www.maydaymystery.org/mayday/offsite/96-may1.gif), May 1996, gives a date, **May 1, 1995**, a position **g₃₄**, a title by Kenneth Patchen, **“Glory never guesses”**, and the coordinates of Geneva. It partly covers Tibetan print. Here is what survives a check against the text underneath.
 
 * **The date.** The 1995 notice [48.1](http://www.maydaymystery.org/mayday/offsite/95-may1.gif) quotes Bernhard Riemann over a map of Rome. In one book containing that quotation, Riemann's epitaph is [the middle of Romans 8:28](https://archive.org/download/gesammeltemathem00riemuoft/page/558.jpg). That is the verse I place behind the box.
-* **The title.** The line just below the box begins a verse about **foreknowledge**. The next verse ends in **glory**. In an [October 2000 explanation](http://www.maydaymystery.org/mayday/texts/freaks111.html) a writer actually cites the first of those two verses, **Romans 8:29**, in defense of an outcome decided outside time.
-* **A failed detail.** I thought *Glory* might have been put directly over its Tibetan equivalent. This does **not** work. I had the wrong verse. The corresponding word belongs several lines lower. And the 1995 entry at g₃₄ names Gödel and quotes **Milton**.
+* **The title.** The first exposed line below the box contains the openings of **two** verses, one about children who will share in **glory** and one about **foreknowledge**. In an [October 2000 explanation](http://www.maydaymystery.org/mayday/texts/freaks111.html) a writer actually cites the second of those verses, **Romans 8:29**, in defense of an outcome decided outside time.
+* **A failed detail.** I thought *Glory* might have been put directly over its Tibetan equivalent. This does **not** work. After two corrections the nearest secure instance is two lines below the box, well to the left. And the 1995 entry at g₃₄ names Gödel and quotes **Milton**.
 
-I give the evidence for the corrected reading first. There is a real difference between confirming the page under the box, recovering where a covered verse probably falls and inferring why someone put the box there.
+## What the newspaper scan changes
 
-## The small number below the box
+![A guide to the two columns of Romans 8 behind the Geneva box](geneva.svg)
+
+Work from the [full newspaper, page 24](https://archive.org/download/MayDayMystery/scans/1996-05-01_page24.pdf), located by the late-period reviewer in [nimaid’s collection](https://archive.org/details/MayDayMystery). Use the embedded 6164 × 9670 image for the **next two sections only**. The [middle-period reviewer](../prior/middle-notes.md#the-tibetan-page-behind-calvin-is-romans-8) has corrected the reading on the left. The number near Calvin is **17**. I withdraw the argument about [the shared verb for giving life](dow.md) that depended on seeing verse 11 there. The numbers on the **right** stand up.
+
+Here is what to look for just beneath the lower edge of the Patchen box.
+
+| Side | Approximate position | Beginning of the verse |
+|---|---|---|
+| Left | x 3510 y 5945 | **17** followed by *sras yin na*, if children. [Comparison text](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/05/T-OV.pdf#page=1880), last three lines. |
+| Right | x 5140 y 5980 | **29** followed by *spun*, sibling. [Next page of the comparison](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/05/T-OV.pdf#page=1881). |
+
+Each is the first exposed line below the box. The numbers are about a quarter of a line apart vertically. The kinship terms appear particularly close because of the **word order**. In [Greek](https://biblehub.com/text/romans/8-29.htm) the brothers are the very last word of verse 29. In Tibetan they come first. [The other column](https://biblehub.com/text/romans/8-17.htm) makes children heirs. See [the comparison across the diagonal](../chapters/romans.md) for heirs in Romans 4 and the references linking 5:2 with the glory of 8:18 and 30.
+
+One line lower, *dpal brjid* in 17 supplies **glory**. In [the comparison text](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/07/TOV1.pdf#page=864), look near the end of the right column, then on the next page at *dpal* in 18. The latter also survives on the notice, just left of the formula. With mild smoothing, a 165 × 90 sample from **18** at (3195, 6920) finds its best nonoverlapping match in a 2890 × 4300 area at (3582, 6051), precisely the expected spot in **17**. With a Gaussian blur of 4 pixels this works in both directions, correlation .772. At 5 the reverse search places two other fragments ahead of it. At 7 neither direction wins. The score is sensitive to sample size and proximity to a dark rule. I chose the rectangles looking at both words. The printed numbers and sequence of syllables carry more weight than a shape match alone.
+
+The first of these words starts about **680 pixels left** of the English *Glory* and a few hundred pixels below. Its place is just under the **left edge** of the box. My first proposed overlay still fails.
+
+## Two strips alongside the box
+
+In [the reprint](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/07/TOV1.pdf#page=865), verse 28 starts with *dkon mchog*. After about a line it repeats the expression. Can the little strips numbered 1 and 2 in the diagram be fragments of those words? I had expected two partial matches on the earlier GIF and got one. On the larger image I can distinguish something I missed there. The first strip looks like the **opening** of the expression and the second like its **ending**.
+
+I compared each strip of 163 × 100 pixels with the beginning and end of **four** clearer examples, in 19, 27, the heading and 31. I used the best normalized correlation in each placement window, then averaged the four scores. The rows below include the closest competitors. I dropped 5110 from the ranking because it is part of the sample from verse 27.
+
+| Center y, x starts at 5440 | Opening | Ending |
+|---|---:|---:|
+| 5257 | .422 | .533 |
+| **5541** | **.613** | .399 |
+| **5689** | .524 | **.727** |
+| 5833 | .412 | .530 |
+| 6416 | .554 | .436 |
+
+At the settings shown, **5541** ranks first for the opening in three of four comparisons and **5689** first for the ending in all four. The first fit puts the word beginning around x 5500. The second puts its beginning about 200 pixels farther left, behind the box. In 42 overlapping windows on other parts of the same page, none selected both lines this way. These are hand-selected controls. They test whether any fragment would do.
+
+The two ranks hold together in **19 of 25** choices of brightness threshold and smoothing with that geometry and **290 of 450** when I vary the height and left edge too. One frequent false match is a rule through y 4967. These variants are correlated. I developed the test after seeing the strips. This is some additional evidence for the position of 28. I cannot read its number, nor could those fragments alone identify the verse.
+
+Run [glory_scan.py](glory_scan.py) with `python3 -B comparative/glory_scan.py path/to/1996-05-01_page24.pdf --vary` and PyMuPDF, NumPy and OpenCV. The displayed strip scores use grays below 130, σ = 5 pixels and a choice among 11 nonsample lines. Positions are measured on the newspaper. For comparison I keep the earlier test on the archive GIF below. The two files show the same printing and cannot provide two independent instances of the arrangement.
+
+## The small number below the box on the older GIF
 
 The [review of the middle years](../prior/middle-notes.md#the-tibetan-page-behind-calvin-is-romans-8) identified the underlying text as Romans 8 in the Tibetan Old Version. I learned of that identification from the main investigator. The reviewer first read the number near y 955 as 22. I challenged that reading on spacing, then we arrived independently at 29. The reviewer identified the trace of 30 beside the next box. The [older print](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/05/T-OV.pdf#page=1881) and the [legible reprint TOV1, p. 856](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/07/TOV1.pdf#page=865) are guides to the words. Neither has the same layout as the notice.
 
@@ -21,7 +58,7 @@ Use the original 1031 × 1510 GIF. Increase magnification. Coordinates are pixel
 | x 795–951, y 946–967 | At left the three high vowels in ཚོས་ཤེས་སོ།, then **༢༩**, then སྤུན་, *spun*. There is a long **u** mark below the first stack. Verse 22 would start སྣོད་, *snod*, with **o** on top. The three syllables before the number also end verse 22. But that would make the number **23**, whose opening *de ma zad* fits poorly too. |
 | x 795–947, y 970–988 | Continue with verse 29, *khong gi sngar mkhyen*. Compare [the Greek word for knowing beforehand](https://biblehub.com/text/romans/8-29.htm). |
 | x 925–941, y 994–1010, and x 796–876, y 1066–1086 | The small **༣༠** beside the quotation on black holes is particularly damaged. The line below that box ends verse 30. In the reprint look for [དཔལ་, *dpal*, glory](https://www.gsungrab.org/etdkst/tibetan/entries/glory.htm), a few syllables before the end. |
-| x 795–1027, y 1185–1255 | A short line appears to begin with *dkon mchog*. It may be a heading. I cannot secure the rest. Beneath are **༣༡** followed by *da dung ci smra* and *dkon mchog*, then **༣༢** on the next line. Compare [the old text at the page turn](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/05/T-OV.pdf#page=1882). |
+| x 795–1027, y 1185–1255 | A short line appears to begin with *dkon mchog*. I could not secure the rest on this GIF. On the newspaper scan the [reviewer](../prior/middle-notes.md#the-tibetan-page-behind-calvin-is-romans-8) reads a heading on God’s love. Beneath are **༣༡** followed by *da dung ci smra* and *dkon mchog*, then **༣༢** on the next line. Compare [the old text at the page turn](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/05/T-OV.pdf#page=1882). |
 
 The check against the other [available version, TOV2](https://www.heshallcome.com/cn/wp-content/uploads/sites/3/2025/07/TOV2.pdf#page=852) is especially useful. It has a shorter word for God in verses 27, 28 and 31. See the [reviewer's two matching pairs](../prior/middle-notes.md#the-tibetan-page-behind-calvin-is-romans-8) for an independent way to check 27 against 31 and the end of 26 against the end of 30. I withdraw my initial comparison with the blindness and lost hope in Milton and the hope of something unseen in [8:24–25](https://biblehub.com/kjv/romans/8.htm). My placement of that text here depended on reading 22.
 
