@@ -1,0 +1,13 @@
+# A third passage to check
+
+December 29, 2026. Follow-up to [the original questions](gestalt-plan.md). These observations came **after** reading the spreadsheet and seeing the results of the first comparisons.
+
+* The supplied pair, Matthew 13:13 and Jeremiah 5:21, has four common targets if references to a range count. One is in a chapter in Jessica's spreadsheet, Mark 8. It is verse 18. In a corpus of religious texts such a thematic parallel is natural. I noticed that **13 + 13 = 5 + 21 = 8 + 18** only after identifying the three passages. The next verse in Matthew explicitly names Isaiah, a better source for the quotation.
+* On the actual spreadsheet four locations have this sum. Mark 6:20 is the other Mark entry. Romans 11:15, Revelation 12:14 and Revelation 21:5 also recur in earlier work on restoration, the time interval and making things new. Revelation 21:5 swaps the two numbers in Jeremiah. It is possible to find many coincidences by looking for sums or reversals after reading a list. The paired hints are given by the writer. The choice of addition is mine.
+* The numbers 5, 8, 13 and 21 recall Fibonacci numbers. Earlier readers already identified Fibonacci numbers in [October 1990](../prior/by-notice/031.md#q-fibonacci), a page also quoting Revelation 3:7, the first Revelation row on the sheet. There is no 18 in that sequence. No instruction to use any of this arithmetic has emerged.
+
+## How hard is this to imitate?
+
+1. Using the same cross-reference file, take every linked pair of verses in different books. Count how often the two locations have equal sums, then how often they also point to a third verse in a third book with that sum. Compare all such pairs with those spanning the two Testaments and the subset mentioning both sight and hearing in both verses. Treat a pair linked in one direction, a pair linked in both directions, and single-verse targets separately. Check the effect of a minimum of five votes. Keep direction for the two outward references.
+2. Compare the actual number of sum-26 locations in Jessica’s list with the same number of randomly located verses per book or chapter. Check the maximum count of *any* sum and show the effect of starting with only fully numbered single-verse entries. An impressive specific match with a common sum in the list is a possible reason to read the passages. Its frequency alone cannot show that the writer assigned numerical operations to the reader.
+3. Read the page that prints Mark 6:20, both hints and their common neighbors in context. Look for the same operations in the original instructions. If a better contemporary convention puts the same sentence at a different number, say so.
