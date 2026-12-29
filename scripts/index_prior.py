@@ -14,7 +14,8 @@ from datetime import datetime
 import re
 from urllib.parse import urlsplit
 
-from check_prior import FIELDS, ROOT, STATES, SUPPLEMENTS, print_index, read_tsv, registers, validate
+from check_prior import (CREDIT_FIELDS, FIELDS, ROLES, ROOT, STATES, SUPPLEMENTS,
+                         credits, print_index, read_tsv, registers, validate)
 
 KINDS = {'main': 'Main notice', 'duplicate': 'Second copy', 'disputed': 'Disputed',
          'supplement': 'Supplement'}
@@ -110,6 +111,11 @@ def entry_page(k, meta, items, prev, after, group):
             if r.get('survey'):
                 line += ' · [Further research](../' + r['survey'] + '.md)'
             lines.extend([line, ''])
+            for item in r.get('references', ()):
+                role = ROLES[item['relationship']]
+                source = reference(item['credit'], item['source'])
+                lines.extend([f"**{role}** · {source} · {prose(item['when'])}", '',
+                              annotated(item['note'], mail), ''])
     lines.append(' · '.join(nav))
     return '\n'.join(lines) + '\n'
 
@@ -202,6 +208,9 @@ def products():
     catalogue, data, order = {}, [], []
     paths = registers()
     records = validate(paths, all_print=True, all_mail=True)
+    secondary = defaultdict(list)
+    for credit in credits(records):
+        secondary[credit['entry'] + '/' + credit['item']].append(credit)
     # Keep the original reading guide for each entry. Later inventories can
     # include individual questions from any period and either source type.
     origins = {}
@@ -216,7 +225,9 @@ def products():
     by_id = defaultdict(list)
     for row in records:
         k = row['entry']
-        extra = additions.get(k + '/' + row['item'])
+        parent = k + '/' + row['item']
+        row['references'] = secondary.get(parent, ())
+        extra = additions.get(parent)
         if extra:
             row['survey'] = extra
         by_id[k].append(row)
@@ -261,7 +272,9 @@ def products():
     template = (ROOT / 'scripts/readers.template.html').read_text(encoding='utf8')
     assert template.count('@@DATA@@') == 1
     text = '{"order":' + pack(order) + ',"meta":' + pack(catalogue)
-    text += ',"additions":' + pack(additions) + ',"rows":[\n'
+    refs = {k: [[r[f] for f in CREDIT_FIELDS[2:]] for r in group] for k, group in secondary.items()}
+    text += ',"additions":' + pack(additions) + ',"roles":' + pack(ROLES)
+    text += ',"refs":' + pack(refs) + ',"rows":[\n'
     text += ',\n'.join(pack(row) for row in data) + ']}'
     yield 'explore/readers.html', template.replace('@@DATA@@', text)
 

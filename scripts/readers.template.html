@@ -66,6 +66,12 @@ h2{font:600 21px/1.28 var(--serif);margin:0 0 6px;color:#173b40}
 .check{margin:8px 0 0;color:#324e52;font-size:.93em}
 .source{font-size:14px;gap:4px}
 .credit{display:block;font-weight:630;font-size:15px}
+.references{margin-top:10px;font-size:14px}
+.references summary{color:var(--green)}
+.references p{margin:9px 0 0 2px;padding-left:12px;border-left:2px solid var(--rule)}
+.references p.match{border-color:var(--gold)}
+.references small{font-size:13px}
+.downloads{display:flex;gap:16px;flex-wrap:wrap}
 .links{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:14px;margin-top:5px}
 .pager{display:flex;align-items:center;gap:15px;justify-content:center;padding:24px 0;font-size:14px}
 .pager[hidden]{display:none}
@@ -159,7 +165,8 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <label for="sort" id="sortlabel">Sort <select id="sort">
 <option value="">Source date ↑</option><option value="late">Source date ↓</option>
 <option value="entry">Entry number ↑</option><option value="contrib">Credit date ↑</option><option value="name">Contributor A–Z</option></select></label>
-<button id="download" class="action" type="button">Save results ↓</button>
+<div class="downloads"><button id="download" class="action" type="button">Save results ↓</button>
+<button id="references" class="action" type="button">Save credits ↓</button></div>
 </div>
 </div>
 <div id="reading" hidden></div>
@@ -174,16 +181,16 @@ article{break-inside:avoid;grid-template-columns:100px 1fr 130px}
 <dt>Refuted</dt><dd>A check contradicts a suggested reading. Read the explanation for what failed.</dd>
 <dt>No claim</dt><dd>A file was checked and no separate earlier solution was located.</dd>
 </dl>
-<p>The credits identify documented public contributions. The site filter uses the address of the credited source. A Wayback copy can come from any of the sites. The Survey link opens the notes for a follow-up review. A credit date can be incomplete or reflect the date on the archive. Undated or missing work makes absolute priority uncertain. A later notice can reuse a clue that readers had answered years before.</p>
+<p>The credits identify documented public contributions. One question can have several credits. The contributor and site filters find primary and additional credits. If you use both, a single credit must match both. A Wayback copy can come from any of the sites. The Survey link opens the notes for a follow-up review. A credit date can be incomplete or reflect the date on the archive. Undated or missing work makes absolute priority uncertain. A later notice can reuse a clue that readers had answered years before.</p>
 <p>Publication dates follow the archive. A W file gets a sort date only if its available index labels and mail headers yield just one day. Choose its number to see both fields and the present researchers’ reading note. A blank may mean several dates. Sorting places these files last. Some labels are mistaken.</p>
-<p>Sorting by credit date puts year-only or month-only dates at the beginning of their period. Ambiguous, qualified and undated records follow the dated answers. The exported file is tab-separated UTF-8. It includes every match across all result pages.</p>
+<p>Sorting by credit date puts year-only or month-only dates at the beginning of their period. Ambiguous, qualified and undated records follow the dated answers. Name and credit date sorting use the primary credit. Save results gives one row per question. Save credits gives every source for those questions, including earlier evidence, corrections and archived copies. Join the files by entry and item. Both exports are tab-separated UTF-8 and include all result pages.</p>
 <p>All searches run locally. Only opening a source link requests a web page. The underlying records and detailed checks are in the <a href="https://github.com/jonathanmiddleton/mayday/tree/main/prior" target="_blank" rel="noopener noreferrer">research repository</a>.</p></details></footer>
 </main>
 <script type="application/json" id="register">@@DATA@@</script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const {meta,order,rows,additions}=JSON.parse($('register').textContent);
+const {meta,order,rows,additions,refs,roles}=JSON.parse($('register').textContent);
 const kinds={main:'Main',supplement:'Supplement',duplicate:'Second copy',disputed:'Disputed',mail:'File'};
 const states={solved:'Solved',partial:'Partial',proposed:'Proposed',refuted:'Refuted',none:'No claim','':'All'};
 const size=25, fmt=n=>n.toLocaleString('en-US');
@@ -223,21 +230,27 @@ function addText(node,s){
   }
 }
 const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’‘]/g,"'").replace(/ß/g,'ss');
-const sites=rows.map(r=>new URL(r[7]).hostname.replace(/^www\./,''));
+const allCredits=rows.map(r=>[['primary',r[5],r[6],r[7],''],...(refs[r[0]+'/'+r[1]]||[])]);
+const hosts=allCredits.map(group=>group.map(c=>new URL(c[3]).hostname.replace(/^www\./,'')));
+const authors=allCredits.map(group=>group.map(c=>norm(c[1])));
+const matchesCredit=(i,j,author,site)=>
+  (!site||hosts[i][j]===site)&&(!author||authors[i][j].includes(author));
 const siteNames={
   'maydaymystery.org':'Hance archive', 'maydaymystery.com':'Reader wiki',
   'mayday-manual.tfcastro.chatgpt.site':'Portuguese manual',
   'web.archive.org':'Wayback copies', 'raw.githubusercontent.com':'GitHub files'
 };
-const siteList=Array.from(new Set(sites),host=>[siteNames[host]||host,host]).sort((a,b)=>a[0].localeCompare(b[0]));
+const siteList=Array.from(new Set(hosts.flat()),host=>[siteNames[host]||host,host]).sort((a,b)=>a[0].localeCompare(b[0]));
 for(const [title,host] of siteList) $('site').append(new Option(title,host));
 const keys=rows.map((r,i)=>{
   const m=meta[r[0]];
-  return norm([m.date,m.label,m.index,m.headers,siteNames[sites[i]],additions[r[0]+'/'+r[1]],...r].join(' '));
+  const labels=hosts[i].map(h=>siteNames[h]);
+  const other=allCredits[i].slice(1).flatMap(c=>[roles[c[0]],...c]);
+  return norm([m.date,m.label,m.index,m.headers,...labels,additions[r[0]+'/'+r[1]],...r,...other].join(' '));
 });
 const kindMatches=(filter,m)=>!filter || (filter==='print' ? m.kind!=='mail' : m.kind===filter);
 const byDay=[...order].sort((a,b)=>(meta[a].date||'9999').localeCompare(meta[b].date||'9999'));
-const names=rows.map(r=>norm(r[5]));
+const names=authors.map(group=>group[0]);
 const dates=rows.map(r=>/^\d{4}(-\d{2}){0,2}$/.test(r[6])?r[6]:'9999');
 const num=i=>meta[rows[i][0]].date;
 const cmp=(a,b)=>a<b?-1:a>b?1:0;
@@ -296,6 +309,20 @@ function showRow(i){
   else{
     const c=el('p',undefined,'check');c.append(el('strong','Check '));addText(c,check);main.append(c);
   }
+  if(allCredits[i].length>1){
+    const citations=allCredits[i].slice(1);
+    const author=norm($('who').value.trim()),site=$('site').value;
+    const section=el('details',undefined,'references');
+    section.append(el('summary',citations.length+(citations.length===1?' further source':' further sources')));
+    citations.forEach(([role,person,day,link,reason],j)=>{
+      const match=(author||site)&&matchesCredit(i,j+1,author,site);
+      const line=el('p',undefined,match?'match':'');
+      if(match||role==='correction'||$('q').value.trim()) section.open=true;
+      line.append(el('strong',roles[role]),' · ',web(person,link),' · ',el('small',day),el('br'));
+      addText(line,reason);section.append(line);
+    });
+    main.append(section);
+  }
   const extra=additions[k+'/'+item];
   if(extra) links.append(web('Survey','https://github.com/jonathanmiddleton/mayday/blob/main/prior/'+extra+'.md'));
   links.append(web('Record ↗','https://github.com/jonathanmiddleton/mayday/blob/main/prior/'+(m.kind==='mail'?'by-witness/':'by-notice/')+m.file+'#q-'+item));
@@ -317,7 +344,7 @@ function render(){
   const a=page*size,b=Math.min(a+size,n), ids=new Set(found.map(i=>rows[i][0]));
   const label=n>size?fmt(a+1)+'–'+fmt(b)+' of '+fmt(n):fmt(n)+(n===1?' question':' questions');
   $('stats').textContent=n?label+' · '+fmt(ids.size)+(ids.size===1?' record':' records'):'0 matches';
-  $('download').disabled=!n;
+  $('download').disabled=$('references').disabled=!n;
   $('empty').hidden=!!n;
   const id=$('entry').value, source=meta[id];
   const note=$('reading');
@@ -345,8 +372,7 @@ function search(){
     const k=rows[i][0], st=rows[i][4];
     if(!kindMatches(kind,meta[k])) continue;
     if(entry && entry!==k && entry!=='y'+(meta[k].date.slice(0,4)||'unresolved')) continue;
-    if(site && sites[i]!==site) continue;
-    if(author && !names[i].includes(author)) continue;
+    if((site||author) && !allCredits[i].some((_,j)=>matchesCredit(i,j,author,site))) continue;
     if(!words.every(word=>keys[i].includes(word))) continue;
     counts[st]++;counts['']++;
     if(!state || state===st) found.push(i);
@@ -406,10 +432,19 @@ $('download').onclick=()=>{
   search();
   const header='source_date\tkind\tentry\titem\tclue\tresult\tstanding\tcredit\twhen\tsource\tcheck\tnote\n';
   const body=found.map(i=>[num(i),meta[rows[i][0]].kind,...rows[i]].join('\t')).join('\n');
-  const file=new Blob([header,body,'\n'],{type:'text/tab-separated-values;charset=utf-8'});
-  const a=el('a');a.href=URL.createObjectURL(file);a.download='mayday-'+(state||'all')+'.tsv';
-  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  saveTable(header,body,'mayday-');
 };
+$('references').onclick=()=>{
+  search();
+  const header='entry\titem\trelationship\tcredit\twhen\tsource\tnote\n';
+  const body=found.flatMap(i=>allCredits[i].map(c=>[rows[i][0],rows[i][1],...c].join('\t'))).join('\n');
+  saveTable(header,body,'mayday-credits-');
+};
+function saveTable(header,body,prefix){
+  const file=new Blob([header,body,'\n'],{type:'text/tab-separated-values;charset=utf-8'});
+  const a=el('a');a.href=URL.createObjectURL(file);a.download=prefix+(state||'all')+'.tsv';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
 window.addEventListener('hashchange',()=>{load();goTop()});
 load();
 </script>

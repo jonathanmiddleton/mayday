@@ -4,6 +4,8 @@ import csv
 import html as escaping
 import json
 import os
+from collections import Counter
+from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,12 +20,23 @@ def check_targets():
     pages = {k: (ROOT / 'prior' / ('by-witness' if m['kind']=='mail' else 'by-notice')
                  / m['file']).read_text(encoding='utf8')
              for k, m in register['meta'].items()}
+    secondary = Counter()
     for k, tag, _, _, _, _, when, source, _, _ in register['rows']:
         block = pages[k].split('<a id="q-' + tag + '"></a>')[1].split('<a id=')[0]
         extra = register['additions'].get(f'{k}/{tag}')
         if extra:
             assert '../' + extra + '.md' in block, (k, tag)
         assert source in block and escaping.escape(when, quote=False) in block, (k, tag)
+        for role, who, day, url, note in register['refs'].get(f'{k}/{tag}', []):
+            assert url in block and register['roles'][role] in block, (k, tag, url)
+            secondary[(k, tag, role, who, day, url, note)] += 1
+    raw = Counter()
+    for path in (ROOT / 'prior').glob('*-credits.tsv'):
+        with path.open(encoding='utf8') as f:
+            next(f)
+            raw.update(tuple(s.rstrip('\n').split('\t')) for s in f)
+    assert raw == secondary, (raw - secondary, secondary - raw)
+    print(f'{secondary.total()} additional references attached with exact fields.')
     assert sum(s.count('<a id="q-') for s in pages.values()) == len(register['rows'])
     print(f"{len(register['rows'])} questions linked to the right public credits on {len(pages)} pages.")
 
@@ -66,7 +79,32 @@ def test(browser, capture=False):
     with p.expect_download() as manual:
         p.click('#download')
     lines = manual.value.path().read_text(encoding='utf8').splitlines()
-    assert lines[1:] == [row for row in combined[1:] if site in row.split('\t')[9]]
+    with p.expect_download() as received:
+        p.click('#references')
+    with received.value.path().open(encoding='utf8') as f:
+        refs = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+    matched = {(r['entry'], r['item']) for r in refs if urlsplit(r['source']).hostname==site}
+    assert len(matched) == len(lines)-1
+    assert lines[1:] == [row for row in combined[1:] if tuple(row.split('\t')[2:4]) in matched]
+    assert any(urlsplit(row.split('\t')[9]).hostname != site for row in lines[1:])
+    assert len(lines)-1 == sum(r['relationship']=='primary' for r in refs)
+    p.click('#states button:has-text("Reset")')
+    p.select_option('#entry', '1')
+    p.fill('#who','Persiguiendo Azafatas')
+    p.press('#who','Enter')
+    p.select_option('#site', 'persiguiendoazafatas.wordpress.com')
+    link = p.locator('#r-1-chinese-slogan .references .match a').first
+    assert link.is_visible() and link.inner_text() == 'Persiguiendo Azafatas'
+    if capture:
+        p.screenshot(path=ROOT / 'tmp/readers-credits.png')
+    p.fill('#who','ashton')
+    p.press('#who','Enter')
+    assert p.locator('#r-1-chinese-slogan').count() == 0
+    p.click('#states button:has-text("Reset")')
+    p.select_option('#entry','48')
+    p.fill('#q','signature block')
+    p.press('#q','Enter')
+    assert 'Correction' in p.inner_text('#r-48-romans .references')
     p.click('#states button:has-text("Reset")')
     assert not p.input_value('#site')
     p.select_option('#kind','mail')
@@ -136,7 +174,7 @@ def test(browser, capture=False):
     assert p.locator('article .tag:not(.proposed)').count() == 0
     p.fill('#q', 'absent_matching_result')
     p.wait_for_selector('#empty')
-    assert p.is_disabled('#download')
+    assert p.is_disabled('#download') and p.is_disabled('#references')
     p.click('#empty .reset')
     assert f'{count+letters:,}' in p.inner_text('#stats')
     p.select_option('#entry', 'y1990')

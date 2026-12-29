@@ -1,6 +1,6 @@
 # Earlier answers in the correspondence and other sources
 
-**2,810 supported earlier answers** on 395 of 427 files. The review uses 515 public source URLs. Each W number opens the questions, credits, checks and a link to the original file. Some documents contain several messages or reader comments. Others are photographs or working notes. One finding may apply to several items.
+**2,813 supported earlier answers** on 395 of 427 files. The review uses 520 public source URLs. Each W number opens the questions, credits, checks and a link to the original file. Some documents contain several messages or reader comments. Others are photographs or working notes. One finding may apply to several items.
 
 [Newspaper and supplements](index.md) · [Scope](README.md) · [Solved items](../evidence/prior-mail.tsv) · [Offline search](../explore/readers.html) · [How to read the dates](witnesses.md#how-to-read-the-dates)
 
@@ -20,7 +20,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W001](by-witness/W001.md) | — | people | 3 | 1 | 0 | 0 | 0 |
 | [W002](by-witness/W002.md) | 1998-10-31 | pblonde | 0 | 0 | 0 | 0 | 1 |
 | [W003](by-witness/W003.md) | — | hance | 7 | 0 | 0 | 0 | 0 |
-| [W004](by-witness/W004.md) | — | hance2 | 1 | 1 | 0 | 0 | 0 |
+| [W004](by-witness/W004.md) | — | hance2 | 1 | 1 | 2 | 0 | 0 |
 | [W005](by-witness/W005.md) | 1999-02-01 | feb1torepub | 1 | 2 | 1 | 1 | 0 |
 | [W006](by-witness/W006.md) | — | feb1tokoen | 3 | 1 | 0 | 0 | 0 |
 | [W007](by-witness/W007.md) | — | Hance2nd | 11 | 0 | 0 | 0 | 0 |
@@ -96,7 +96,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W077](by-witness/W077.md) | 2000-03-23 | freaks87 | 5 | 0 | 0 | 0 | 0 |
 | [W078](by-witness/W078.md) | 2000-03-23 | freaks88 | 1 | 0 | 0 | 0 | 0 |
 | [W079](by-witness/W079.md) | 1999-09-20 | lettertomartin | 6 | 0 | 0 | 0 | 0 |
-| [W080](by-witness/W080.md) | — | letters031900 | 30 | 3 | 9 | 4 | 0 |
+| [W080](by-witness/W080.md) | — | letters031900 | 31 | 3 | 9 | 4 | 0 |
 | [W081](by-witness/W081.md) | — | letters032100 | 27 | 8 | 1 | 0 | 0 |
 | [W082](by-witness/W082.md) | 2000-04-04 | freaks90 | 2 | 0 | 0 | 0 | 0 |
 | [W083](by-witness/W083.md) | 2000-04-08 | freaks91 | 1 | 2 | 0 | 0 | 0 |
@@ -106,7 +106,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W087](by-witness/W087.md) | 2000-04-29 | freaks94 | 5 | 0 | 0 | 0 | 0 |
 | [W088](by-witness/W088.md) | 2000-04-29 | freaks95 | 2 | 1 | 0 | 0 | 0 |
 | [W089](by-witness/W089.md) | 2000-06-02 | freaks96 | 2 | 0 | 0 | 0 | 0 |
-| [W090](by-witness/W090.md) | — | letter060400 | 22 | 3 | 0 | 0 | 0 |
+| [W090](by-witness/W090.md) | — | letter060400 | 23 | 3 | 0 | 0 | 0 |
 | [W091](by-witness/W091.md) | 2000-06-06 | freaks97 | 5 | 0 | 0 | 0 | 0 |
 | [W092](by-witness/W092.md) | 2000-06-06 | freaks98 | 2 | 0 | 0 | 0 | 0 |
 | [W093](by-witness/W093.md) | 2000-06-10 | freaks99 | 3 | 0 | 0 | 0 | 0 |
@@ -169,7 +169,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W150](by-witness/W150.md) | 2001-12-20 | freaks131 | 7 | 4 | 0 | 0 | 0 |
 | [W151](by-witness/W151.md) | 2001-12-31 | freaks132 | 6 | 1 | 1 | 1 | 0 |
 | [W152](by-witness/W152.md) | — | letter011502 | 52 | 6 | 4 | 2 | 0 |
-| [W153](by-witness/W153.md) | 2002-01-30 | letter013002 | 20 | 1 | 7 | 1 | 0 |
+| [W153](by-witness/W153.md) | 2002-01-30 | letter013002 | 20 | 2 | 9 | 1 | 0 |
 | [W154](by-witness/W154.md) | 2002-02-14 | freaks133 | 2 | 0 | 0 | 0 | 0 |
 | [W155](by-witness/W155.md) | 2002-02-25 | freaks134 | 2 | 0 | 0 | 0 | 0 |
 | [W156](by-witness/W156.md) | — | march2002stuff | 5 | 1 | 1 | 0 | 0 |
@@ -252,7 +252,7 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W233](by-witness/W233.md) | 2005-04-29 | freaks179 | 1 | 1 | 0 | 0 | 0 |
 | [W234](by-witness/W234.md) | 2005-05-14 | freaks180 | 2 | 0 | 0 | 0 | 0 |
 | [W235](by-witness/W235.md) | 2005-05-24 | delivery05242005 | 20 | 1 | 5 | 2 | 0 |
-| [W236](by-witness/W236.md) | 2005-06-17 | freaks181 | 3 | 0 | 0 | 0 | 0 |
+| [W236](by-witness/W236.md) | 2005-06-17 | freaks181 | 4 | 0 | 0 | 0 | 0 |
 | [W237](by-witness/W237.md) | 2005-06-21 | delivery06212005 | 6 | 0 | 1 | 1 | 0 |
 | [W238](by-witness/W238.md) | 2005-07-20 | delivery07202005 | 11 | 1 | 0 | 1 | 0 |
 | [W239](by-witness/W239.md) | 2005-08-01 | delivery08012005 | 10 | 0 | 1 | 0 | 0 |
@@ -444,4 +444,4 @@ For sorting, 328 files have one usable day in the combined index labels and mail
 | [W425](by-witness/W425.md) | — | read | 3 | 0 | 0 | 0 | 0 |
 | [W426](by-witness/W426.md) | — | 01\_may1\_O | 6 | 0 | 1 | 0 | 0 |
 | [W427](by-witness/W427.md) | — | 030700envelope | 2 | 0 | 0 | 0 | 0 |
-| **Total** | | | **2,810** | **415** | **501** | **317** | **8** |
+| **Total** | | | **2,813** | **416** | **505** | **317** | **8** |

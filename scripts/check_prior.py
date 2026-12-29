@@ -13,7 +13,11 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PRINT = ('early', 'middle', 'late')
-SUPPLEMENTS = ('external-long',)
+SUPPLEMENTS = ('external-long', 'external-social', 'external-manual')
+CREDIT_FILES = ('additional-credits', 'manual-credits', 'social-credits')
+CREDIT_FIELDS = 'entry item relationship credit when source note'.split()
+ROLES = {'earlier': 'Earlier evidence', 'also': 'Additional credit',
+         'correction': 'Correction', 'copy': 'Archived copy'}
 FIELDS = 'entry item clue result standing credit when source check note'.split()
 STATES = ('solved', 'partial', 'proposed', 'refuted', 'none')
 CONTACT = re.compile(r'[\w.+-]+@[\w.-]+\.\w+|(?<!\d)\d{3}-\d{3}-\d{4}(?!\d)')
@@ -39,12 +43,13 @@ def weburl(s):
             and not any(ch.isspace() for ch in s))
 
 
-def problems(row, allowed):
-    if list(row) != FIELDS or None in row.values():
-        yield 'expected ten tab-separated fields'
+def problems(row, allowed, *, credit=False):
+    fields = CREDIT_FIELDS if credit else FIELDS
+    if list(row) != fields or None in row.values():
+        yield f'expected {len(fields)} tab-separated fields'
         return
     for key, value in row.items():
-        if not value.strip() and key != 'note':
+        if not value.strip() and (key != 'note' or credit):
             yield f'empty {key}'
         if re.search(r'[\x00-\x1f\x7f-\x9f\ufffd]', value):
             yield f'control or replacement character in {key}'
@@ -54,7 +59,9 @@ def problems(row, allowed):
         yield 'unknown entry or wrong register'
     if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', row['item']):
         yield 'bad item slug'
-    if row['standing'] not in STATES:
+    if credit and row['relationship'] not in ROLES:
+        yield 'unknown relationship'
+    if not credit and row['standing'] not in STATES:
         yield 'unknown standing'
     if not weburl(row['source']):
         yield 'expected public source URL'
@@ -64,6 +71,36 @@ def problems(row, allowed):
             date.fromisoformat(row['when'])
         except ValueError:
             yield 'check ISO date'
+
+
+def credits(rows):
+    """Attach additional evidence to an existing question without changing its score."""
+    by_key = {(r['entry'], r['item']): r for r in rows}
+    seen = set()
+    attached = []
+    for name in CREDIT_FILES:
+        path = ROOT / 'prior' / (name + '.tsv')
+        count = Counter()
+        with path.open(encoding='utf8', newline='') as stream:
+            reader = csv.DictReader(stream, delimiter='\t', quoting=csv.QUOTE_NONE)
+            if reader.fieldnames != CREDIT_FIELDS:
+                raise ValueError(f'{path.name} wrong header')
+            for i, row in enumerate(reader, 2):
+                issues = list(problems(row, None, credit=True))
+                key = row.get('entry'), row.get('item')
+                if key not in by_key or by_key[key]['standing'] == 'none':
+                    issues.append(f'no parent question for {key}')
+                target = (*key, row.get('credit'), row.get('source'))
+                if target in seen:
+                    issues.append(f'duplicate credit for {key}')
+                if issues:
+                    raise ValueError(f'{path.name} line {i} ' + ', '.join(issues))
+                seen.add(target)
+                attached.append(row)
+                count[row['relationship']] += 1
+        print(f'{path.name}   {sum(count.values())} references   ' +
+              '  '.join(f'{s} {count[s]}' for s in ROLES if count[s]))
+    return attached
 
 
 def validate(paths, all_print=False, all_mail=False):
@@ -124,6 +161,8 @@ if __name__ == '__main__':
     args = parser.parse_args()
     files = args.paths or registers()
     try:
-        validate(files, all_print=args.all_print, all_mail=args.all_mail)
+        records = validate(files, all_print=args.all_print, all_mail=args.all_mail)
+        if not args.paths:
+            credits(records)
     except ValueError as e:
         raise SystemExit(str(e))

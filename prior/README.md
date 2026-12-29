@@ -1,14 +1,14 @@
 # What was already known
 
-The [publication index](index.md) and [correspondence index](mail.md) together contain **7,277 supported earlier answers** across 560 public records. There are 10,162 entries when partial results, proposals, refutations and eight files with no claim are included. The primary credits cite 691 distinct public URLs. Repetitions are counted where they occur. One question can be answered again in a different source.
+The [publication index](index.md) and [correspondence index](mail.md) together contain **7,693 supported earlier answers** across 560 public records. There are 10,849 entries when partial results, proposals, refutations and eight files with no claim are included. The primary credits cite 951 distinct public URLs. Repetitions are counted where they occur. One question can be answered again in a different source.
 
 ## Announcements
 
-**4,467 prior answers** to questions across all 133 indexed publication records, with 500 partial answers, 580 proposals and 564 refuted readings separately recorded. These numbers describe 6,111 question records from 380 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
+**4,880 prior answers** to questions across all 133 indexed publication records, with 556 partial answers, 715 proposals and 639 refuted readings separately recorded. These numbers describe 6,790 question records from 635 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
 
 | Publication set | Records | Solved | Partial | Proposed | Refuted |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Main notices | 127 | 4,394 | 489 | 575 | 562 |
+| Main notices | 127 | 4,807 | 545 | 710 | 637 |
 | Disputed February 1988 clipping | 1 | 1 | 0 | 1 | 1 |
 | Second copy of December 5, 1990 | 1 | 8 | 1 | 1 | 1 |
 | Supplements S1–S4 | 4 | 64 | 10 | 3 | 0 |
@@ -17,7 +17,7 @@ Every main notice has at least one previously identified component. Some later n
 
 ## Letters, deliveries and records of the investigation
 
-**2,810 prior answers** on 395 of the [427 correspondence and supporting files](witnesses.md). A W number identifies a public file. The [register of copies](witnesses.tsv) keeps the site’s dates separate from those in the messages. The files include enclosures, replies, readers’ notes and independent articles. Some files repeat one another or contain comments on an ad. The registration of a fact in both places does not establish two independent discoveries.
+**2,813 prior answers** on 395 of the [427 correspondence and supporting files](witnesses.md). A W number identifies a public file. The [register of copies](witnesses.tsv) keeps the site’s dates separate from those in the messages. The files include enclosures, replies, readers’ notes and independent articles. Some files repeat one another or contain comments on an ad. The registration of a fact in both places does not establish two independent discoveries.
 
 | Correspondence review | Files | Solved | Partial | Proposed | Refuted | No claim | Checks |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -25,6 +25,7 @@ Every main notice has at least one previously identified component. Some later n
 | [Middle](mail-middle.tsv) | 158 | 1,424 | 199 | 344 | 185 | 1 | [Notes](mail-middle-notes.md) |
 | [Late](mail-late.tsv) | 93 | 356 | 50 | 56 | 39 | 0 | [Notes](mail-late-notes.md) |
 | [Further work · reader sites](external-long.tsv) | 9 | 10 | 2 | 2 | 0 | 0 | [Notes](external-long.md) |
+| [Further work · forums and projects](external-social.tsv) | 5 | 3 | 1 | 4 | 0 | 0 | [Notes](external-social.md) |
 
 Try [the early letter about the Game](by-witness/W019.md), [the reader who made the lists](by-witness/W122.md) and [the response to the biblical worksheet](by-witness/W146.md). Compare [the invitations and the offers that readers actually received](../chapters/recruitment.md).
 
@@ -35,7 +36,7 @@ The follow-up rows above count additional questions about files already present 
 * [Choose a notice](index.md) to see the answers, earlier suggestions and checks for that date. Each question has its own section.
 * [Choose a letter or delivery](mail.md). Dates at the top belong to the file. The date beside a reader's name belongs to the reported answer.
 * Download just the supported earlier answers as a TSV for [publications](../evidence/prior-answers.tsv) or [correspondence](../evidence/prior-mail.tsv). Uncertain source dates are blank in the second file.
-* Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. **Credit site** filters by the host of the source URL. The Wayback entries include archived pages from several sites. Select **Save results** to export just the matching rows. Select a reader’s name for the public record or **Check** for the evidence.
+* Download [the search page](../explore/readers.html) from GitHub and open the HTML file in a browser. It contains the full register and runs offline. Use **All** to include partial answers, proposals and refutations. **Credit site** and **Contributor** search all credits. When both filters are active, a single credit must match both. Use **Save results** for one row per matching question or **Save credits** for all sources attached to those questions. Select a reader’s name for the public record or **Check** for the evidence.
 
 ## Reading one row
 
@@ -67,6 +68,16 @@ The scope is public interpretation of the notices, letters, deliveries and relat
 ## Later checks of public sources
 
 The [second search](external-long.md) covers older reader sites, blogs, a podcast, 738 revisions of the reader wiki and a Portuguese inventory. The [255 questions](external-long.tsv) it adds include 241 on publications and 14 on correspondence. They contribute 210 of the supported answers in the totals above. The undated parts of the inventory document that an answer is in circulation. They cannot establish who reached it first. The notes also give evidence of additional contributors to existing questions. Additional credits carry no additional points in the totals.
+
+The [review of forums and other projects](external-social.md) adds [601 questions](external-social.tsv), including 339 supported answers. It covers the Unfiction discussion, independent essays, readers’ scans and workbooks, and a separate study from November 2026. For example, the edit history of a workbook lets us date the correction of two spring publication dates.
+
+The [review of TF Castro’s manual](external-manual.md) adds [86 questions](external-manual.tsv), including 77 supported answers. This part of the comparison covers publication records 1–74. A project record can give an exact book or diagram after a reader had already named the subject. When both contributions apply to the same question we keep them together.
+
+### How to read several credits on one question
+
+The main entry gives one documented answer. Look underneath it for **Earlier evidence**, **Additional credit**, a **Correction** or an **Archived copy**. The first name displayed need not be the first person who worked it out. For example, an archive capture establishes that a comment was visible by the capture date. Its date cannot tell us when somebody discovered the answer.
+
+The underlying tables cover [reader sites and archived copies](additional-credits.tsv), [forums and other projects](social-credits.tsv) and [the manual](manual-credits.tsv). Join them to a question using both `entry` and `item`. Each supplementary credit has its own relationship, name, date, source and note. None increases the answer count. Earlier public work can still be missing, especially in private discussions, vanished pages and unindexed attachments.
 
 ## Original review by period
 
