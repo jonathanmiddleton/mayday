@@ -105,6 +105,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 
 * [How many people wrote the announcements?](voices.md) weighs interviews, an early pattern and the file history.
 * [Who says “he said”?](epic.md) separates the voices in a sentence of five words.
+* [One and yet three](founders.md) reads the two rows of figures against a much earlier letter.
 * [Two elections](elect.md) follows the voices through the 2008 correspondence.
 * [What sort of reader wrote this?](profile.md) compares the Lutheran and Reformed readings and asks what the modern mathematics shows about the writer.
 

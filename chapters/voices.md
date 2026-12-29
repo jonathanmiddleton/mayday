@@ -63,6 +63,8 @@ There is an equally useful control in the other direction. As the [comparative r
 
 At the Grand Design heading in 2025, the printer credits Plato. The sentence belongs to Glaucon and **one of its five words** is actually spoken by Socrates. The [April 2023 letter described in the public manual](epic.md) reportedly invited attention to the distinction between speaking in character and reporting a story. A single writer has a reason to change voices.
 
+The [six figures called founders](founders.md) give us another control. Read their red digits a row at a time and the results fit a phrase from the correspondence about the Trinity. One can account for the arrangement without first deciding how many people came to a meeting.
+
 ## The limit of the inference
 
 The strongest evidence for coordination is [how four names take up each other's language and authenticate one another](elect.md). A very small group could do that. So could one person reading the public archive and writing the parts. The obvious alternatives to a sole author include a founding circle with a long-serving editor, or a later caretaker using a shared set of materials. A manuscript with distinct contributions to the *same* announcement or independent testimony from a second composer about an unpublished decision would change the odds. A second envelope, postmark or signature would scarcely move them.

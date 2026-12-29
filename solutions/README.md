@@ -1,13 +1,13 @@
 # Individual solutions
 
-393 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+394 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 72 | A public contributor already gave this answer. This file checks it. |
-| Extension | 220 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 221 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 38 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 63 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -525,6 +525,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | --- | --- | --- | --- |
 | 2021-05-01 | [Why is the Greek on sheet one repeated in Latin below the horn?](2021/2021-05-01-twin.md) | Verified | Extension |
 | 2021-06-25 | [Does the same document explain who the invisible company could be?](2021/2021-06-25-company.md) | Interpretation | No earlier match found |
+| 2021-06-25 | [Why arrange the six figures in two rows of three?](2021/2021-06-25-founders.md) | Conditional | Extension |
 | 2021-06-25 | [What would implementing chapter XVII, sections 8 and 9 entail?](2021/2021-06-25-magistrate.md) | Verified | Extension |
 
 ## 2022

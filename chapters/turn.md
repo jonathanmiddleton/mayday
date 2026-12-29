@@ -8,7 +8,7 @@ In the interval before the next advertisement, [a letter addressed to Hance and 
 
 The order in the paper and the warning in the letter make the two halves of that example.
 
-[The wording of the verse](gift.md) and [the week it was sent](oculi.md) can be checked separately.
+[The wording of the verse](gift.md) and [the week it was sent](oculi.md) can be checked separately. The [June 2021 founders](founders.md) bring another phrase from that letter back beside a Danish passage about time.
 
 ## Where to look
 
