@@ -52,6 +52,7 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Why put Angel's Gate beside 2 Kings? | [Two shared references and two diagonals](gates.md) · [Faith and faithful stewards](gate-ends.md) · [A path through the supper](gate-paths.md) · [The wider tests](gates-method.md) |
 | What can a reference book explain? | [Where the bread comes from](whence.md) · [The servant who could not see](servant.md) · [Checks across 31,102 verses](treasury-methods.md) |
 | How does an old text get a new task? | [Sally and two blind men](mercy.md) · [Peter steps out](water.md) · [The leftovers](remains.md) · [The writing beneath Geneva](glory.md) · [The elixir](aroma.md) |
+| Where does the Greenwich hint lead? | [240 degrees and the two cities](longitude.md) · [All twelve meridians](longitude.svg) |
 | What can a picture establish? | [The missing edge in the 2025 graph](petersen.md) · [The grid and three names](triangle.md) · [Four maps and a campus](maps.md) · [Seller's tables](seller.md) · [Testing the star sight](ascension.md) · [The 2023 equation and its source](grid.md) |
 | Which day matters? | [The 2001 workbook and 52 Sundays](sundays.md) · [Two twenty-year returns](anniversaries.md) · [A diagram in the mail](enclosures.md) · [Postage](stamps.md) · [The 77 cents](stock.md) · [Nine judges upside down](judges.md) · [Clock and date](time-stamp.md) · [Leona Woods](blue.md) |
 | Who is at the feast? | [The fifth card](cards.md) · [Judith and the queen](judith.md) · [Lowell's fisherman](lowell.md) |
