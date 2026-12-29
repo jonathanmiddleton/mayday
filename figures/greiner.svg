@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="782" viewBox="0 0 1100 782" role="img" aria-labelledby="title desc">
+  <title id="title">Finding Walter Greiner’s page 129 behind the light cone</title>
+  <desc id="desc">The May 1997 notice breaks up a single textbook page. Thirteen matches locate pieces of equations 6.10b through 6.14. Two have a printed exponential in the right half of the cone. The four vectors are the columns of one matrix.</desc>
+  <style>
+    text {font:18px Arial,sans-serif;fill:#183346}
+    .tag {font-size:14px;letter-spacing:1.9px;font-weight:bold;fill:#436471}
+    .title {font: bold 34px Georgia,serif}
+    .label {font-weight:bold}
+    .small {font-size:16px;fill:#455e68}
+    .math {font:italic 26px Georgia,serif; text-anchor:middle}
+    .hit {font:bold 17px Arial,sans-serif;text-anchor:middle;fill:white}
+    .number {font: bold 17px Arial,sans-serif;fill:#286960}
+    .hot {font-weight:bold;fill:#aa4224}
+    .axis {font-size:13px;letter-spacing:1.4px;font-weight:bold;fill:#8294a0}
+  </style>
+  <rect width="1100" height="782" fill="#f9f9f4"/>
+  <text x="38" y="39" class="tag">MAY 1, 1997   /   CENTRAL PANEL</text>
+  <text x="38" y="84" class="title">One textbook page behind the light cone</text>
+  <path d="M38 109H1062" stroke="#bbc8c3"/>
+  <g transform="translate(47 139)">
+    <rect width="412" height="560" fill="#fff" stroke="#abbdc2"/>
+    <path d="M6 8 L199 366 L406 8 M48 551 L199 366 L358 551" fill="none" stroke="#acbabf" stroke-width="3"/>
+    <path d="M0 366H406 M199 560V8" stroke="#698591" stroke-width="1.6"/>
+    <path d="M193 11L199 0L205 11ZM400 360L411 366L400 372Z" fill="#698591"/>
+    <text x="183" y="144" class="axis" transform="rotate(-90 183 144)">KAIROS</text>
+    <text x="12" y="358" class="axis">CHRONOS</text>
+    <g fill="#ebf0ef" stroke="#bbc9cb">
+      <ellipse cx="119" cy="154" rx="49" ry="14"/><ellipse cx="299" cy="154" rx="38" ry="14"/>
+      <ellipse cx="123" cy="474" rx="24" ry="13"/><ellipse cx="277" cy="474" rx="32" ry="13"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="119" y="160" class="small">★★★★</text><text x="299" y="160" class="small">★★★</text>
+      <text x="123" y="480" class="small">★</text><text x="277" y="480" class="small">★★</text>
+    </g>
+    <g fill="#37736c">
+      <rect x="30" y="314" rx="4" width="144" height="30"/>
+      <rect x="306" y="207" rx="4" width="84" height="27"/>
+      <rect x="301" y="237" rx="4" width="88" height="27"/>
+      <rect x="41" y="269" rx="4" width="96" height="27"/>
+      <rect x="59" y="383" rx="4" width="100" height="27"/>
+      <rect x="40" y="414" rx="4" width="124" height="27"/>
+      <rect x="316" y="414" rx="4" width="85" height="48"/>
+    </g>
+    <g fill="#b74c29">
+      <rect x="335" y="116" rx="4" width="68" height="27"/>
+      <rect x="228" y="378" rx="4" width="129" height="31"/>
+    </g>
+    <g fill="#2f5278">
+      <rect x="29" y="489" rx="4" width="91" height="27"/>
+      <rect x="247" y="274" rx="4" width="128" height="47"/>
+      <rect x="61" y="525" rx="4" width="59" height="27"/>
+      <rect x="292" y="498" rx="4" width="92" height="45"/>
+    </g>
+    <text x="102" y="335" class="hit">6.10b</text>
+    <text x="348" y="226" class="hit">6.11</text><text x="345" y="256" class="hit">6.11</text><text x="89" y="288" class="hit">6.11</text>
+    <text x="109" y="402" class="hit">6.12</text><text x="102" y="433" class="hit">6.12</text><text x="359" y="445" class="hit">6.13</text>
+    <text x="369" y="135" class="hit">6.12</text><text x="292" y="399" class="hit">6.13</text>
+    <text x="74" y="508" class="hit">1</text><text x="311" y="303" class="hit">2</text>
+    <text x="90" y="544" class="hit">3</text><text x="338" y="527" class="hit">4</text>
+  </g>
+  <text x="510" y="149" class="tag">EQUATIONS ON PRINTED PAGE 129</text>
+  <text x="510" y="188" class="number">6.10b</text><text x="590" y="188">Speed expressed as an angle, ω</text>
+  <text x="510" y="222" class="number">6.11</text><text x="590" y="222">The change of time and position</text>
+  <text x="510" y="256" class="hot">6.12</text><text x="590" y="256">An exponential and its series of powers</text>
+  <text x="510" y="290" class="hot">6.13</text><text x="590" y="290">The same exponential as a four by four matrix</text>
+  <text x="510" y="324" class="label">6.14</text><text x="590" y="324">Its columns, numbered 1 through 4 in blue</text>
+  <path d="M510 351H1055" stroke="#bbc8c3"/>
+  <text x="510" y="386" class="tag">PUT THE FOUR COLUMNS BACK TOGETHER</text>
+  <g transform="translate(606 400)">
+    <g class="label" text-anchor="middle">
+      <text x="40" y="29">1</text><text x="115" y="29">2</text><text x="190" y="29">3</text><text x="265" y="29">4</text>
+    </g>
+    <rect x="6" y="47" width="292" height="173" fill="#e9efef"/>
+    <path d="M10 47H-2V220H10 M293 47H306V220H293" fill="none" stroke="#26415f" stroke-width="2.6"/>
+    <text x="40" y="80" class="math">c</text><text x="115" y="80" class="math">0</text><text x="190" y="80" class="math">0</text><text x="265" y="80" class="math">−s</text>
+    <text x="40" y="121" class="math">0</text><text x="115" y="121" class="math">c</text><text x="190" y="121" class="math">−s</text><text x="265" y="121" class="math">0</text>
+    <text x="40" y="162" class="math">0</text><text x="115" y="162" class="math">−s</text><text x="190" y="162" class="math">c</text><text x="265" y="162" class="math">0</text>
+    <text x="40" y="203" class="math">−s</text><text x="115" y="203" class="math">0</text><text x="190" y="203" class="math">0</text><text x="265" y="203" class="math">c</text>
+  </g>
+  <text x="510" y="662" class="small">Here c = cosh(ω/2) and s = sinh(ω/2).</text>
+  <text x="510" y="692" class="small">The two orange pieces both contain the printed base <tspan font-style="italic">e</tspan>.</text>
+  <path d="M38 723H1062" stroke="#bbc8c3"/>
+  <text x="38" y="754" class="small">Positions approximate. Each box marks one sample. See evidence/greiner.tsv for the measured locations in pixels.</text>
+</svg>

@@ -23,6 +23,8 @@ There is a control on the preceding page in the series. [December 4, 1996](http:
 
 The four labels therefore **increase tenfold**. The ad supplies no physical units. Multiplying by a guessed unit to calculate a date or a fortune would add information the page does not give.
 
+There is an independent check on the physics. The light cone has [a page from Walter Greiner in pieces](euler.md) behind it. Two of the right-hand formulas also help answer a question sent to Carlos in 2000.
+
 ## The missing bridge between the swords and the diagram
 
 The two-star oval explicitly cites [1 Kings 19:18](https://biblehub.com/1_kings/19-18.htm). The Hebrew below all four portraits repeats it. Elijah thinks he is alone. God tells him of seven thousand who have refused Baal. Look up the **other place** the passage is quoted.

@@ -1,19 +1,19 @@
 # Individual solutions
 
-182 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+194 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 33 | A public contributor already gave this answer. This file checks it. |
-| Extension | 76 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 23 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 50 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 35 | A public contributor already gave this answer. This file checks it. |
+| Extension | 81 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 25 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 53 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -120,6 +120,16 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1996-05-01 | [What is at 1046 G Avenue, ZIP 85607?](1996/1996-05-01-douglas.md) | Verified | Prior answer |
 | 1996-05-01 | [What is the fourth level’s final quotation?](1996/1996-05-01-fourth.md) | Verified | Prior answer |
 | 1996-05-01 | [Why is one South African mark round and the other rectangular?](1996/1996-05-01-frank.md) | Partial | No earlier match found |
+| 1996-12-04 | [Where does the German physics citation lead in the next issue?](1996/1996-12-04-next-volume.md) | Verified | Extension |
+
+## 1997
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1997-05-01 | [Does the matrix in the background have three negative eigenvalues?](1997/1997-05-01-eigenvalues.md) | Refuted | Correction |
+| 1997-05-01 | [Which page is cut up behind the light cone?](1997/1997-05-01-greiner.md) | Verified | Extension |
+| 1997-05-01 | [Where are the four columns of the 1997 matrix?](1997/1997-05-01-spinors.md) | Verified | No earlier match found |
+| 1997-05-01 | [What did the four-star formula illustrate one issue earlier?](1997/1997-05-01-time-reversal.md) | Verified | Extension |
 
 ## 1998
 
@@ -169,13 +179,16 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
+| 2000-05-01 | [Where does the southern list under Calvin end?](2000/2000-05-01-calvinia.md) | Conditional | Extension |
 | 2000-05-01 | [Does May 2000 give all the preceding dates in the contemporary archive?](2000/2000-05-01-coverage.md) | Verified | Correction |
 | 2000-05-01 | [Why does de Moivre have a date one day before the printed issue?](2000/2000-05-01-de-moivre.md) | Verified | Extension |
 | 2000-05-01 | [Should the checklist include the campus listing and duplicate?](2000/2000-05-01-duplicate.md) | Verified | No earlier match found |
+| 2000-05-01 | [What is the identity below the names under Luther?](2000/2000-05-01-euler.md) | Verified | Prior answer |
 | 2000-05-01 | [How do the first ten dates under Luther follow from the margins?](2000/2000-05-01-fourths.md) | Verified | Extension |
 | 2000-05-01 | [What selects the nine dates on the left?](2000/2000-05-01-left-dates.md) | Verified | Extension |
 | 2000-05-01 | [Which 2000 order of the 1990 clippings fits the announcement?](2000/2000-05-01-march.md) | Verified | Extension |
 | 2000-05-01 | [What selects the nine dates on the right of May Day 2000?](2000/2000-05-01-right-dates.md) | Verified | Extension |
+| 2000-05-01 | [Which columns appear on the outside of the May 2000 design?](2000/2000-05-01-symbols.md) | Verified | Prior answer |
 | 2000-05-01 | [Why do the same two dates appear on both edges?](2000/2000-05-01-two-crossings.md) | Verified | No earlier match found |
 | 2000-05-01 | [Does counting off every fourth link generate all 18 roster dates?](2000/2000-05-01-two-misses.md) | Refuted | No earlier match found |
 | 2000-06-10 | [Was the $50 a fee for a job Hance performed?](2000/2000-06-10-two-contacts.md) | Verified | Extension |
@@ -186,6 +199,9 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-06-12 | [What does the Swedish line under the Ark promise mean?](2000/2000-06-12-swedish.md) | Verified | Prior answer |
 | 2000-06-16 | [What does the French sentence below the opening date tell Hance to do?](2000/2000-06-16-lessons.md) | Verified | No earlier match found |
 | 2000-06-16 | [What holiday heads the letter about Box 668?](2000/2000-06-16-pentecost.md) | Verified | Prior answer |
+| 2000-09-02 | [Where did Euler live?](2000/2000-09-02-cities.md) | Verified | No earlier match found |
+| 2000-09-02 | [Which two dates on the May 2000 margins show a mathematical e?](2000/2000-09-02-edge-pair.md) | Conditional | No earlier match found |
+| 2000-09-02 | [Which earlier page gives the base as a number?](2000/2000-09-02-other-place.md) | Verified | Extension |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
 | 2000-10-21 | [Why does a message about delayed clues cite Romans 8:29?](2000/2000-10-21-calling.md) | Interpretation | Extension |
 | 2000-10-21 | [Where does the distinction between being on and off the Bus come from?](2000/2000-10-21-whose-bus.md) | Partial | Extension |
@@ -197,6 +213,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
+| 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
 | 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |
 
