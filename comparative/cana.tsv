@@ -1,0 +1,137 @@
+source	citation	through_offset	first_occurrence	group	eligible	any	John.2	John.2.5	details
+CrossWire	expanded	0	all	worksheet	34895	3	0	0	-
+CrossWire	expanded	0	all	add-Ezekiel	36766	3	0	0	-
+CrossWire	expanded	0	all	Mark+Ezekiel+one	61	0	0	0	-
+CrossWire	expanded	0	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+CrossWire	expanded	0	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	expanded	0	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	0	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	0	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	0	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	1	all	worksheet	34895	27	0	0	-
+CrossWire	expanded	1	all	add-Ezekiel	36766	28	0	0	-
+CrossWire	expanded	1	all	Mark+Ezekiel+one	61	0	0	0	-
+CrossWire	expanded	1	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+CrossWire	expanded	1	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	expanded	1	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	1	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	1	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	1	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	2	all	worksheet	34895	104	1	1	Gen.29.20+Mark.8.4+Luke.5.5
+CrossWire	expanded	2	all	add-Ezekiel	36766	108	4	4	Gen.29.20+Ezek.37.3+Mark.8.4 Gen.29.20+Ezek.37.3+Luke.5.5 Gen.29.20+Mark.8.4+Luke.5.5 Ezek.37.3+Mark.8.4+Luke.5.5
+CrossWire	expanded	2	all	Mark+Ezekiel+one	61	2	2	2	Gen.29.20:John.2.5 Luke.5.5:John.2.5
+CrossWire	expanded	2	all	Mark.8.4+Ezek.37.3	1	1	1	1	John.2.5(2,1)
+CrossWire	expanded	2	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	expanded	2	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+CrossWire	expanded	2	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	2	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	2	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	2	first 0,1,2	worksheet	34895	21	0	0	-
+CrossWire	expanded	2	first 0,1,2	add-Ezekiel	36766	23	2	2	Gen.29.20+Ezek.37.3+Luke.5.5 Ezek.37.3+Mark.8.4+Luke.5.5
+CrossWire	expanded	2	first 0,1,2	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+CrossWire	expanded	2	first 0,1,2	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	expanded	2	first 0,1,2	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+CrossWire	expanded	2	first 0,1,2	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	expanded	2	first 0,1,2	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	0	all	worksheet	34895	2	0	0	-
+CrossWire	single	0	all	add-Ezekiel	36766	2	0	0	-
+CrossWire	single	0	all	Mark+Ezekiel+one	61	0	0	0	-
+CrossWire	single	0	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+CrossWire	single	0	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	single	0	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+CrossWire	single	0	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	0	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	0	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	1	all	worksheet	34895	11	0	0	-
+CrossWire	single	1	all	add-Ezekiel	36766	12	0	0	-
+CrossWire	single	1	all	Mark+Ezekiel+one	61	0	0	0	-
+CrossWire	single	1	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+CrossWire	single	1	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	single	1	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+CrossWire	single	1	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	1	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	1	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	2	all	worksheet	34895	43	0	0	-
+CrossWire	single	2	all	add-Ezekiel	36766	45	1	1	Ezek.37.3+Mark.8.4+Luke.5.5
+CrossWire	single	2	all	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+CrossWire	single	2	all	Mark.8.4+Ezek.37.3	1	1	1	1	John.2.5(2,1)
+CrossWire	single	2	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	single	2	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+CrossWire	single	2	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	2	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	2	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	2	first 0,1,2	worksheet	34895	8	0	0	-
+CrossWire	single	2	first 0,1,2	add-Ezekiel	36766	9	1	1	Ezek.37.3+Mark.8.4+Luke.5.5
+CrossWire	single	2	first 0,1,2	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+CrossWire	single	2	first 0,1,2	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+CrossWire	single	2	first 0,1,2	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+CrossWire	single	2	first 0,1,2	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+CrossWire	single	2	first 0,1,2	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	0	all	worksheet	34895	3	0	0	-
+OpenBible	expanded	0	all	add-Ezekiel	36766	3	0	0	-
+OpenBible	expanded	0	all	Mark+Ezekiel+one	61	0	0	0	-
+OpenBible	expanded	0	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+OpenBible	expanded	0	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	expanded	0	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	0	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	0	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	0	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	1	all	worksheet	34895	23	0	0	-
+OpenBible	expanded	1	all	add-Ezekiel	36766	24	0	0	-
+OpenBible	expanded	1	all	Mark+Ezekiel+one	61	0	0	0	-
+OpenBible	expanded	1	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+OpenBible	expanded	1	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	expanded	1	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	1	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	1	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	1	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	2	all	worksheet	34895	105	1	1	Gen.29.20+Mark.8.4+Luke.5.5
+OpenBible	expanded	2	all	add-Ezekiel	36766	109	4	4	Gen.29.20+Ezek.37.3+Mark.8.4 Gen.29.20+Ezek.37.3+Luke.5.5 Gen.29.20+Mark.8.4+Luke.5.5 Ezek.37.3+Mark.8.4+Luke.5.5
+OpenBible	expanded	2	all	Mark+Ezekiel+one	61	2	2	2	Gen.29.20:John.2.5 Luke.5.5:John.2.5
+OpenBible	expanded	2	all	Mark.8.4+Ezek.37.3	1	1	1	1	John.2.5(2,1)
+OpenBible	expanded	2	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	expanded	2	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+OpenBible	expanded	2	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	2	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	2	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	2	first 0,1,2	worksheet	34895	24	0	0	-
+OpenBible	expanded	2	first 0,1,2	add-Ezekiel	36766	26	2	2	Gen.29.20+Ezek.37.3+Luke.5.5 Ezek.37.3+Mark.8.4+Luke.5.5
+OpenBible	expanded	2	first 0,1,2	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+OpenBible	expanded	2	first 0,1,2	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	expanded	2	first 0,1,2	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+OpenBible	expanded	2	first 0,1,2	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	expanded	2	first 0,1,2	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	0	all	worksheet	34895	0	0	0	-
+OpenBible	single	0	all	add-Ezekiel	36766	0	0	0	-
+OpenBible	single	0	all	Mark+Ezekiel+one	61	0	0	0	-
+OpenBible	single	0	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+OpenBible	single	0	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	single	0	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+OpenBible	single	0	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	0	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	0	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	1	all	worksheet	34895	4	0	0	-
+OpenBible	single	1	all	add-Ezekiel	36766	4	0	0	-
+OpenBible	single	1	all	Mark+Ezekiel+one	61	0	0	0	-
+OpenBible	single	1	all	Mark.8.4+Ezek.37.3	1	0	0	0	-
+OpenBible	single	1	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	single	1	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	0	0	0	-
+OpenBible	single	1	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	1	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	1	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	2	all	worksheet	34895	31	0	0	-
+OpenBible	single	2	all	add-Ezekiel	36766	32	1	1	Ezek.37.3+Mark.8.4+Luke.5.5
+OpenBible	single	2	all	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+OpenBible	single	2	all	Mark.8.4+Ezek.37.3	1	1	1	1	John.2.5(2,1)
+OpenBible	single	2	all	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	single	2	all	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+OpenBible	single	2	all	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	2	all	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	2	all	Mark.8.4+Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	2	first 0,1,2	worksheet	34895	7	0	0	-
+OpenBible	single	2	first 0,1,2	add-Ezekiel	36766	8	1	1	Ezek.37.3+Mark.8.4+Luke.5.5
+OpenBible	single	2	first 0,1,2	Mark+Ezekiel+one	61	1	1	1	Luke.5.5:John.2.5
+OpenBible	single	2	first 0,1,2	Mark.8.4+Ezek.37.3+Rev.4.1	1	0	0	0	-
+OpenBible	single	2	first 0,1,2	Mark.8.4+Ezek.37.3+Luke.5.5	1	1	1	1	John.2.5(2,1,0)
+OpenBible	single	2	first 0,1,2	Mark.8.4+Rev.4.1+Luke.5.5	1	0	0	0	-
+OpenBible	single	2	first 0,1,2	Ezek.37.3+Rev.4.1+Luke.5.5	1	0	0	0	-
