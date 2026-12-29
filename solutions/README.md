@@ -1,13 +1,13 @@
 # Individual solutions
 
-324 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+341 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 151 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Prior answer | 51 | A public contributor already gave this answer. This file checks it. |
+| Extension | 167 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 86 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -195,6 +195,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1999-04-29 | [What are the two Julian dates for the elevator and the trial period?](1999/1999-04-29-probation-dates.md) | Verified | Prior answer |
 | 1999-04-29 | [Was the 1999 May Day announcement actually printed on Saturday?](1999/1999-04-29-report.md) | Verified | Prior answer |
 | 1999-04-29 | [Where does the other wife hear the news of a child?](1999/1999-04-29-sarah.md) | Verified | Extension |
+| 1999-04-29 | [Why compare the two dates labeled c on opposite sides of the globe?](1999/1999-04-29-two-cs.md) | Verified | Extension |
 | 1999-05-18 | [What can the man in Görlitz contribute to the question about Cana?](1999/1999-05-18-boehme.md) | Interpretation | Extension |
 | 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
 | 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
@@ -317,13 +318,21 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2002-04-30 | [What came a couple of weeks after the April 30 message?](2002/2002-04-30-fortnight.md) | Verified | Extension |
+| 2002-05-01 | [Where does a congregation get counted in the last unit of the cargo?](2002/2002-05-01-bekah.md) | Verified | Extension |
 | 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
+| 2002-05-01 | [How far apart are the three dates on the globe?](2002/2002-05-01-globe-gaps.md) | Verified | Extension |
+| 2002-05-01 | [Which three biblical fragments meet beside the 2002 globe?](2002/2002-05-01-globe-passages.md) | Verified | Extension |
+| 2002-05-01 | [Could the year, seal and promise come from a single issued banknote?](2002/2002-05-01-one-note.md) | Refuted | Extension |
+| 2002-05-01 | [What comes just after the sentence about blood on the central ring?](2002/2002-05-01-redemption.md) | Verified | Extension |
+| 2002-05-01 | [Why are Romans 3:28 and two appeals for prayer on the same page?](2002/2002-05-01-two-questions.md) | Interpretation | Extension |
 | 2002-05-14 | [Why nineteen coins of one design and ninety-five of another?](2002/2002-05-14-coins.md) | Conditional | Extension |
 | 2002-05-14 | [Why Hebrew in a bank bag?](2002/2002-05-14-receipt.md) | Verified | Extension |
 | 2002-05-18 | [How many days separate Bobby’s arithmetic and the request for a receipt?](2002/2002-05-18-clink.md) | Verified | Extension |
 | 2002-05-18 | [Does the writing on the red card give the archive number of the next message?](2002/2002-05-18-filename.md) | Verified | No earlier match found |
 | 2002-10-03 | [Which photograph returned beside a hidden door in October 2002?](2002/2002-10-03-allen-keys.md) | Verified | Correction |
 | 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
+| 2002-12-04 | [Where does *Loci citati vel allegati* lead for May 1, 1991?](2002/2002-12-04-appendix-iv.md) | Verified | Extension |
+| 2002-12-04 | [What do the two preceding verses have in common with the two quotations?](2002/2002-12-04-four-references.md) | Verified | Extension |
 | 2002-12-04 | [Which later notice actually gives the verse about failing to understand the loaves?](2002/2002-12-04-gennesaret.md) | Verified | Extension |
 | 2002-12-04 | [Where did Jessica find Mark’s parable beside Dickinson’s poem?](2002/2002-12-04-hecht.md) | Verified | Extension |
 
@@ -331,21 +340,29 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2003-02-04 | [Why include the Kierkegaard slip with a gold coin?](2003/2003-02-04-reward.md) | Interpretation | Extension |
 | 2003-02-04 | [How much of the explanation is actually inside the tin?](2003/2003-02-04-tin.md) | Verified | Extension |
 | 2003-05-01 | [Why take a seat beyond the brass at 240 California?](2003/2003-05-01-brass-rail.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
 | 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Extension |
+| 2003-11-18 | [Where do the words on the horse and the February gift meet?](2003/2003-11-18-two-references.md) | Verified | Extension |
 | 2003-11-18 | [Does the sentence before Perseverance uniquely identify the wedding feast?](2003/2003-11-18-wages.md) | Conditional | Extension |
+| 2003-12-03 | [Which earlier warning does the ship's surgeon repeat?](2003/2003-12-03-return-voyage.md) | Verified | Extension |
+| 2003-12-03 | [Which two older closing lines can you find in the lessons of the named Sundays?](2003/2003-12-03-two-sundays.md) | Verified | Extension |
+| 2003-12-03 | [Does 530 really identify a vial of quinidine gluconate?](2003/2003-12-03-vial-530.md) | Verified | Extension |
 
 ## 2004
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2004-01-20 | [What is the mark on top of the key?](2004/2004-01-20-key-stamp.md) | Verified | Prior answer |
+| 2004-01-20 | [What is 33 days away when the question about H33 arrives?](2004/2004-01-20-two-waits.md) | Conditional | Extension |
 | 2004-04-16 | [How precisely does the chart fix a time and place?](2004/2004-04-16-chart-time.md) | Conditional | Extension |
 | 2004-04-16 | [How can two lines show the angle of the Moon when the center is missing?](2004/2004-04-16-chords.md) | Verified | Extension |
 | 2004-04-16 | [What weekly reading fits the Hebrew on the inner envelope?](2004/2004-04-16-fathers.md) | Conditional | Extension |
 | 2004-04-16 | [What date does the damaged chart represent?](2004/2004-04-16-fragment.md) | Verified | Correction |
+| 2004-04-16 | [Which change in banknotes falls seventy years before the date in the drawing?](2004/2004-04-16-gold-anniversary.md) | Conditional | Extension |
 | 2004-04-16 | [What do the nineteen stamps have in common with the chart?](2004/2004-04-16-stamps.md) | Verified | Extension |
 | 2004-04-17 | [Which date in the correspondence has the reading about 153 fish?](2004/2004-04-17-friday.md) | Verified | Extension |
 | 2004-04-17 | [What happens when Hance turns the number around?](2004/2004-04-17-reverse.md) | Verified | Prior answer |

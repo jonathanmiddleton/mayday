@@ -31,6 +31,8 @@ An [August 1936 newspaper story](https://oregonnews.uoregon.edu/lccn/sn96088460/
 
 ## Does a fourth district follow?
 
+For an earlier test of G and D together, compare [the dates on the 2002 globe with the three banknote fragments opposite](redemption.md).
+
 Three [bank seals in the May 2008 ad](bible.md) show A for Boston, E for Richmond and L for San Francisco. The invitation announcing the **478th** sits in the L quarter. The ticket for that anniversary came with a view of San Francisco. That is an unusually concrete check on a link between the travel and the money.
 
 There is no visible fourth bank seal, though that corner does show the **fourth** trumpet. [District 4 is D, Cleveland](https://www.uscurrency.gov/denominations/bank-note-identifiers). Both the Bohr message and Hance's account actually specify **Cleveland** as the destination of the envelope. Why take this any further? Look at [February 8, 1989, item 1](http://www.maydaymystery.org/mayday/offsite/89-feb8.gif).

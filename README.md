@@ -22,7 +22,9 @@ In 2001 [a reader named Jessica proposed that the meeting might be virtual](chap
 
 Try [the three arrangements of Jessica’s list](chapters/neighbors.md), especially [the only two rows from Mark](chapters/gestalt.md). Read on in those chapters. The disciples recall both numbers Jesus asks for, twelve baskets and seven. He still asks why they don’t understand.
 
-Two years later [a parcel for Hance](chapters/horse.md) came with a warning. As you get better at this, the discoveries along the way can distract you from your goal. The letter underlines *perseverance*. The Greek word beside a drawing of a horse helps explain why.
+In 2003 Hance received [a gold coin in a tea tin](chapters/reward.md). Beside it was the title of a work by Kierkegaard that asks whether you can want to do good and still be in it for the reward. [A second coin](chapters/horse.md) came with an explicit warning. As you get better at this, your discoveries can distract you from your goal.
+
+There is a way to follow the lesson back to Jessica. In [the reference book named in a December ad](chapters/hebrews.md), four successive verses about reward, perseverance, waiting and faith point to four entries on her list.
 
 The earlier reply expects the undertaking to outlive its correspondents. [A puzzle can have an answer even if the larger work has no last page.](chapters/game.md)
 

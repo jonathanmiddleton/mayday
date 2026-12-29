@@ -14,6 +14,8 @@ The promised Christmas packet supplies another check. [Page 19](http://www.mayda
 
 The 1991 ad has *two* illustrations of combat. [Repubgirl and jc](http://www.maydaymystery.org/mayday/texts/91-may1.html) helped identify the stamps. The [1921 Russian worker slaying a dragon](https://tmora.org/online-exhibitions/postage-stamps-messengers-of-the-soviet-future/from-the-double-headed-eagle-to-the-hammer-and-sickle/early-soviet-stamps/) is revolutionary propaganda. Directly beneath Luther is [the Wartburg on the 5,000-mark issue](https://commons.wikimedia.org/wiki/File:DR_1923_261_Wartburg.jpg), where he translated the New Testament and, [in legend](https://sites.pitt.edu/~dash/legend562.html), threw an inkpot at the devil. The 1999 message on the discussion page explicitly asks that the castle be read in the context of the other stamp. The legend offers a remarkably literal answer. More generally, a Protestant and a political victory appear on the same page.
 
+There is a [second way to find the passage](hebrews.md). The December paper just before the delivery points to an index. Look two verses above the pair in Hebrews to see why someone might have [put a coin in the same parcel](reward.md).
+
 ## Turn the banner over
 
 The [reverse](http://www.maydaymystery.org/mayday/offsite/delivery02042003/012.jpg) carries the golden ratio, φ = (1 + √5) / 2. This pairing had already been printed in 1991. Down the **right edge** the ad allocates progressively longer pieces of the same number to the characters. Read sideways. Koen spotted the pattern and [Juls transcribed it](http://www.maydaymystery.org/mayday/texts/91-may1.html). Here is a fresh reading of the scan.

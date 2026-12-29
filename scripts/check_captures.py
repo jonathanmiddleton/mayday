@@ -5,6 +5,45 @@ from pathlib import Path
 import csv, requests, time
 from collect import get
 captures = [
+ ('20020705043128','texts/freaks134.html',[]),
+ ('20040511012759','offsite/delivery11182003/letter_4.jpg',[]),
+ ('20040601214753','offsite/delivery11182003/letter_2.jpg',[]),
+ ('20021107190434','offsite/XX-mar8.gif',[]),
+ ('20030421152715','texts/02-dec4.html',[b'name="url" value="02-dec4.html"',b'<b>Jessica</b> - 03.24.03',b'Loci citati vel allegati']),
+ ('20030520035826','offsite/letter1_032000/032000campusnote.jpg',[]),
+ ('20031215095544','offsite/88-sept28.jpg',[]),
+ ('20040725184651','texts/Scriptures.xls',[]),
+ ('20060112150633','offsite/02-dec4.jpg',[]),
+ ('20030324050743','texts/freaks146.html',[]),
+ ('20030324044217','texts/freaks147.html',[]),
+ ('20030409221056','texts/delivery02042003.html',[b'A tea tin containing 1 gold coin',b'Kierkegaard',b'purity of heart is to will one thing',b'banner spliced together']),
+ ('20030506033921','texts/bob063102.html',[]),
+ ('20030826100648','offsite/delivery02042003/005.jpg',[]),
+ ('20030826101436','offsite/delivery02042003/006.jpg',[]),
+ ('20030826125916','offsite/delivery02042003/012.jpg',[]),
+ ('20040221120647','offsite/delivery02042003/009.jpg',[]),
+ ('20010711122134','texts/87-sept14.html',[b'<b>jessica</b> 05.22.01', b'I Corinthians 13:1-13', b'as in a mirror']),
+ ('20040307103057','texts/freaks156.html',[]),
+ ('20040307104132','texts/freaks157.html',[]),
+ ('20040307103411','texts/freaks158.html',[]),
+ ('20040307103905','texts/freaks159.html',[]),
+ ('20040529230450','texts/freaks161.html',[]),
+ ('20040428071521','texts/00-oct10.html',[b'NAME="subject" VALUE="new clue"',b'name="url" value="00-oct10.html"']),
+ ('20040502084353','texts/delivery01162004.html',[b'around Jan 16th or Jan 17th',b"stamp on key is 'H33'",b'freaks159.html']),
+ ('20050504173056','offsite/delivery01162004/page1.jpg',[]),
+ ('20050504173852','offsite/delivery01162004/page2.jpg',[]),
+ ('20071020191422','offsite/90-oct24.gif',[]),
+ ('20071020191827','offsite/00-oct10.jpg',[]),
+ ('20020725153336','texts/02-may1.html',[b'Vulgate version of Isaiah 63:3',b'quotation from Romans 2:5', b'year of my redemption']),
+ ('20021109025920','offsite/89-feb8.gif',[]),
+ ('20040202202851','texts/03-dec3.html',[b'<b>sjwk</b>: 12.05.03',b'Wells Fargo',b'delivery11182003.html']),
+ ('20040214141004','texts/02-may1.html',[b'matandis']),
+ ('20041102202116','offsite/91-may1.gif',[]),
+ ('20050307144726','offsite/03-dec3.jpg',[]),
+ ('20051111190110','offsite/02-may1-stupid-huge.jpg',[]),
+ ('20060112154242','offsite/04-may1-huge.jpg',[]),
+ ('20070217160457','offsite/02-may1.jpg',[]),
+ ('20100825175347','texts/freaks227.html',[]),
  ('20010703110709','texts/00-sept20.html',[b'42.3508002 W 71.062206 W',b'Dunkin']),
  ('20010703110348','texts/00-oct10.html',[b'42.3508002 W 71.062206 W']),
  ('20010707152418','texts/01-may1.html',[b'42.358002 N 71.062206 W',b'mistyped',b'Dunkin']),
@@ -70,9 +109,10 @@ def run():
         w.writerow(['UTC_timestamp','url','bytes','test','result'])
         for t,k,checks in captures:
             loc=path/(t+'_'+k.split('/')[-1])
-            port='' if k in ('texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg','offsite/letters072000/letter7/stamps.jpg') else ':80'
+            port='' if k in ('texts/87-sept14.html','offsite/90-oct24.gif','offsite/00-oct10.jpg','texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg','offsite/letters072000/letter7/stamps.jpg') else ':80'
             url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
-            if k.startswith('offsite/cashbag051402/') or t=='20020831021740':
+            if k.startswith('offsite/cashbag051402/') or t in (
+                    '20020831021740', '20021107190434', '20021109025920', '20050307144726'):
                 url=url.replace('www.maydaymystery.org','maydaymystery.org')
             if t=='20000307125811':
                 url=f'https://web.archive.org/web/{t}id_/http://azstarnet.com:80/~bhance/mayday/{k}'

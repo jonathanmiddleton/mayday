@@ -52,6 +52,8 @@ There is also a later check outside the archive. The reply recommends using a *G
 
 There is [a second test in the only two rows from Mark](gestalt.md). The two chapters are recalled together in a single scene. The disciples can give the right counts and still come up short.
 
+A later notice supplies a reference book to try with the very same list. [Four consecutive verses in Hebrews](hebrews.md) point to four different entries in the workbook. Two are the adjacent entries for Habakkuk. The other two were neighbors [in the workbook's internal order](../comparative/order.md).
+
 ## An alternative exercise in the very same instruction
 
 The February letter also gives a mathematical route. It points to Heath's commentary on Euclid V.18. In [volume II, pp. 169–171](https://www.wilbourhall.org/pdfs/heath/2_euclid_heath_2nd_ed.pdf#page=175) read the three successive moves.

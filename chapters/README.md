@@ -65,6 +65,8 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [What do two right answers leave out?](gestalt.md) follows two rows of the spreadsheet through an old reference book.
 * [What Socrates asks next](dialogue.md)
 * [The question about a virtual meeting](room.md)
+* [Four lines in a margin](hebrews.md) uses a reference book named in an ad to find four of Jessica’s passages in succession.
+* [A reward that asks a question](reward.md) compares two gifts of gold with what was sent alongside them.
 * [The horse that finally ran](horse.md) connects a warning to Hance with one sentence in Hebrews.
 * [The wrong number in a reply about mistakes](mistake.md)
 * [Bobby's answer and the 114 coins](receipt.md) compares a reader’s calculation with a later delivery and the date of the request for a receipt.
@@ -75,6 +77,9 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [How a reader's website got into the puzzle](margins.md)
 * [Carlos’s question about *e*](euler.md)
 * [The challenge to Coughlin](hands.md)
+* [Luther's two questions](questions.md) connects the verse about faith to the two appeals for prayer.
+* [A day, a year and a promise](redemption.md) checks the word missing from the biblical verse against an obsolete banknote.
+* [The two Sundays and the key](advisory.md) matches two warnings with two readings about the blind receiving sight.
 * [What the writer meant by a vision](vision.md)
 * [The missing word on the back of the door](mirror.md)
 
@@ -90,6 +95,8 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [If you are on the roster](call.md)
 * [Why Jacob's ladder leads to a wedding](ladder.md)
 * [What the money counted](catch.md)
+* [What was stamped on the key?](thirtythree.md) tests two 33-day waits.
+* [Nineteen weeks on the globe](weeks.md) tests the return to Chicago. [The last vial](weeks.md#the-last-vial) has a manufacturer's number.
 * [A date from the edge of a circle](postmark.md)
 * [Who is standing before the throne?](numbered.md)
 * [A cube of bread and a company of names](prothesis.md)

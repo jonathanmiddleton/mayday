@@ -4,13 +4,15 @@ An old letter gave us a way to test two readings of the series. Does it intend t
 
 ## Start with the warning in the parcel
 
-In [November 2003](https://web.archive.org/web/20040120125826id_/http://www.maydaymystery.org:80/mayday/texts/delivery11182003.html) Bryan Hance reported receiving a gold coin, other money, a drawing of a horse and three handwritten sheets. He described pages of digits of π and of numbers related to Riemann's zeta function as packing.
+In [November 2003](https://web.archive.org/web/20040120125826id_/http://www.maydaymystery.org:80/mayday/texts/delivery11182003.html) Bryan Hance reported receiving a gold coin, other money, a drawing of a horse and a handwritten letter. The archive has three pages of text and a [short Christmas farewell](https://web.archive.org/web/20040511012759id_/http://www.maydaymystery.org:80/mayday/offsite/delivery11182003/letter_4.jpg). He described pages of digits of π and of numbers related to Riemann's zeta function as packing.
 
 * [First sheet](http://www.maydaymystery.org/mayday/offsite/delivery11182003/letter_1.jpg). The writer doubts the two will ever meet in time and space. Hance is told there are more people involved than he imagines. The writer claims a reason for keeping him in the dark about some things.
 * [Second](http://www.maydaymystery.org/mayday/offsite/delivery11182003/letter_2.jpg). Specialists could have anticipated a cumulative rise in the price of gold. What is money worth in eternity? The enemies scramble for what destroys them. Hance, a serious man, should expect a more serious temptation.
 * [Third](https://web.archive.org/web/20040511002234id_/http://www.maydaymystery.org:80/mayday/offsite/delivery11182003/letter_3.jpg). **The danger increases with mastery.** The pursuit of truth brings attractive incidental results. A person can mistake these for the goal. The writer distinguishes the many called from the few chosen, underlines **Perseverance** in red and describes it as a gift. Hance may spend the money as he wishes, though saving it would be better.
 
 The contrast between an elaborate table of numbers and the use of that table as packing is hard to improve on. The letter does not spell out which of the incidental results might tempt Hance. Gold is the immediate example. To see why the warning might also apply to solving the puzzles, compare the earlier letters below.
+
+The [February parcel](reward.md) gives a direct comparison. A coin came with the title of a book that asks whether the wish for a reward can divide the will. [Two entries in a printed margin](hebrews.md) link that gift to the word on the drawing below.
 
 ## Turn the pencil drawing sideways
 

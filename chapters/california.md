@@ -34,3 +34,5 @@ At the center of the 2002 page the rings are unusually precise. With the divine 
 * [Revelation 14:19](https://biblehub.com/text/revelation/14-19.htm) has the matching Greek about the winepress of God's anger.
 
 Two independent details confirm the group. The English on the vertical arm asks who is arriving in blood-red clothing. The [beginning of Isaiah 63](https://biblehub.com/kjv/isaiah/63.htm) is exactly that question. In the upper right a circle around the Vatican interrupts [Afrikaans Revelation 16–17](https://www.bible.com/bible/6/REV.17.AFR83), and the block Greek at the top spells out 666. The writer has put a particular political and religious target next to an image of judgment. The same pairing is already visible around the map on the [May 2000 page](http://www.maydaymystery.org/mayday/offsite/00-may1.jpg).
+
+[The word on the very next line in Isaiah](redemption.md) also turns up on the banknote beside the map. [The announcement's two questions](questions.md) are of particular interest for the writer's position on prayer.

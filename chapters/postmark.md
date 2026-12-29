@@ -59,6 +59,8 @@ January has one day left after the 30th. February has 29 days in 2004. Add 31 in
 
 There is a good reason to hesitate. The writers already used elaborate combinations of old stamps. The [June 2003 envelope](http://www.maydaymystery.org/mayday/offsite/letter061103/front.jpg) carries 51¢ on fifteen stamps. The [August 2003 envelope](http://www.maydaymystery.org/mayday/offsite/delivery08_01_2003/envelope_big.jpg) carries 122¢ on 26 stamps. It even has five of the same Gadsden stamps, six New York and two Pharmacy. The correspondence and comparative researchers checked these controls. Excess postage alone establishes very little. The **exact interval**, discovered after recovering a date from inside the envelope, is what makes this one interesting.
 
+There is also a [possible historical reason](weeks.md) for the two dates. The drawing falls on the seventieth anniversary of the law ending gold redemption. The same form on which the writer announced the Chicago letter leads to [another date check, this time on a key](thirtythree.md).
+
 ## A question about the wrong Tuesday
 
 On the [153 coins page](http://www.maydaymystery.org/mayday/texts/delivery04232004.html) Anon identified Tuesday in Holy Week as April 6. Beacon asked whether the appointed readings could explain the contents and pointed out a difficulty. The [red card](https://web.archive.org/web/20071031075836id_/http://www.maydaymystery.org/mayday/offsite/delivery04232004/page.jpg) gives **John 21:11**. That was not the Gospel for that Tuesday.

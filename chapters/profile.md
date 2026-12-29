@@ -26,6 +26,8 @@ The argument is recognizable at the start of [Formula VIII, §§1–4](https://b
 
 **Who else gets a seat?** [The bread stamp](prothesis.md) is Orthodox. The theologian quoted as a contemporary authority in July 2022 is a Methodist minister, Katie Shockley. Her words appear on [a United Methodist page dated August 7, 2019](https://www.umc.org/en/content/ask-the-umc-what-does-communion-of-saints-mean). [Peggy Dow’s own account](../comparative/dow.md) objects to a version of election she heard preached. Being on the roster is a remarkably bad test of sharing a creed.
 
+[Two problems Luther took up together in 1530](questions.md) provide another test. The May 2002 writer puts Romans 3:28, the sentence at the heart of the first dispute, beside a repeated appeal for prayer. Whether the dead can be asked to intercede is the second dispute. The direction of the appeal matters. Some of the dead here turn out to be [asking the living to pray](speaker.md#who-prays-for-whom).
+
 ## What kind of education?
 
 A [reader in September 2000](http://www.maydaymystery.org/mayday/texts/email092100.html) already proposed a classical education. The strongest evidence for that view is the **choice of passages**. The two [quotations from Plato](dialogue.md), nearly three decades apart, are both close to arguments about the relation of sight to hearing. A [Greek grammatical variant](../comparative/mercy.md) in two other notices becomes the subject of a letter naming particular Gospel manuscripts. Someone knew where to look, and how to make an attentive reader look again.

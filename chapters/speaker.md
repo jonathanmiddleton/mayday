@@ -37,6 +37,8 @@ At the end of the ad read ΞΜΩΝ as ΗΜΩΝ. [Nasia in February 2012](http://
 
 The Augsburg texts make three different distinctions here. The [Apology, XXI §§8–10](https://bookofconcord.org/defense/of-the-invocation-of-saints/) allows that the departed may pray for the whole church. The authors resist the inference that Christians should therefore address the departed in prayer. In [XXIV §94](https://bookofconcord.org/defense/of-the-mass/) they expressly allow prayer **for** the departed. A living readership can be asked to pray for the company, including its dead, without being asked to invoke them. The exchange makes the reader an active participant by a very ordinary means.
 
+Compare [the May 2002 paper's two appeals for prayer](questions.md) with Luther's own question about intercession by saints. That is a more difficult comparison until we know who is being asked to pray.
+
 ## Work in heaven
 
 What kind of rest involves more work? [Wandering scribble](http://www.maydaymystery.org/mayday/texts/06-may1.html) already looked up the fallback position in the [May 2006 notice about passing through walls](walls.md). It is [Philippians 1:23](https://biblehub.com/philippians/1-23.htm), the wish to depart and be with Christ.

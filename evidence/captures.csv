@@ -1,4 +1,43 @@
 UTC_timestamp,url,bytes,test,result
+20020705043128,https://web.archive.org/web/20020705043128id_/http://www.maydaymystery.org:80/mayday/texts/freaks134.html,4408,byte for byte equal to live archive file in local cache,True
+20040511012759,https://web.archive.org/web/20040511012759id_/http://www.maydaymystery.org:80/mayday/offsite/delivery11182003/letter_4.jpg,33304,byte for byte equal to live archive file in local cache,True
+20040601214753,https://web.archive.org/web/20040601214753id_/http://www.maydaymystery.org:80/mayday/offsite/delivery11182003/letter_2.jpg,199911,byte for byte equal to live archive file in local cache,True
+20021107190434,https://web.archive.org/web/20021107190434id_/http://maydaymystery.org:80/mayday/offsite/XX-mar8.gif,26006,byte for byte equal to live archive file in local cache,True
+20030421152715,https://web.archive.org/web/20030421152715id_/http://www.maydaymystery.org:80/mayday/texts/02-dec4.html,43026,"contains name=""url"" value=""02-dec4.html"" and <b>Jessica</b> - 03.24.03 and Loci citati vel allegati",True
+20030520035826,https://web.archive.org/web/20030520035826id_/http://www.maydaymystery.org:80/mayday/offsite/letter1_032000/032000campusnote.jpg,38511,byte for byte equal to live archive file in local cache,True
+20031215095544,https://web.archive.org/web/20031215095544id_/http://www.maydaymystery.org:80/mayday/offsite/88-sept28.jpg,43302,byte for byte equal to live archive file in local cache,True
+20040725184651,https://web.archive.org/web/20040725184651id_/http://www.maydaymystery.org:80/mayday/texts/Scriptures.xls,30720,byte for byte equal to live archive file in local cache,True
+20060112150633,https://web.archive.org/web/20060112150633id_/http://www.maydaymystery.org:80/mayday/offsite/02-dec4.jpg,340349,byte for byte equal to live archive file in local cache,True
+20030324050743,https://web.archive.org/web/20030324050743id_/http://www.maydaymystery.org:80/mayday/texts/freaks146.html,1331,byte for byte equal to live archive file in local cache,True
+20030324044217,https://web.archive.org/web/20030324044217id_/http://www.maydaymystery.org:80/mayday/texts/freaks147.html,1638,byte for byte equal to live archive file in local cache,True
+20030409221056,https://web.archive.org/web/20030409221056id_/http://www.maydaymystery.org:80/mayday/texts/delivery02042003.html,2713,contains A tea tin containing 1 gold coin and Kierkegaard and purity of heart is to will one thing and banner spliced together,True
+20030506033921,https://web.archive.org/web/20030506033921id_/http://www.maydaymystery.org:80/mayday/texts/bob063102.html,15381,byte for byte equal to live archive file in local cache,True
+20030826100648,https://web.archive.org/web/20030826100648id_/http://www.maydaymystery.org:80/mayday/offsite/delivery02042003/005.jpg,142456,byte for byte equal to live archive file in local cache,True
+20030826101436,https://web.archive.org/web/20030826101436id_/http://www.maydaymystery.org:80/mayday/offsite/delivery02042003/006.jpg,98818,byte for byte equal to live archive file in local cache,True
+20030826125916,https://web.archive.org/web/20030826125916id_/http://www.maydaymystery.org:80/mayday/offsite/delivery02042003/012.jpg,250211,byte for byte equal to live archive file in local cache,True
+20040221120647,https://web.archive.org/web/20040221120647id_/http://www.maydaymystery.org:80/mayday/offsite/delivery02042003/009.jpg,91065,byte for byte equal to live archive file in local cache,True
+20010711122134,https://web.archive.org/web/20010711122134id_/http://www.maydaymystery.org/mayday/texts/87-sept14.html,14555,contains <b>jessica</b> 05.22.01 and I Corinthians 13:1-13 and as in a mirror,True
+20040307103057,https://web.archive.org/web/20040307103057id_/http://www.maydaymystery.org:80/mayday/texts/freaks156.html,1554,byte for byte equal to live archive file in local cache,True
+20040307104132,https://web.archive.org/web/20040307104132id_/http://www.maydaymystery.org:80/mayday/texts/freaks157.html,1250,byte for byte equal to live archive file in local cache,True
+20040307103411,https://web.archive.org/web/20040307103411id_/http://www.maydaymystery.org:80/mayday/texts/freaks158.html,1033,byte for byte equal to live archive file in local cache,True
+20040307103905,https://web.archive.org/web/20040307103905id_/http://www.maydaymystery.org:80/mayday/texts/freaks159.html,1823,byte for byte equal to live archive file in local cache,True
+20040529230450,https://web.archive.org/web/20040529230450id_/http://www.maydaymystery.org:80/mayday/texts/freaks161.html,2002,byte for byte equal to live archive file in local cache,True
+20040428071521,https://web.archive.org/web/20040428071521id_/http://www.maydaymystery.org:80/mayday/texts/00-oct10.html,6802,"contains NAME=""subject"" VALUE=""new clue"" and name=""url"" value=""00-oct10.html""",True
+20040502084353,https://web.archive.org/web/20040502084353id_/http://www.maydaymystery.org:80/mayday/texts/delivery01162004.html,4533,contains around Jan 16th or Jan 17th and stamp on key is 'H33' and freaks159.html,True
+20050504173056,https://web.archive.org/web/20050504173056id_/http://www.maydaymystery.org:80/mayday/offsite/delivery01162004/page1.jpg,172918,byte for byte equal to live archive file in local cache,True
+20050504173852,https://web.archive.org/web/20050504173852id_/http://www.maydaymystery.org:80/mayday/offsite/delivery01162004/page2.jpg,70106,byte for byte equal to live archive file in local cache,True
+20071020191422,https://web.archive.org/web/20071020191422id_/http://www.maydaymystery.org/mayday/offsite/90-oct24.gif,56158,byte for byte equal to live archive file in local cache,True
+20071020191827,https://web.archive.org/web/20071020191827id_/http://www.maydaymystery.org/mayday/offsite/00-oct10.jpg,124156,byte for byte equal to live archive file in local cache,True
+20020725153336,https://web.archive.org/web/20020725153336id_/http://www.maydaymystery.org:80/mayday/texts/02-may1.html,30623,contains Vulgate version of Isaiah 63:3 and quotation from Romans 2:5 and year of my redemption,True
+20021109025920,https://web.archive.org/web/20021109025920id_/http://maydaymystery.org:80/mayday/offsite/89-feb8.gif,31982,byte for byte equal to live archive file in local cache,True
+20040202202851,https://web.archive.org/web/20040202202851id_/http://www.maydaymystery.org:80/mayday/texts/03-dec3.html,10587,contains <b>sjwk</b>: 12.05.03 and Wells Fargo and delivery11182003.html,True
+20040214141004,https://web.archive.org/web/20040214141004id_/http://www.maydaymystery.org:80/mayday/texts/02-may1.html,36256,contains matandis,True
+20041102202116,https://web.archive.org/web/20041102202116id_/http://www.maydaymystery.org:80/mayday/offsite/91-may1.gif,301961,byte for byte equal to live archive file in local cache,True
+20050307144726,https://web.archive.org/web/20050307144726id_/http://maydaymystery.org:80/mayday/offsite/03-dec3.jpg,196337,byte for byte equal to live archive file in local cache,True
+20051111190110,https://web.archive.org/web/20051111190110id_/http://www.maydaymystery.org:80/mayday/offsite/02-may1-stupid-huge.jpg,1346628,byte for byte equal to live archive file in local cache,True
+20060112154242,https://web.archive.org/web/20060112154242id_/http://www.maydaymystery.org:80/mayday/offsite/04-may1-huge.jpg,1946640,byte for byte equal to live archive file in local cache,True
+20070217160457,https://web.archive.org/web/20070217160457id_/http://www.maydaymystery.org:80/mayday/offsite/02-may1.jpg,352365,byte for byte equal to live archive file in local cache,True
+20100825175347,https://web.archive.org/web/20100825175347id_/http://www.maydaymystery.org:80/mayday/texts/freaks227.html,2778,byte for byte equal to live archive file in local cache,True
 20010703110709,https://web.archive.org/web/20010703110709id_/http://www.maydaymystery.org:80/mayday/texts/00-sept20.html,17105,contains 42.3508002 W 71.062206 W and Dunkin,True
 20010703110348,https://web.archive.org/web/20010703110348id_/http://www.maydaymystery.org:80/mayday/texts/00-oct10.html,4116,contains 42.3508002 W 71.062206 W,True
 20010707152418,https://web.archive.org/web/20010707152418id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html,46052,contains 42.358002 N 71.062206 W and mistyped and Dunkin,True

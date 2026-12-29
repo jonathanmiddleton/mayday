@@ -55,6 +55,8 @@ Look at [the University of Illinois page archived March 16, nine days before her
 
 A counterexample is worth taking seriously. The rival reading rejected in item 17, [Zechariah 7:4–5](https://biblehub.com/kjv/zechariah/7.htm), leads to questions about eating and drinking in verse 6 and people stopping their ears and hardening their hearts in verses 11–12. One can get those themes even starting from the **rejected** text. Mark supplies something more specific, a single exchange about **both meals** with questions, correct counts and a further question.
 
+A different test of what a reader can do with the file starts from [another entry in that same December paper](hebrews.md). This time the book the ad names leads to four entries on four consecutive verses.
+
 ## How far does this take us?
 
 The workbook records **one reader’s reconstruction**. It can preserve other readers’ mistakes. For example, the [comparative reviewer](../comparative/worksheet.md) noticed that row 50 repeats the English in the [unsigned June 24, 2000 follow-up](http://www.maydaymystery.org/mayday/texts/94-dec7.html). The comment says 1:8. Its wording belongs to [Ephesians 1:7](https://biblehub.com/kjv/ephesians/1.htm). The sheet gives chapters “1 and 2” and verse 7. Look instead at the [Greek under the heading](http://www.maydaymystery.org/mayday/offsite/94-dec7.gif). It is [Ephesians 2:8](https://biblehub.com/interlinear/ephesians/2-8.htm), as the [middle review](../prior/by-notice/047.md) found. The counts use 1:7 for the words in the workbook. Both Mark entries can be checked directly against the notices.
