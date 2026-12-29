@@ -41,9 +41,9 @@ These studies draw on correspondence, readers' identifications and the parallel 
 
 | Question | Places to start |
 |---|---|
-| Which pages keep returning? | [Dates across 46 years](dates.md) · [380 pairs of linked notices](directory.md) · [Transcription](references.tsv) · [Names beside dates](roster.md) · [The order of the website](index-runs.md) |
+| Which pages keep returning? | [Dates across 46 years](dates.md) · [Four dates around the cemetery](four-dates.md) · [380 pairs of linked notices](directory.md) · [Transcription](references.tsv) · [Names beside dates](roster.md) · [The order of the website](index-runs.md) |
 | Who can attend? | [The guest list](guest-list.md) · [Baxter's parliament](baxter.md) · [Peggy Dow's dissent](dow.md) · [The Cambridge graves](parish.md) · [The family portrait](portrait.md) |
-| What do the writers ask readers to do? | [Twelve June notices](audience.md) · [The newspaper as organizer](organizer.md) · [A Facebook submission](collage.md) · [Jessica's book](reader.md) · [Advance notices](warnings.md) · [A warning about hoaxes](magnolia.md) |
+| What do the writers ask readers to do? | [The Prize](prize.md) · [Twelve June notices](audience.md) · [The newspaper as organizer](organizer.md) · [A Facebook submission](collage.md) · [Jessica's book](reader.md) · [Advance notices](warnings.md) · [A warning about hoaxes](magnolia.md) |
 | Who is speaking? | [The historical cast in action](actors.md) · [Masks](masks.md) · [Luther and Hegel](prefaces.md) · [Grendel and his enemy](grendel.md) · [The use of rust](splendor.md) |
 | How does an old text get a new task? | [Sally and two blind men](mercy.md) · [Peter steps out](water.md) · [The leftovers](remains.md) · [The writing beneath Geneva](glory.md) · [The elixir](aroma.md) |
 | What can a picture establish? | [The grid and three names](triangle.md) · [Four maps and a campus](maps.md) · [Seller's tables](seller.md) · [Testing the star sight](ascension.md) · [The 2023 equation and its source](grid.md) |
