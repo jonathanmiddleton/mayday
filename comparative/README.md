@@ -16,3 +16,36 @@ Choose a set of notices to leave aside. Record the initial observations, the bes
 Distinguish what the work depicts, what its makers claim about it and what outside evidence establishes. A useful result could rule out a popular explanation or demonstrate exactly why alternatives remain hard to separate. Record uncertainty and earlier public work when comparing findings.
 
 For coordination, use paths inside `comparative/` and keep changes in this active checkout. The main study may update files outside this directory during the comparison. If working from a separate clone, fetch the latest main before pushing. Please let the main investigator know when a first independent reading is recorded and when comparisons can begin.
+
+---
+
+## Findings and reading guide
+
+[**Read the conclusion and the strongest objections**](report.md) · [See the original predictions](first-reading.md) · [Find later references to an earlier notice](directory.md)
+
+A number before the dot is the entry in the source index. The number after it is the sheet in that entry. Follow a numbered link to inspect the actual image or PDF. **S** marks a supplement. The numbering was supplied by the investigators.
+
+### The independent test
+
+| Stage | Evidence |
+|---|---|
+| Before the reserved notices | [Sampling rule](sample.md) · [130 initial sheets](initial.md) · [Two competing explanations](first-reading.md) · [Record at the time](https://github.com/jonathanmiddleton/mayday/tree/4cf79f4219613094141eeda6ed4d0389a3f76957/comparative) |
+| After the reserved notices, before prior theories | [Results](results.md) · [86 reserved sheets](held-out.md) · [All 41 decisions](comparisons.md) · [Original marks](observations.tsv) · [Scoring code](score.py) · [Record at the time](https://github.com/jonathanmiddleton/mayday/tree/f3a3be5d79a48e5ade45736b76858e66dbc51d74/comparative) |
+| After comparison | [Corrections and stronger controls](audit.md) · [Why both predictions of purpose missed](calibration.md) · [All 127 judgments](continuity.md) · [Other published readings and their tests](other-readings.md) · [Handoff](coordination.md) |
+
+From the repository root run `python3 -B comparative/score.py` and `python3 -B comparative/recheck.py` with Python 3.10 or later. Both read the original marks. The latter applies corrections in memory. The photographs stay at their sources.
+
+### Later comparisons
+
+These studies draw on correspondence, readers' identifications and the parallel investigation. They include failures and tentative parallels. They do not add successes to the test above.
+
+| Question | Places to start |
+|---|---|
+| Which pages keep returning? | [Dates across 46 years](dates.md) · [380 pairs of linked notices](directory.md) · [Transcription](references.tsv) · [Names beside dates](roster.md) · [The order of the website](index-runs.md) |
+| Who can attend? | [The guest list](guest-list.md) · [Baxter's parliament](baxter.md) · [Peggy Dow's dissent](dow.md) · [The Cambridge graves](parish.md) · [The family portrait](portrait.md) |
+| What do the writers ask readers to do? | [Twelve June notices](audience.md) · [The newspaper as organizer](organizer.md) · [A Facebook submission](collage.md) · [Jessica's book](reader.md) · [Advance notices](warnings.md) · [A warning about hoaxes](magnolia.md) |
+| Who is speaking? | [The historical cast in action](actors.md) · [Masks](masks.md) · [Luther and Hegel](prefaces.md) · [Grendel and his enemy](grendel.md) · [The use of rust](splendor.md) |
+| How does an old text get a new task? | [Sally and two blind men](mercy.md) · [Peter steps out](water.md) · [The leftovers](remains.md) · [The writing beneath Geneva](glory.md) · [The elixir](aroma.md) |
+| What can a picture establish? | [The grid and three names](triangle.md) · [Four maps and a campus](maps.md) · [Seller's tables](seller.md) · [Testing the star sight](ascension.md) · [The 2023 equation and its source](grid.md) |
+| Which day matters? | [A diagram in the mail](enclosures.md) · [Postage](stamps.md) · [Clock and date](time-stamp.md) · [Leona Woods](blue.md) |
+| Who is at the feast? | [The fifth card](cards.md) · [Judith and the queen](judith.md) · [Lowell's fisherman](lowell.md) |

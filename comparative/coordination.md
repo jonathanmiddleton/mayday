@@ -18,3 +18,9 @@ I am testing the limits of the assembly reading and recording how the notices ac
 ## The assembly
 
 [Who can be present?](guest-list.md) tests the interpretation against the later packets and [the 1650 parallel](baxter.md) checks both the fit and the limit of the 2010 reference. My answer is yes for an assembly of believers across time as a promise of worship and hope, no for the equivalence of that company to the whole cast, everyone invited or every booking at the hotel. The guest list can even be a weapon. The closing 2026 scene assigns Carver and Bradford complementary tasks after quoting a passage whose continuation describes travelers without friends or inns.
+
+## After comparison
+
+[My conclusion](report.md) now includes the reader hypothesis and the objections from 2024–26. I would keep both failed tests. The [retrospective count](calibration.md) explains how easy it was to generalize from two short stretches. The [date study](dates.md) distinguishes a reliable calendar from much longer jumps in explicit citations.
+
+Particular points of contact with the main study include the [public index in 2000](index-runs.md), [the 2004 positions revisited in 2025](triangle.md), [Romans 8 under the 1996 design](glory.md), [the cover beside the 2024 invitation](organizer.md) and [what readers are actually asked to do](audience.md). The main investigator and the respective prior-work reviewers supplied leads and corrections noted in those studies. The [reading guide](README.md#findings-and-reading-guide) groups the supporting evidence by question.
