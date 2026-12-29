@@ -7,6 +7,12 @@ UTC_timestamp,url,bytes,test,result
 20010728000358,https://web.archive.org/web/20010728000358id_/http://www.maydaymystery.org:80/mayday/texts/feb1torepub.html,2268,byte for byte equal to live archive file in local cache,True
 20020726100336,https://web.archive.org/web/20020726100336id_/http://www.maydaymystery.org:80/mayday/texts/88-jan20.html,26268,contains jessica and radio frequencies and equal temperament,True
 20010718103410,https://web.archive.org/web/20010718103410id_/http://www.maydaymystery.org:80/mayday/texts/95-may1.html,9464,contains 12/1/00 and email=mogul and 607 is the 111th prime and 111  112  113  114,True
+20011006230747,https://web.archive.org/web/20011006230747id_/http://www.maydaymystery.org:80/mayday/recent.html,24971,contains 07.01.01-09.20.01 and Hance goes AWOL and freaks126.html and freaks125.html,True
+20020511084621,https://web.archive.org/web/20020511084621id_/http://www.maydaymystery.org:80/mayday/texts/freaks126.html,1190,byte for byte equal to live archive file in local cache,True
+20020305170400,https://web.archive.org/web/20020305170400id_/http://www.maydaymystery.org:80/mayday/texts/91-jan16.html,9925,contains <b>cynic2</b>: 09.20.01 and Wedding in Cana,True
+20020319055224,https://web.archive.org/web/20020319055224id_/http://www.maydaymystery.org:80/mayday/texts/99-may1.html,25344,contains <b>cynic2</b>: 09.20.01 and communicatio idiomatum,True
+20020820055706,https://web.archive.org/web/20020820055706id_/http://www.maydaymystery.org:80/mayday/texts/freaks130.html,1523,byte for byte equal to live archive file in local cache,True
+20041026101010,https://web.archive.org/web/20041026101010id_/http://www.maydaymystery.org:80/mayday/texts/04-may1.html,46227,contains <b>Hazard J Simpson</b>: 06.13.2004 and Federal Reserve Bank,True
 20020414124136,https://web.archive.org/web/20020414124136id_/http://www.maydaymystery.org:80/mayday/recent.html,27598,contains 03.25.02 and freaks135.html,True
 20020831021740,https://web.archive.org/web/20020831021740id_/http://maydaymystery.org:80/mayday/offsite/letter060400/page2.jpg,237995,byte for byte equal to live archive file in local cache,True
 20011221114446,https://web.archive.org/web/20011221114446id_/http://www.maydaymystery.org:80/mayday/texts/01-may1.html,63397,contains <b>Bobby</b>: 09.20.01 and Regarding the number 114 and Sum of the divisors is 240 and harmonic mean is 19/5,True

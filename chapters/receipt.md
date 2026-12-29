@@ -22,6 +22,8 @@ Each divisor pairs with another to give 114. The sum of the reciprocals is there
 
 One reason to take his choice of arithmetic seriously comes from a [June 2000 letter, page 2](http://www.maydaymystery.org/mayday/offsite/letter060400/page2.jpg). The writer separates 470 into 400 and 70. The sum of the divisors of 400 is 961, the square of 31. The next two sentences bring up the length of a month and the usefulness of **dates** for giving instructions about when and where. The middle mail review pointed out this precedent. The letter was [listed by June 2001](https://web.archive.org/web/20010628102925id_/http://www.maydaymystery.org:80/mayday/recent.html). The [copy of that page](https://web.archive.org/web/20020831021740id_/http://maydaymystery.org:80/mayday/offsite/letter060400/page2.jpg) I could verify directly is later, August 2002.
 
+**A caution about the first day.** The [October 6 index](https://web.archive.org/web/20011006230747id_/http://www.maydaymystery.org:80/mayday/recent.html) gives September 20 as the end of Hance's break. It is also **121 days** after the question. The follow-up lands **361 days** after that same question. [The diagram and comparison](intervals.md) explain why I now put more weight on the timing as a possible response and little on a plan fixed in May 2001.
+
 ## Which day counts?
 
 These are the nearby dates, counting elapsed calendar days from the comment. The [June 2 index](https://web.archive.org/web/20020602050557id_/http://www.maydaymystery.org:80/mayday/recent.html) puts the voicemail out of order. It already has the two messages and the delivery together.

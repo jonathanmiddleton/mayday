@@ -32,7 +32,7 @@ One result shows that the exchange went both ways. Open [Hance’s index in Apri
 
 This is why we keep solving individual puzzles. Each can test a claim about how the series works. In September [a correspondent asked another reader to compare the dates on the margins](chapters/dialogue.md). That reader, Carlos, translated the questions from Spanish and sent them back to Hance.
 
-[A reply in coins](chapters/receipt.md) may have taken another reader’s arithmetic seriously. Hance reported receiving **114 dollars** wrapped in an ad about signing for a coin. His next correspondent asked for a public acknowledgment. The date of that request matches a number the reader had calculated eight months earlier.
+[A reply in coins](chapters/receipt.md) may have taken another reader’s arithmetic seriously. Hance reported receiving **114 dollars** wrapped in an ad about signing for a coin. His next correspondent asked for a public acknowledgment. It came [240 days after the date beside the reader’s comment](chapters/intervals.md). The sum he had calculated there was 240.
 
 ## What remains open
 
