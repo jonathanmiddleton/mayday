@@ -41,7 +41,7 @@ These studies draw on correspondence, readers' identifications and the parallel 
 
 | Question | Places to start |
 |---|---|
-| Which pages keep returning? | [Dates across 46 years](dates.md) · [Four dates around the cemetery](four-dates.md) · [380 pairs of linked notices](directory.md) · [Transcription](references.tsv) · [Names beside dates](roster.md) · [The order of the website](index-runs.md) |
+| Which pages keep returning? | [Dates across 46 years](dates.md) · [Four dates around the cemetery](four-dates.md) · [One face among 99 notices](faces.md) · [380 pairs of linked notices](directory.md) · [Transcription](references.tsv) · [Names beside dates](roster.md) · [The order of the website](index-runs.md) |
 | Who can attend? | [The guest list](guest-list.md) · [Baxter's parliament](baxter.md) · [Peggy Dow's dissent](dow.md) · [The Cambridge graves](parish.md) · [The family portrait](portrait.md) |
 | What do the writers ask readers to do? | [The Prize](prize.md) · [Twelve June notices](audience.md) · [The newspaper as organizer](organizer.md) · [A Facebook submission](collage.md) · [Jessica's book](reader.md) · [Advance notices](warnings.md) · [A warning about hoaxes](magnolia.md) |
 | How did a reader put the Bible list together? | [Two orders in the 2001 workbook](order.md) · [A comparison with 62 newspaper discussions](worksheet.md) · [The 53 nonblue entries](rows.md) · [The ten blue entries and the mail](ink.md) |
