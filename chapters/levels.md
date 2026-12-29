@@ -31,7 +31,9 @@ The two-star oval explicitly cites [1 Kings 19:18](https://biblehub.com/1_kings/
 * [Verse 5](https://biblehub.com/text/romans/11-5.htm) applies this to a remnant chosen by grace **at the present time**, ἐν τῷ νῦν καιρῷ. The noun is *kairos*, the vertical axis of the ad. Verse 6 contrasts grace with works.
 * [Verse 15](https://biblehub.com/text/romans/11-15.htm) ends with ζωή ἐκ νεκρῶν, **life from the dead**, the inscription on the [1988 horizontal sword](http://www.maydaymystery.org/mayday/offsite/88-may1.gif). In Paul this is a question about the acceptance of Israel. The ad's appropriation of the phrase is a separate interpretive act.
 
-Thus three widely separated clues meet in one short passage about a surviving people, grace, time and restoration. The resemblance to the advertisements' preoccupation with an invisible fellowship is specific. It also puts some distance between a biblical remnant and the protagonist in the [1988 right margin](http://www.maydaymystery.org/mayday/offsite/88-may1.gif), Jehu, who destroys the house of Baal by force.
+There is now a fourth. [The letter that came with fifty dollars](call.md) ends with verse 29 in Swedish. It speaks of gifts and a call, in the midst of one attempt to make a delivery and another to arrange a telephone call.
+
+The first three clues meet in one short passage about a surviving people, grace, time and restoration. The resemblance to the advertisements' preoccupation with an invisible fellowship is specific. It also puts some distance between a biblical remnant and the protagonist in the [1988 right margin](http://www.maydaymystery.org/mayday/offsite/88-may1.gif), Jehu, who destroys the house of Baal by force.
 
 ## What kind of time?
 

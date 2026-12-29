@@ -1,15 +1,15 @@
 # Individual solutions
 
-150 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+173 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
-| Prior answer | 24 | A public contributor already gave this answer. This file checks it. |
-| Extension | 62 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 20 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 44 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| Prior answer | 33 | A public contributor already gave this answer. This file checks it. |
+| Extension | 71 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 22 | An apparent solution has a specific error. The check explains what changes. |
+| No earlier match found | 47 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -41,6 +41,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1988-02-22 | [Is the decimal ticket number equal to the printed octal number?](1988/1988-02-22-ticket.md) | Verified | Prior answer |
 | 1988-04-27 | [Which passage did the ellipsis below Luther remove?](1988/1988-04-27-abraham.md) | Verified | No earlier match found |
 | 1988-04-27 | [Why is April 27 also May 1?](1988/1988-04-27-effective-date.md) | Verified | Prior answer |
 | 1988-04-27 | [Can White win against every legal defense?](1988/1988-04-27-immortal-problem.md) | Verified | Extension |
@@ -130,8 +131,19 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 1999-02-04 | [When did the first Orphanage message reach Repubgirl?](1999/1999-02-04-repubgirl.md) | Verified | Correction |
+| 1999-04-16 | [Which airmail label covers part of the chart?](1999/1999-04-16-airmail-label.md) | Partial | Extension |
+| 1999-04-16 | [Which exact chart was copied into the envelope?](1999/1999-04-16-alaska.md) | Verified | Extension |
+| 1999-04-16 | [Did the chart and ticket arrive after May Day?](1999/1999-04-16-april-letter.md) | Conditional | Correction |
+| 1999-04-16 | [What are the two stamps on the April letter?](1999/1999-04-16-pacific.md) | Verified | Prior answer |
+| 1999-04-16 | [What does the word across the ticket mean?](1999/1999-04-16-proeftyd.md) | Verified | Prior answer |
+| 1999-04-16 | [How close are the two numbers on the tickets?](1999/1999-04-16-two-tickets.md) | Verified | Prior answer |
+| 1999-04-16 | [What did the original chart show under the added label?](1999/1999-04-16-under-label.md) | Verified | No earlier match found |
+| 1999-04-29 | [What are the two Julian dates for the elevator and the trial period?](1999/1999-04-29-probation-dates.md) | Verified | Prior answer |
+| 1999-04-29 | [Was the 1999 May Day announcement actually printed on Saturday?](1999/1999-04-29-report.md) | Verified | Prior answer |
 | 1999-07-24 | [What does going down from the word for builders uncover?](1999/1999-07-24-builder.md) | Interpretation | Extension |
 | 1999-09-25 | [Why write the Hebrew word on blue paper?](1999/1999-09-25-kingdom.md) | Partial | Extension |
+| 1999-10-02 | [Did the eight missing issues named in the letter actually turn up?](1999/1999-10-02-missing-eight.md) | Verified | Extension |
 | 1999-12-01 | [What does θ have in common with χ and ע?](1999/1999-12-01-article.md) | Verified | Extension |
 | 1999-12-01 | [What 1996 work by Shimomura contains the Swiss address?](1999/1999-12-01-berne.md) | Verified | Extension |
 | 1999-12-01 | [What was behind the 44-number frame?](1999/1999-12-01-border.md) | Verified | Prior answer |
@@ -157,7 +169,17 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [How did the writers want a group to approach Level One?](2000/2000-01-23-recorder.md) | Verified | Extension |
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
+| 2000-06-10 | [Was the $50 a fee for a job Hance performed?](2000/2000-06-10-two-contacts.md) | Verified | Extension |
+| 2000-06-12 | [Why might there be fifty separate bills?](2000/2000-06-12-fiftieth.md) | Interpretation | No earlier match found |
+| 2000-06-12 | [Why end a courier delivery with a verse about gifts and calling?](2000/2000-06-12-gifts.md) | Interpretation | Extension |
+| 2000-06-12 | [What can the bills tell us about their origin?](2000/2000-06-12-minneapolis.md) | Verified | Extension |
+| 2000-06-12 | [If Hance is on the roster, does he have to locate the ship?](2000/2000-06-12-roster.md) | Verified | Extension |
+| 2000-06-12 | [What does the Swedish line under the Ark promise mean?](2000/2000-06-12-swedish.md) | Verified | Prior answer |
+| 2000-06-16 | [What does the French sentence below the opening date tell Hance to do?](2000/2000-06-16-lessons.md) | Verified | No earlier match found |
+| 2000-06-16 | [What holiday heads the letter about Box 668?](2000/2000-06-16-pentecost.md) | Verified | Prior answer |
 | 2000-10-10 | [Why do October 10 and 11, 2000 both show up?](2000/2000-10-10-october-date.md) | Partial | Extension |
+| 2000-10-21 | [Why does a message about delayed clues cite Romans 8:29?](2000/2000-10-21-calling.md) | Interpretation | Extension |
+| 2000-10-21 | [Where does the distinction between being on and off the Bus come from?](2000/2000-10-21-whose-bus.md) | Partial | Extension |
 | 2000-12-06 | [Can the lower Hebrew caption be assigned to only one verse?](2000/2000-12-06-many-waters.md) | Verified | Extension |
 | 2000-12-06 | [Which verse supplies the people eating, drinking and rejoicing?](2000/2000-12-06-many.md) | Verified | Correction |
 
@@ -180,6 +202,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2003-02-04 | [How much of the explanation is actually inside the tin?](2003/2003-02-04-tin.md) | Verified | Extension |
+| 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 
 ## 2004
 

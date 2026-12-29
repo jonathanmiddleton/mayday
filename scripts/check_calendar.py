@@ -33,6 +33,7 @@ extras = {
     39: ('annotation', '', 'Handwritten January 22, page 7.', ''),
     42: ('conflict', '', 'Use Dec 2 only as a working key. The index and entry 61 give Dec 1. The page heading gives Dec 2. The text labels Dec 4 a calibration.', 'offsite/00-dec6.jpg'),
     44: ('Saturday label', '', 'May Day heading. No unambiguous publication day found.', ''),
+    56: ('reported issue', '1999-04-29', 'Hance reports it ran on April 29, with the Julian dates and the web reference. See also the newspaper issue index.', 'https://web.archive.org/web/19991002203507id_/http://www.azstarnet.com/~bhance/mayday/update.html'),
     60: ('conflict', '2000-10-11', 'The Oct 10 evening message requests Wednesday’s paper. May 2001 uses Oct 10. Both dates had issues.', 'texts/freaks108.html'),
     67: ('announced weekday', '2002-09-26', 'A message asks Hance to pick up Thursday’s paper. Also cited in May 2026.', 'texts/freaks140.html'),
     90: ('reported correction', '2010-12-01', 'The site corrects Dec 8 to Dec 1, corroborated by entries 93 and 121. The old filename persists.', 'offsite/12-may1_v2.jpg'),

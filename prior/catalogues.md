@@ -1,6 +1,10 @@
 # Reader catalogues and what they establish
 
-A name search on the public comment pages misses some of the most consequential earlier work. Search the linked files as well. These three survive in full on the original site.
+A name search on the public comment pages misses some of the most consequential earlier work. Search the linked files as well. Three substantial later compilations survive in full on the original site.
+
+## Two lists already on the site by March 1999
+
+See Hance's [March 16 log entry](https://web.archive.org/web/19991002203507id_/http://www.azstarnet.com/~bhance/mayday/update.html). Its links settle the dates of two public resources without dates in their headings. He had already compiled a [list of coordinates and maps](http://www.maydaymystery.org/mayday/texts/maps.html). That day he was putting up [a list of historical figures](http://www.maydaymystery.org/mayday/texts/people.html), which he says drew on Encarta. Some place identifications were tentative or in error. For example, 38°44′ N, 9°9′ W is at [Lisbon](https://www.geonames.org/2267057/lisbon.html), on the Atlantic side of the peninsula. Hance's link table associates it with Barcelona. The biographical list supplies context for people readers had recognized. An entry alone does not show where the name occurs in a particular notice.
 
 ## Jessica's census, November 29, 2000
 

@@ -41,6 +41,8 @@ These are the two meridian crossings. They follow by substituting +1 and −1 fo
 * At the **equator** the maximum is still only **20°18.5′**.
 * The two limits are **7°27.8′ S** and **48°04.8′ S**. Still farther south the star stays **too high** all day. In between there are many solutions. At 30° S, for example, the altitude varies between 9°41.5′ and 50°18.5′. The sight by itself gives no unique position.
 
+One location in an earlier notice **does** fall inside the band. [The separate Ascension Island check](../comparative/ascension.md) uses the coordinates and the Ascension Day appointment at 15:17 from January 1990. For May 24, 1990 at 15:17 UTC it gives **22°48.2′**, almost five degrees too low. Moving the hour to the nearest match puts the sight in daylight and still misses by over three minutes of arc.
+
 This tests the sight **as printed in its source exercise**. If the writers meant a different star they would need to supply another identification. Neither the day of the observation nor the presence of any real ship follows from the use of the table.
 
 ## The earlier sphere has half a picture missing
