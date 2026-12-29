@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 from itertools import combinations
 from math import isqrt
 from pathlib import Path
+import re
 from xml.sax.saxutils import escape
 
 from returns import ledger, links
@@ -54,6 +55,22 @@ def check():
     return origin
 
 
+def compare_table(origin):
+    """Verify every row of the independently written Markdown table."""
+    table = Path(__file__).with_suffix('.md').read_text().split('### All twelve alternatives')[1]
+    count = 0
+    for row in table.splitlines():
+        if not re.match(r'^\| \d+°', row):
+            continue
+        degrees, label, _, east, west = [value.strip(' *°') for value in row.split('|')[1:-1]]
+        j = (origin + count) % 12
+        assert (int(degrees), int(label), int(east), int(west)) == (
+            count*30, LAST[j], LAST[(j+8) % 12], LAST[(j-8) % 12])
+        count += 1
+    assert count == 12
+    print('Twelve equator rows checked.')
+
+
 def dates():
     notices, marks = ledger()
     graph = {k: set() for k in notices}
@@ -74,7 +91,7 @@ def pdf_cells(pdf_path):
         for (r, c), word in {
                 (3, 1): 'Horn', (3, 2): 'Frankfurt 60313', (3, 5): 'Ι',
                 (6, 1): 'dividend', (7, 1): 'Alberich', (7, 2): 'Frankfurt (ECB)',
-                (7, 3): 'Chemnitz', (9, 1): '107:29', (12, 7): '5/1/98'}.items():
+                (7, 3): 'Chemnitz', (8, 2): '5/1/03', (9, 1): '107:29', (12, 7): '5/1/98'}.items():
             box = pymupdf.Rect(X[c-1], Y[r-1], X[c], Y[r])
             words = ' '.join(book[0].get_text(clip=box).split())
             assert word in words
@@ -141,6 +158,7 @@ if __name__ == '__main__':
     arg.add_argument('--svg', type=Path)
     opts = arg.parse_args()
     start = check()
+    compare_table(start)
     dates()
     if opts.pdf:
         pdf_cells(opts.pdf)

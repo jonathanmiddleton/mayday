@@ -14,6 +14,42 @@
 
 This is a reading of the **order of labels**. The actual hotel is in Germany. Its terrestrial longitude does not enter. The 30° per interval is a convention on the twelve columns. It does not apply to the spacing of the *parallels*. [Juls's February 2006 observations](http://www.maydaymystery.org/mayday/texts/delivery062503.html) and the [clean diagram](http://www.maydaymystery.org/mayday/offsite/delivery062503/files/11sphere.jpg) help keep the two apart. The [red enclosure](http://www.maydaymystery.org/mayday/offsite/delivery062503/page2.jpg) also shows arrows turning the **whole** figure clockwise on the page. If 29 is a pole of that motion it is a poor starting point for the present calculation.
 
+## A check using words instead of primes
+
+Cover the globe and read only the [bottom right of the large scan](http://www.maydaymystery.org/mayday/offsite/03-may1big.jpg). Treat a circled number as the start of a passage and the next circle as its end. The second of the [three early hints](https://web.archive.org/web/20000622162734id_/http://azstarnet.com:80/~bhance/mayday/texts/99-may1.html) assigns the angle to the second level. There are only **two** instances of the word *level* in the whole 2003 notice.
+
+* **29** opens with an *adequate* supply, gives the date **5/1/02**, then ends with the precise expression **Second Level**. The circled 30 immediately follows.
+* **32** opens with the Berlin address, gives a significance **level** of 0.05 and ends with the question in Greek. Its very last word is **ἱκανός**. One ordinary meaning is [*adequate*](https://biblehub.com/greek/2425.htm). Both the 1977 and 1995 New American Standard Bible use that very word at the end of [2 Corinthians 2:16](https://biblehub.com/2_corinthians/2-16.htm). Other translations use *sufficient* or *qualified*.
+
+So the angle takes the **one** second level to the **only other** level. I noticed this while trying the other angles, after identifying the hotel. There is no independent prediction here. The second resemblance depends on translation, but **29 itself sends us to the older translation**.
+
+Go to [66.1](http://www.maydaymystery.org/mayday/offsite/02-may1.jpg), May 1, 2002. The heading links zeros to **prime numbers**. The odd expression with an unrendered omega below the globe on the left is the one printed by **29** on the *first* circuit in 2003. [Bob, June 26, 2002](http://www.maydaymystery.org/mayday/texts/02-may1.html) and [Juls, May 2, 2003](http://www.maydaymystery.org/mayday/texts/03-may1.html) found the [same abstract](https://arxiv.org/abs/physics/0101104v2). Now look at the bottom right of [the larger 2002 scan](http://www.maydaymystery.org/mayday/offsite/02-may1-stupid-huge.jpg). The last words before the prayer are **the same question** as at 32, in Latin. [Ashton in 2001](http://www.maydaymystery.org/mayday/texts/01-may1.html) had sourced the Latin. [Juls in 2003](http://www.maydaymystery.org/mayday/texts/02-may1.html) caught the extra A in *IDONEAUS*, also there on [64.2](http://www.maydaymystery.org/mayday/offsite/01-may1n2.jpg). See [the earlier findings on the Greek](../prior/by-notice/069.md#q-greek-parallel) and [the question in 2009 and 2022](aroma.md).
+
+There are limits. **62** also sends the Order back to 5/1/02. The question is a recurring close. I would give more weight to the agreement on **29** in two different circuits, one giving the earlier formula and one its date, than to finding the familiar closing words twice.
+
+### All twelve alternatives
+
+The columns to the right show what happens if the number in **that row** is taken as zero instead. All content descriptions concern the equator text only.
+
+| East from 29 | Label | What follows it up to the next marker | +240° | −240° |
+|---:|---:|---|---:|---:|
+| 0° | **29** | Supply, 2002, second level | **32** | 36 |
+| 30° | 30 | Persisting symptoms | 26 | 35 |
+| 60° | 31 | Schrödinger’s recommendation | 27 | 34 |
+| 90° | 37 | *Terminus a quo* | 28 | 33 |
+| 120° | **36** | A chemical process | 29 | 32 |
+| 150° | 35 | Dallas section | 30 | 26 |
+| 180° | 34 | Original sin and a limit of fourteen hours | 31 | 27 |
+| 210° | 33 | De Moivre and the Choir, regression | 37 | 28 |
+| 240° | **32** | Berlin street and postal code, significance level, Greek question | 36 | 29 |
+| 270° | 26 | Brass and the fish order | 35 | 30 |
+| 300° | 27 | Kitchener | 34 | 31 |
+| 330° | 28 | Epworth | 33 | 37 |
+
+**37** is a particularly fair rival. [Hallybods’s question and the Latin dictionary check](../prior/by-notice/069.md#q-starting) give the *point of departure* there. Go forward eight steps and indeed get a place, Epworth. [Juls in May 2003](http://www.maydaymystery.org/mayday/texts/03-may1.html) supplied quite different senses of that name. The beginning of the printed equator, 26, takes us to Dallas. So getting **a place** is easy. Getting a street and postal code, for the hotel required by the original clue, is more demanding. **36** has an important role on a different circuit, but the [three map points alone](../chapters/spheres.md#can-36-identify-a-building) do not fix a single Berlin building.
+
+The **numbering itself** is already on [Sayles’s figure 644, p. 335](https://archive.org/download/magicsquarescube0000wsan/page/335.jpg). See [the comparison of the two globes and the June 2003 disc](../chapters/spheres.md). What the ad maker could place freely was the text between the circled numbers.
+
 ## What was already public
 
 The comparisons here depend on several readers. In particular, **both the direction and the possibility of the Hotel California as an answer were on the site before the 2003 drawing**.
@@ -40,11 +76,13 @@ There is a trap here. The San Francisco address is [Tadich Grill](https://tadich
 
 In [the 380 distinct links](references.tsv) exactly one notice cites **both** [56.1](http://www.maydaymystery.org/mayday/offsite/99-may1.gif) and [69.1](http://www.maydaymystery.org/mayday/offsite/03-may1.jpg) by date. In [71.1](http://www.maydaymystery.org/mayday/offsite/04-may1.jpg), row seven below the heading, those two dates are together in **Β₂**, Owsley’s square. The words specify **Frankfurt (ECB)**, a carrier signal and level two for 1999. The neighboring squares offer checks.
 
+* The **carrier** is specific. [Jade-e](http://www.maydaymystery.org/mayday/texts/99-may1.html) identified **channel 12**. The [1999 Coast Guard table 26.03(f)](https://www.govinfo.gov/content/pkg/CFR-1999-title33-vol1/pdf/CFR-1999-title33-vol1.pdf#page=115) has all three facts together, Mount Tamalpais, 156.600 MHz and channel 12. A dozen equally spaced positions would fit that number. It is also the ordinary offshore traffic service for the very waters in question. This observation needs no special use of a radio.
 * **Α₂** is Alberich, on signals at right angles. In 2003, precisely at **29** in the first circuit is **Alberich**, working on symmetry. Precisely at **5** on the same line is the Hotel. Owsley and Alberich were to work together as early as [16.1](http://www.maydaymystery.org/mayday/offsite/88-jan20.gif).
 * The [ECB’s own May 2003 bulletin, PDF page 3](https://www.ecb.europa.eu/pub/pdf/mobu/mb200305en.pdf#page=3), gives its address in Frankfurt as **Kaiserstrasse 29**. [Piggott, p. 184](https://raw.githubusercontent.com/nimaid/maydaymystery/c3b28ee69ce4575a4922606503e9d2e2b649f94f/misc/exdat_notes.pdf#page=184), identified the bank. There is a reason to try a street number. Four rows directly above Β₂, **⑤** gives another Frankfurt address, Börsenplatz 7–11, 60313. [Beacon](http://www.maydaymystery.org/mayday/texts/04-may1.html) recognized the exchange and the [1998 circular](https://www.eurex.com/resource/blob/257004/637e036fadcbd8805aa051e3505281a5/data/cf0101998e.pdf.pdf#page=1) confirms that address. The two institutions are distinct.
+* The **other** two references to May 2003 on the [2004 sheet](http://www.maydaymystery.org/mayday/texts/04_may1.pdf) are worth keeping. A transition probability is drawn immediately below Α₂ and Β₂. The circled 8 one column farther right mentions a syndrome. [Will, May 25, and Hazard J Simpson, June 13](http://www.maydaymystery.org/mayday/texts/04-may1.html), identified Fermi’s golden rule and discussed the syndrome. A transition rate and a significance level have different meanings. The subjects discussed on the equator range from side effects to statistics, so I would count neither as a precise match.
 * Immediately left of ⑤ is **Ν**, at the extreme **left** of the grid. It puts Horn with the Breitenfeld Battle Bond. His place was the [Swedish left](https://www.tabedizioni.it/web/content/228004#page=11), already answered by the historical extract Hance posted. Look up and down that same column. **Μ** supplies a dividend, **Ο** the anniversary of the Confession. **Ξ**, the intervening letter, is on the other side of the map and interrupts the sentence. I would keep the position of Horn as a check of much lower weight.
 * **Γ₂**, immediately right of Β₂, is the square singled out twice over by name and position on [125.6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) in 2025. The [two other names and their positions](triangle.md) also fit the older page. This does not prove that a 2025 reader is meant to work one square to the left.
 
-**I would keep 240 → 32 ahead of the Frankfurt conjecture.** No one in these notices says to look up the bank’s street number. A bank publishes plenty of other data. Β₂ names the central bank and 1999 supplies a literal radio frequency. Neither term is explained fully by this route. But the eastward convention, the marked prime meridian, the angular question and the two hotels are all checkable without making that extra assumption.
+**I would keep 240 → 32 ahead of the Frankfurt conjecture.** No one in these notices says to look up the bank’s street number. A bank publishes plenty of other data. Β₂ names the central bank and 1999 supplies a literal radio frequency. Either can be read without this route. But the eastward convention, the marked prime meridian, the angular question and the two hotels are all checkable without making that extra assumption.
 
-Run `python3 -B comparative/longitude.py`. [The script](longitude.py) checks all 60 intervening labels against their antipodes, the five sums, the two circled meridian circuits and the equatorial order. It gives all twelve starting points and both directions, and counts the joint dates. Use `--svg chart.svg` to regenerate [the chart](longitude.svg). With PyMuPDF, `--pdf path/to/04_may1.pdf` checks the named cells against [the original 2004 newspaper page](http://www.maydaymystery.org/mayday/texts/04_may1.pdf). The reading of the dates in Ι needs the image because the PDF font mapping is defective.
+Run `python3 -B comparative/longitude.py`. [The script](longitude.py) checks all 60 intervening labels against their antipodes, the five sums, the two circled meridian circuits and the equatorial order. It gives all twelve starting points and both directions, checks the table against the turns and counts the joint dates. Use `--svg chart.svg` to regenerate [the chart](longitude.svg). With PyMuPDF, `--pdf path/to/04_may1.pdf` checks the named cells against [the original 2004 newspaper page](http://www.maydaymystery.org/mayday/texts/04_may1.pdf). The reading of the dates in Ι needs the image because the PDF font mapping is defective.
