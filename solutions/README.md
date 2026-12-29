@@ -1,19 +1,19 @@
 # Individual solutions
 
-293 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+296 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 127 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
-| Correction | 34 | An apparent solution has a specific error. The check explains what changes. |
+| Extension | 129 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Correction | 35 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 82 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -75,6 +75,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 1990-05-01 | [Is box 5000 a temple plan?](1990/1990-05-01-drum.md) | Refuted | Correction |
 | 1990-05-01 | [What angle is doubled in box 2500?](1990/1990-05-01-optics.md) | Verified | Prior answer |
 | 1990-05-01 | [Which of the four items numbered 3 does the left edge cite?](1990/1990-05-01-photographs.md) | Verified | Extension |
+| 1990-05-01 | [What is the little formula in box 120?](1990/1990-05-01-progressions.md) | Verified | Correction |
 | 1990-05-01 | [What do the eight large numbers around the dial measure?](1990/1990-05-01-slide.md) | Verified | Extension |
 
 ## 1991
@@ -363,6 +364,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2009-04-23 | [Which two models does the voice of Anne Bradstreet accept together?](2009/2009-04-23-two-orders.md) | Verified | Extension |
 | 2009-06-25 | [Which game is on the newspaper clipping?](2009/2009-06-25-game.md) | Verified | No earlier match found |
 | 2009-06-25 | [Which edition carried the Japanese clipping?](2009/2009-06-25-paper.md) | Partial | Correction |
 
@@ -435,6 +437,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2021-05-01 | [Why is the Greek on sheet one repeated in Latin below the horn?](2021/2021-05-01-twin.md) | Verified | Extension |
 | 2021-06-25 | [Does the same document explain who the invisible company could be?](2021/2021-06-25-company.md) | Interpretation | No earlier match found |
 | 2021-06-25 | [What would implementing chapter XVII, sections 8 and 9 entail?](2021/2021-06-25-magistrate.md) | Verified | Extension |
+
+## 2022
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 2022-07-04 | [Whose account of the communion of saints opens the report to Sally?](2022/2022-07-04-shockley.md) | Verified | Extension |
 
 ## 2023
 
