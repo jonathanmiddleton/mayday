@@ -66,6 +66,8 @@ The [prior work register](../prior/) credits **4,266 answers to individual quest
 * [The question about a virtual meeting](room.md)
 * [The horse that finally ran](horse.md) connects a warning to Hance with one sentence in Hebrews.
 * [The wrong number in a reply about mistakes](mistake.md)
+* [Bobby's answer and the 114 coins](receipt.md) compares a reader’s calculation with a later delivery and the date of the request for a receipt.
+* [Why 1995?](balances.md) checks Hance’s suggestion against later notices.
 * [What the Grand Design asks us to do](directive.md)
 * [Instructions for a real meeting](meeting.md)
 * [How a reader's website got into the puzzle](margins.md)

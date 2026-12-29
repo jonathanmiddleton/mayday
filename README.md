@@ -32,6 +32,8 @@ One result shows that the exchange went both ways. Open [Hance’s index in Apri
 
 This is why we keep solving individual puzzles. Each can test a claim about how the series works. In September [a correspondent asked another reader to compare the dates on the margins](chapters/dialogue.md). That reader, Carlos, translated the questions from Spanish and sent them back to Hance.
 
+[A reply in coins](chapters/receipt.md) may have taken another reader’s arithmetic seriously. Hance reported receiving **114 dollars** wrapped in an ad about signing for a coin. His next correspondent asked for a public acknowledgment. The date of that request matches a number the reader had calculated eight months earlier.
+
 ## What remains open
 
 * **Recruitment.** [Readers met](chapters/meeting.md) and worked together. In [a 2003 interview](http://www.maydaymystery.org/mayday/offsite/article05142003/005.jpg), Robert Hungerford, the lawyer who placed the ads, said they attracted new members. We have yet to verify a reader’s admission to the organization described in the story. The [guest lists](comparative/guest-list.md) even include invitations meant as traps.

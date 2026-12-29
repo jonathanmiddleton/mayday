@@ -1,19 +1,19 @@
 # Individual solutions
 
-313 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+320 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 50 | A public contributor already gave this answer. This file checks it. |
-| Extension | 143 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 148 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 37 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 83 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 85 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
-[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+[1981](#1981) · [1983](#1983) · [1986](#1986) · [1987](#1987) · [1988](#1988) · [1989](#1989) · [1990](#1990) · [1991](#1991) · [1992](#1992) · [1993](#1993) · [1994](#1994) · [1995](#1995) · [1996](#1996) · [1997](#1997) · [1998](#1998) · [1999](#1999) · [2000](#2000) · [2001](#2001) · [2002](#2002) · [2003](#2003) · [2004](#2004) · [2005](#2005) · [2006](#2006) · [2008](#2008) · [2009](#2009) · [2010](#2010) · [2011](#2011) · [2012](#2012) · [2013](#2013) · [2015](#2015) · [2016](#2016) · [2017](#2017) · [2018](#2018) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
 
 ## 1981
 
@@ -137,6 +137,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 1994-05-01 | [When was the Sunday May Day of 1994 advertised?](1994/1994-05-01-april-date.md) | Partial | Extension |
+
+## 1995
+
+| Source date | Question | Result | Earlier work |
+| --- | --- | --- | --- |
+| 1995-05-01 | [Where does 114 fall in the 1995 prime table?](1995/1995-05-01-winthrop.md) | Verified | Extension |
 
 ## 1996
 
@@ -306,7 +312,12 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
+| 2002-04-30 | [What came a couple of weeks after the April 30 message?](2002/2002-04-30-fortnight.md) | Verified | Extension |
 | 2002-05-01 | [On which side of Front Street does the route end?](2002/2002-05-01-california-turn.md) | Verified | Correction |
+| 2002-05-14 | [Why nineteen coins of one design and ninety-five of another?](2002/2002-05-14-coins.md) | Conditional | Extension |
+| 2002-05-14 | [Why Hebrew in a bank bag?](2002/2002-05-14-receipt.md) | Verified | Extension |
+| 2002-05-18 | [How many days separate Bobby’s arithmetic and the request for a receipt?](2002/2002-05-18-clink.md) | Verified | Extension |
+| 2002-05-18 | [Does the writing on the red card give the archive number of the next message?](2002/2002-05-18-filename.md) | Verified | No earlier match found |
 | 2002-10-03 | [Which photograph returned beside a hidden door in October 2002?](2002/2002-10-03-allen-keys.md) | Verified | Correction |
 | 2002-11-25 | [Is January 1998 a secure date for the first letter to Repubgirl?](2002/2002-11-25-first-letter.md) | Conditional | Correction |
 | 2002-12-04 | [Which later notice actually gives the verse about failing to understand the loaves?](2002/2002-12-04-gennesaret.md) | Verified | Extension |
@@ -352,6 +363,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2005-02-28 | [Can the first two events on this path trade places in time?](2005/2005-02-28-worldline.md) | Verified | Extension |
 | 2005-03-01 | [Where did the stamp from the December wheel go next?](2005/2005-03-01-constellation.md) | Verified | Extension |
 | 2005-04-29 | [What is the terrifying sight in the opening Greek?](2005/2005-04-29-moses.md) | Verified | Prior answer |
+| 2005-04-29 | [Which notice returns to both dates associated with the bank bag?](2005/2005-04-29-receiver.md) | Verified | No earlier match found |
 | 2005-09-06 | [Was the Augustine panel pasted into the picture?](2005/2005-09-06-contractor.md) | Partial | Prior answer |
 | 2005-09-06 | [Why do the date and the German on the gold sheet fit together?](2005/2005-09-06-departure.md) | Verified | Prior answer |
 

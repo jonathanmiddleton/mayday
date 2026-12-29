@@ -12,8 +12,19 @@ captures = [
  ('20010719164104','texts/99-dec1.html',[b'Carlos',b'University of Bern, Switzerland',b'A wink is as good as a nod']),
  ('20010728000358','texts/feb1torepub.html',[]),
  ('20020726100336','texts/88-jan20.html',[b'jessica',b'radio frequencies',b'equal temperament']),
+ ('20010718103410','texts/95-may1.html',[b'12/1/00',b'email=mogul',b'607 is the 111th prime',b'111  112  113  114']),
+ ('20020414124136','recent.html',[b'03.25.02',b'freaks135.html']),
+ ('20020831021740','offsite/letter060400/page2.jpg',[]),
+ ('20011221114446','texts/01-may1.html',[b'<b>Bobby</b>: 09.20.01',b'Regarding the number 114',b'Sum of the divisors is 240',b'harmonic mean is 19/5']),
+ ('20020602050557','recent.html',[b'05.18.02',b'freaks137.html',b'05.14.02',b'delivery051402.html',b'04.30.02',b'freaks136.html']),
+ ('20020628233722','texts/delivery051402.html',[b'05.14.02',b'04.28.02',b'Mayday 2001',b'00-sept20.html',b'19 regular',b'95 Sacajewea',b'$114',b'1995',b'Kabbala']),
+ ('20020706103038','texts/freaks136.html',[]),
+ ('20020706103653','texts/freaks137.html',[]),
+ ('20020709062201','offsite/cashbag051402/paperscrap.jpg',[]),
+ ('20020709060131','offsite/cashbag051402/liberty.jpg',[]),
+ ('20020828070626','offsite/cashbag051402/savajewea.jpg',[]),
  ('20020424071305','texts/01-may1.html',[b'Bobby',b'09.20.01',b'Regarding the number 114',b'1/f noise']),
- ('20010628102925','recent.html',[b'5/22/01',b'texts/freaks125.html',b'texts/freaks124.html']),
+ ('20010628102925','recent.html',[b'5/22/01',b'texts/freaks125.html',b'texts/freaks124.html',b'6/4/00',b'texts/letter060400.html',b'texts/friend1.html']),
  ('20010709192752','texts/01-apr4.html',[b'heather',b'melts at 114',b'246.293']),
  ('20010718103827','texts/93-may1.html',[b'Jessica',b'meet virtually',b'Foucault',b'dave',b'Virtual Time and the Global States',b'corrected version']),
  ('20020510182753','texts/freaks124.html',[]),
@@ -51,6 +62,8 @@ def run():
             loc=path/(t+'_'+k.split('/')[-1])
             port='' if k in ('texts/87-april8.html','offsite/delivery04232004/thing2.jpg','offsite/delivery04232004/page.jpg') else ':80'
             url=f'https://web.archive.org/web/{t}id_/http://www.maydaymystery.org{port}/mayday/{k}'
+            if k.startswith('offsite/cashbag051402/') or t=='20020831021740':
+                url=url.replace('www.maydaymystery.org','maydaymystery.org')
             if t=='20000307125811':
                 url=f'https://web.archive.org/web/{t}id_/http://azstarnet.com:80/~bhance/mayday/{k}'
             if not loc.exists():
