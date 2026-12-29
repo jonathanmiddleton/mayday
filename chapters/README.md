@@ -50,7 +50,7 @@ The writer’s [hint about Jacob's ladder](ladder.md) and a reader's answer abou
 | [How much can you learn from a fragment?](postmark.md) | A chart gives January 30, 2004. To the Chicago postmark there are 77 days. Count the postage. |
 | [What time does the December 2004 wheel show?](wheel.md) | One whole hour in two centuries fits all ten bodies. The house divisions also suggest a city. |
 | [What survives the destruction of a square?](winter.md) | Earlier readers found the full square. Seven interior clues of a later notice let us recover the whole thing independently. |
-| [Why four names with five numbers?](graph.md) | Trace ten vertices and ask how many colors are needed for the lines. |
+| [Why four names with five numbers?](graph.md) | Trace ten vertices, then [switch the colors](joins.md) to recover the next sheet. |
 | [Why would the same museum number change?](assay.md) | Two archived captures on the same day put a bound on the change. |
 
 ## What earlier readers found
@@ -148,6 +148,8 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [What the four levels do](levels.md)
 * [The past can be drawn twice](order.md)
 * [Why four names go with five numbers](graph.md)
+* [Why there are two 5s](joins.md) · [Try both paths](../explore/joins.html)
+* [When must the fifth line be green?](fifth.md)
 * [The date under the Summer Tour](cycle.md) uses two scraps of the 1994 page and a missing digit in 1999.
 * [The step through the Slough of Despond](steps.md) compares two directions for the same map with Bunyan’s marginal notes.
 * [The only way to color the three inside dots](riddle.md)

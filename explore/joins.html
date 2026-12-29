@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The two fives · Mayday, June 2025</title>
+<style>
+:root{color-scheme:light;--ink:#172b36;--faint:#53616a;--fine:#d1d5cf;--sea:#185962;--paper:#fdfaf3;--red:#b63424;--blue:#1558a5}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f1e9;color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;padding:32px clamp(14px,3.1vw,44px);margin:auto}
+header{border-top:3px solid var(--ink);padding-top:14px;margin-bottom:24px}
+.slug,aside h2,.title{font-size:.78rem;font-weight:760;letter-spacing:.115em;text-transform:uppercase;color:var(--sea);margin:0}
+.slug{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px}
+h1{font:normal clamp(2.1rem,5.1vw,4.35rem)/1.1 Georgia,serif;letter-spacing:-.034em;margin:18px 0 10px}
+p{margin:0 0 12px}
+.lead{font-size:1.08rem;max-width:83ch;margin:0}
+a{color:var(--sea);text-underline-offset:3px}
+button,select{font:inherit;font-weight:550;border:1px solid #aab6b2;background:#fff;color:var(--ink);cursor:pointer;border-radius:5px;padding:.5em .86em;min-height:42px}
+button:not(:disabled):hover,select:hover{border-color:var(--sea);background:#e0edeb}
+button[aria-pressed=true],button[aria-pressed=true]:hover{background:var(--sea);border-color:var(--sea);color:white}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #bd6c09;outline-offset:3px}
+button[disabled]{opacity:.5;cursor:default}
+.presentation{display:grid;grid-template-columns:minmax(0,1fr) 322px;gap:24px;align-items:start}
+.art{background:var(--paper);border:1px solid var(--fine);padding:14px 16px;border-radius:9px;margin:0}
+.artnav,.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.artnav{justify-content:space-between;font-size:.85rem;border-bottom:1px solid var(--fine);padding-bottom:10px}
+.artnav button{min-height:34px;padding:.36em .65em}
+svg{display:block;width:100%;height:auto}
+.diamond{max-width:min(545px,100%);margin:auto}
+#diagram{padding:8px 0}
+#diagram .key,#diagram .edge{transition:opacity .16s ease}
+#diagram.mute .edge,#diagram.mute .key{opacity:.14}
+#diagram.mute .active{opacity:1}
+[hidden]{display:none!important}
+.keyline{color:var(--faint);font-size:.88rem}
+figcaption{border-top:1px solid var(--fine);padding-top:12px}
+.palette{display:flex;gap:9px 20px;flex-wrap:wrap;margin:0 0 8px;font:550 .89rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.palette span{display:inline-flex;gap:6px;align-items:center}
+.swatch{font:700 .79rem/1 system-ui,sans-serif;background:var(--ink);color:white;border-radius:50%;text-align:center;display:inline-grid;place-items:center;width:22px;height:22px}
+aside h2{margin:2px 0 8px}
+aside p{font-size:.95rem}
+table{border-collapse:collapse;width:100%;font-size:.91rem;margin:8px 0 18px}
+th,td{vertical-align:middle;text-align:left;padding:8px 6px;line-height:1.35;border-bottom:1px solid var(--fine)}
+thead th{color:var(--faint);font-weight:500}
+td:last-child{font-weight:650}
+td:nth-child(2){font-variant-numeric:tabular-nums}
+.inks{background:#fffdf8;box-shadow:inset 3px 0 0 #a2621f}
+.inks th{padding-left:10px}
+.actions{display:grid;gap:8px;margin:0 0 12px}
+.actions button{text-align:left;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.actions button span{font-size:.8rem;font-weight:500}
+#reset{background:none;font-size:.9rem;color:var(--sea);min-height:34px;padding:0 .2em 0 0;border:none;text-decoration:underline;text-underline-offset:3px}
+#status{min-height:4.8em;margin:6px 0 0;font-size:.93rem}
+.browser{margin:24px 0 0;padding:20px 0;border-top:1px solid #bbc2ba;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px 22px}
+.browser label,.browser .title{display:block;margin:0 0 7px}
+#subset{max-width:100%;width:100%}
+output{min-width:71px;text-align:center;font-variant-numeric:tabular-nums}
+#prev,#next{padding:.44em .77em}
+#fact{font-size:.97rem;margin:0;padding-top:20px}
+details{border-top:1px solid var(--fine);padding:14px 0}
+summary{cursor:pointer;font-weight:650;color:var(--sea)}
+details p{max-width:87ch;margin:13px 0 0}
+small{font-size:.86rem;color:var(--faint)}
+#edgemap{max-width:590px}
+#edgemap td,#edgemap th{padding:4px}
+@media(max-width:950px){.presentation{grid-template-columns:minmax(0,1fr) 285px;gap:16px}.browser{grid-template-columns:auto 1fr}#fact{grid-column:1/-1;padding:0}.art{padding:12px}}
+@media(max-width:780px){main{padding-top:16px}header{margin-bottom:16px}.presentation{grid-template-columns:minmax(0,1fr)}aside{display:grid;grid-template-columns:1fr 1fr;gap:15px}.art{padding:10px}.browser{margin-top:8px}.artnav{font-size:.81rem}.palette{gap:5px 14px}.actions{gap:6px}.actions button{font-size:.94rem;padding:.5em .64em}.slug{font-size:.69rem}}
+@media(max-width:560px){aside,.browser{display:block}aside{display:flex;flex-direction:column-reverse;gap:0}#status{min-height:0;margin-bottom:14px}.actions{grid-template-columns:1fr 1fr;margin-bottom:4px}.actions button{flex-direction:column;align-items:start;gap:0}#fact,.browser .title{margin-top:14px}.artnav .title{font-size:.67rem}.artnav button{font-size:.83rem}.palette{font-size:.81rem;gap:7px 11px}.swatch{width:18px;height:18px;font-size:.71rem}.lead{font-size:.96rem}.keyline{font-size:.82rem}}
+@media(max-width:390px){.artnav .title{display:none}.artnav{justify-content:center}.art{padding:8px}.actions button{padding:.44em}.browser{font-size:.93rem}header .slug{letter-spacing:.07em}.palette{gap:5px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="slug"><span>The Mayday Mystery</span><span>June 2025 &nbsp; / &nbsp; sheets 6 to 9</span></div>
+<h1>Why are there two 5s?</h1>
+<p class="lead">The legend gives four names. Try putting each name’s ink on the line joining its two numbers. The unlabelled 5s can then carry the color changes we see on other pages.</p>
+</header>
+<noscript>This comparison needs JavaScript. The first coloring is shown below.</noscript>
+<section class="presentation" aria-label="Follow the inks">
+<figure class="art">
+<div class="artnav">
+<span class="title">Same 15 lines</span>
+<div class="row" role="group" aria-label="Arrangement">
+<button type="button" id="flat" aria-pressed="true">Two paths</button>
+<button type="button" id="diamond" aria-pressed="false">Page layout</button>
+<button type="button" id="letters" aria-pressed="true" aria-label="Show letters on edges">Letters</button>
+</div>
+</div>
+<div id="diagram">
+<div id="lines"><svg xmlns="http://www.w3.org/2000/svg" width="1040" height="558" viewBox="0 0 1040 558" role="img" aria-labelledby="tracks-title tracks-desc">
+<title id="tracks-title">The two fives in the June 2025 notice</title>
+<desc id="tracks-desc">From left to right the upper path links Luther and Cromwell through blue 5. The lower links Calvin and Gustavus through red 5. At each point, all three edges have different colors.</desc>
+<rect width="1040" height="558" fill="#fdfaf3"/>
+<g class="edge" data-edge="10"><title>R1 to R3, green</title>
+<path d="M 70 154 Q 285 279 740 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 70 154 Q 285 279 740 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="13"><title>R2 to R4, green</title>
+<path d="M 300 404 Q 515 279 970 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 300 404 Q 515 279 970 154" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="5"><title>B1 to B2, green</title>
+<path d="M 300 154 L 70 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 300 154 L 70 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="7"><title>B3 to B4, green</title>
+<path d="M 970 404 L 740 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 970 404 L 740 154" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="4"><title>B5 to R5, green</title>
+<path d="M 520 154 L 520 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 520 154 L 520 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="6"><title>B2 to B3, black</title>
+<path d="M 70 404 Q 520 608 970 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 70 404 Q 520 608 970 404" fill="none" stroke="#1e2024" stroke-width="6"/></g>
+<g class="edge" data-edge="14"><title>R4 to R1, black</title>
+<path d="M 970 154 Q 520 -50 70 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 970 154 Q 520 -50 70 154" fill="none" stroke="#1e2024" stroke-width="6"/></g>
+<g class="edge" data-edge="0"><title>B1 to R1, red</title>
+<path d="M 300 154 L 70 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 300 154 L 70 154" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="1"><title>B2 to R2, blue</title>
+<path d="M 70 404 L 300 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 70 404 L 300 404" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="2"><title>B3 to R3, red</title>
+<path d="M 970 404 L 740 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 970 404 L 740 404" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="3"><title>B4 to R4, blue</title>
+<path d="M 740 154 L 970 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 154 L 970 154" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="8"><title>B4 to B5, red</title>
+<path d="M 740 154 L 520 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 154 L 520 154" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="9"><title>B5 to B1, blue</title>
+<path d="M 520 154 L 300 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 520 154 L 300 154" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="12"><title>R5 to R2, red</title>
+<path d="M 520 404 L 300 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 520 404 L 300 404" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="11"><title>R3 to R5, blue</title>
+<path d="M 740 404 L 520 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 404 L 520 404" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="key" data-key="0"><circle cx="185" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="185" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="1"><circle cx="185" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="185" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="2"><circle cx="855" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="855" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="3"><circle cx="855" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="855" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="4"><circle cx="520" cy="213" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="520" y="219" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="5"><circle cx="185" cy="279" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="185" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="6"><circle cx="520" cy="506" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="520" y="512" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g class="key" data-key="7"><circle cx="855" cy="279" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="855" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="8"><circle cx="630" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="630" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="9"><circle cx="410" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="410" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="10"><circle cx="568" cy="354" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="568" y="360" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="11"><circle cx="630" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="630" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="12"><circle cx="410" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="410" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="13"><circle cx="375" cy="364" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="375" y="370" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="14"><circle cx="520" cy="52" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="520" y="58" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g><circle cx="70" cy="154" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="70" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R1</text></g>
+<g><circle cx="300" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="300" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B1</text></g>
+<g><circle cx="520" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="520" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B5</text></g>
+<g><circle cx="740" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="740" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B4</text></g>
+<g><circle cx="970" cy="154" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="970" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R4</text></g>
+<g><circle cx="70" cy="404" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="70" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B2</text></g>
+<g><circle cx="300" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="300" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R2</text></g>
+<g><circle cx="520" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="520" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R5</text></g>
+<g><circle cx="740" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="740" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R3</text></g>
+<g><circle cx="970" cy="404" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="970" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B3</text></g>
+<text x="185" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">1  Luther</text>
+<text x="855" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">4  Cromwell</text>
+<text x="185" y="532" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">2  Calvin</text>
+<text x="855" y="532" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">3  Gustavus</text>
+<text x="520" y="108" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1558a5">Via blue 5</text>
+<text x="520" y="466" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#b63424">Via red 5</text>
+</svg></div>
+<div id="page" class="diamond" hidden><svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700" role="img" aria-labelledby="page-title page-desc">
+<title id="page-title">The two fives in the June 2025 notice</title>
+<desc id="page-desc">All fifteen edges with the two central 1s separated.</desc>
+<rect width="700" height="700" fill="#fdfaf3"/>
+<g class="edge" data-edge="10"><title>R1 to R3, green</title>
+<path d="M 253 350 L 662 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 253 350 L 662 350" fill="none" stroke="#08724c" stroke-width="7"/></g>
+<g class="edge" data-edge="13"><title>R2 to R4, green</title>
+<path d="M 194 506 L 38 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 194 506 L 38 350" fill="none" stroke="#08724c" stroke-width="7"/></g>
+<g class="edge" data-edge="5"><title>B1 to B2, green</title>
+<path d="M 350 253 L 350 662" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 253 L 350 662" fill="none" stroke="#08724c" stroke-width="7"/></g>
+<g class="edge" data-edge="7"><title>B3 to B4, green</title>
+<path d="M 506 506 Q 136 564 194 194" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 506 506 Q 136 564 194 194" fill="none" stroke="#08724c" stroke-width="7"/></g>
+<g class="edge" data-edge="4"><title>B5 to R5, green</title>
+<path d="M 350 38 L 506 194" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 38 L 506 194" fill="none" stroke="#08724c" stroke-width="7"/></g>
+<g class="edge" data-edge="6"><title>B2 to B3, black</title>
+<path d="M 350 662 L 506 506" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 662 L 506 506" fill="none" stroke="#1e2024" stroke-width="7"/></g>
+<g class="edge" data-edge="14"><title>R4 to R1, black</title>
+<path d="M 38 350 L 253 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 38 350 L 253 350" fill="none" stroke="#1e2024" stroke-width="7"/></g>
+<g class="edge" data-edge="0"><title>B1 to R1, red</title>
+<path d="M 350 253 L 253 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 253 L 253 350" fill="none" stroke="#b63424" stroke-width="7"/></g>
+<g class="edge" data-edge="1"><title>B2 to R2, blue</title>
+<path d="M 350 662 L 194 506" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 662 L 194 506" fill="none" stroke="#1558a5" stroke-width="7"/></g>
+<g class="edge" data-edge="2"><title>B3 to R3, red</title>
+<path d="M 506 506 L 662 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 506 506 L 662 350" fill="none" stroke="#b63424" stroke-width="7"/></g>
+<g class="edge" data-edge="3"><title>B4 to R4, blue</title>
+<path d="M 194 194 L 38 350" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 194 194 L 38 350" fill="none" stroke="#1558a5" stroke-width="7"/></g>
+<g class="edge" data-edge="8"><title>B4 to B5, red</title>
+<path d="M 194 194 L 350 38" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 194 194 L 350 38" fill="none" stroke="#b63424" stroke-width="7"/></g>
+<g class="edge" data-edge="9"><title>B5 to B1, blue</title>
+<path d="M 350 38 L 350 253" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 350 38 L 350 253" fill="none" stroke="#1558a5" stroke-width="7"/></g>
+<g class="edge" data-edge="12"><title>R5 to R2, red</title>
+<path d="M 506 194 Q 129 121 194 506" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 506 194 Q 129 121 194 506" fill="none" stroke="#b63424" stroke-width="7" stroke-dasharray="10 10"/></g>
+<g class="edge" data-edge="11"><title>R3 to R5, blue</title>
+<path d="M 662 350 L 506 194" fill="none" stroke="#fdfaf3" stroke-width="17"/>
+<path class="stroke" d="M 662 350 L 506 194" fill="none" stroke="#1558a5" stroke-width="7"/></g>
+<g class="key" data-key="0"><circle cx="301.5" cy="301.5" r="13" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="301.5" y="306.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="1"><circle cx="272" cy="584" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="272" y="589" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="2"><circle cx="584" cy="428" r="13" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="584" y="433" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="3"><circle cx="116" cy="272" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="116" y="277" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="4"><circle cx="428" cy="116" r="13" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="428" y="121" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="5"><circle cx="350" cy="588" r="13" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="350" y="593" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="6"><circle cx="428" cy="584" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="428" y="589" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g class="key" data-key="7"><circle cx="411" cy="514" r="13" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="411" y="519" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="8"><circle cx="272" cy="116" r="13" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="272" y="121" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="9"><circle cx="350" cy="145" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="350" y="150" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="10"><circle cx="545" cy="350" r="13" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="545" y="355" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="11"><circle cx="584" cy="272" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="584" y="277" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="12"><circle cx="407" cy="182" r="13" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="407" y="187" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="13"><circle cx="116" cy="428" r="13" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="116" y="433" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="14"><circle cx="126" cy="350" r="13" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="126" y="355" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g><circle cx="253" cy="350" r="23" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="253" y="357" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#b63424">R1</text></g>
+<g><circle cx="350" cy="253" r="23" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="350" y="260" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1558a5">B1</text></g>
+<g><circle cx="194" cy="506" r="23" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="194" y="513" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#b63424">R2</text></g>
+<g><circle cx="350" cy="662" r="23" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="350" y="669" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1558a5">B2</text></g>
+<g><circle cx="662" cy="350" r="23" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="662" y="357" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#b63424">R3</text></g>
+<g><circle cx="506" cy="506" r="23" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="506" y="513" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1558a5">B3</text></g>
+<g><circle cx="38" cy="350" r="23" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="38" y="357" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#b63424">R4</text></g>
+<g><circle cx="194" cy="194" r="23" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="194" y="201" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1558a5">B4</text></g>
+<g><circle cx="506" cy="194" r="23" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="506" y="201" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#b63424">R5</text></g>
+<g><circle cx="350" cy="38" r="23" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="350" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1558a5">B5</text></g>
+</svg></div>
+</div>
+<figcaption>
+<div id="palette" class="palette"></div>
+<div class="keyline">Circles keep the printed labels. <strong>B5</strong> means the blue 5. The smaller letters mark the line colors being tested. A crossing without a circle is never a junction.</div>
+</figcaption>
+</figure>
+<aside>
+<div>
+<h2>Which names moved?</h2>
+<table aria-label="Current colors of the four numbered joins">
+<thead><tr><th scope="col">Name</th><th scope="col">Level on 8</th><th scope="col">Now</th></tr></thead>
+<tbody id="legend"></tbody></table>
+</div>
+<div>
+<h2>Switch one path</h2>
+<p>Each switch interchanges red and blue from end to end. Every junction still has three different colors.</p>
+<div class="actions">
+<button type="button" id="upper" aria-pressed="false"><b>Via blue 5</b><span>1 and 4</span></button>
+<button type="button" id="lower" aria-pressed="false"><b>Via red 5</b><span>2 and 3</span></button>
+</div>
+<button id="reset" type="button">Reset to the example</button>
+<p id="status" aria-live="polite"></p>
+</div>
+</aside>
+</section>
+<section class="browser" aria-label="Check every completion">
+<div>
+<label class="title" for="subset">Test the assumptions</label>
+<select id="subset">
+<option value="all">All 120 with the name colors</option>
+<option value="top">16 allow the sheet 9 switch</option>
+<option value="bottom">16 allow the earlier switch</option>
+<option value="both">8 allow both switches</option>
+<option value="even">6 allow both with balanced inks</option>
+<option value="best">1 uses the least black</option>
+</select>
+</div>
+<div><span class="title">Coloring</span>
+<div class="row">
+<button id="prev" type="button" aria-label="Previous coloring">←</button>
+<output id="position" aria-label="Position within chosen set"></output>
+<button id="next" type="button" aria-label="Next coloring">→</button>
+</div>
+</div>
+<p id="fact"></p>
+</section>
+<details open>
+<summary>What is printed, and what have we supplied?</summary>
+<p><a href="http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG">Sheet 6</a> mentions edge coloring in green, red and blue, following a date in black. The <a href="http://www.maydaymystery.org/mayday/offsite/letter06242025/008.JPG">legend on sheet 8</a> is red, blue, red, blue. The artist left the link between the two 1s invisible. Our page view separates them and restores that link.</p>
+<p>We chose to put four names on joins 1 to 4, then to use as little black as possible. Only one coloring meets both conditions. Without the second rule, 120 work. The two swaps still pick out the same paths in all eight cases where both are possible.</p>
+<p>Compare <a href="http://www.maydaymystery.org/mayday/offsite/letter06252022/001.JPG">June 2022</a> and <a href="http://www.maydaymystery.org/mayday/offsite/mayday2023/003.PNG">May 2023</a> with <a href="http://www.maydaymystery.org/mayday/offsite/letter06242025/009.JPG">sheet 9</a>. The last sheet gives two names. Keeping the other two fixed is an assumption. No fifth person has been identified.</p>
+</details>
+<details><summary>All fifteen lines, before and after</summary>
+<table id="edgemap"><thead><tr><th>Endpoints</th><th>Before</th><th>After</th></tr></thead><tbody></tbody></table>
+</details>
+<small><a href="https://github.com/jonathanmiddleton/mayday/blob/main/chapters/joins.md">Argument and sources</a> &nbsp; · &nbsp; <a href="https://github.com/jonathanmiddleton/mayday/blob/main/evidence/joins.tsv">All 120 readings</a> &nbsp; · &nbsp; <a href="https://blog.plover.com/math/petersen-graph.html">Source of the original illustration</a></small>
+</main>
+<script id="data" type="application/json">{"ink":{"R":"#b63424","B":"#1558a5","G":"#08724c","K":"#1e2024"},"names":{"R":"red","B":"blue","G":"green","K":"black"},"edges":[["B1","R1"],["B2","R2"],["B3","R3"],["B4","R4"],["B5","R5"],["B1","B2"],["B2","B3"],["B3","B4"],["B4","B5"],["B5","B1"],["R1","R3"],["R3","R5"],["R5","R2"],["R2","R4"],["R4","R1"]],"rows":["RBRBGGKGRBGBRGK","RBRBBGKGRKBGKRG","RBRBBGKGRKBGRGK","RBRBBGKGRKBGRKG","RBRBBGKGRKBKGRG","RBRBBKGKRGBGKRG","RBRBBKGKRGBGRGK","RBRBBKGKRGBGRKG","RBRBBKGKRGBKGRG","RBRBGGKGKBGBRGK","RBRBGGKGRBBKRGK","RBRBGGKGRBBKRKG","RBRBGGKGRBGBKGK","RBRBGGKGRBGBKRK","RBRBGGKGRBGKRGK","RBRBGGKGRBKBKRG","RBRBGGKGRBKBRKG","RBRBGGKGRKGBRGK","RBRBGKGKRBGBRGK","RBRBKGKGRBBGRGK","RBRBKGKGRBBGRKG","RBRBKGKGRBGBGRK","RBRBKGKGRBGBRGK","RBRBKGKGRBKBGRG","RBRBRGKGKBBGKRG","RBRBRGKGKBBKGRG","RBRBRGKGKBGBGRK","RBRBRGKGKBKBGRG","RBRBRKGKGBBGKRG","RBRBRKGKGBBKGRG","RBRBRKGKGBGBGRK","RBRBRKGKGBKBGRG","RBRBBGKGRKBGKGK","RBRBBGKGRKBGKRK","RBRBBGKGRKBKGKG","RBRBBGKGRKBKGRK","RBRBBGKGRKBKRGK","RBRBBGKGRKBKRKG","RBRBBGKGRKGKGRK","RBRBBGKGRKGKRGK","RBRBBGKGRKKGKRG","RBRBBGKGRKKGRKG","RBRBBKGKRGBGKGK","RBRBBKGKRGBGKRK","RBRBBKGKRGBKGKG","RBRBBKGKRGBKGRK","RBRBBKGKRGBKRGK","RBRBBKGKRGBKRKG","RBRBBKGKRGGKGRK","RBRBBKGKRGGKRGK","RBRBBKGKRGKGKRG","RBRBBKGKRGKGRKG","RBRBGGKGKBBKRGK","RBRBGGKGKBBKRKG","RBRBGGKGKBGBKGK","RBRBGGKGKBGBKRK","RBRBGGKGKBGKRGK","RBRBGGKGKBKBKRG","RBRBGGKGKBKBRKG","RBRBGGKGRKBKRGK","RBRBGGKGRKBKRKG","RBRBGGKGRKGBKGK","RBRBGGKGRKGBKRK","RBRBGGKGRKGKRGK","RBRBGGKGRKKBKRG","RBRBGGKGRKKBRKG","RBRBGKGKRBBKRGK","RBRBGKGKRBBKRKG","RBRBGKGKRBGBKGK","RBRBGKGKRBGBKRK","RBRBGKGKRBGKRGK","RBRBGKGKRBKBKRG","RBRBGKGKRBKBRKG","RBRBKGKGRBKBGKG","RBRBKGKGRBKBRKG","RBRBKGKGRBKGRKG","RBRBKKGKGBBGRGK","RBRBKKGKGBBGRKG","RBRBKKGKGBGBGRK","RBRBKKGKGBGBRGK","RBRBKKGKGBKBGRG","RBRBKKGKRBBGRGK","RBRBKKGKRBBGRKG","RBRBKKGKRBGBGRK","RBRBKKGKRBGBRGK","RBRBKKGKRBKBGRG","RBRBKKGKRGBGRGK","RBRBKKGKRGBGRKG","RBRBKKGKRGGBGRK","RBRBKKGKRGGBRGK","RBRBKKGKRGKBGRG","RBRBRGKGKBBGKGK","RBRBRGKGKBBGKRK","RBRBRGKGKBBKGKG","RBRBRGKGKBBKGRK","RBRBRGKGKBGBKGK","RBRBRGKGKBGBKRK","RBRBRGKGKBGKGRK","RBRBRGKGKBKBGKG","RBRBRGKGKBKBKRG","RBRBRGKGKBKGKRG","RBRBRKGKGBBGKGK","RBRBRKGKGBBGKRK","RBRBRKGKGBBKGKG","RBRBRKGKGBBKGRK","RBRBRKGKGBGBKGK","RBRBRKGKGBGBKRK","RBRBRKGKGBGKGRK","RBRBRKGKGBKBGKG","RBRBRKGKGBKBKRG","RBRBRKGKGBKGKRG","RBRBKKGKGBKBGKG","RBRBKKGKGBKBRKG","RBRBKKGKGBKGRKG","RBRBKKGKRBKBGKG","RBRBKKGKRBKBRKG","RBRBKKGKRBKGRKG","RBRBKKGKRGKBGKG","RBRBKKGKRGKBRKG","RBRBKKGKRGKGRKG"]}</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const {edges,ink,names,rows}=JSON.parse(el('data').textContent);
+const groups={upper:[0,3,8,9],lower:[1,2,11,12]};
+const labels=['Luther','Calvin','Gustavus','Cromwell','No name'];
+const levels=['IV','II','III','I','—'];
+const flip={R:'B',B:'R'};
+const counts=s=>Object.keys(ink).map(c=>s.split(c).length-1);
+const inset=(a,b)=>edges[a].some(x=>edges[b].includes(x));
+function allows(s,key){
+ const group=groups[key];
+ return group.every(i=>flip[s[i]] && [...s].every((c,j)=>!flip[c]||group.includes(j)||!inset(i,j)));
+}
+const balanced=s=>Math.max(...counts(s))-Math.min(...counts(s))<=1;
+const both=s=>allows(s,'upper')&&allows(s,'lower');
+const tests={
+ all:()=>true,top:s=>allows(s,'upper'),bottom:s=>allows(s,'lower'),
+ both,even:s=>both(s)&&balanced(s),best:s=>counts(s)[3]===2
+};
+let pool=rows, pos=0, on={upper:false,lower:false}, focus='';
+const press=(key,v)=>el(key).setAttribute('aria-pressed',String(v));
+function render(){
+ const s=pool[pos];
+ const changed=i=>Object.keys(groups).some(k=>on[k]&&groups[k].includes(i));
+ const now=[...s].map((c,i)=>changed(i)?flip[c]:c);
+ const sum=counts(now.join(''));
+ const ready=Object.keys(groups).filter(k=>allows(s,k));
+ for(const k of Object.keys(groups)){
+   el(k).disabled=!ready.includes(k);
+   press(k,on[k]);
+ }
+ if(!ready.includes(focus)) focus='';
+ el('diagram').classList.toggle('mute',!!focus);
+ for (const g of document.querySelectorAll('[data-edge]')){
+   const i=Number(g.dataset.edge);
+   g.querySelector('path.stroke').setAttribute('stroke',ink[now[i]]);
+   g.querySelector('title').textContent=edges[i].join(' to ')+', '+names[now[i]];
+   g.classList.toggle('active',!!focus&&groups[focus].includes(i));
+ }
+ for(const mark of document.querySelectorAll('[data-key]')){
+   const i=Number(mark.dataset.key);
+   mark.querySelector('circle').setAttribute('fill',ink[now[i]]);
+   mark.querySelector('text').textContent=now[i];
+   mark.classList.toggle('active',!!focus&&groups[focus].includes(i));
+ }
+ el('palette').innerHTML=Object.keys(ink).map((c,i)=>'<span><b class="swatch" style="background:'+ink[c]+'">'+c+'</b>'+sum[i]+' '+names[c]+'</span>').join('');
+ el('legend').innerHTML=labels.map((name,i)=>'<tr class="'+(changed(i)?'inks':'')+'"><th scope="row">'+(i+1)+' &nbsp;'+name+'</th><td>'+levels[i]+'</td><td style="color:'+ink[now[i]]+'">'+names[now[i]]+'</td></tr>').join('');
+ document.querySelector('#edgemap tbody').innerHTML=edges.map((e,i)=>'<tr class="'+(changed(i)?'inks':'')+'"><th scope="row">'+e.join(' – ')+'</th><td>'+names[s[i]]+'</td><td>'+names[now[i]]+'</td></tr>').join('');
+ el('position').textContent=(pos+1)+' of '+pool.length;
+ el('prev').disabled=el('next').disabled=pool.length===1;
+ let status;
+ if(on.upper&&on.lower)status='All four names have changed ink. This is a prediction. The last sheet shows only two names.';
+ else if(on.upper)status='Sheet 9 has Luther in blue and Cromwell in red. Calvin and Gustavus are absent there.';
+ else if(on.lower)status='These are the four inks on the June 2022 title page and around the stars in May 2023.';
+ else if(!ready.length)status='Neither exchange works here. A swap must follow the alternating colors to the ends of a path.';
+ else if(ready.length===1)status='Only the path via '+(ready[0]==='upper'?'blue':'red')+' 5 has the requested two names on its own.';
+ else status='The names match sheet 8. Try one switch, then turn it off and try the other.';
+ el('status').textContent=status;
+ el('fact').textContent=(sum[3]===2?'The unique reading with just two black lines. ':sum[3]+' black lines. ')+(ready.length===2?'Both exchanges work.':ready.length?'One exchange works.':'Neither exchange works.')+' The fifth join is '+names[now[4]]+'.';
+}
+function goto(i){
+ pos=(i+pool.length)%pool.length;
+ on.upper=on.lower=false;
+ focus='';
+ render();
+}
+for(const k of Object.keys(groups)){
+ el(k).onclick=()=>{on[k]=!on[k];focus='';render()};
+ el(k).addEventListener('pointerenter',ev=>{if(ev.pointerType==='mouse'&&!el(k).disabled){focus=k;render()}});
+ el(k).addEventListener('pointerleave',()=>{if(focus){focus='';render()}});
+}
+el('subset').onchange=()=>{pool=rows.filter(tests[el('subset').value]);goto(0)};
+el('next').onclick=()=>goto(pos+1);
+el('prev').onclick=()=>goto(pos-1);
+el('reset').onclick=()=>{pool=rows;el('subset').value='all';goto(0)};
+function layout(usePage){
+ press('flat',!usePage);press('diamond',usePage);
+ el('lines').hidden=usePage;el('page').hidden=!usePage;
+}
+el('diamond').onclick=()=>layout(true);
+el('flat').onclick=()=>layout(false);
+el('letters').onclick=()=>{
+ const hide=el('letters').getAttribute('aria-pressed')==='true';
+ press('letters',!hide);
+ document.querySelectorAll('.key').forEach(node=>node.style.display=hide?'none':'');
+};
+render();
+</script>
+</body>
+</html>

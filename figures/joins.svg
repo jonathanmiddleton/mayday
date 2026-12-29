@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="558" viewBox="0 0 1040 558" role="img" aria-labelledby="tracks-title tracks-desc">
+<title id="tracks-title">The two fives in the June 2025 notice</title>
+<desc id="tracks-desc">From left to right the upper path links Luther and Cromwell through blue 5. The lower links Calvin and Gustavus through red 5. At each point, all three edges have different colors.</desc>
+<rect width="1040" height="558" fill="#fdfaf3"/>
+<g class="edge" data-edge="10"><title>R1 to R3, green</title>
+<path d="M 70 154 Q 285 279 740 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 70 154 Q 285 279 740 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="13"><title>R2 to R4, green</title>
+<path d="M 300 404 Q 515 279 970 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 300 404 Q 515 279 970 154" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="5"><title>B1 to B2, green</title>
+<path d="M 300 154 L 70 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 300 154 L 70 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="7"><title>B3 to B4, green</title>
+<path d="M 970 404 L 740 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 970 404 L 740 154" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="4"><title>B5 to R5, green</title>
+<path d="M 520 154 L 520 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 520 154 L 520 404" fill="none" stroke="#08724c" stroke-width="6"/></g>
+<g class="edge" data-edge="6"><title>B2 to B3, black</title>
+<path d="M 70 404 Q 520 608 970 404" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 70 404 Q 520 608 970 404" fill="none" stroke="#1e2024" stroke-width="6"/></g>
+<g class="edge" data-edge="14"><title>R4 to R1, black</title>
+<path d="M 970 154 Q 520 -50 70 154" fill="none" stroke="#fdfaf3" stroke-width="16"/>
+<path class="stroke" d="M 970 154 Q 520 -50 70 154" fill="none" stroke="#1e2024" stroke-width="6"/></g>
+<g class="edge" data-edge="0"><title>B1 to R1, red</title>
+<path d="M 300 154 L 70 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 300 154 L 70 154" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="1"><title>B2 to R2, blue</title>
+<path d="M 70 404 L 300 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 70 404 L 300 404" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="2"><title>B3 to R3, red</title>
+<path d="M 970 404 L 740 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 970 404 L 740 404" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="3"><title>B4 to R4, blue</title>
+<path d="M 740 154 L 970 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 154 L 970 154" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="8"><title>B4 to B5, red</title>
+<path d="M 740 154 L 520 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 154 L 520 154" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="9"><title>B5 to B1, blue</title>
+<path d="M 520 154 L 300 154" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 520 154 L 300 154" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="edge" data-edge="12"><title>R5 to R2, red</title>
+<path d="M 520 404 L 300 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 520 404 L 300 404" fill="none" stroke="#b63424" stroke-width="10"/></g>
+<g class="edge" data-edge="11"><title>R3 to R5, blue</title>
+<path d="M 740 404 L 520 404" fill="none" stroke="#fdfaf3" stroke-width="20"/>
+<path class="stroke" d="M 740 404 L 520 404" fill="none" stroke="#1558a5" stroke-width="10"/></g>
+<g class="key" data-key="0"><circle cx="185" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="185" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="1"><circle cx="185" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="185" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="2"><circle cx="855" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="855" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="3"><circle cx="855" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="855" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="4"><circle cx="520" cy="213" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="520" y="219" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="5"><circle cx="185" cy="279" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="185" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="6"><circle cx="520" cy="506" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="520" y="512" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g class="key" data-key="7"><circle cx="855" cy="279" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="855" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="8"><circle cx="630" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="630" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="9"><circle cx="410" cy="154" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="410" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="10"><circle cx="568" cy="354" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="568" y="360" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="11"><circle cx="630" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1558a5"/>
+<text x="630" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text></g>
+<g class="key" data-key="12"><circle cx="410" cy="404" r="15" stroke="#fdfaf3" stroke-width="2" fill="#b63424"/>
+<text x="410" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">R</text></g>
+<g class="key" data-key="13"><circle cx="375" cy="364" r="15" stroke="#fdfaf3" stroke-width="2" fill="#08724c"/>
+<text x="375" y="370" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text></g>
+<g class="key" data-key="14"><circle cx="520" cy="52" r="15" stroke="#fdfaf3" stroke-width="2" fill="#1e2024"/>
+<text x="520" y="58" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">K</text></g>
+<g><circle cx="70" cy="154" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="70" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R1</text></g>
+<g><circle cx="300" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="300" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B1</text></g>
+<g><circle cx="520" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="520" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B5</text></g>
+<g><circle cx="740" cy="154" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="740" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B4</text></g>
+<g><circle cx="970" cy="154" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="970" y="162" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R4</text></g>
+<g><circle cx="70" cy="404" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="70" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B2</text></g>
+<g><circle cx="300" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="300" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R2</text></g>
+<g><circle cx="520" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="520" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R5</text></g>
+<g><circle cx="740" cy="404" r="27" stroke="#b63424" stroke-width="3" fill="#fdfaf3"/>
+<text x="740" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#b63424">R3</text></g>
+<g><circle cx="970" cy="404" r="27" stroke="#1558a5" stroke-width="3" fill="#fdfaf3"/>
+<text x="970" y="412" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1558a5">B3</text></g>
+<text x="185" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">1  Luther</text>
+<text x="855" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">4  Cromwell</text>
+<text x="185" y="532" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">2  Calvin</text>
+<text x="855" y="532" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#172b36">3  Gustavus</text>
+<text x="520" y="108" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1558a5">Via blue 5</text>
+<text x="520" y="466" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#b63424">Via red 5</text>
+</svg>

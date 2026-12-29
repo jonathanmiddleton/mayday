@@ -2,9 +2,11 @@
 
 The [June 2025 packet](http://www.maydaymystery.org/mayday/texts/25-jun24.html) gives us a way to separate a good mathematical identification from a claim about its author’s training. On [page 6](http://www.maydaymystery.org/mayday/offsite/letter06242025/006.JPG) we read *edge coloring, Class 2*. On [page 8](http://www.maydaymystery.org/mayday/offsite/letter06242025/008.JPG) the red and blue numbers each run to five. A key below gives just four names. How many colors would we need for the **lines**?
 
+**A second question.** Can we use the *ink* of the four names to do something on the graph? [Two switches through the 5s](joins.md) reproduce the changes of ink in other notices. The [counts](fifth.md) show exactly which assumptions it takes.
+
 ## The missing line is real
 
-[The May Day Mystery manual, decisions 195–196](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-001.json), had identified the two cycles and the Petersen graph **conditional on a fifth connection**. [Decisions 203, 223, 229 and 231](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-002.json) give the edge-coloring argument, both of the first two counts below and the important limitation that Class 2 cannot distinguish these readings. The entries are dated October 12, 2026. My first pass reproduced the graph and the counts independently. I missed the manual’s decisions until I checked the separate research logs.
+[The May Day Mystery manual, decisions 195–196](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-001.json), had identified the two cycles and the Petersen graph **conditional on a fifth connection**. [Decisions 203, 223, 229 and 231](https://mayday-manual.tfcastro.chatgpt.site/data/mayday-v2/details/decisions/chunk-002.json) give the edge-coloring argument, both of the first two counts below and the important limitation that Class 2 cannot distinguish these readings. The entries are dated October 12, 2026. For the complete graph Alois P. Heinz gave [the count in 2009](https://oeis.org/A159233). My first pass reproduced the graph and the counts independently. I missed the manual’s decisions until I checked the separate research logs.
 
 A reader of this investigation asked whether the technical material might have been copied whole. That turned out to be the right question for deciding between the first two readings.
 

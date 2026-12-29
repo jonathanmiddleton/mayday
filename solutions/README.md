@@ -1,13 +1,13 @@
 # Individual solutions
 
-384 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+387 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. The [external Ridley and Latimer page](../chapters/mandate.md) uses a catalogue date. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 72 | A public contributor already gave this answer. This file checks it. |
-| Extension | 211 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 214 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 38 | An apparent solution has a specific error. The check explains what changes. |
 | No earlier match found | 63 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
@@ -560,7 +560,10 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2025-06-24 | [Does Gödel’s 1931 result refute the law named beside him?](2025/2025-06-24-excluded.md) | Refuted | Prior answer |
 | 2025-06-24 | [What joins the plow to the two headings on sheet 5?](2025/2025-06-24-field.md) | Interpretation | Extension |
 | 2025-06-24 | [Is there a line between the two 1s in the cross?](2025/2025-06-24-fifteenth.md) | Verified | Extension |
+| 2025-06-24 | [What color would join the two 5s?](2025/2025-06-24-fifth.md) | Conditional | Extension |
 | 2025-06-24 | [Who had already used Luther’s horse to explain the work?](2025/2025-06-24-horse.md) | Verified | No earlier match found |
+| 2025-06-24 | [Which pairs trade places between the two globes?](2025/2025-06-24-inks.md) | Conditional | Extension |
+| 2025-06-24 | [Why are there two 5s and only four names?](2025/2025-06-24-joins.md) | Conditional | Extension |
 | 2025-06-24 | [Why pair Chaucer and the blind horse?](2025/2025-06-24-oxen.md) | Interpretation | Extension |
 | 2025-06-24 | [Where do the two English headings appear together?](2025/2025-06-24-past.md) | Verified | No earlier match found |
 | 2025-06-24 | [Why do ten numbered dots go with four names?](2025/2025-06-24-petersen.md) | Verified | Extension |
