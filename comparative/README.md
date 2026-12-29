@@ -47,5 +47,5 @@ These studies draw on correspondence, readers' identifications and the parallel 
 | Who is speaking? | [The historical cast in action](actors.md) · [Masks](masks.md) · [Luther and Hegel](prefaces.md) · [Grendel and his enemy](grendel.md) · [The use of rust](splendor.md) |
 | How does an old text get a new task? | [Sally and two blind men](mercy.md) · [Peter steps out](water.md) · [The leftovers](remains.md) · [The writing beneath Geneva](glory.md) · [The elixir](aroma.md) |
 | What can a picture establish? | [The grid and three names](triangle.md) · [Four maps and a campus](maps.md) · [Seller's tables](seller.md) · [Testing the star sight](ascension.md) · [The 2023 equation and its source](grid.md) |
-| Which day matters? | [A diagram in the mail](enclosures.md) · [Postage](stamps.md) · [Clock and date](time-stamp.md) · [Leona Woods](blue.md) |
+| Which day matters? | [Two twenty-year returns](anniversaries.md) · [A diagram in the mail](enclosures.md) · [Postage](stamps.md) · [Clock and date](time-stamp.md) · [Leona Woods](blue.md) |
 | Who is at the feast? | [The fifth card](cards.md) · [Judith and the queen](judith.md) · [Lowell's fisherman](lowell.md) |
