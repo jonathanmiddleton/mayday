@@ -1,6 +1,6 @@
 # What was already known
 
-**4,266 prior answers** to questions across all 133 indexed publication records, with 485 partial answers, 566 proposals and 553 refuted readings separately recorded. These numbers describe 5,870 question records from 323 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
+**4,266 prior answers** to questions across all 133 indexed publication records, with 485 partial answers, 566 proposals and 553 refuted readings separately recorded. These numbers describe 5,870 question records from 325 public source URLs. One solved item can be as small as identifying a line of verse. A reader who solved that line has made real progress, even if a hundred other questions on the page remain open.
 
 | Publication set | Records | Solved | Partial | Proposed | Refuted |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -54,7 +54,7 @@ The scope is public interpretation of the printed puzzles, including their mathe
 | 43–70, 1993 to 2003 | [Middle register](middle.tsv) | [Middle notes](middle-notes.md) |
 | 71–129 and S1–S4, 2004 to 2026 | [Late register](late.tsv) | [Late notes](late-notes.md) |
 
-The first 42 records have 1,110 solved items, 108 partial answers, 157 proposals and 166 rejected readings. The 151 distinct source URLs often contain comments by many different readers. Counts refer to questions within records, so a repeated clue may count more than once. This includes the disputed 1988 entry and separate discussion of a second copy of a 1990 notice.
+The first 42 records have 1,110 solved items, 108 partial answers, 157 proposals and 166 rejected readings. The 153 distinct source URLs often contain comments by many different readers. Counts refer to questions within records, so a repeated clue may count more than once. This includes the disputed 1988 entry and separate discussion of a second copy of a 1990 notice.
 
 The 28 middle records have 1,407 solved items, 148 partial answers, 180 proposals and 207 rejected readings. The 113 cited URLs include sources shared with the other two periods. Across all three periods, 665 of the solved entries are marked undated. A date on a newly identified match in the accompanying notes does not move a discovery into the earlier register.
 
