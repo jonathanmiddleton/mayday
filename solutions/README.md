@@ -1,15 +1,15 @@
 # Individual solutions
 
-228 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
+234 questions with separate records. The first column is the **source date** used to find the ad or mailing. It can differ from the day a newspaper printed it. See the [calendar](../chapters/calendar.md) for the editions, reprints and uncertain dates. Questions on the same page share its date. Open a question for the answer, evidence, prior credit and limits. The [sortable table](../evidence/solutions.tsv) also includes the answers.
 
 For the **date a reader reported an answer**, see the `when` field in the [prior work register](../prior/). A dated post gives a latest possible date for that discovery. Someone else could have solved it earlier. The dates in this index give no information about when I did the work.
 
 | Credit | Records | Meaning |
 | --- | ---: | --- |
 | Prior answer | 42 | A public contributor already gave this answer. This file checks it. |
-| Extension | 100 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
+| Extension | 104 | Earlier work supplied part of the answer. This file adds a material result or a new proof. |
 | Correction | 27 | An apparent solution has a specific error. The check explains what changes. |
-| No earlier match found | 59 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
+| No earlier match found | 61 | I found no earlier public answer to this particular question in the material examined. Priority remains open. |
 
 **Verified** means a direct check works. **Conditional** depends on a stated assumption, such as the choice of an optimization rule. **Partial** leaves a material part of the answer unsettled. **Interpretation** identifies an argument about significance or intention. **Refuted** identifies an answer that fails a test. These labels apply only to the question at the head of each file.
 
@@ -192,8 +192,13 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2000-01-23 | [What explains the repeated voice according to the writers themselves?](2000/2000-01-23-voices.md) | Verified | Extension |
 | 2000-02-23 | [Where does the arrow below Winthrop point?](2000/2000-02-23-arrow.md) | Verified | No earlier match found |
 | 2000-02-23 | [What let Hance date the undated sword clipping?](2000/2000-02-23-box-pair.md) | Verified | Prior answer |
+| 2000-03-19 | [What distinguishes the four chosen cells?](2000/2000-03-19-balance.md) | Verified | No earlier match found |
+| 2000-03-19 | [Why do all four red triangles give 95 and 110?](2000/2000-03-19-red-triangles.md) | Verified | Extension |
+| 2000-03-19 | [What happens if the marks on the envelopes are read against the enclosure?](2000/2000-03-19-roster.md) | Conditional | Extension |
 | 2000-03-21 | [What changes in the second photograph of the coin?](2000/2000-03-21-cartridges.md) | Verified | Extension |
+| 2000-03-21 | [What was on the back of the sixth envelope?](2000/2000-03-21-missing-mark.md) | Verified | No earlier match found |
 | 2000-03-21 | [Where had Hance just seen de Moivre?](2000/2000-03-21-moivre.md) | Verified | No earlier match found |
+| 2000-03-21 | [How do the handwritten pairs divide the Texas mail?](2000/2000-03-21-postage.md) | Verified | Extension |
 | 2000-03-21 | [Where is the pagoda in letter seven?](2000/2000-03-21-seoul.md) | Verified | Extension |
 | 2000-03-21 | [Do the two London photographs show a change in the time?](2000/2000-03-21-two-clocks.md) | Partial | Extension |
 | 2000-04-04 | [Which Bible passage brings money and two swords together?](2000/2000-04-04-analogy.md) | Interpretation | No earlier match found |
@@ -241,6 +246,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | Source date | Question | Result | Earlier work |
 | --- | --- | --- | --- |
 | 2001-02-23 | [Which book supplied the page with three red stars?](2001/2001-02-23-preus.md) | Verified | Correction |
+| 2001-04-04 | [Why put STATIM opposite Fabius Cunctator?](2001/2001-04-04-delay.md) | Interpretation | Extension |
 | 2001-06-01 | [Was Euler the son of a Lutheran minister?](2001/2001-06-01-riehen.md) | Refuted | Correction |
 | 2001-12-05 | [How few interior clues rebuild the earlier square?](2001/2001-12-05-minimum.md) | Verified | Extension |
 | 2001-12-05 | [Which slashed zero belongs to the magic square?](2001/2001-12-05-zeros.md) | Verified | Extension |

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="534" viewBox="0 0 1000 534" role="img" aria-labelledby="title desc">
+<title id="title">Four cells on a triangular grid</title><desc id="desc">A small cell at lower left, one on the inside, one on the right edge and one near the top. With equal weights their average falls on the vertical median.</desc>
+<rect width="1000" height="534" fill="#fbf9f3"/><g font-family="Arial, sans-serif" font-size="17" fill="#193633">
+<path d="M36 473L516 473" stroke="#819e91" stroke-width="1.4"/>
+<path d="M36 473L276 57.4" stroke="#819e91" stroke-width="1.4"/>
+<path d="M516 473L276 57.4" stroke="#819e91" stroke-width="1.4"/>
+<path d="M48 452.22L504 452.22" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M60 473L288 78.18" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M492 473L264 78.18" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M60 431.44L492 431.44" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M84 473L300 98.96" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M468 473L252 98.96" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M72 410.66L480 410.66" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M108 473L312 119.74" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M444 473L240 119.74" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M84 389.88L468 389.88" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M132 473L324 140.52" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M420 473L228 140.52" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M96 369.1L456 369.1" stroke="#819e91" stroke-width="1.4"/>
+<path d="M156 473L336 161.3" stroke="#819e91" stroke-width="1.4"/>
+<path d="M396 473L216 161.3" stroke="#819e91" stroke-width="1.4"/>
+<path d="M108 348.32L444 348.32" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M180 473L348 182.08" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M372 473L204 182.08" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M120 327.54L432 327.54" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M204 473L360 202.86" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M348 473L192 202.86" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M132 306.76L420 306.76" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M228 473L372 223.64" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M324 473L180 223.64" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M144 285.98L408 285.98" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M252 473L384 244.42" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M300 473L168 244.42" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M156 265.2L396 265.2" stroke="#819e91" stroke-width="1.4"/>
+<path d="M276 473L396 265.2" stroke="#819e91" stroke-width="1.4"/>
+<path d="M276 473L156 265.2" stroke="#819e91" stroke-width="1.4"/>
+<path d="M168 244.42L384 244.42" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M300 473L408 285.98" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M252 473L144 285.98" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M180 223.64L372 223.64" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M324 473L420 306.76" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M228 473L132 306.76" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M192 202.86L360 202.86" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M348 473L432 327.54" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M204 473L120 327.54" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M204 182.08L348 182.08" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M372 473L444 348.32" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M180 473L108 348.32" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M216 161.3L336 161.3" stroke="#819e91" stroke-width="1.4"/>
+<path d="M396 473L456 369.1" stroke="#819e91" stroke-width="1.4"/>
+<path d="M156 473L96 369.1" stroke="#819e91" stroke-width="1.4"/>
+<path d="M228 140.52L324 140.52" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M420 473L468 389.88" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M132 473L84 389.88" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M240 119.74L312 119.74" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M444 473L480 410.66" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M108 473L72 410.66" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M252 98.96L300 98.96" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M468 473L492 431.44" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M84 473L60 431.44" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M264 78.18L288 78.18" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M492 473L504 452.22" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M60 473L48 452.22" stroke="#bacac1" stroke-width="0.8"/>
+<path d="M276 57.4L276 57.4" stroke="#819e91" stroke-width="1.4"/>
+<path d="M516 473L516 473" stroke="#819e91" stroke-width="1.4"/>
+<path d="M36 473L36 473" stroke="#819e91" stroke-width="1.4"/>
+<text x="276" y="42.39999999999998" text-anchor="middle" font-weight="bold">C</text>
+<text x="20" y="493" text-anchor="middle" font-weight="bold">A</text>
+<text x="532" y="493" text-anchor="middle" font-weight="bold">B</text>
+<text x="408" y="272" text-anchor="start" font-style="italic">a</text>
+<path d="M276 57.4L276 473" stroke="#146b6c" stroke-width="2.7"/>
+<path d="M264 98.96L264 389.88" stroke="#952e24" stroke-dasharray="6 5" stroke-width="2"/>
+<path d="M192 466.07L276 466.07" stroke="#ae432b" stroke-width="2"/>
+<path d="M180 473h24l-12 -20.78Z" fill="#f3a684" stroke="#98291a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="168" y="470" text-anchor="end" font-weight="bold" fill="#9e3820">1</text>
+<path d="M264 382.95L276 382.95" stroke="#ae432b" stroke-width="2"/>
+<path d="M252 389.88h24l-12 -20.78Z" fill="#f3a684" stroke="#98291a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="240" y="386.88" text-anchor="end" font-weight="bold" fill="#9e3820">2</text>
+<path d="M384 258.27L276 258.27" stroke="#ae432b" stroke-width="2"/>
+<path d="M372 265.2h24l-12 -20.78Z" fill="#f3a684" stroke="#98291a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="360" y="251.2" text-anchor="end" font-weight="bold" fill="#9e3820">3</text>
+<path d="M264 92.03L276 92.03" stroke="#ae432b" stroke-width="2"/>
+<path d="M252 98.96h24l-12 -20.78Z" fill="#f3a684" stroke="#98291a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="240" y="95.96" text-anchor="end" font-weight="bold" fill="#9e3820">4</text>
+<circle cx="276" cy="299.83" r="6" fill="#146b6c" stroke="#fff" stroke-width="1.5"/>
+<path d="M286 299.83L320 299.83" stroke="#146b6c" stroke-width="1.2"/>
+<text x="321" y="305.83" text-anchor="start" fill="#146b6c"> mean</text>
+<text x="276" y="512" text-anchor="middle" font-size="16" fill="#486662">One grid step spans 5 parts in 100.</text>
+<path d="M555 37L555 493" stroke="#c8cfcb"/>
+<text x="584" y="66" text-anchor="start" font-weight="bold" font-size="24">Where the four marks balance</text>
+<text x="584" y="101" text-anchor="start" font-size="18">Count half steps from the vertical line.</text>
+<text x="599" y="161" text-anchor="middle" font-weight="bold" fill="#46675e">Cell</text>
+<text x="666" y="161" text-anchor="middle" font-weight="bold" fill="#46675e">A</text>
+<text x="731" y="161" text-anchor="middle" font-weight="bold" fill="#46675e">B</text>
+<text x="796" y="161" text-anchor="middle" font-weight="bold" fill="#46675e">C</text>
+<text x="908" y="161" text-anchor="middle" font-weight="bold" fill="#46675e">Offset</text>
+<path d="M580 177L963 177" stroke="#9aafa5"/>
+<text x="599" y="213" text-anchor="middle" font-size="19" font-weight="bold" fill="#9e3820">1</text>
+<text x="666" y="213" text-anchor="middle" font-size="19" >65</text>
+<text x="731" y="213" text-anchor="middle" font-size="19" >30</text>
+<text x="796" y="213" text-anchor="middle" font-size="19" >0</text>
+<text x="908" y="213" text-anchor="middle" font-size="19" font-weight="bold">−7</text>
+<text x="599" y="255" text-anchor="middle" font-size="19" font-weight="bold" fill="#9e3820">2</text>
+<text x="666" y="255" text-anchor="middle" font-size="19" >40</text>
+<text x="731" y="255" text-anchor="middle" font-size="19" >35</text>
+<text x="796" y="255" text-anchor="middle" font-size="19" >20</text>
+<text x="908" y="255" text-anchor="middle" font-size="19" font-weight="bold">−1</text>
+<text x="599" y="297" text-anchor="middle" font-size="19" font-weight="bold" fill="#9e3820">3</text>
+<text x="666" y="297" text-anchor="middle" font-size="19" >0</text>
+<text x="731" y="297" text-anchor="middle" font-size="19" >45</text>
+<text x="796" y="297" text-anchor="middle" font-size="19" >50</text>
+<text x="908" y="297" text-anchor="middle" font-size="19" font-weight="bold">+9</text>
+<text x="599" y="339" text-anchor="middle" font-size="19" font-weight="bold" fill="#9e3820">4</text>
+<text x="666" y="339" text-anchor="middle" font-size="19" >5</text>
+<text x="731" y="339" text-anchor="middle" font-size="19" >0</text>
+<text x="796" y="339" text-anchor="middle" font-size="19" >90</text>
+<text x="908" y="339" text-anchor="middle" font-size="19" font-weight="bold">−1</text>
+<path d="M580 358L963 358" stroke="#9aafa5"/>
+<text x="599" y="390" text-anchor="middle" font-weight="bold" font-size="19" fill="#146b6c">Sum</text>
+<text x="666" y="390" text-anchor="middle" font-weight="bold" font-size="19" fill="#146b6c">110</text>
+<text x="731" y="390" text-anchor="middle" font-weight="bold" font-size="19" fill="#146b6c">110</text>
+<text x="796" y="390" text-anchor="middle" font-weight="bold" font-size="19" fill="#146b6c">160</text>
+<text x="908" y="390" text-anchor="middle" font-weight="bold" font-size="19" fill="#146b6c">0</text>
+<text x="584" y="449" text-anchor="start" >A, B and C are the minima for each cell.</text>
+<text x="584" y="477" text-anchor="start" >For its center add 5/3 to all three values.</text>
+</g></svg>
