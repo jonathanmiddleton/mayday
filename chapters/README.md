@@ -50,6 +50,7 @@ The writer’s [hint about Jacob's ladder](ladder.md) and a reader's answer abou
 | [Where is gamma?](gamma.md) | A missing caption distinguishes a measured angle from the direction of its arrow. Compare the [three navigation exercises](sights.md) in 1991 and 1992. |
 | [Why photograph a coin between two cartridges?](swords.md) | Two April messages have the dates of two earlier notices. Watch the swords change direction between Greek and Hebrew. |
 | [How much can you learn from a fragment?](postmark.md) | A chart gives January 30, 2004. To the Chicago postmark there are 77 days. Count the postage. |
+| [Do the hairs on the smiley mean anything?](emblem.md) | Look at the first four small faces in the May 2004 grid and the number that follows. Then cover the left side of May 2025. |
 | [What time does the December 2004 wheel show?](wheel.md) | One whole hour in two centuries fits all ten bodies. The house divisions also suggest a city. |
 | [What survives the destruction of a square?](winter.md) | Earlier readers found the full square. Seven interior clues of a later notice let us recover the whole thing independently. |
 | [Why four names with five numbers?](graph.md) | Trace ten vertices, then [switch the colors](joins.md) to recover the next sheet. |
@@ -177,6 +178,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 
 ## Pictures, books and objects
 
+* [Why count the hairs?](emblem.md) with [a visual index of 162 appearances](../explore/emblems.html) and [tests of the proposed readings](emblem-study.md)
 * [The two diagrams in letter eight](recipes.md)
 * [The hand outside the frame](camera.md)
 * [How the paper pieces fit](cutouts.md)

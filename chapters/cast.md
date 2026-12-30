@@ -46,6 +46,8 @@ I can trace the grinning face, or part of it, in **121 of the 125 counted notice
 
 That is evidence for a recurring visual signature. No one interpretation of an absent face is necessary. The advice to notice its **first** appearance makes good sense once we distinguish the [two early series](early.md).
 
+[Why count the hairs?](emblem.md) follows the variations, including two drawings from March 2016 that return together five years later. The [visual index](../explore/emblems.html) lets you put any two faces side by side.
+
 ## The company of four
 
 Here the [covering letter of Ascension 2000](http://www.maydaymystery.org/mayday/offsite/letter060400/page1.jpg) supplies its own label, heroes of the Reformation. Count notices mentioning Luther, Calvin, Gustavus Adolphus or Oliver Cromwell by name or recognizable portrait. Keep each notice as one observation even if it has several pages.

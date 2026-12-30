@@ -2,7 +2,7 @@
 
 [The instructions posted in February 2026](http://www.maydaymystery.org/mayday/offsite/letter02082026/001.JPG) ask for a quick chronological pass through the first full page, grouping things that go together. [Their second page](http://www.maydaymystery.org/mayday/offsite/letter02082026/002.JPG) then specifies March 15, 1985 as a starting point for collecting the cast. Here is the result of doing both. The sequence builds a single picture in installments.
 
-## Two early series share one face
+## Two early series share an emblem
 
 | Look at | What carries forward |
 | --- | --- |
@@ -12,6 +12,8 @@
 | [April 19, 1983](http://www.maydaymystery.org/mayday/offsite/83-april19.jpg) → [November 1](http://www.maydaymystery.org/mayday/offsite/83-nov1.jpg) → [November 22](http://www.maydaymystery.org/mayday/offsite/83-nov22.jpg) | The face also accompanies a Latin promise to find or make a way, attributed to Hannibal. November 1 repeats the motto and gives the next date. November 22 calls itself **third** in this series. That count works by grouping these three and leaving the intervening Mao ad in its own series. |
 
 That last observation gives a test independent of anyone's preferred theory. The ads themselves recognize overlapping sequences. The face helps a reader follow both. Its first appearance is the one the writer singled out. Equating the face with any one named man would require more evidence.
+
+The [drawings themselves](emblem-study.md#three-different-beginnings) make a finer distinction. The Chinese notices in this sequence have six hairs, the named Hannibal seven and the two November notices five. The word **third** takes us across that last change.
 
 ## The first program, line by line
 
