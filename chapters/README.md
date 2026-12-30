@@ -115,6 +115,7 @@ The [prior work register](../prior/) credits **4,880 answers to individual quest
 * [How can the hall be empty when everyone is present?](assembly.md)
 * [What happens when a Methodist comes to this feast?](wesley.md) puts Wesley’s own notes beside the two verses behind the 2016 dinner.
 * [The bank on the bag and a school of theology](kilgore.md)
+* [Hungerford on teaching confirmation](../evidence/hungerford-1983.md) gives his own account of the class, with excerpts and a page guide to the dissertation preview.
 * [The person the writer wants back](sally.md)
 * [Who comes back](cast.md)
 * [Why the dead can attend](sermon.md)

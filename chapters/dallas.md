@@ -25,7 +25,7 @@ These are public yearbook and school bulletin entries, indexed independently of 
 
 The match of surname, initial, Arizona origin, subject, campus and years strongly suggests the same Robert T. Hungerford associated with the ads. The library records do not spell out Truman, certify a degree, establish attendance at a meeting or identify fellow founders. They are more informative than the observation that many world events happened on August 30. In this reading, the two dates bracket the period from a theology student's orientation weekend to his senior year's last week of classes.
 
-A [Drew catalog record for a 1983 doctorate](kilgore.md) allows a separate check, including an unexpected connection with the bank printed on a gift in 2002.
+There is a separate check on the library. On [printed p. 3 of his Drew doctoral project](../evidence/hungerford-1983.md#what-the-preview-covers), **Robert Truman Hungerford** singles out Bridwell Library at SMU for its collections in European languages and the writings of the church fathers. The project also gives us [a Texas town to compare with the bank bag mailed in 2002](kilgore.md).
 
 ## What happened that Saturday?
 

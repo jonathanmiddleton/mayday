@@ -42,7 +42,7 @@ This repository documents our answers, the evidence behind them, the contributio
 | --- | --- |
 | The investigation | [Reading guide](chapters/README.md) · [Comparative study](comparative/README.md) |
 | The strongest direct evidence of purpose | [Instructions to the readers](chapters/meeting.md) · [Two assignments](chapters/workbooks.md) · [The report to Sally](chapters/sally.md) |
-| Authorship and education | [The evidence for one or several authors](chapters/voices.md) · [An intellectual and religious profile](chapters/profile.md) |
+| Authorship and education | [The evidence for one or several authors](chapters/voices.md) · [An intellectual and religious profile](chapters/profile.md) · [Hungerford’s 1983 dissertation](evidence/hungerford-1983.md) |
 | Individual puzzles | [Solutions by date](solutions/README.md) · [Table of answers](evidence/solutions.tsv) |
 | The source material | [Announcements by date](prior/index.md) · [427 correspondence and supporting files](prior/witnesses.md) · [Recurring characters](evidence/cast.tsv) |
 | Earlier investigations | [What previous readers established](prior/README.md) · [Search their findings](explore/readers.html) |

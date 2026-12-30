@@ -360,7 +360,7 @@ For the **date a reader reported an answer**, see the `when` field in the [prior
 | 2003-05-01 | [Why take a seat beyond the brass at 240 California?](2003/2003-05-01-brass-rail.md) | Verified | Extension |
 | 2003-05-01 | [What day is set by the Afrikaans beside Stellenbosch?](2003/2003-05-01-pentecost.md) | Verified | Prior answer |
 | 2003-05-01 | [What connects the start of the upper-right circuit with its end at 36?](2003/2003-05-01-two-kingdoms.md) | Interpretation | Extension |
-| 2003-05-14 | [What graduate project matches the report's description?](2003/2003-05-14-drew.md) | Partial | No earlier match found |
+| 2003-05-14 | [What graduate project matches the report's description?](2003/2003-05-14-drew.md) | Verified | No earlier match found |
 | 2003-11-18 | [Which verse puts the horse and the underlined gift together?](2003/2003-11-18-run.md) | Verified | Prior answer |
 | 2003-11-18 | [Where do the words on the horse and the February gift meet?](2003/2003-11-18-two-references.md) | Verified | Extension |
 | 2003-11-18 | [Does the sentence before Perseverance uniquely identify the wedding feast?](2003/2003-11-18-wages.md) | Conditional | Extension |
